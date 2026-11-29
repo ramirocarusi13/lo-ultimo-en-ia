@@ -8,3 +8,5 @@ Noticia: agentes de IA de compras en Black Friday (datos de Stripe; The Decoder 
 - verificador: CAMBIOS, 8/10. Todo respaldado por The Decoder; titular ajustado para que no parezca gasto total; "empleado de Stripe". Confianza media.
 - editor-estilo: CAMBIOS, 7/10. Titular con demasiadas palabras resaltadas; caption largo (recortado); foto "Stripe office".
 - cazador-videos: sin clips con licencia libre (ni video oficial). Va carrusel.
+- productor: FORMATO CARRUSEL (noticia de datos, sin video real).
+- director-arte: CAMBIOS, 5/10. Portada con vitrina de marca ajena ("GAZMAN") y póster con un modelo; slide 3 con skyline sin relación. Se pasaron las 3 posiciones a ilustraciones y se rearmó.
