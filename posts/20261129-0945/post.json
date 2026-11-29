@@ -1,0 +1,54 @@
+{
+ "id": "20261129-0945",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "media",
+  "headline": "HUBO QUIEN DEJÓ QUE UNA *IA* GASTARA MÁS DE *10.000 DÓLARES*",
+  "badge": "Stripe",
+  "photos": [
+   "Black Friday shopping",
+   "Stripe office",
+   "Amazon headquarters"
+  ],
+  "slides": [
+   "Según datos de *Stripe*, el Black Friday fue el día con más actividad de los agentes de IA que compran por la gente. El volumen de transacciones subió *36 % sobre el récord anterior* y el gasto casi se duplicó frente al viernes previo.",
+   "Un tercio de los compradores usó un agente *por primera vez*, con compras de 1 a más de 10.000 dólares. Stripe no dio cifras totales y, según The Decoder, el volumen sería bajo. Amazon bloqueó al agente Muse de Meta y ahora *negocian su regreso*."
+  ],
+  "caption": "💰 Este Black Friday hubo quien dejó que un agente de IA hiciera por él compras de más de 10.000 dólares.\n\nSegún datos de Stripe que compartió un empleado, fue el día récord para los agentes de compras: el volumen subió 36 % sobre el récord anterior, el gasto creció 95 % frente al viernes previo y un tercio de los usuarios los usó por primera vez.\n\n¿Y esto a mí qué? Que una IA pague por ti ya es real. Stripe no dio cifras totales y, según The Decoder, el volumen sería bajo. Amazon bloqueó al agente Muse de Meta y demandó a Perplexity, a la que acusa de compras no autorizadas con su agente Comet.\n\n¿Le darías a una IA permiso para pagar con tu tarjeta? ¿Hasta qué monto?\n\nFuente: The Decoder, DiarioBitcoin\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "BlackFriday",
+   "AgentesDeIA",
+   "Stripe"
+  ],
+  "image_prompts": [
+   "3D illustration of a friendly robotic hand holding a blank glowing credit card above a pile of colorful shopping bags and gift boxes, warm neon purple and orange lighting, festive night atmosphere, no text",
+   "3D illustration of a sleek floating shopping cart made of glowing blue circuits, filled with blank boxes, rising upward on a bright bar chart arrow, dark gradient background, soft volumetric light, no letters",
+   "3D illustration of a large digital checkpoint gate between a small robot shopper and a glowing online store front with blank windows, balance scale floating above, cool teal and magenta lighting, no logos or text"
+  ],
+  "reel_script": [
+   "Alguien dejó que una IA comprara por más de 10.000 dólares en Black Friday.",
+   "Según *Stripe*, el Black Friday fue el día récord de los agentes de compras. El volumen subió 36 por ciento sobre el récord anterior, y un tercio los usó *por primera vez*.",
+   "Pero hay un freno. *Amazon* bloqueó al agente de Meta y demandó a Perplexity, a la que acusa de compras *no autorizadas*. Ahora Meta y Amazon negocian."
+  ]
+ },
+ "caption": "💰 Este Black Friday hubo quien dejó que un agente de IA hiciera por él compras de más de 10.000 dólares.\n\nSegún datos de Stripe que compartió un empleado, fue el día récord para los agentes de compras: el volumen subió 36 % sobre el récord anterior, el gasto creció 95 % frente al viernes previo y un tercio de los usuarios los usó por primera vez.\n\n¿Y esto a mí qué? Que una IA pague por ti ya es real. Stripe no dio cifras totales y, según The Decoder, el volumen sería bajo. Amazon bloqueó al agente Muse de Meta y demandó a Perplexity, a la que acusa de compras no autorizadas con su agente Comet.\n\n¿Le darías a una IA permiso para pagar con tu tarjeta? ¿Hasta qué monto?\n\nFuente: The Decoder, DiarioBitcoin\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Kgbo / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: SounderBruce from Seattle, United States / Wikimedia Commons (CC BY-SA 2.0)\n\n#BlackFriday #AgentesDeIA #Stripe",
+ "slides": [
+  "posts/20261129-0945/slide_1.jpg",
+  "posts/20261129-0945/slide_2.jpg",
+  "posts/20261129-0945/slide_3.jpg",
+  "posts/20261129-0945/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+   "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "source": "The Decoder"
+  },
+  {
+   "title": "Agentes de IA disparan las compras del Black Friday, según Stripe",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmx0VlExRXQ4ZkhIM1hZalFleTY4bEJzckY3MDEzRERlaWJxb1Nid3BjWUpBdHVTUTZJOUxHZmt4S2E2ekhhVVZyZGljRVpYZU9OOEM2TTdHckZ5a3MyOUVRdVpncmZVTk9WUWNLdWJLYmZlT2JZemdTOVlwRllrcTV4MW1fc3hGdzFUQk83UHNDWFd5WDNFNTdpOEdRaTBnOXctZG5WRlpXUQ?oc=5",
+   "source": "DiarioBitcoin"
+  }
+ ]
+}
