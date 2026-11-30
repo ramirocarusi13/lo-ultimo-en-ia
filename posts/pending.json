@@ -1,54 +1,54 @@
 {
- "id": "20261130-1715",
+ "id": "20261130-1825",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "media",
-  "headline": "HACKERS HABRÍAN USADO *IA* PARA ENTRAR A *CUENTAS DE ESTUDIANTES*",
-  "badge": "SAT",
+  "headline": "AMAZON QUIERE VENDER SUS *CHIPS DE IA* PARA *DESAFIAR A NVIDIA*",
+  "badge": "Amazon",
   "photos": [
-   "",
-   "",
-   ""
+   "Andy Jassy",
+   "Annapurna Labs",
+   "Nvidia GPU"
   ],
   "slides": [
-   "College Board, que administra el examen SAT, informó que hackers *accedieron a cuentas de estudiantes*. Según The New York Times, la organización dice que usaron una *herramienta de inteligencia artificial*; EdSource, que también cita a College Board, dice que podrían haberla usado.",
-   "El caso involucra un sistema que los estudiantes usan para *inscribirse en exámenes* y *buscar ayuda financiera*, según The New York Times. O sea, no se trata solo del examen: también de los trámites de ayuda económica."
+   "Según Bloomberg, Amazon prepara un negocio multimillonario de *venta de chips de IA*. Hasta ahora ofrecía sus Trainium a través de su nube, AWS. Su director ejecutivo, Andy Jassy, ubica el salto *a finales de 2027*.",
+   "El reto es grande: Nvidia tiene CUDA, la plataforma sobre la que se crearon muchas herramientas de IA. Y Amazon *sigue siendo su cliente*: en agosto anunciaron un acuerdo que contempla *dos millones de GPU* más en AWS durante 2027 y 2028."
   ],
-  "caption": "🔐 Hackers habrían usado una herramienta de IA para entrar a cuentas de estudiantes, según College Board.\n\nCollege Board es la organización sin fines de lucro que administra el SAT y los exámenes Advanced Placement. Según The New York Times, el incidente involucra un sistema que los estudiantes usan para inscribirse en exámenes y buscar ayuda financiera. EdSource, que también cita a College Board, es más cauto: dice que los hackers podrían haber usado IA.\n\n¿Y esto a ti qué? Si usas una cuenta para inscribirte en exámenes o pedir ayuda para estudiar, este caso te sirve para pensar qué información tuya guardas ahí.\n\n¿Qué dato tuyo te preocuparía más que quedara expuesto en una plataforma de estudios?\n\nFuente: The New York Times y EdSource.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🧠 Amazon quiere competir con Nvidia más allá de su nube: según Bloomberg, prepara un negocio multimillonario de venta de sus propios chips de IA.\n\nHasta ahora sus aceleradores Trainium se usaban a través de AWS. El plan es que otras empresas puedan instalarlos en su propia infraestructura. Andy Jassy, su director ejecutivo, ubica ese salto a finales de 2027. No será fácil: según Bloomberg, una empresa de software no logró que sus modelos funcionaran con Trainium y siguió con Nvidia.\n\n¿Y esto a ti qué? Estos chips permiten entrenar y ejecutar los modelos de IA. Que un gran cliente también quiera competir muestra cómo se está moviendo la industria.\n\n¿Crees que Amazon puede quitarle terreno a Nvidia, o CUDA le da demasiada ventaja?\n\nFuente: Xataka, con información de Bloomberg.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "CollegeBoard",
-   "SAT",
-   "Ciberseguridad"
+   "Amazon",
+   "Trainium",
+   "Nvidia"
   ],
   "image_prompts": [
-   "A 3D illustration of a giant glowing padlock cracked open above a neat stack of blank school notebooks, streams of cyan light slipping out of it, deep navy background, dramatic low angle, cinematic lighting, no text, no people",
-   "A 3D illustration of a school desk with a blank answer sheet and a pencil, a translucent digital key made of light hovering above them, red and blue glow, isometric view, clean composition, no text, no people",
-   "A 3D illustration of a graduation cap resting on a vault door slightly ajar, warm light leaking through the gap, floating abstract blank cards around it, dark violet background, wide shot, no text, no people"
+   "A 3D illustration of two giant glowing microchips facing each other like rivals on a dark reflective floor, one orange and one green, sparks of light between them, dramatic low angle, cinematic lighting, no text, no people",
+   "A 3D illustration of a large open cardboard shipping box with a glowing blank processor rising out of it, warm orange light, floating small cubes around, deep navy background, isometric view, clean composition, no text, no people",
+   "A 3D illustration of a tall fortress built from green glowing circuit boards, a small orange bridge of chips reaching toward its gate, misty dark background, wide shot, cinematic lighting, no text, no people"
   ],
   "reel_script": [
-   "Hackers habrían usado inteligencia artificial para entrar a cuentas de estudiantes.",
-   "Lo informó College Board, la organización que administra el examen SAT. Según EdSource, que cita a la organización, los hackers podrían haber usado *inteligencia artificial*.",
-   "El caso involucra un sistema con el que los estudiantes se inscriben en exámenes y buscan *ayuda financiera*, según el New York Times."
+   "Amazon acordó sumar dos millones de chips de Nvidia y también quiere competirle.",
+   "Según Bloomberg, Amazon prepara un negocio *multimillonario* para vender sus propios chips de inteligencia artificial. Andy Jassy, su director ejecutivo, ubica el salto a finales de 2027.",
+   "Pero no será fácil. Según Bloomberg, una empresa de software no logró usar los chips de Amazon y siguió con *Nvidia*. Los gigantes de la nube pueden ser clientes y rivales."
   ]
  },
- "caption": "🔐 Hackers habrían usado una herramienta de IA para entrar a cuentas de estudiantes, según College Board.\n\nCollege Board es la organización sin fines de lucro que administra el SAT y los exámenes Advanced Placement. Según The New York Times, el incidente involucra un sistema que los estudiantes usan para inscribirse en exámenes y buscar ayuda financiera. EdSource, que también cita a College Board, es más cauto: dice que los hackers podrían haber usado IA.\n\n¿Y esto a ti qué? Si usas una cuenta para inscribirte en exámenes o pedir ayuda para estudiar, este caso te sirve para pensar qué información tuya guardas ahí.\n\n¿Qué dato tuyo te preocuparía más que quedara expuesto en una plataforma de estudios?\n\nFuente: The New York Times y EdSource.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#CollegeBoard #SAT #Ciberseguridad",
+ "caption": "🧠 Amazon quiere competir con Nvidia más allá de su nube: según Bloomberg, prepara un negocio multimillonario de venta de sus propios chips de IA.\n\nHasta ahora sus aceleradores Trainium se usaban a través de AWS. El plan es que otras empresas puedan instalarlos en su propia infraestructura. Andy Jassy, su director ejecutivo, ubica ese salto a finales de 2027. No será fácil: según Bloomberg, una empresa de software no logró que sus modelos funcionaran con Trainium y siguió con Nvidia.\n\n¿Y esto a ti qué? Estos chips permiten entrenar y ejecutar los modelos de IA. Que un gran cliente también quiera competir muestra cómo se está moviendo la industria.\n\n¿Crees que Amazon puede quitarle terreno a Nvidia, o CUDA le da demasiada ventaja?\n\nFuente: Xataka, con información de Bloomberg.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Lisi Mezistrano Wolf / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n\n#Amazon #Trainium #Nvidia",
  "slides": [
-  "posts/20261130-1715/slide_1.jpg",
-  "posts/20261130-1715/slide_2.jpg",
-  "posts/20261130-1715/slide_3.jpg",
-  "posts/20261130-1715/slide_4.jpg"
+  "posts/20261130-1825/slide_1.jpg",
+  "posts/20261130-1825/slide_2.jpg",
+  "posts/20261130-1825/slide_3.jpg",
+  "posts/20261130-1825/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-   "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-   "source": "The New York Times"
+   "title": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
+   "link": "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
+   "source": "Xataka"
   },
   {
-   "title": "UPDATE: Hackers may have used AI to access student information, College Board says",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlA4bElrdzhQWHJsaTY2LVJ1akZMQWJuRXliNzBLZjZtQ0VMWko1Z09DMWRxMzFSdnQ5cGRWTmZWYmJTRk42d3NxNlhzU0ZhbVZkbnlzdXJFNzg1OTdZbGZuNjRUUjNhamJaY00yQnN2MXhQVnZKLXRqVF9mbXhJMVVFa3dlSW9BR0IwX0duR3FyWlFCNmd4aG1DTkU1UmRXYmZIdw?oc=5",
-   "source": "EdSource"
+   "title": "Amazon prepara una ofensiva con sus chips de IA para desafiar el dominio de Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzVveVlWWlRtdjhXSUhUTmRkdVZYM3BQVmxKWENzNWZYendzZm5mNGtDdkNoQ3daX2RyLVJOTzItUTIta25JcGpGUGRLQzBZUkZuTUxNRG9FMkZCTXBrcnpZVUJtYlRxeWJBRkt2UHRBemRFT042d001dldMbUMzd0NzQ3p3NUdBU2pydU9QWnJWbWNhMFJyQ1ZzSGNwU29zRGh5R0tkOWQ1QnFSZ2lXOWYtZGl4dw?oc=5",
+   "source": "Bloomberg.com"
   }
  ]
 }

@@ -1,0 +1,18 @@
+# Informe de agentes · 20261130-1715
+- analista-tendencias: candidata 1 (College Board) 38/50, recomendada. Descartada la 2 (Pergolini) por el jefe: noticia menor. La 3 (OpenAI, 34/50) queda sin usar.
+- verificador: CAMBIOS, 8/10, confianza media. Aplicados los 5, salvo un tercer resaltado en el slide 2 (la regla permite 1 o 2).
+- revisor-legal: CAMBIOS, riesgo bajo. Objetó una frase del caption y una del slide 3. Saqué las dos, pero con la redacción del verificador (él objetó las mismas), no con la literal del legal.
+- editor-estilo: CAMBIOS, 8/10. No aplicado: sus frases nuevas no están en las notas o retocaban texto ya quitado.
+- guionista-reels: CAMBIOS, gancho 5/10 (propuesto 7). No aplicado: no hay Reel y "futuro" era interpretación.
+- cazador-videos: 3 búsquedas, ningún clip que sirva. Va carrusel sin Reel.
+- productor: CARRUSEL.
+- director-arte: CAMBIOS, 5/10 sobre el PRIMER armado: el slide 2 mostraba a un marinero reconocible, ajeno a la noticia.
+- jefe de redacción: saqué esa foto y rearmé (una vez). Los slides 1, 2 y 3 son ahora ilustraciones. No volví a lanzar al director de arte: el segundo armado lo miré solo yo.
+- Detalle visual: la hoja del slide 2 tiene un renglón diminuto de letras falsas, casi invisible. Lo dejé.
+- editor-video: no corrió (no hay Reel).
+- Etiqueta de IA: no, según el revisor legal (ilustraciones 3D, no realistas). Opinó antes del armado, cuando se preveían 2 fotos reales; ahora las tres imágenes son generadas con IA.
+- A tener en cuenta: las notas son mínimas (titular y bajada del NYT; solo titular de EdSource). Nadie leyó los artículos completos. El NYT dice que usaron IA; EdSource, que podrían haberla usado. Por eso el titular va en condicional.
+- "Trámites de ayuda económica" (slide 3) reformula "seek financial aid" del NYT.
+- Queda en la carpeta real_2.jpg (la foto del marinero, sin usar). El primer armado subió los archivos de posts a GitHub. No lo borré.
+- El post anterior (Reino Unido, 16:15) también fue de un ciberataque con IA.
+- Puntaje del equipo: verificador 8, estilo 8, arte 5 (primer armado), gancho 5 (solo del Reel, que no va).

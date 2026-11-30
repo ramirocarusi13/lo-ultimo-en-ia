@@ -1,0 +1,54 @@
+{
+ "id": "20261130-1825",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "media",
+  "headline": "AMAZON QUIERE VENDER SUS *CHIPS DE IA* PARA *DESAFIAR A NVIDIA*",
+  "badge": "Amazon",
+  "photos": [
+   "Andy Jassy",
+   "Annapurna Labs",
+   "Nvidia GPU"
+  ],
+  "slides": [
+   "Según Bloomberg, Amazon prepara un negocio multimillonario de *venta de chips de IA*. Hasta ahora ofrecía sus Trainium a través de su nube, AWS. Su director ejecutivo, Andy Jassy, ubica el salto *a finales de 2027*.",
+   "El reto es grande: Nvidia tiene CUDA, la plataforma sobre la que se crearon muchas herramientas de IA. Y Amazon *sigue siendo su cliente*: en agosto anunciaron un acuerdo que contempla *dos millones de GPU* más en AWS durante 2027 y 2028."
+  ],
+  "caption": "🧠 Amazon quiere competir con Nvidia más allá de su nube: según Bloomberg, prepara un negocio multimillonario de venta de sus propios chips de IA.\n\nHasta ahora sus aceleradores Trainium se usaban a través de AWS. El plan es que otras empresas puedan instalarlos en su propia infraestructura. Andy Jassy, su director ejecutivo, ubica ese salto a finales de 2027. No será fácil: según Bloomberg, una empresa de software no logró que sus modelos funcionaran con Trainium y siguió con Nvidia.\n\n¿Y esto a ti qué? Estos chips permiten entrenar y ejecutar los modelos de IA. Que un gran cliente también quiera competir muestra cómo se está moviendo la industria.\n\n¿Crees que Amazon puede quitarle terreno a Nvidia, o CUDA le da demasiada ventaja?\n\nFuente: Xataka, con información de Bloomberg.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Amazon",
+   "Trainium",
+   "Nvidia"
+  ],
+  "image_prompts": [
+   "A 3D illustration of two giant glowing microchips facing each other like rivals on a dark reflective floor, one orange and one green, sparks of light between them, dramatic low angle, cinematic lighting, no text, no people",
+   "A 3D illustration of a large open cardboard shipping box with a glowing blank processor rising out of it, warm orange light, floating small cubes around, deep navy background, isometric view, clean composition, no text, no people",
+   "A 3D illustration of a tall fortress built from green glowing circuit boards, a small orange bridge of chips reaching toward its gate, misty dark background, wide shot, cinematic lighting, no text, no people"
+  ],
+  "reel_script": [
+   "Amazon acordó sumar dos millones de chips de Nvidia y también quiere competirle.",
+   "Según Bloomberg, Amazon prepara un negocio *multimillonario* para vender sus propios chips de inteligencia artificial. Andy Jassy, su director ejecutivo, ubica el salto a finales de 2027.",
+   "Pero no será fácil. Según Bloomberg, una empresa de software no logró usar los chips de Amazon y siguió con *Nvidia*. Los gigantes de la nube pueden ser clientes y rivales."
+  ]
+ },
+ "caption": "🧠 Amazon quiere competir con Nvidia más allá de su nube: según Bloomberg, prepara un negocio multimillonario de venta de sus propios chips de IA.\n\nHasta ahora sus aceleradores Trainium se usaban a través de AWS. El plan es que otras empresas puedan instalarlos en su propia infraestructura. Andy Jassy, su director ejecutivo, ubica ese salto a finales de 2027. No será fácil: según Bloomberg, una empresa de software no logró que sus modelos funcionaran con Trainium y siguió con Nvidia.\n\n¿Y esto a ti qué? Estos chips permiten entrenar y ejecutar los modelos de IA. Que un gran cliente también quiera competir muestra cómo se está moviendo la industria.\n\n¿Crees que Amazon puede quitarle terreno a Nvidia, o CUDA le da demasiada ventaja?\n\nFuente: Xataka, con información de Bloomberg.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Lisi Mezistrano Wolf / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n\n#Amazon #Trainium #Nvidia",
+ "slides": [
+  "posts/20261130-1825/slide_1.jpg",
+  "posts/20261130-1825/slide_2.jpg",
+  "posts/20261130-1825/slide_3.jpg",
+  "posts/20261130-1825/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
+   "link": "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
+   "source": "Xataka"
+  },
+  {
+   "title": "Amazon prepara una ofensiva con sus chips de IA para desafiar el dominio de Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzVveVlWWlRtdjhXSUhUTmRkdVZYM3BQVmxKWENzNWZYendzZm5mNGtDdkNoQ3daX2RyLVJOTzItUTIta25JcGpGUGRLQzBZUkZuTUxNRG9FMkZCTXBrcnpZVUJtYlRxeWJBRkt2UHRBemRFT042d001dldMbUMzd0NzQ3p3NUdBU2pydU9QWnJWbWNhMFJyQ1ZzSGNwU29zRGh5R0tkOWQ1QnFSZ2lXOWYtZGl4dw?oc=5",
+   "source": "Bloomberg.com"
+  }
+ ]
+}

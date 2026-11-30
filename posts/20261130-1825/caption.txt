@@ -1,0 +1,16 @@
+🧠 Amazon quiere competir con Nvidia más allá de su nube: según Bloomberg, prepara un negocio multimillonario de venta de sus propios chips de IA.
+
+Hasta ahora sus aceleradores Trainium se usaban a través de AWS. El plan es que otras empresas puedan instalarlos en su propia infraestructura. Andy Jassy, su director ejecutivo, ubica ese salto a finales de 2027. No será fácil: según Bloomberg, una empresa de software no logró que sus modelos funcionaran con Trainium y siguió con Nvidia.
+
+¿Y esto a ti qué? Estos chips permiten entrenar y ejecutar los modelos de IA. Que un gran cliente también quiera competir muestra cómo se está moviendo la industria.
+
+¿Crees que Amazon puede quitarle terreno a Nvidia, o CUDA le da demasiada ventaja?
+
+Fuente: Xataka, con información de Bloomberg.
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Lisi Mezistrano Wolf / Wikimedia Commons (CC BY-SA 4.0)
+📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)
+
+#Amazon #Trainium #Nvidia
