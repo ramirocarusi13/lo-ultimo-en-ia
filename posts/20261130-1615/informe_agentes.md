@@ -7,3 +7,11 @@
 - guionista-reels: CAMBIOS, gancho 5/10 (propuesta 7). No aplicado su gancho (sin atribución).
 - cazador-videos: un clip, Casa Blanca (dominio público): Burnham con Trump al lado, reunión del 22/09/2026, no es de la noticia.
 - jefe de redacción: saqué ese clip con noclip (Trump ajeno a la noticia, publicidad con QR, otra reunión). Sin clips, va carrusel sin Reel.
+- productor: CARRUSEL (noticia de declaraciones, sin clips).
+- director-arte: OK, 8/10. Opcional no aplicado: fachada de Westminster en vez de la estatua en el slide 3.
+- editor-video: no corrió (no hay Reel).
+- jefe de redacción: miré los 4 slides, sin terceros reconocibles. La portada es una foto de archivo de Burnham, anterior a la noticia.
+- Etiqueta de IA: no (las tres imágenes son fotos reales de Wikimedia Commons).
+- A tener en cuenta: que el ataque usó IA es afirmación de Burnham, sin peritaje independiente; "por precaución" y pagos no afectados salen solo de AFP. Hoy ya hubo un post cercano (Anthropic pide leyes, 13:05).
+- story.json conserva los links de Google Noticias (con esos se registró el post).
+- Puntaje del equipo: verificador 8, estilo 8, arte 8, gancho 5 (solo del Reel, que no va).

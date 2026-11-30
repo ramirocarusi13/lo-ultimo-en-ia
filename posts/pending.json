@@ -1,54 +1,54 @@
 {
- "id": "20261130-1615",
+ "id": "20261130-1715",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "alta",
-  "headline": "REINO UNIDO DENUNCIA UN *ATAQUE CON IA* Y PIDE *LÍMITES* URGENTES",
-  "badge": "UK",
+  "confidence": "media",
+  "headline": "HACKERS HABRÍAN USADO *IA* PARA ENTRAR A *CUENTAS DE ESTUDIANTES*",
+  "badge": "SAT",
   "photos": [
-   "Andy Burnham",
-   "10 Downing Street",
-   "Palace of Westminster"
+   "College Board headquarters",
+   "SAT test",
+   ""
   ],
   "slides": [
-   "El primer ministro británico, Andy Burnham, afirmó que el *ciberataque* contra el ministerio de Trabajo y Pensiones fue *\"posibilitado con herramientas de IA\"*. Algunos servicios en línea se suspendieron por precaución, y aún no se sabe quién fue el responsable.",
-   "Burnham dijo que el mundo está en un *\"punto de inflexión\"* y pidió *cuatro límites*: control humano, transparencia de las empresas, supervisión de expertos independientes y que la tecnología no llegue a malos actores. Lo llevará al G20 en 2027."
+   "College Board, que administra el examen SAT, informó que hackers *accedieron a cuentas de estudiantes*. Según The New York Times, la organización dice que usaron una *herramienta de inteligencia artificial*; EdSource, que también cita a College Board, dice que podrían haberla usado.",
+   "El caso involucra un sistema que los estudiantes usan para *inscribirse en exámenes* y *buscar ayuda financiera*, según The New York Times. O sea, no se trata solo del examen: también de los trámites de ayuda económica."
   ],
-  "caption": "⚖️ El Reino Unido denuncia un ciberataque hecho con ayuda de IA y pide un acuerdo mundial para ponerle límites.\n\nAndy Burnham contó que el ataque al ministerio de Trabajo y Pensiones llevó a suspender algunos servicios en línea por precaución. Según el gobierno, los pagos habituales de ayudas y pensiones no se vieron afectados; aún no se sabe quién fue.\n\nTambién propuso cuatro límites: que las personas mantengan el control, que las empresas sean transparentes, que haya expertos independientes vigilando y que la tecnología no llegue a malos actores. Quiere que el G20 firme un acuerdo en 2027.\n\nEn la práctica, un ataque con IA puede afectar servicios públicos que usa la gente.\n\n¿Crees que los países del G20 deberían firmar un acuerdo para poner límites a la IA?\n\nFuente: OPB y AFP.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🔐 Hackers habrían usado una herramienta de IA para entrar a cuentas de estudiantes, según College Board.\n\nCollege Board es la organización sin fines de lucro que administra el SAT y los exámenes Advanced Placement. Según The New York Times, el incidente involucra un sistema que los estudiantes usan para inscribirse en exámenes y buscar ayuda financiera. EdSource, que también cita a College Board, es más cauto: dice que los hackers podrían haber usado IA.\n\n¿Y esto a ti qué? Si usas una cuenta para inscribirte en exámenes o pedir ayuda para estudiar, este caso te sirve para pensar qué información tuya guardas ahí.\n\n¿Qué dato tuyo te preocuparía más que quedara expuesto en una plataforma de estudios?\n\nFuente: The New York Times y EdSource.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "ReinoUnido",
-   "Ciberseguridad",
-   "RegulacionIA"
+   "CollegeBoard",
+   "SAT",
+   "Ciberseguridad"
   ],
   "image_prompts": [
-   "A glowing digital shield cracking apart above a miniature government building made of stone, red light pulses spreading through dark blue cables around it, 3D illustration, dramatic low angle, cinematic lighting, no text",
-   "A stylized 3D illustration of four tall golden guard barriers surrounding a bright floating orb of light that represents an artificial intelligence, deep navy background, isometric view, clean composition, no text, no people",
-   "A 3D illustration of a giant stone balance scale standing on a map-like terrain, a glowing microchip sphere on one side and a heavy metal lock on the other, dawn light, wide shot, no text, no people"
+   "A 3D illustration of a giant glowing padlock cracked open above a neat stack of blank school notebooks, streams of cyan light slipping out of it, deep navy background, dramatic low angle, cinematic lighting, no text, no people",
+   "A 3D illustration of a school desk with a blank answer sheet and a pencil, a translucent digital key made of light hovering above them, red and blue glow, isometric view, clean composition, no text, no people",
+   "A 3D illustration of a graduation cap resting on a vault door slightly ajar, warm light leaking through the gap, floating abstract blank cards around it, dark violet background, wide shot, no text, no people"
   ],
   "reel_script": [
-   "Según su primer ministro, el Reino Unido sufrió un ciberataque posibilitado por inteligencia artificial.",
-   "El primer ministro Andy Burnham dijo que el ataque al ministerio de Trabajo y Pensiones usó herramientas de *IA*. Aún no se sabe quién lo hizo.",
-   "Ahora pide cuatro límites, entre ellos que los humanos mantengan el *control*. Quiere que los países del Grupo de los Veinte firmen un acuerdo en 2027."
+   "Hackers habrían usado inteligencia artificial para entrar a cuentas de estudiantes.",
+   "Lo informó College Board, la organización que administra el examen SAT. Según EdSource, que cita a la organización, los hackers podrían haber usado *inteligencia artificial*.",
+   "El caso involucra un sistema con el que los estudiantes se inscriben en exámenes y buscan *ayuda financiera*, según el New York Times."
   ]
  },
- "caption": "⚖️ El Reino Unido denuncia un ciberataque hecho con ayuda de IA y pide un acuerdo mundial para ponerle límites.\n\nAndy Burnham contó que el ataque al ministerio de Trabajo y Pensiones llevó a suspender algunos servicios en línea por precaución. Según el gobierno, los pagos habituales de ayudas y pensiones no se vieron afectados; aún no se sabe quién fue.\n\nTambién propuso cuatro límites: que las personas mantengan el control, que las empresas sean transparentes, que haya expertos independientes vigilando y que la tecnología no llegue a malos actores. Quiere que el G20 firme un acuerdo en 2027.\n\nEn la práctica, un ataque con IA puede afectar servicios públicos que usa la gente.\n\n¿Crees que los países del G20 deberían firmar un acuerdo para poner límites a la IA?\n\nFuente: OPB y AFP.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Rwendland / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Tristan Surtel / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: mattbuck (category) / Wikimedia Commons (CC BY-SA 4.0)\n\n#ReinoUnido #Ciberseguridad #RegulacionIA",
+ "caption": "🔐 Hackers habrían usado una herramienta de IA para entrar a cuentas de estudiantes, según College Board.\n\nCollege Board es la organización sin fines de lucro que administra el SAT y los exámenes Advanced Placement. Según The New York Times, el incidente involucra un sistema que los estudiantes usan para inscribirse en exámenes y buscar ayuda financiera. EdSource, que también cita a College Board, es más cauto: dice que los hackers podrían haber usado IA.\n\n¿Y esto a ti qué? Si usas una cuenta para inscribirte en exámenes o pedir ayuda para estudiar, este caso te sirve para pensar qué información tuya guardas ahí.\n\n¿Qué dato tuyo te preocuparía más que quedara expuesto en una plataforma de estudios?\n\nFuente: The New York Times y EdSource.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: U.S. Navy photo by Photographer's Mate 3 / Wikimedia Commons (Public domain)\n\n#CollegeBoard #SAT #Ciberseguridad",
  "slides": [
-  "posts/20261130-1615/slide_1.jpg",
-  "posts/20261130-1615/slide_2.jpg",
-  "posts/20261130-1615/slide_3.jpg",
-  "posts/20261130-1615/slide_4.jpg"
+  "posts/20261130-1715/slide_1.jpg",
+  "posts/20261130-1715/slide_2.jpg",
+  "posts/20261130-1715/slide_3.jpg",
+  "posts/20261130-1715/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "World at AI 'tipping point', UK PM warns",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83TGtLQkp2c01Vd2gwekdIdExLN0FNbndJb0Z0R3VMMF9JZko4TklDenFfcjZyeEoxMHRmVnVrQmYtWmtReW9TVU43VUtEaHlrOHVBcm5xa2V2ZTdFVjNrd092dzhxMXVH?oc=5",
-   "source": "AFP.com"
+   "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+   "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+   "source": "The New York Times"
   },
   {
-   "title": "UK's Burnham warns the world is at an AI tipping point and the technology needs guardrails - Oregon Public Broadcasting",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGNoc19CWWZ3WC1TS0VJUzRMbFBzTzNWOHFoMmZHNGRRUExwNUd2MzJvTDVYVVdwblloYVljU3RobFFuV1NuUHdXVXhFdjk4TmFTUHAwU3o3Sk91TTlJYVI4am1XS3hlenJpaW0wUnhhQ3lyNDB6Z01CMHA3a3V0QkdEUFJWUHEzZEpUM2ZDXzlHYTRPZ0hkVXAwX0c2QzBLekd4amVqWklZUXY1NmVuTG04Qzd1R2lidUc0Wjk4Q3JybGozRkVCblV3?oc=5",
-   "source": "Oregon Public Broadcasting - OPB"
+   "title": "UPDATE: Hackers may have used AI to access student information, College Board says",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlA4bElrdzhQWHJsaTY2LVJ1akZMQWJuRXliNzBLZjZtQ0VMWko1Z09DMWRxMzFSdnQ5cGRWTmZWYmJTRk42d3NxNlhzU0ZhbVZkbnlzdXJFNzg1OTdZbGZuNjRUUjNhamJaY00yQnN2MXhQVnZKLXRqVF9mbXhJMVVFa3dlSW9BR0IwX0duR3FyWlFCNmd4aG1DTkU1UmRXYmZIdw?oc=5",
+   "source": "EdSource"
   }
  ]
 }

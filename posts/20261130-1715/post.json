@@ -1,0 +1,54 @@
+{
+ "id": "20261130-1715",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "media",
+  "headline": "HACKERS HABRÍAN USADO *IA* PARA ENTRAR A *CUENTAS DE ESTUDIANTES*",
+  "badge": "SAT",
+  "photos": [
+   "College Board headquarters",
+   "SAT test",
+   ""
+  ],
+  "slides": [
+   "College Board, que administra el examen SAT, informó que hackers *accedieron a cuentas de estudiantes*. Según The New York Times, la organización dice que usaron una *herramienta de inteligencia artificial*; EdSource, que también cita a College Board, dice que podrían haberla usado.",
+   "El caso involucra un sistema que los estudiantes usan para *inscribirse en exámenes* y *buscar ayuda financiera*, según The New York Times. O sea, no se trata solo del examen: también de los trámites de ayuda económica."
+  ],
+  "caption": "🔐 Hackers habrían usado una herramienta de IA para entrar a cuentas de estudiantes, según College Board.\n\nCollege Board es la organización sin fines de lucro que administra el SAT y los exámenes Advanced Placement. Según The New York Times, el incidente involucra un sistema que los estudiantes usan para inscribirse en exámenes y buscar ayuda financiera. EdSource, que también cita a College Board, es más cauto: dice que los hackers podrían haber usado IA.\n\n¿Y esto a ti qué? Si usas una cuenta para inscribirte en exámenes o pedir ayuda para estudiar, este caso te sirve para pensar qué información tuya guardas ahí.\n\n¿Qué dato tuyo te preocuparía más que quedara expuesto en una plataforma de estudios?\n\nFuente: The New York Times y EdSource.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "CollegeBoard",
+   "SAT",
+   "Ciberseguridad"
+  ],
+  "image_prompts": [
+   "A 3D illustration of a giant glowing padlock cracked open above a neat stack of blank school notebooks, streams of cyan light slipping out of it, deep navy background, dramatic low angle, cinematic lighting, no text, no people",
+   "A 3D illustration of a school desk with a blank answer sheet and a pencil, a translucent digital key made of light hovering above them, red and blue glow, isometric view, clean composition, no text, no people",
+   "A 3D illustration of a graduation cap resting on a vault door slightly ajar, warm light leaking through the gap, floating abstract blank cards around it, dark violet background, wide shot, no text, no people"
+  ],
+  "reel_script": [
+   "Hackers habrían usado inteligencia artificial para entrar a cuentas de estudiantes.",
+   "Lo informó College Board, la organización que administra el examen SAT. Según EdSource, que cita a la organización, los hackers podrían haber usado *inteligencia artificial*.",
+   "El caso involucra un sistema con el que los estudiantes se inscriben en exámenes y buscan *ayuda financiera*, según el New York Times."
+  ]
+ },
+ "caption": "🔐 Hackers habrían usado una herramienta de IA para entrar a cuentas de estudiantes, según College Board.\n\nCollege Board es la organización sin fines de lucro que administra el SAT y los exámenes Advanced Placement. Según The New York Times, el incidente involucra un sistema que los estudiantes usan para inscribirse en exámenes y buscar ayuda financiera. EdSource, que también cita a College Board, es más cauto: dice que los hackers podrían haber usado IA.\n\n¿Y esto a ti qué? Si usas una cuenta para inscribirte en exámenes o pedir ayuda para estudiar, este caso te sirve para pensar qué información tuya guardas ahí.\n\n¿Qué dato tuyo te preocuparía más que quedara expuesto en una plataforma de estudios?\n\nFuente: The New York Times y EdSource.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: U.S. Navy photo by Photographer's Mate 3 / Wikimedia Commons (Public domain)\n\n#CollegeBoard #SAT #Ciberseguridad",
+ "slides": [
+  "posts/20261130-1715/slide_1.jpg",
+  "posts/20261130-1715/slide_2.jpg",
+  "posts/20261130-1715/slide_3.jpg",
+  "posts/20261130-1715/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+   "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+   "source": "The New York Times"
+  },
+  {
+   "title": "UPDATE: Hackers may have used AI to access student information, College Board says",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlA4bElrdzhQWHJsaTY2LVJ1akZMQWJuRXliNzBLZjZtQ0VMWko1Z09DMWRxMzFSdnQ5cGRWTmZWYmJTRk42d3NxNlhzU0ZhbVZkbnlzdXJFNzg1OTdZbGZuNjRUUjNhamJaY00yQnN2MXhQVnZKLXRqVF9mbXhJMVVFa3dlSW9BR0IwX0duR3FyWlFCNmd4aG1DTkU1UmRXYmZIdw?oc=5",
+   "source": "EdSource"
+  }
+ ]
+}
