@@ -1,64 +1,59 @@
 {
- "id": "20261130-1305",
+ "id": "20261130-1405",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "*ANTHROPIC RETRASA* SU PRÓXIMA IA Y PIDE *LEYES* PARA IR MÁS LENTO",
-  "badge": "Anthropic",
+  "headline": "SIRI RESPONDERÁ CON NOTICIAS DE *CNN, BBC Y AP*",
+  "badge": "Apple",
   "photos": [
-   "Dario Amodei",
-   "Anthropic office",
-   "United States Capitol"
+   "Apple iPhone",
+   "BBC Broadcasting House",
+   "Apple Park"
   ],
   "slides": [
-   "Anthropic, la empresa detrás de Claude, postergó al menos *seis semanas* el entrenamiento inicial de su próximo modelo, de noviembre a enero. Además, mueve a *más de 100 empleados técnicos* a tareas de seguridad. La empresa asegura que no responde a ningún incidente.",
-   "Su director, Dario Amodei, pide por ley una espera de *60 a 90 días* antes de usar una IA avanzada para mejorar a la siguiente. Anthropic probará con 14 días. Según TechCrunch, Charlie Bullock, de LawAI, predice que *la empresa resistirá leyes fuertes*."
+   "Apple anunció *acuerdos con más de 20 medios y editoriales*, como Associated Press, BBC, CNN, The Guardian y The Washington Post. Siri AI usará sus noticias, pasadas y en tiempo real, para responder, y *mostrará enlaces a las fuentes*.",
+   "Otras empresas de IA enfrentan *demandas de medios por usar contenido con derechos de autor*; OpenAI, Google y Meta ya tienen acuerdos similares. Apple no reveló los términos de los suyos. Según la empresa, buscan respuestas *más actuales y precisas* y se sumarán otros medios."
   ],
-  "caption": "🛑 Anthropic, creadora de Claude, retrasa al menos seis semanas el entrenamiento inicial de su próxima IA.\n\nPasa de noviembre a enero y más de 100 empleados técnicos se suman a proyectos de seguridad. Su director ejecutivo, Dario Amodei, aclara que el retraso no responde a un incidente y que la investigación interna más chica continúa.\n\n¿Y esto a mí qué? Amodei quiere pruebas obligatorias y un \"límite de velocidad\" para que una IA no construya a su sucesora sin control humano. Pide por ley esperas de 60 a 90 días; su empresa probará 14 días. Según TechCrunch, Charlie Bullock, de LawAI, predice que Anthropic seguirá oponiéndose a leyes fuertes.\n\n¿Los gobiernos deberían poder bloquear una IA que no pase las pruebas de seguridad?\n\nFuente: TechCrunch, CNBC y The Decoder\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "📱 Siri AI va a responder con noticias de más de 20 medios y editoriales, entre ellos CNN, BBC y Associated Press.\n\nApple anunció este lunes acuerdos comerciales para sumar a su asistente información pasada y en tiempo real de The Guardian, The Washington Post, The Atlantic y otros medios. No reveló los términos, pero dijo que se sumarán más.\n\n¿Y esto a ti qué te cambia? Cuando le preguntes algo de actualidad, la respuesta podrá apoyarse en esos medios e incluirá enlaces a las fuentes, como ya hace Siri AI. Según 9to5Mac, Apple agregará medios de más países a medida que Siri AI incorpore nuevos idiomas.\n\n¿Le preguntarías a Siri por las noticias del día o prefieres entrar directo a un medio?\n\nFuente: The Verge, TechCrunch y 9to5Mac\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Anthropic",
-   "DarioAmodei",
-   "RegulacionIA"
+   "Siri",
+   "Apple",
+   "SiriAI"
   ],
   "image_prompts": [
-   "3D illustration of a huge glowing microchip on a race track stopped by a red traffic light and a closed barrier gate, dramatic dusk lighting, deep blue and orange palette, wide low angle, no people, no text",
-   "3D illustration of a large hourglass beside rows of dark server racks, glowing sand falling slowly, thick steel vault door half closed in the background, cool blue light, medium shot, no people, no text",
-   "3D illustration of a classical domed government building with a giant brake lever in front, connected by glowing cables to a floating abstract neural network sphere, top-down isometric view, warm light, no people, no text"
+   "3D illustration of a sleek blank smartphone standing upright on a dark reflective surface, glowing colorful sound waves flowing out of it and turning into floating blank newspaper sheets, cinematic blue and violet lighting, centered composition, no text",
+   "3D illustration of many blank folded newspapers arranged in a circle, connected by thin luminous cables to a bright glowing sphere in the middle, top-down view, soft studio light, deep navy background, no text",
+   "3D illustration of a stylized balance scale holding a stack of blank newspapers on one side and a glowing blank microchip on the other, low angle close-up, warm orange and teal lighting, dark background, no text"
   ],
   "reel_script": [
-   "Anthropic acaba de postergar a propósito su próximo modelo de inteligencia artificial.",
-   "Retrasa al menos *seis semanas* el entrenamiento inicial, hasta enero. Y mueve a más de *100 empleados* técnicos a seguridad. Dice que no responde a un incidente.",
-   "Su director, Dario Amodei, pide una *ley* que evite que una IA construya a su sucesora sin control humano. Pero un especialista en políticas predice que Anthropic *seguirá oponiéndose* a leyes fuertes."
+   "Siri va a responder tus preguntas con noticias de CNN y la BBC.",
+   "Apple anunció acuerdos con *más de 20 medios y editoriales*, como The Guardian y The Washington Post. Su asistente usará noticias pasadas y en tiempo real para responder.",
+   "Las respuestas seguirán incluyendo *enlaces a las fuentes* para leer la nota original. Apple no reveló los términos, pero dijo que busca más precisión y que sumará otros medios."
   ]
  },
- "caption": "🛑 Anthropic, creadora de Claude, retrasa al menos seis semanas el entrenamiento inicial de su próxima IA.\n\nPasa de noviembre a enero y más de 100 empleados técnicos se suman a proyectos de seguridad. Su director ejecutivo, Dario Amodei, aclara que el retraso no responde a un incidente y que la investigación interna más chica continúa.\n\n¿Y esto a mí qué? Amodei quiere pruebas obligatorias y un \"límite de velocidad\" para que una IA no construya a su sucesora sin control humano. Pide por ley esperas de 60 a 90 días; su empresa probará 14 días. Según TechCrunch, Charlie Bullock, de LawAI, predice que Anthropic seguirá oponiéndose a leyes fuertes.\n\n¿Los gobiernos deberían poder bloquear una IA que no pase las pruebas de seguridad?\n\nFuente: TechCrunch, CNBC y The Decoder\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: TechCrunch / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Raydann / Wikimedia Commons (CC BY-SA 4.0)\n\n#Anthropic #DarioAmodei #RegulacionIA",
+ "caption": "📱 Siri AI va a responder con noticias de más de 20 medios y editoriales, entre ellos CNN, BBC y Associated Press.\n\nApple anunció este lunes acuerdos comerciales para sumar a su asistente información pasada y en tiempo real de The Guardian, The Washington Post, The Atlantic y otros medios. No reveló los términos, pero dijo que se sumarán más.\n\n¿Y esto a ti qué te cambia? Cuando le preguntes algo de actualidad, la respuesta podrá apoyarse en esos medios e incluirá enlaces a las fuentes, como ya hace Siri AI. Según 9to5Mac, Apple agregará medios de más países a medida que Siri AI incorpore nuevos idiomas.\n\n¿Le preguntarías a Siri por las noticias del día o prefieres entrar directo a un medio?\n\nFuente: The Verge, TechCrunch y 9to5Mac\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: OneTrueKingLives / Wikimedia Commons (CC0)\n📸 Foto: Gary Bembridge from London/ New York, UK / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Gregory Varnum / Wikimedia Commons (CC BY-SA 4.0)\n\n#Siri #Apple #SiriAI",
  "slides": [
-  "posts/20261130-1305/slide_1.jpg",
-  "posts/20261130-1305/slide_2.jpg",
-  "posts/20261130-1305/slide_3.jpg",
-  "posts/20261130-1305/slide_4.jpg"
+  "posts/20261130-1405/slide_1.jpg",
+  "posts/20261130-1405/slide_2.jpg",
+  "posts/20261130-1405/slide_3.jpg",
+  "posts/20261130-1405/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+   "source": "The Verge"
+  },
+  {
+   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+   "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
    "source": "TechCrunch"
   },
   {
-   "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
-   "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-   "source": "CNBC"
-  },
-  {
-   "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-   "link": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
-   "source": "The Decoder"
-  },
-  {
-   "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5",
-   "source": "Bloomberg.com"
+   "title": "Apple announces Siri AI upgrade to integrate news from many publishers",
+   "link": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/",
+   "source": "9to5Mac"
   }
  ]
 }

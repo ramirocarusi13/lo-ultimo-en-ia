@@ -911,7 +911,11 @@
   "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
   "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
   "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5"
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5",
+  "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+  "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+  "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1300,7 +1304,9 @@
   "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
   "We're rolling out a new model training control for Search Services History.",
   "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
-  "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier"
+  "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+  "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+  "Apple’s improving Siri AI responses through licensing deals with several news publishers"
  ],
  "history": [
   {
@@ -3617,6 +3623,18 @@
   {
    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
    "at": 1796055284,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+   "at": 1796058354,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "at": 1796058494,
    "permalink": null,
    "kind": "post"
   }
