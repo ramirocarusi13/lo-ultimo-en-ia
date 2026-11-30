@@ -1,0 +1,19 @@
+# Informe de agentes · 20261130-1825
+- analista-tendencias: 4 (Nvidia en Israel) 34/50, recomendada; 2 (Amazon, chips) 31/50; 3 (OpenAI) 24/50; 1 (ofertas) 18/50.
+- jefe de redacción: elegí la 2, no la 4. Las notas de la 4 eran solo dos titulares y no alcanzaban sin inventar. La 4 NO quedó marcada: puede volver a aparecer. Descartadas con skipc: 1 (ofertas) y 3 (texto de posición; juzgada solo por el título).
+- verificador: CAMBIOS, 8/10, confianza media. Aplicados con su texto: gancho del reel, slide 3 ("anunciaron un acuerdo que contempla") y primera frase del caption. La frase "la sigue necesitando" del reel la quité en vez de reemplazarla.
+- revisor-legal: OK, riesgo bajo. Apliqué el cambio de la fuente; el del gancho quedó con la versión del verificador.
+- editor-estilo: CAMBIOS, 8/10. Aplicado "director ejecutivo" y "ubica". No apliqué "sigue necesitando a Nvidia" (contradice al verificador) ni "que usas a diario" (no está en las notas).
+- guionista-reels: CAMBIOS, gancho 6/10 (propuesto 8). Del guion tomé el caso de la empresa de software, con "siguió" en lugar de "volvió" y atribuido a Bloomberg.
+- cazador-videos: ningún clip con licencia libre que sirva. Sin Reel.
+- productor: CARRUSEL.
+- director-arte: OK, 8/10. Opcional no aplicado: cambiar el rack del slide 3 (servidores Nvidia Tesla antiguos, con rótulos visibles).
+- editor-video: no corrió (no hay Reel).
+- Miré los 4 slides: única persona reconocible, Andy Jassy. En el slide 2 el chip tiene una marquita diminuta sin texto legible.
+- Fotos: 1 y 3 reales (Wikimedia Commons, crédito en el caption); 2 ilustración 3D generada con IA ("Annapurna Labs" no tenía foto libre).
+- Etiqueta de IA: no, según el revisor legal (opinó antes del armado; la imagen generada es una ilustración, no realista).
+- A tener en cuenta: de Bloomberg solo tenemos el titular; el detalle sale de Xataka, que lo cita. Nadie leyó la nota de Bloomberg.
+- Hoy a las 10:55 ya salió otro post de Amazon (apps de oficina); el tema es distinto.
+- Después de las correcciones del borrador no se volvió a lanzar al verificador ni al legal.
+- El armado subió las imágenes del post a GitHub (parte normal del script). No está publicado en Instagram.
+- Puntaje: verificador 8, estilo 8, arte 8.

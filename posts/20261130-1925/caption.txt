@@ -1,0 +1,18 @@
+🔎 Nvidia exigirá que parte de sus clientes use un software para verificar dónde están sus chips de IA.
+
+La medida alcanza a los neoclouds de fuera de Estados Unidos, empresas que alquilan potencia de cómputo a otros. El programa, Fleet Intelligence, ya se usa en al menos 100.000 chips de centros de datos, según la compañía. No le envía los datos directamente a Nvidia ni detecta por sí solo el contrabando, explica TechCrunch: busca facilitar la verificación a los reguladores.
+
+¿Y esto a ti qué? Con estos chips funciona la IA, y los controles definen qué países pueden usar los más avanzados. Jensen Huang declara esta semana en el Congreso.
+
+¿Alcanza con rastrear los chips para frenar el contrabando, o siempre habrá cómo esquivarlo?
+
+Fuente: TechCrunch, CNBC, The Verge y The New York Times.
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)
+📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)
+📸 Foto: Raydann / Wikimedia Commons (CC BY-SA 4.0)
+🎥 Video: Narendra Modi / Wikimedia Commons (CC BY 3.0)
+
+#Nvidia #JensenHuang #ChipsIA
