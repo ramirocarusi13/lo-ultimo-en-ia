@@ -5,3 +5,8 @@
 - revisor-legal: OK, riesgo bajo. Sin etiqueta de IA. Pidió mirar que la foto de Sivasubramanian no muestre a terceros.
 - guionista-reels: CAMBIOS, gancho 6 -> 8. Gancho con el cursor propio APLICADO, sin "acaba de lanzar" (es anuncio) ni la pregunta final.
 - cazador-videos: sin clips libres (3 búsquedas se colgaron y no dieron resultado; no se verificó video oficial). Sin Reel.
+- productor: CARRUSEL (sin clips libres no hay Reel; no aplica editor-video).
+- director-arte: CAMBIOS, 7/10 (sobre la primera versión). El edificio del slide 3 no identificaba a Microsoft: cambiado por "Microsoft sign" (cartel de Microsoft visible, sin personas). APLICADO. No volvió a puntuar la versión final; la revisó el jefe de redacción.
+- Fotos: no hubo foto libre de Swami Sivasubramanian ni de la sede de Amazon: slides 1 y 2 son ilustraciones 3D.
+- Etiqueta de IA: NO, según el revisor legal (ilustraciones 3D sin personas ni escenas realistas).
+- Decisión: listo para revisar como CARRUSEL. No publicado.
