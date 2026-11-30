@@ -1,0 +1,54 @@
+{
+ "id": "20261130-0955",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "SPACEX Y TESLA NEGOCIAN LA *MAYOR FUSIÓN* DE *LA HISTORIA*",
+  "badge": "SpaceX",
+  "photos": [
+   "Elon Musk",
+   "SpaceX Starbase",
+   "Tesla Gigafactory Shanghai"
+  ],
+  "slides": [
+   "SpaceX y Tesla *negocian unirse en una sola empresa* valuada en unos 3,5 billones de dólares. Todavía no hay nada cerrado: según Bloomberg, el anuncio podría llegar en diciembre; según fuentes de The Wall Street Journal, las conversaciones podrían extenderse hasta comienzos de 2027.",
+   "La fusión juntaría cohetes, autos eléctricos e inteligencia artificial: SpaceX ya absorbió a xAI en febrero. Según cálculos de analistas, *Musk tendría cerca del 56% de los votos*. Falta convencer a los accionistas de Tesla y superar posibles trabas en Texas y China."
+  ],
+  "caption": "🚀 SpaceX y Tesla negocian una fusión que crearía una empresa de unos 3,5 billones de dólares. Sería la más grande de la historia.\n\nTodavía no hay nada cerrado. Elon Musk confirmó en octubre que las dos empresas formaron comités especiales para explorar la unión, y él quedó fuera de esas deliberaciones. Según Bloomberg, el anuncio podría llegar en diciembre; según fuentes de The Wall Street Journal, las conversaciones podrían extenderse hasta comienzos de 2027.\n\n¿Y esto a ti qué? Los cohetes, los autos eléctricos y la IA de xAI, que SpaceX absorbió en febrero, quedarían bajo un mismo techo. Musk tendría cerca del 56% de los votos, según cálculos de analistas. Sus críticos temen que concentre demasiado poder.\n\n¿Te parece bien que una sola empresa maneje cohetes, autos e IA?\n\nFuente: Infobae y Xataka\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "SpaceX",
+   "Tesla",
+   "ElonMusk"
+  ],
+  "image_prompts": [
+   "A sleek white rocket and a futuristic electric car merging into one glowing shape of light, dramatic low angle, dark blue background with orange sparks, cinematic 3D illustration, no people, no text",
+   "Two huge glowing puzzle pieces, one metallic silver and one deep red, about to connect above a dark glossy surface, close-up view, volumetric light, detailed 3D illustration, no people, no text",
+   "A balance scale seen from the front holding a small rocket on one side and a pile of shiny plain microchips on the other, futuristic factory in the background, 3D illustration, no people, no text"
+  ],
+  "reel_script": [
+   "SpaceX y Tesla podrían ser una sola empresa de unos 3,5 billones de dólares.",
+   "Las dos compañías de Elon Musk negocian *la mayor fusión* de la historia. Todavía no hay nada cerrado, pero según Bloomberg, el anuncio podría llegar en *diciembre*.",
+   "Cohetes, autos e *inteligencia artificial* quedarían bajo un mismo techo. Según analistas, Musk tendría cerca del *56 por ciento* de los votos. Pero falta convencer a los accionistas de Tesla."
+  ]
+ },
+ "caption": "🚀 SpaceX y Tesla negocian una fusión que crearía una empresa de unos 3,5 billones de dólares. Sería la más grande de la historia.\n\nTodavía no hay nada cerrado. Elon Musk confirmó en octubre que las dos empresas formaron comités especiales para explorar la unión, y él quedó fuera de esas deliberaciones. Según Bloomberg, el anuncio podría llegar en diciembre; según fuentes de The Wall Street Journal, las conversaciones podrían extenderse hasta comienzos de 2027.\n\n¿Y esto a ti qué? Los cohetes, los autos eléctricos y la IA de xAI, que SpaceX absorbió en febrero, quedarían bajo un mismo techo. Musk tendría cerca del 56% de los votos, según cálculos de analistas. Sus críticos temen que concentre demasiado poder.\n\n¿Te parece bien que una sola empresa maneje cohetes, autos e IA?\n\nFuente: Infobae y Xataka\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Wcamp9 / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Jenny Hautmann / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: China News Service / Wikimedia Commons (CC BY 3.0)\n\n#SpaceX #Tesla #ElonMusk",
+ "slides": [
+  "posts/20261130-0955/slide_1.jpg",
+  "posts/20261130-0955/slide_2.jpg",
+  "posts/20261130-0955/slide_3.jpg",
+  "posts/20261130-0955/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "SpaceX y Tesla están cada vez más cerca de fusionarse: así avanza el ambicioso plan de Elon Musk",
+   "link": "https://www.infobae.com/tecno/2026/11/30/spacex-y-tesla-estan-cada-vez-mas-cerca-de-fusionarse-asi-avanza-el-ambicioso-plan-de-elon-musk/",
+   "source": "Infobae"
+  },
+  {
+   "title": "SpaceX está cada vez más cerca de fusionarse con Tesla en un movimiento empresarial de consecuencias inciertas",
+   "link": "https://www.xataka.com/espacio/spacex-esta-cada-vez-cerca-fusionarse-tesla-movimiento-empresarial-consecuencias-inciertas",
+   "source": "Xataka"
+  }
+ ]
+}
