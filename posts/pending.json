@@ -1,59 +1,54 @@
 {
- "id": "20261130-1405",
+ "id": "20261130-1615",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "SIRI RESPONDERÁ CON NOTICIAS DE *CNN, BBC Y AP*",
-  "badge": "Apple",
+  "headline": "REINO UNIDO DENUNCIA UN *ATAQUE CON IA* Y PIDE *LÍMITES* URGENTES",
+  "badge": "UK",
   "photos": [
-   "",
-   "BBC Broadcasting House",
-   "Apple Park"
+   "Andy Burnham",
+   "10 Downing Street",
+   "Palace of Westminster"
   ],
   "slides": [
-   "Apple anunció *acuerdos con más de 20 medios y editoriales*, como Associated Press, BBC, CNN, The Guardian y The Washington Post. Siri AI usará sus noticias, pasadas y en tiempo real, para responder, y *mostrará enlaces a las fuentes*.",
-   "Otras empresas de IA enfrentan *demandas de medios por usar contenido con derechos de autor*; OpenAI, Google y Meta ya tienen acuerdos similares. Apple no reveló los términos de los suyos. Según la empresa, buscan respuestas *más actuales y precisas* y se sumarán otros medios."
+   "El primer ministro británico, Andy Burnham, afirmó que el *ciberataque* contra el ministerio de Trabajo y Pensiones fue *\"posibilitado con herramientas de IA\"*. Algunos servicios en línea se suspendieron por precaución, y aún no se sabe quién fue el responsable.",
+   "Burnham dijo que el mundo está en un *\"punto de inflexión\"* y pidió *cuatro límites*: control humano, transparencia de las empresas, supervisión de expertos independientes y que la tecnología no llegue a malos actores. Lo llevará al G20 en 2027."
   ],
-  "caption": "📱 Siri AI va a responder con noticias de más de 20 medios y editoriales, entre ellos CNN, BBC y Associated Press.\n\nApple anunció este lunes acuerdos comerciales para sumar a su asistente información pasada y en tiempo real de The Guardian, The Washington Post, The Atlantic y otros medios. No reveló los términos, pero dijo que se sumarán más.\n\n¿Y esto a ti qué te cambia? Cuando le preguntes algo de actualidad, la respuesta podrá apoyarse en esos medios e incluirá enlaces a las fuentes, como ya hace Siri AI. Según 9to5Mac, Apple agregará medios de más países a medida que Siri AI incorpore nuevos idiomas.\n\n¿Le preguntarías a Siri por las noticias del día o prefieres entrar directo a un medio?\n\nFuente: The Verge, TechCrunch y 9to5Mac\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "⚖️ El Reino Unido denuncia un ciberataque hecho con ayuda de IA y pide un acuerdo mundial para ponerle límites.\n\nAndy Burnham contó que el ataque al ministerio de Trabajo y Pensiones llevó a suspender algunos servicios en línea por precaución. Según el gobierno, los pagos habituales de ayudas y pensiones no se vieron afectados; aún no se sabe quién fue.\n\nTambién propuso cuatro límites: que las personas mantengan el control, que las empresas sean transparentes, que haya expertos independientes vigilando y que la tecnología no llegue a malos actores. Quiere que el G20 firme un acuerdo en 2027.\n\nEn la práctica, un ataque con IA puede afectar servicios públicos que usa la gente.\n\n¿Crees que los países del G20 deberían firmar un acuerdo para poner límites a la IA?\n\nFuente: OPB y AFP.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Siri",
-   "Apple",
-   "SiriAI"
+   "ReinoUnido",
+   "Ciberseguridad",
+   "RegulacionIA"
   ],
   "image_prompts": [
-   "3D illustration of a sleek blank smartphone standing upright on a dark reflective surface, glowing colorful sound waves flowing out of it and turning into floating blank newspaper sheets, cinematic blue and violet lighting, centered composition, no text",
-   "3D illustration of many blank folded newspapers arranged in a circle, connected by thin luminous cables to a bright glowing sphere in the middle, top-down view, soft studio light, deep navy background, no text",
-   "3D illustration of a stylized balance scale holding a stack of blank newspapers on one side and a glowing blank microchip on the other, low angle close-up, warm orange and teal lighting, dark background, no text"
+   "A glowing digital shield cracking apart above a miniature government building made of stone, red light pulses spreading through dark blue cables around it, 3D illustration, dramatic low angle, cinematic lighting, no text",
+   "A stylized 3D illustration of four tall golden guard barriers surrounding a bright floating orb of light that represents an artificial intelligence, deep navy background, isometric view, clean composition, no text, no people",
+   "A 3D illustration of a giant stone balance scale standing on a map-like terrain, a glowing microchip sphere on one side and a heavy metal lock on the other, dawn light, wide shot, no text, no people"
   ],
   "reel_script": [
-   "Siri va a responder tus preguntas con noticias de CNN y la BBC.",
-   "Apple anunció acuerdos con *más de 20 medios y editoriales*, como The Guardian y The Washington Post. Su asistente usará noticias pasadas y en tiempo real para responder.",
-   "Las respuestas seguirán incluyendo *enlaces a las fuentes* para leer la nota original. Apple no reveló los términos, pero dijo que busca más precisión y que sumará otros medios."
+   "Según su primer ministro, el Reino Unido sufrió un ciberataque posibilitado por inteligencia artificial.",
+   "El primer ministro Andy Burnham dijo que el ataque al ministerio de Trabajo y Pensiones usó herramientas de *IA*. Aún no se sabe quién lo hizo.",
+   "Ahora pide cuatro límites, entre ellos que los humanos mantengan el *control*. Quiere que los países del Grupo de los Veinte firmen un acuerdo en 2027."
   ]
  },
- "caption": "📱 Siri AI va a responder con noticias de más de 20 medios y editoriales, entre ellos CNN, BBC y Associated Press.\n\nApple anunció este lunes acuerdos comerciales para sumar a su asistente información pasada y en tiempo real de The Guardian, The Washington Post, The Atlantic y otros medios. No reveló los términos, pero dijo que se sumarán más.\n\n¿Y esto a ti qué te cambia? Cuando le preguntes algo de actualidad, la respuesta podrá apoyarse en esos medios e incluirá enlaces a las fuentes, como ya hace Siri AI. Según 9to5Mac, Apple agregará medios de más países a medida que Siri AI incorpore nuevos idiomas.\n\n¿Le preguntarías a Siri por las noticias del día o prefieres entrar directo a un medio?\n\nFuente: The Verge, TechCrunch y 9to5Mac\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Gary Bembridge from London/ New York, UK / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Gregory Varnum / Wikimedia Commons (CC BY-SA 4.0)\n\n#Siri #Apple #SiriAI",
+ "caption": "⚖️ El Reino Unido denuncia un ciberataque hecho con ayuda de IA y pide un acuerdo mundial para ponerle límites.\n\nAndy Burnham contó que el ataque al ministerio de Trabajo y Pensiones llevó a suspender algunos servicios en línea por precaución. Según el gobierno, los pagos habituales de ayudas y pensiones no se vieron afectados; aún no se sabe quién fue.\n\nTambién propuso cuatro límites: que las personas mantengan el control, que las empresas sean transparentes, que haya expertos independientes vigilando y que la tecnología no llegue a malos actores. Quiere que el G20 firme un acuerdo en 2027.\n\nEn la práctica, un ataque con IA puede afectar servicios públicos que usa la gente.\n\n¿Crees que los países del G20 deberían firmar un acuerdo para poner límites a la IA?\n\nFuente: OPB y AFP.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Rwendland / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Tristan Surtel / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: mattbuck (category) / Wikimedia Commons (CC BY-SA 4.0)\n\n#ReinoUnido #Ciberseguridad #RegulacionIA",
  "slides": [
-  "posts/20261130-1405/slide_1.jpg",
-  "posts/20261130-1405/slide_2.jpg",
-  "posts/20261130-1405/slide_3.jpg",
-  "posts/20261130-1405/slide_4.jpg"
+  "posts/20261130-1615/slide_1.jpg",
+  "posts/20261130-1615/slide_2.jpg",
+  "posts/20261130-1615/slide_3.jpg",
+  "posts/20261130-1615/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-   "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-   "source": "The Verge"
+   "title": "World at AI 'tipping point', UK PM warns",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83TGtLQkp2c01Vd2gwekdIdExLN0FNbndJb0Z0R3VMMF9JZko4TklDenFfcjZyeEoxMHRmVnVrQmYtWmtReW9TVU43VUtEaHlrOHVBcm5xa2V2ZTdFVjNrd092dzhxMXVH?oc=5",
+   "source": "AFP.com"
   },
   {
-   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-   "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-   "source": "TechCrunch"
-  },
-  {
-   "title": "Apple announces Siri AI upgrade to integrate news from many publishers",
-   "link": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/",
-   "source": "9to5Mac"
+   "title": "UK's Burnham warns the world is at an AI tipping point and the technology needs guardrails - Oregon Public Broadcasting",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGNoc19CWWZ3WC1TS0VJUzRMbFBzTzNWOHFoMmZHNGRRUExwNUd2MzJvTDVYVVdwblloYVljU3RobFFuV1NuUHdXVXhFdjk4TmFTUHAwU3o3Sk91TTlJYVI4am1XS3hlenJpaW0wUnhhQ3lyNDB6Z01CMHA3a3V0QkdEUFJWUHEzZEpUM2ZDXzlHYTRPZ0hkVXAwX0c2QzBLekd4amVqWklZUXY1NmVuTG04Qzd1R2lidUc0Wjk4Q3JybGozRkVCblV3?oc=5",
+   "source": "Oregon Public Broadcasting - OPB"
   }
  ]
 }

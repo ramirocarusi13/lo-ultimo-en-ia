@@ -915,7 +915,16 @@
   "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
   "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
   "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-  "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/"
+  "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/",
+  "https://huggingface.co/blog/allenai/olmicro",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnBPRGxYRmFwRjRfUXQtR2lJdW5vX29Deml4b3ZNZkEwSFVjSDN3VGxYRERIWkJpZnVWR2NfVDZfOXdMWEFyWU1LUkdoVWprQUNDSjA2WHNCYW93Mk9oaWd4a2dUTlR0WGVtMmlIN2JoRXVsaTdxZHlNUzdfcE91Uld3U0NLdmxRTGlUYThZYlF0MDM1dTR4My1ORXZvOW5WblhPY05pcnFaZkVKRmFBM1FjWnNLZHozUEFqRTB0b0taYlJOckdFYg?oc=5",
+  "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeHlpOUdkVWFLTjRYMF9oQVdHZ3p6aEZCU1E5N2hOZDc2cFZiUDVmejJ4Sng1N281dXZxaTVoc25TM0hHOHhkdlFobWFoNkhUZ1d4N0pDdVRBaEZ5U1BYVEVoQnhDcWpHYjc3bUZFRlM1Q2lLVkNWT1FxaWJ6SUVnN2dEQndaWW9VX2lzdl80Yk1BS3BLNGfSAZsBQVVfeXFMT1JYMWZ6SmJDMi1oakpUd3N3bzZwdktUcElRaDF6TnNKRUxwcTZuSGdrLUNiMURETl9NLWhLei1tLXl3X3BneDNOMUpyQWVvenJOTU1mU2pGV0REck5RdnhJSGpyWFp4VnRwSVNUTXJIVnNnZ29Wd0x2UDUzZEFEbGNCblhUZ1BFUXlMUHNMMENRNWliR2t4SU15dmM?oc=5",
+  "https://openai.com/business/customer-stories/netomi-2026",
+  "https://es.wired.com/articulos/espana-podria-frenar-el-cierre-nuclear-y-cambiar-sus-reglas-para-centros-de-datos-tras-la-victoria-de-la-derecha",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVWZ1MzZwdWg2QWQzbzhLR2JKZ2dvdktyQVhZNUFtckxoanlRYXBCdjRXUmpPTVNkcHhQbFlvMGdNNUFuQmRMQnFMNXpWVm9sMDJMMXltakhtLUFkeG9kMVdJM0dia1NRSEFZT2RYMklwMFlmNDNyLXJRdVQ0S1JMOXUta3dUdzVRdXJPSHZ0aTFQSUtGaWRnVmdjX2xCMHl5LWpxMWc3S0FDQUxTbVdEZUp3QkZzeU9oMEF1NA?oc=5",
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83TGtLQkp2c01Vd2gwekdIdExLN0FNbndJb0Z0R3VMMF9JZko4TklDenFfcjZyeEoxMHRmVnVrQmYtWmtReW9TVU43VUtEaHlrOHVBcm5xa2V2ZTdFVjNrd092dzhxMXVH?oc=5",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGNoc19CWWZ3WC1TS0VJUzRMbFBzTzNWOHFoMmZHNGRRUExwNUd2MzJvTDVYVVdwblloYVljU3RobFFuV1NuUHdXVXhFdjk4TmFTUHAwU3o3Sk91TTlJYVI4am1XS3hlenJpaW0wUnhhQ3lyNDB6Z01CMHA3a3V0QkdEUFJWUHEzZEpUM2ZDXzlHYTRPZ0hkVXAwX0c2QzBLekd4amVqWklZUXY1NmVuTG04Qzd1R2lidUc0Wjk4Q3JybGozRkVCblV3?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1306,7 +1315,12 @@
   "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
   "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
   "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
-  "Apple’s improving Siri AI responses through licensing deals with several news publishers"
+  "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+  "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "AI in Clinical Study Design: What Sponsors Need to Know About LLMs, Data, and Decision Support",
+  "Netomi unlocks the agentic web for the enterprise",
+  "España podría frenar el cierre nuclear y cambiar sus reglas para centros de datos tras la victoria de la derecha",
+  "World at AI 'tipping point', UK PM warns"
  ],
  "history": [
   {
@@ -3635,6 +3649,36 @@
   {
    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
    "at": 1796058494,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "at": 1796061364,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "AI in Clinical Study Design: What Sponsors Need to Know About LLMs, Data, and Decision Support",
+   "at": 1796063160,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "at": 1796063758,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "España podría frenar el cierre nuclear y cambiar sus reglas para centros de datos tras la victoria de la derecha",
+   "at": 1796066157,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "World at AI 'tipping point', UK PM warns",
+   "at": 1796066605,
    "permalink": null,
    "kind": "post"
   }

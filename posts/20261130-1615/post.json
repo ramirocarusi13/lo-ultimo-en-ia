@@ -1,0 +1,54 @@
+{
+ "id": "20261130-1615",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "REINO UNIDO DENUNCIA UN *ATAQUE CON IA* Y PIDE *LÍMITES* URGENTES",
+  "badge": "UK",
+  "photos": [
+   "Andy Burnham",
+   "10 Downing Street",
+   "Palace of Westminster"
+  ],
+  "slides": [
+   "El primer ministro británico, Andy Burnham, afirmó que el *ciberataque* contra el ministerio de Trabajo y Pensiones fue *\"posibilitado con herramientas de IA\"*. Algunos servicios en línea se suspendieron por precaución, y aún no se sabe quién fue el responsable.",
+   "Burnham dijo que el mundo está en un *\"punto de inflexión\"* y pidió *cuatro límites*: control humano, transparencia de las empresas, supervisión de expertos independientes y que la tecnología no llegue a malos actores. Lo llevará al G20 en 2027."
+  ],
+  "caption": "⚖️ El Reino Unido denuncia un ciberataque hecho con ayuda de IA y pide un acuerdo mundial para ponerle límites.\n\nAndy Burnham contó que el ataque al ministerio de Trabajo y Pensiones llevó a suspender algunos servicios en línea por precaución. Según el gobierno, los pagos habituales de ayudas y pensiones no se vieron afectados; aún no se sabe quién fue.\n\nTambién propuso cuatro límites: que las personas mantengan el control, que las empresas sean transparentes, que haya expertos independientes vigilando y que la tecnología no llegue a malos actores. Quiere que el G20 firme un acuerdo en 2027.\n\nEn la práctica, un ataque con IA puede afectar servicios públicos que usa la gente.\n\n¿Crees que los países del G20 deberían firmar un acuerdo para poner límites a la IA?\n\nFuente: OPB y AFP.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "ReinoUnido",
+   "Ciberseguridad",
+   "RegulacionIA"
+  ],
+  "image_prompts": [
+   "A glowing digital shield cracking apart above a miniature government building made of stone, red light pulses spreading through dark blue cables around it, 3D illustration, dramatic low angle, cinematic lighting, no text",
+   "A stylized 3D illustration of four tall golden guard barriers surrounding a bright floating orb of light that represents an artificial intelligence, deep navy background, isometric view, clean composition, no text, no people",
+   "A 3D illustration of a giant stone balance scale standing on a map-like terrain, a glowing microchip sphere on one side and a heavy metal lock on the other, dawn light, wide shot, no text, no people"
+  ],
+  "reel_script": [
+   "Según su primer ministro, el Reino Unido sufrió un ciberataque posibilitado por inteligencia artificial.",
+   "El primer ministro Andy Burnham dijo que el ataque al ministerio de Trabajo y Pensiones usó herramientas de *IA*. Aún no se sabe quién lo hizo.",
+   "Ahora pide cuatro límites, entre ellos que los humanos mantengan el *control*. Quiere que los países del Grupo de los Veinte firmen un acuerdo en 2027."
+  ]
+ },
+ "caption": "⚖️ El Reino Unido denuncia un ciberataque hecho con ayuda de IA y pide un acuerdo mundial para ponerle límites.\n\nAndy Burnham contó que el ataque al ministerio de Trabajo y Pensiones llevó a suspender algunos servicios en línea por precaución. Según el gobierno, los pagos habituales de ayudas y pensiones no se vieron afectados; aún no se sabe quién fue.\n\nTambién propuso cuatro límites: que las personas mantengan el control, que las empresas sean transparentes, que haya expertos independientes vigilando y que la tecnología no llegue a malos actores. Quiere que el G20 firme un acuerdo en 2027.\n\nEn la práctica, un ataque con IA puede afectar servicios públicos que usa la gente.\n\n¿Crees que los países del G20 deberían firmar un acuerdo para poner límites a la IA?\n\nFuente: OPB y AFP.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Rwendland / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Tristan Surtel / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: mattbuck (category) / Wikimedia Commons (CC BY-SA 4.0)\n\n#ReinoUnido #Ciberseguridad #RegulacionIA",
+ "slides": [
+  "posts/20261130-1615/slide_1.jpg",
+  "posts/20261130-1615/slide_2.jpg",
+  "posts/20261130-1615/slide_3.jpg",
+  "posts/20261130-1615/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "World at AI 'tipping point', UK PM warns",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83TGtLQkp2c01Vd2gwekdIdExLN0FNbndJb0Z0R3VMMF9JZko4TklDenFfcjZyeEoxMHRmVnVrQmYtWmtReW9TVU43VUtEaHlrOHVBcm5xa2V2ZTdFVjNrd092dzhxMXVH?oc=5",
+   "source": "AFP.com"
+  },
+  {
+   "title": "UK's Burnham warns the world is at an AI tipping point and the technology needs guardrails - Oregon Public Broadcasting",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGNoc19CWWZ3WC1TS0VJUzRMbFBzTzNWOHFoMmZHNGRRUExwNUd2MzJvTDVYVVdwblloYVljU3RobFFuV1NuUHdXVXhFdjk4TmFTUHAwU3o3Sk91TTlJYVI4am1XS3hlenJpaW0wUnhhQ3lyNDB6Z01CMHA3a3V0QkdEUFJWUHEzZEpUM2ZDXzlHYTRPZ0hkVXAwX0c2QzBLekd4amVqWklZUXY1NmVuTG04Qzd1R2lidUc0Wjk4Q3JybGozRkVCblV3?oc=5",
+   "source": "Oregon Public Broadcasting - OPB"
+  }
+ ]
+}

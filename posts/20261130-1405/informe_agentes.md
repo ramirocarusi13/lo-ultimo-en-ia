@@ -5,3 +5,8 @@
 - revisor-legal: OK, riesgo bajo. Etiqueta de IA: no.
 - guionista-reels: CAMBIOS, gancho 6/10. No aplicado: "Siri acaba de firmar con CNN, la BBC y más de 20 medios" (firma Apple, y CNN y BBC ya están entre los más de 20).
 - cazador-videos: ningún clip con licencia libre de la noticia; sin Reel.
+- productor: CARRUSEL (acuerdos y datos, sin video real).
+- director-arte: OK, 8/10 (sobre la primera versión). Opcional no aplicado: otra foto en el slide 3 (la de Apple Park es oscura).
+- jefe de redacción: rearmé una vez; la portada era el celular de un tercero con apps ajenas (banco, McDonald's) y pasó a ilustración 3D. Esa portada nueva la revisé yo, no el director de arte. Las hojas tienen garabatos que imitan texto, sin letras legibles.
+- Etiqueta de IA: no (ilustración 3D, sin personas ni foto realista). El revisor legal opinó antes del armado, cuando la portada iba a ser foto.
+- Puntaje del equipo: verificador 9, estilo 8, arte 8, gancho 6 (solo del Reel, que no va).
