@@ -9,7 +9,7 @@
   "photos": [
    "Google headquarters",
    "",
-   "Google data center"
+   "Google data center Council Bluffs"
   ],
   "slides": [
    "Google anunció un nuevo ajuste que permite mantener activado el historial de sus servicios de búsqueda y, al mismo tiempo, *excluir tu actividad futura* del entrenamiento de modelos de IA generativa. Incluye al Buscador, Maps y Shopping.",
@@ -23,7 +23,7 @@
   ],
   "image_prompts": [
    "3D illustration of a large glowing magnifying glass resting beside a solid metallic toggle switch, streams of small light particles stopping at a transparent barrier, deep blue background, soft studio lighting, close low angle, no text",
-   "3D illustration of a folded paper-like map with route lines and location pins next to a small shopping cart, particles of light flowing from them toward a shielded glass box, isometric view, warm colors, no text",
+   "3D illustration of three smooth location pins and a small shopping cart on a plain blank glossy platform, particles of light flowing from them toward a shielded glass box, isometric view, warm colors, no text, no letters, no labels",
    "3D illustration of a miniature globe surrounded by rows of plain switches and a floating padlock, some switches turned on and others off, wide overhead view, teal and violet lighting, no text"
   ],
   "reel_script": [
@@ -32,7 +32,7 @@
    "Tendrás *más control* sin apagar tu historial. Llegará al mundo entero en los próximos meses, así que quizás aún no te aparezca."
   ]
  },
- "caption": "🔐 Google te dejará guardar tu historial sin que tu actividad futura entrene a la IA.\n\nLa empresa anunció un nuevo ajuste en el historial de los servicios de búsqueda, que incluye al Buscador, Maps y Shopping. Con él podrás mantener el historial activado y, aparte, pedir que tu actividad futura no se use para entrenar modelos de IA generativa.\n\n¿Y esto a ti qué te cambia? Podrás conservar tu historial y decidir por separado sobre el entrenamiento. El ajuste irá llegando a todo el mundo en los próximos meses y se maneja desde la página \"Search Services History\" de Google.\n\n¿Vas a permitir que tus búsquedas entrenen a la IA o vas a excluirlas?\n\nFuente: Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Kai3952 / Wikimedia Commons (CC BY-SA 4.0)\n\n#Google #PrivacidadDigital #InteligenciaArtificial",
+ "caption": "🔐 Google te dejará guardar tu historial sin que tu actividad futura entrene a la IA.\n\nLa empresa anunció un nuevo ajuste en el historial de los servicios de búsqueda, que incluye al Buscador, Maps y Shopping. Con él podrás mantener el historial activado y, aparte, pedir que tu actividad futura no se use para entrenar modelos de IA generativa.\n\n¿Y esto a ti qué te cambia? Podrás conservar tu historial y decidir por separado sobre el entrenamiento. El ajuste irá llegando a todo el mundo en los próximos meses y se maneja desde la página \"Search Services History\" de Google.\n\n¿Vas a permitir que tus búsquedas entrenen a la IA o vas a excluirlas?\n\nFuente: Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Chad Davis / Wikimedia Commons (CC BY 2.0)\n\n#Google #PrivacidadDigital #InteligenciaArtificial",
  "slides": [
   "posts/20261130-1205/slide_1.jpg",
   "posts/20261130-1205/slide_2.jpg",
