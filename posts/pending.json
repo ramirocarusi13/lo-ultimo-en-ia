@@ -1,54 +1,54 @@
 {
- "id": "20261129-0955",
+ "id": "20261130-0515",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "media",
-  "headline": "*AGENTES DE IA* BATEN *RÉCORD* DE COMPRAS EN BLACK FRIDAY",
-  "badge": "Stripe",
+  "confidence": "alta",
+  "headline": "INVESTIGAN UN POSIBLE *CIBERATAQUE CON IA* A LA ORGANIZACIÓN DEL EXAMEN *SAT*",
+  "badge": "SAT",
   "photos": [
-   "",
-   "Stripe headquarters",
-   ""
+   "College Board",
+   "J. Edgar Hoover Building",
+   "SAT test"
   ],
   "slides": [
-   "Según datos de Stripe, el Black Friday fue el día de mayor actividad para los agentes de compra con IA: *el volumen de transacciones subió 36%* sobre el récord anterior y el gasto casi se duplicó frente al viernes previo.",
-   "*Un tercio de quienes compraron con agentes lo hizo por primera vez*, con compras desde 1 hasta más de 10.000 dólares. Stripe no informa montos totales y el volumen real todavía sería bajo, mientras Amazon y otras plataformas discuten cómo tratar a estos agentes."
+   "College Board, la organización del examen SAT, investiga un acceso no autorizado a sus sistemas. *Quedó expuesta información básica* de una parte de sus usuarios. No dijo cuántos, y afirma que hasta ahora no hay evidencia de acceso indebido a notas ni exámenes.",
+   "Su evaluación preliminar apunta a *herramientas sofisticadas de IA* ya usadas contra otras grandes instituciones. Según un vocero, tiene señales de ARTEX u otra herramienta similar. El FBI advirtió este mes sobre ARTEX, que es de código abierto."
   ],
-  "caption": "🛒 Los agentes de IA tuvieron su Black Friday récord: el volumen de transacciones subió 36% sobre el máximo anterior, según datos de Stripe.\n\nErnie Tedeschi, de Stripe, contó que el gasto con agentes casi se duplicó (95% más) frente al viernes anterior. Un tercio de quienes compraron con agentes lo hacía por primera vez, con compras de entre 1 y más de 10.000 dólares.\n\n¿Y esto a mí qué? Cada vez más gente deja que una IA busque y pague por ella. Aunque Stripe no da montos totales y el volumen real todavía sería bajo, Amazon ya bloqueó al agente de Meta y demandó a Perplexity porque su agente Comet habría hecho compras sin autorización.\n\n¿Le darías tu tarjeta a un agente de IA para hacer tus compras?\n\nFuente: The Decoder, DiarioBitcoin\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🔐 La organización del examen SAT investiga un posible ciberataque con IA.\n\nCollege Board informó un acceso no autorizado a los sistemas que se usan para crear cuentas y pedir ayuda financiera. Quedaron expuestos datos básicos de una parte de sus usuarios, como nombres y correos, según su vocero. Dice que hasta ahora no hay evidencia de acceso indebido a notas ni exámenes.\n\nSu evaluación, todavía preliminar, habla de \"herramientas sofisticadas de IA\".\n\n¿Y esto a mí qué? Si tienes cuenta, College Board avisará por correo a los afectados y ahora pide un código para entrar. Ojo: dice que nunca te pedirá tu contraseña anterior.\n\n¿Usas la verificación en dos pasos en todas tus cuentas o solo en algunas?\n\nFuente: College Board, ABC News, Inside Higher Ed, Fox News y Yahoo (con Reuters)\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "AgentesDeIA",
-   "BlackFriday",
-   "Stripe"
+   "CollegeBoard",
+   "Ciberseguridad",
+   "SAT"
   ],
   "image_prompts": [
-   "3D illustration of a friendly glowing robot hand pushing an overflowing shopping cart full of wrapped gift boxes through a neon-lit futuristic city street at night, dramatic low angle, vibrant purple and cyan lighting, no text",
-   "3D illustration of a sleek floating credit card made of glass surrounded by orbiting shopping bags and small glowing spheres, rising bar chart shapes in the background, soft studio lighting, isometric view, clean blank surfaces without any inscriptions",
-   "3D illustration of a giant smartphone lying on a table like a stage, tiny autonomous robots carrying parcels out of its screen toward a stack of delivery boxes, warm cinematic light, top-down perspective, no letters or logos"
+   "3D illustration of a giant cracked padlock on top of a stack of blank exam sheets and pencils, glowing blue circuit lines creeping through the crack, dark navy background, dramatic rim light, centered composition",
+   "3D illustration of a wall of small floating user account cards with generic avatar icons, some cards slipping out through a glowing digital opening, cool cyan and violet light, wide low angle view",
+   "3D illustration of a graduation cap protected by a translucent energy shield while abstract robotic mechanical tentacles of light probe its surface, orange and blue contrast, close view from above"
   ],
   "reel_script": [
-   "Una inteligencia artificial hizo compras de más de 10.000 dólares este Black Friday.",
-   "Según Stripe, las transacciones con agentes subieron 36 por ciento sobre el récord anterior. Y para *un tercio* de quienes los usaron, era la primera vez.",
-   "Pero *Amazon* bloqueó al agente de Meta y demandó a Perplexity. Las grandes tiendas aún no deciden si dejan entrar a estos compradores."
+   "Investigan si usaron inteligencia artificial para hackear a la organización del examen SAT.",
+   "College Board dice que alguien vio *datos básicos* de una parte de sus usuarios. Hasta ahora, afirma, no hay evidencia de acceso indebido a notas ni exámenes.",
+   "La evaluación es preliminar, pero apunta a *herramientas de IA* usadas contra otras grandes instituciones. Si tienes cuenta, ahora te pedirán un código para entrar."
   ]
  },
- "caption": "🛒 Los agentes de IA tuvieron su Black Friday récord: el volumen de transacciones subió 36% sobre el máximo anterior, según datos de Stripe.\n\nErnie Tedeschi, de Stripe, contó que el gasto con agentes casi se duplicó (95% más) frente al viernes anterior. Un tercio de quienes compraron con agentes lo hacía por primera vez, con compras de entre 1 y más de 10.000 dólares.\n\n¿Y esto a mí qué? Cada vez más gente deja que una IA busque y pague por ella. Aunque Stripe no da montos totales y el volumen real todavía sería bajo, Amazon ya bloqueó al agente de Meta y demandó a Perplexity porque su agente Comet habría hecho compras sin autorización.\n\n¿Le darías tu tarjeta a un agente de IA para hacer tus compras?\n\nFuente: The Decoder, DiarioBitcoin\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: HaeB / Wikimedia Commons (CC BY-SA 4.0)\n\n#AgentesDeIA #BlackFriday #Stripe",
+ "caption": "🔐 La organización del examen SAT investiga un posible ciberataque con IA.\n\nCollege Board informó un acceso no autorizado a los sistemas que se usan para crear cuentas y pedir ayuda financiera. Quedaron expuestos datos básicos de una parte de sus usuarios, como nombres y correos, según su vocero. Dice que hasta ahora no hay evidencia de acceso indebido a notas ni exámenes.\n\nSu evaluación, todavía preliminar, habla de \"herramientas sofisticadas de IA\".\n\n¿Y esto a mí qué? Si tienes cuenta, College Board avisará por correo a los afectados y ahora pide un código para entrar. Ojo: dice que nunca te pedirá tu contraseña anterior.\n\n¿Usas la verificación en dos pasos en todas tus cuentas o solo en algunas?\n\nFuente: College Board, ABC News, Inside Higher Ed, Fox News y Yahoo (con Reuters)\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Minnesota State Teachers College Board / Wikimedia Commons (Public domain)\n📸 Foto: WalterFish / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: U.S. Navy photo by Photographer's Mate 3 / Wikimedia Commons (Public domain)\n\n#CollegeBoard #Ciberseguridad #SAT",
  "slides": [
-  "posts/20261129-0955/slide_1.jpg",
-  "posts/20261129-0955/slide_2.jpg",
-  "posts/20261129-0955/slide_3.jpg",
-  "posts/20261129-0955/slide_4.jpg"
+  "posts/20261130-0515/slide_1.jpg",
+  "posts/20261130-0515/slide_2.jpg",
+  "posts/20261130-0515/slide_3.jpg",
+  "posts/20261130-0515/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
-   "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-   "source": "The Decoder"
+   "title": "College Board Investigates AI Hack",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelZCalRkMnVVRGJ4Tm1aNFJXRFhJWVZXc0N1UE1qMUZMUjk3TmpfSTdWV1FKdU1ZWTM4b3dUU2xKTVo4M0ZLSkdxaVc4RXFLUHZFYnFLSEplMkt1REJaUXExdjdCUVlvQlhMbE9mWEhIOUVvelNyY1h3WURIZ2lISldEMFNyTE1UWGR5YmpWUlM5MEY5WDE1LQ?oc=5",
+   "source": "Inside Higher Ed"
   },
   {
-   "title": "Agentes de IA disparan las compras del Black Friday, según Stripe",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmx0VlExRXQ4ZkhIM1hZalFleTY4bEJzckY3MDEzRERlaWJxb1Nid3BjWUpBdHVTUTZJOUxHZmt4S2E2ekhhVVZyZGljRVpYZU9OOEM2TTdHckZ5a3MyOUVRdVpncmZVTk9WUWNLdWJLYmZlT2JZemdTOVlwRllrcTV4MW1fc3hGdzFUQk83UHNDWFd5WDNFNTdpOEdRaTBnOXctZG5WRlpXUQ?oc=5",
-   "source": "DiarioBitcoin"
+   "title": "College Board investigating possible AI cyberattack that exposed user data - ABC News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlhiN1ZmWUd4cVdWdkJTVXdtSk5XMFZ6UnJtbnlEUFQ4b1p5MlVsN1BzWFBhU1RJanFRajNvNWRWXzNpaEY4Q3FXb3ZSLUNEUkdmbkFSazBTdFFtWDBURmFneWtXYnV4VHdWVFBXQkw2TWVIeEJNelIwcTk1UkptZXczb2tmYVhDcnljV3ZCRWJKV3ZfaktHSnNUaElBdjMzLU5uRNIBqgFBVV95cUxPdUhkRlMzeHRiRVl2MWI3STVMQmt4LV84S3F5bUhRMnlCblF3QURxMXh0WlNQWVN4ems0ZmZqTkdmM2lnWEhGcUVXQnpfR0lCM2hqY2dMTnlUTWFpbkpPMHJZeGdEUHdGWlFVTElBQTdoZ2tzUlpnN3BTTVlyVXJVYldfazlCYUlWX2xnS3dnX21QM1lRQm9vcDdhSXZNdnRyZDMzZEtEd2dVUQ?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos"
   }
  ]
 }
