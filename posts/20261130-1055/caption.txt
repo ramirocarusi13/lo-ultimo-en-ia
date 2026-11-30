@@ -1,0 +1,15 @@
+📄 Amazon quiere competir con Word, Excel y PowerPoint: presentó apps de oficina para trabajar junto a agentes de IA.
+
+Se llaman Quick Docs, Quick Sheets y Quick Slides, y forman parte de AWS Quick, su plataforma para empresas. El agente puede actualizar datos, comentar y proponer cambios en el archivo, con un cursor propio y visible.
+
+¿Y esto a ti qué? Si tu empresa las adopta, la IA podría ser una compañera más, aunque según CNBC usar el asistente es opcional. También según CNBC, hace falta una suscripción a AWS Quick, que parte de 20 dólares por usuario al mes, según TechCrunch. Docs llega en vista previa en diciembre; Sheets y Slides, en enero de 2027.
+
+¿Dejarías que un agente de IA edite tus documentos del trabajo?
+
+Fuente: TechCrunch, The Verge y CNBC
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Jiaqian AirplaneFan / Wikimedia Commons (CC BY 3.0)
+
+#Amazon #AWSQuick #AgentesDeIA

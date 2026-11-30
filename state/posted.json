@@ -888,7 +888,19 @@
   "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/",
   "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/",
   "https://www.infobae.com/tecno/2026/11/30/spacex-y-tesla-estan-cada-vez-mas-cerca-de-fusionarse-asi-avanza-el-ambicioso-plan-de-elon-musk/",
-  "https://www.xataka.com/espacio/spacex-esta-cada-vez-cerca-fusionarse-tesla-movimiento-empresarial-consecuencias-inciertas"
+  "https://www.xataka.com/espacio/spacex-esta-cada-vez-cerca-fusionarse-tesla-movimiento-empresarial-consecuencias-inciertas",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUFoTXFTcVY4b1ZmMXRFcS0xNnNMTl9RWjQ2TUxDZDRGRnhMUjdLMkxkNVhBRkdUVkg5TDk2RVhSa3hseEd6aGFmOV9SU09lcVlOY0xrUmR1VS1iX0Y2M0VGWXVEZndGWWZhRnl2Y2xyZGxGeFY2R2FYeHExNG5SaFZIcXkxV2pvaGRhRHpDaVFYZkpnckZCUGhWM0N1dzdZeHV4MlhyU3Jhak0?oc=5",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeHRuc19hX29IR0c3RDkzMEJLT3N2bFBBZzc2bmlicnZGN3VZUmpyM0xZVHlmcFlvTWJiSUsza2NLWWxGOFdLR2xISlN4OThHSzMtSk9URndPTHc1T0szTHc2R0g5bXI0alhzMkNYMTlWQXJKYlFPQkg5MDhsVVNkay1LR2Y3Q19USl9j?oc=5",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOUlPWm4wZS1HMTE2ZVFYNS1VMmxXU1RKdmREdUFXMVdlSFBWaURoa0NXWUg2N1pjMXNybll0aFladTlab3ZMQjlvSV93Zlh6WmotRnVDLVZyMFFCdDRQUDZEbm1nR0hEUXdEUUhnVXB1ajZvX3pDcTIzRldnejBDMHR4YktRbFY5VEpxYWxrMnpsdDdpaUw5RHBqMlVMOVl5TGVzZEMtdExWZXdNMDRVYTFKSUs2RDFnTDZTN0dydEMtNjcwVjZwRHRR?oc=5",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxNRWRrci1KblduMk1yQ2VTVW5Fck1tZVJnQ1NBd3dmbnZsbGhwMzFoOTBnd1hFaFBIYWxCMm1EWmF3dV9qY2lNdTRzS0cyYW82VGc1akhzbkQ1WDZZUVRscUxmeVRMaGNHMldrRU45Q2tkU2RzRGx3X0drc2psOWVsOHQ5TVN2LUhsY0pwWndBZncxWlV0dnJ0alpvSmpaUdIBngFBVV95cUxORE5wb0UtdWtGU0RqVUFEQ2dmb1lJMk5SNkE5alZmdFhmTGh0VTUwQXJEcXlhdV9Yb09kUi1EMG5uZHMzZFUzdWdrbFE4TjYxODBGNVN3RXRGYWNfTzJiN3NacHYyOGV5aWVKOGZVSTV0cy0xQ0dHaEtQbXZLcTZNOE5RZEpvWWcyWWo2V1lZX0J2QUw1TG5kMExlR0xfUQ?oc=5",
+  "https://9to5google.com/2026/11/30/best-cyber-monday-deals-google-samsung-kindle-echo/",
+  "https://9to5mac.com/2026/11/30/best-2026-apple-cyber-monday-deals/",
+  "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/",
+  "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+  "https://huggingface.co/blog/nvidia/autofa",
+  "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+  "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+  "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1265,7 +1277,13 @@
   "World Models AI: Can AI Learn How the World Works? | World Economic Forum",
   "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
   "Cyber Monday gets AI upgrade: What to know",
-  "SpaceX y Tesla están cada vez más cerca de fusionarse: así avanza el ambicioso plan de Elon Musk"
+  "SpaceX y Tesla están cada vez más cerca de fusionarse: así avanza el ambicioso plan de Elon Musk",
+  "WVU researcher putting AI tools to work to keep packages moving",
+  "Centros de datos para IA en el espacio: ¿son viables?",
+  "Best Cyber Monday deals: Google, Samsung, new Kindles, Echo, Anker, more",
+  "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+  "AutoFA: Towards Targeted AI Improvement",
+  "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google"
  ],
  "history": [
   {
@@ -3510,6 +3528,42 @@
   {
    "title": "SpaceX y Tesla están cada vez más cerca de fusionarse: así avanza el ambicioso plan de Elon Musk",
    "at": 1796043557,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "WVU researcher putting AI tools to work to keep packages moving",
+   "at": 1796046350,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Centros de datos para IA en el espacio: ¿son viables?",
+   "at": 1796047592,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Best Cyber Monday deals: Google, Samsung, new Kindles, Echo, Anker, more",
+   "at": 1796047593,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+   "at": 1796047593,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "at": 1796047594,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
+   "at": 1796048093,
    "permalink": null,
    "kind": "post"
   }

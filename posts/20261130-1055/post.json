@@ -1,0 +1,59 @@
+{
+ "id": "20261130-1055",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "*AMAZON* DESAFÍA A WORD Y EXCEL CON SUS PROPIAS *APPS CON IA*",
+  "badge": "Amazon",
+  "photos": [
+   "Swami Sivasubramanian",
+   "Amazon headquarters Seattle",
+   "Microsoft Redmond"
+  ],
+  "slides": [
+   "Amazon Web Services anunció *Quick Docs, Quick Sheets y Quick Slides*, apps de documentos, hojas de cálculo y presentaciones. Los agentes de IA trabajan dentro del archivo: editan, comentan y tienen *su propio cursor visible* para que sepas dónde están.",
+   "Word, Excel y PowerPoint existen desde los años 80 y, según CNBC, *nadie les quitó su lugar central*. Las apps de Amazon podrán importar y exportar archivos de Microsoft. Docs llega en vista previa en diciembre; Sheets y Slides, *en enero de 2027*."
+  ],
+  "caption": "📄 Amazon quiere competir con Word, Excel y PowerPoint: presentó apps de oficina para trabajar junto a agentes de IA.\n\nSe llaman Quick Docs, Quick Sheets y Quick Slides, y forman parte de AWS Quick, su plataforma para empresas. El agente puede actualizar datos, comentar y proponer cambios en el archivo, con un cursor propio y visible.\n\n¿Y esto a ti qué? Si tu empresa las adopta, la IA podría ser una compañera más, aunque según CNBC usar el asistente es opcional. También según CNBC, hace falta una suscripción a AWS Quick, que parte de 20 dólares por usuario al mes, según TechCrunch. Docs llega en vista previa en diciembre; Sheets y Slides, en enero de 2027.\n\n¿Dejarías que un agente de IA edite tus documentos del trabajo?\n\nFuente: TechCrunch, The Verge y CNBC\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Amazon",
+   "AWSQuick",
+   "AgentesDeIA"
+  ],
+  "image_prompts": [
+   "3D illustration of a glowing blank document, a spreadsheet grid and a presentation board floating like chess pieces facing three older office papers on a dark board, orange and blue dramatic lighting, low angle, no text",
+   "3D illustration of a large blank document page seen from above with two glowing arrow cursors, one white and one orange, moving over abstract lines, small friendly robot arm editing blocks, soft studio lighting, no text",
+   "3D illustration of a bridge made of blank paper sheets connecting a tall old stone tower and a new glowing cloud-shaped building, wide side view, sunrise light, purple and teal palette, no text"
+  ],
+  "reel_script": [
+   "Amazon presentó su rival de Word, y sus agentes de IA tienen cursor propio.",
+   "Amazon Web Services anunció *Quick Docs*, Quick Sheets y Quick Slides. Los agentes de IA editan y comentan dentro del archivo, con un *cursor visible* para que veas dónde trabajan.",
+   "Son para empresas y podrán importar y exportar archivos de Word, Excel y PowerPoint. Docs llega en vista previa en *diciembre*. Las otras dos, en enero de 2027."
+  ]
+ },
+ "caption": "📄 Amazon quiere competir con Word, Excel y PowerPoint: presentó apps de oficina para trabajar junto a agentes de IA.\n\nSe llaman Quick Docs, Quick Sheets y Quick Slides, y forman parte de AWS Quick, su plataforma para empresas. El agente puede actualizar datos, comentar y proponer cambios en el archivo, con un cursor propio y visible.\n\n¿Y esto a ti qué? Si tu empresa las adopta, la IA podría ser una compañera más, aunque según CNBC usar el asistente es opcional. También según CNBC, hace falta una suscripción a AWS Quick, que parte de 20 dólares por usuario al mes, según TechCrunch. Docs llega en vista previa en diciembre; Sheets y Slides, en enero de 2027.\n\n¿Dejarías que un agente de IA edite tus documentos del trabajo?\n\nFuente: TechCrunch, The Verge y CNBC\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Jiaqian AirplaneFan / Wikimedia Commons (CC BY 3.0)\n\n#Amazon #AWSQuick #AgentesDeIA",
+ "slides": [
+  "posts/20261130-1055/slide_1.jpg",
+  "posts/20261130-1055/slide_2.jpg",
+  "posts/20261130-1055/slide_3.jpg",
+  "posts/20261130-1055/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
+   "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "source": "TechCrunch"
+  },
+  {
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "source": "The Verge"
+  },
+  {
+   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+   "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+   "source": "CNBC"
+  }
+ ]
+}
