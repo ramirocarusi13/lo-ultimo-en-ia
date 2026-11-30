@@ -1,59 +1,49 @@
 {
- "id": "20261130-1055",
+ "id": "20261130-1205",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "*AMAZON* DESAFÍA A WORD Y EXCEL CON SUS PROPIAS *APPS CON IA*",
-  "badge": "Amazon",
+  "headline": "GOOGLE TE DEJARÁ IMPEDIR QUE TUS *PRÓXIMAS BÚSQUEDAS* ENTRENEN *LA IA*",
+  "badge": "Google",
   "photos": [
-   "Swami Sivasubramanian",
-   "Amazon headquarters Seattle",
-   "Microsoft sign"
+   "Google headquarters",
+   "",
+   "Google data center"
   ],
   "slides": [
-   "Amazon Web Services anunció *Quick Docs, Quick Sheets y Quick Slides*, apps de documentos, hojas de cálculo y presentaciones. Los agentes de IA trabajan dentro del archivo: editan, comentan y tienen *su propio cursor visible* para que sepas dónde están.",
-   "Word, Excel y PowerPoint existen desde los años 80 y, según CNBC, *nadie les quitó su lugar central*. Las apps de Amazon podrán importar y exportar archivos de Microsoft. Docs llega en vista previa en diciembre; Sheets y Slides, *en enero de 2027*."
+   "Google anunció un nuevo ajuste que permite mantener activado el historial de sus servicios de búsqueda y, al mismo tiempo, *excluir tu actividad futura* del entrenamiento de modelos de IA generativa. Incluye al Buscador, Maps y Shopping.",
+   "El cambio da un control más detallado sobre tus datos: no hace falta *apagar el historial* para decir que no al entrenamiento. El ajuste llegará a todo el mundo en los próximos meses, así que puede que todavía no lo veas."
   ],
-  "caption": "📄 Amazon quiere competir con Word, Excel y PowerPoint: presentó apps de oficina para trabajar junto a agentes de IA.\n\nSe llaman Quick Docs, Quick Sheets y Quick Slides, y forman parte de AWS Quick, su plataforma para empresas. El agente puede actualizar datos, comentar y proponer cambios en el archivo, con un cursor propio y visible.\n\n¿Y esto a ti qué? Si tu empresa las adopta, la IA podría ser una compañera más, aunque según CNBC usar el asistente es opcional. También según CNBC, hace falta una suscripción a AWS Quick, que parte de 20 dólares por usuario al mes, según TechCrunch. Docs llega en vista previa en diciembre; Sheets y Slides, en enero de 2027.\n\n¿Dejarías que un agente de IA edite tus documentos del trabajo?\n\nFuente: TechCrunch, The Verge y CNBC\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🔐 Google te dejará guardar tu historial sin que tu actividad futura entrene a la IA.\n\nLa empresa anunció un nuevo ajuste en el historial de los servicios de búsqueda, que incluye al Buscador, Maps y Shopping. Con él podrás mantener el historial activado y, aparte, pedir que tu actividad futura no se use para entrenar modelos de IA generativa.\n\n¿Y esto a ti qué te cambia? Podrás conservar tu historial y decidir por separado sobre el entrenamiento. El ajuste irá llegando a todo el mundo en los próximos meses y se maneja desde la página \"Search Services History\" de Google.\n\n¿Vas a permitir que tus búsquedas entrenen a la IA o vas a excluirlas?\n\nFuente: Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Amazon",
-   "AWSQuick",
-   "AgentesDeIA"
+   "Google",
+   "PrivacidadDigital",
+   "InteligenciaArtificial"
   ],
   "image_prompts": [
-   "3D illustration of a glowing blank document, a spreadsheet grid and a presentation board floating like chess pieces facing three older office papers on a dark board, orange and blue dramatic lighting, low angle, no text",
-   "3D illustration of a large blank document page seen from above with two glowing arrow cursors, one white and one orange, moving over abstract lines, small friendly robot arm editing blocks, soft studio lighting, no text",
-   "3D illustration of a bridge made of blank paper sheets connecting a tall old stone tower and a new glowing cloud-shaped building, wide side view, sunrise light, purple and teal palette, no text"
+   "3D illustration of a large glowing magnifying glass resting beside a solid metallic toggle switch, streams of small light particles stopping at a transparent barrier, deep blue background, soft studio lighting, close low angle, no text",
+   "3D illustration of a folded paper-like map with route lines and location pins next to a small shopping cart, particles of light flowing from them toward a shielded glass box, isometric view, warm colors, no text",
+   "3D illustration of a miniature globe surrounded by rows of plain switches and a floating padlock, some switches turned on and others off, wide overhead view, teal and violet lighting, no text"
   ],
   "reel_script": [
-   "Amazon presentó su rival de Word, y sus agentes de IA tienen cursor propio.",
-   "Amazon Web Services anunció *Quick Docs*, Quick Sheets y Quick Slides. Los agentes de IA editan y comentan dentro del archivo, con un *cursor visible* para que veas dónde trabajan.",
-   "Son para empresas y podrán importar y exportar archivos de Word, Excel y PowerPoint. Docs llega en vista previa en *diciembre*. Las otras dos, en enero de 2027."
+   "Tus próximas búsquedas en Google podrán quedar fuera del entrenamiento de la IA.",
+   "Google anunció un *nuevo ajuste* en el historial de Buscador, Maps y Shopping. Podrás mantenerlo activado y excluir tu actividad futura del entrenamiento de IA generativa.",
+   "Tendrás *más control* sin apagar tu historial. Llegará al mundo entero en los próximos meses, así que quizás aún no te aparezca."
   ]
  },
- "caption": "📄 Amazon quiere competir con Word, Excel y PowerPoint: presentó apps de oficina para trabajar junto a agentes de IA.\n\nSe llaman Quick Docs, Quick Sheets y Quick Slides, y forman parte de AWS Quick, su plataforma para empresas. El agente puede actualizar datos, comentar y proponer cambios en el archivo, con un cursor propio y visible.\n\n¿Y esto a ti qué? Si tu empresa las adopta, la IA podría ser una compañera más, aunque según CNBC usar el asistente es opcional. También según CNBC, hace falta una suscripción a AWS Quick, que parte de 20 dólares por usuario al mes, según TechCrunch. Docs llega en vista previa en diciembre; Sheets y Slides, en enero de 2027.\n\n¿Dejarías que un agente de IA edite tus documentos del trabajo?\n\nFuente: TechCrunch, The Verge y CNBC\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Lectrician1 / Wikimedia Commons (CC BY-SA 4.0)\n\n#Amazon #AWSQuick #AgentesDeIA",
+ "caption": "🔐 Google te dejará guardar tu historial sin que tu actividad futura entrene a la IA.\n\nLa empresa anunció un nuevo ajuste en el historial de los servicios de búsqueda, que incluye al Buscador, Maps y Shopping. Con él podrás mantener el historial activado y, aparte, pedir que tu actividad futura no se use para entrenar modelos de IA generativa.\n\n¿Y esto a ti qué te cambia? Podrás conservar tu historial y decidir por separado sobre el entrenamiento. El ajuste irá llegando a todo el mundo en los próximos meses y se maneja desde la página \"Search Services History\" de Google.\n\n¿Vas a permitir que tus búsquedas entrenen a la IA o vas a excluirlas?\n\nFuente: Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Kai3952 / Wikimedia Commons (CC BY-SA 4.0)\n\n#Google #PrivacidadDigital #InteligenciaArtificial",
  "slides": [
-  "posts/20261130-1055/slide_1.jpg",
-  "posts/20261130-1055/slide_2.jpg",
-  "posts/20261130-1055/slide_3.jpg",
-  "posts/20261130-1055/slide_4.jpg"
+  "posts/20261130-1205/slide_1.jpg",
+  "posts/20261130-1205/slide_2.jpg",
+  "posts/20261130-1205/slide_3.jpg",
+  "posts/20261130-1205/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
-   "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-   "source": "TechCrunch"
-  },
-  {
-   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-   "source": "The Verge"
-  },
-  {
-   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-   "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-   "source": "CNBC"
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google"
   }
  ]
 }
