@@ -905,7 +905,13 @@
   "https://www.engadget.com/2327910/how-to-free-up-storage-on-your-xbox-series-x/",
   "https://www.xataka.com/videojuegos/nuevo-parche-gta-6-aqui-tienes-117-cambios-actualizacion-rockstar-para-ps5-xbox-series",
   "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-  "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5",
+  "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+  "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+  "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+  "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1292,7 +1298,9 @@
   "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
   "How to free up storage on your Xbox Series X",
   "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-  "We're rolling out a new model training control for Search Services History."
+  "We're rolling out a new model training control for Search Services History.",
+  "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
+  "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier"
  ],
  "history": [
   {
@@ -3597,6 +3605,18 @@
   {
    "title": "We're rolling out a new model training control for Search Services History.",
    "at": 1796051994,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
+   "at": 1796054756,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "at": 1796055284,
    "permalink": null,
    "kind": "post"
   }
