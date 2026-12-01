@@ -1,59 +1,54 @@
 {
- "id": "20261201-1134",
+ "id": "20261201-1324",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "*\"SLOPAGANDA\"*: OXFORD ELIGE COMO PALABRA DEL AÑO LA *PROPAGANDA CON IA*",
-  "badge": "Oxford",
+  "headline": "CANADÁ CONFIRMA *DATOS COMPROMETIDOS* EN UN CIBERATAQUE *POSIBLEMENTE CON IA*",
+  "badge": "CANADÁ",
   "photos": [
+   "Mark Carney",
    "",
-   "",
-   "Oxford English Dictionary"
+   "David McGuinty"
   ],
   "slides": [
-   "Oxford eligió *\"slopaganda\"* como palabra del año 2026. Nombra a la *propaganda de baja calidad* creada con IA generativa y difundida sobre todo en redes sociales. Según la editorial, su uso creció 1.300 % frente a 2025.",
-   "La palabra nació en la década de 1920 y tomó su sentido actual a fines de 2025, en un estudio de tres investigadores. Para Oxford, refleja la *preocupación por la IA* usada para *persuadir con emociones* a una escala inédita."
+   "El primer ministro Mark Carney confirmó que *algunos datos fueron comprometidos* en el ciberataque a redes del gobierno canadiense, aparentemente hecho con herramientas de IA. No precisó cuáles, pero prometió *contactar a las entidades afectadas*. El gobierno no identificó a los atacantes.",
+   "Según el ministro de Defensa, David McGuinty, *varios sitios web se cerraron temporalmente*, incluido uno ligado al reclutamiento militar. Carney advierte que amenazas como esta *van a aumentar* por los avances de la IA y dará más detalles sobre la respuesta esta semana."
   ],
-  "caption": "🧠 La palabra del año en inglés para Oxford es \"slopaganda\", y quizás ya la viste sin saber su nombre.\n\nMezcla \"slop\" (contenido de baja calidad) y propaganda: así se llama a la propaganda de baja calidad hecha con IA generativa que circula sobre todo en redes sociales. Según Oxford University Press, su uso creció 1.300 % frente a 2025. Les ganó a doomerism, microdrama y post-literate.\n\n¿Y esto a ti qué? Esos contenidos buscan convencerte por la emoción, y la IA los produce a una velocidad nunca vista, dice Casper Grathwohl, presidente de Oxford Languages. Ponerles nombre, afirma, es el primer paso para resistirlos.\n\n¿Cuál fue la última imagen hecha con IA que te cruzaste y que intentaba convencerte de algo?\n\nFuente: Al Jazeera, NBC News (AP) y USA Today\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🛡️ Canadá lo confirma: algunos datos quedaron comprometidos en el ciberataque a las redes de su gobierno.\n\nEl primer ministro Mark Carney no dijo qué datos son ni cuántos afectados hay. El caso sigue en curso y el gobierno no identificó a los atacantes. Se habrían usado herramientas de IA, pero todavía no está confirmado.\n\nVarios sitios se cerraron temporalmente, incluido uno de Defensa ligado al reclutamiento, según el ministro David McGuinty.\n\n¿Y esto a ti qué? Carney advierte que amenazas así van a aumentar por los avances de la IA. El gobierno canadiense también usa IA para encontrar sus propias fallas.\n\n¿Confiarías en una IA para defender los sistemas de tu gobierno?\n\nFuente: Associated Press y Global News.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Slopaganda",
-   "Oxford",
-   "PalabraDelAño"
+   "Canada",
+   "Ciberseguridad",
+   "MarkCarney"
   ],
   "image_prompts": [
-   "3D illustration of a giant blank-paged open dictionary from which a flood of glossy colorful gelatinous slime pours out over a dark floor, dramatic rim lighting, front view, no people, no text, no letters, no logos",
-   "3D illustration of a conveyor belt machine endlessly producing identical glossy megaphones coated in dripping neon slime, flowing towards a glowing blank smartphone, wide angle from above, teal and magenta light, no people, no text, no logos",
-   "3D illustration of a large magnifying glass standing over a pile of blank floating picture frames, revealing glowing circuit patterns behind one of them, close-up low angle, warm and cold contrast lighting, no people, no text, no logos"
+   "A 3D illustration of a large glowing blue vault door slightly open in a dark digital landscape, streams of red light particles leaking out, dramatic low angle, cinematic lighting, no text, no people",
+   "A 3D illustration of rows of transparent data cubes on a dark platform, several cubes glowing red and drifting away into fog, isometric view, soft blue light, clean composition, no text, no people",
+   "A 3D illustration of a blank computer monitor behind a translucent energy shield, tiny red sparks striking the shield, dark room, close frontal view, cinematic rim lighting, no text, no people"
   ],
   "reel_script": [
-   "El uso de esta palabra creció 1.300 por ciento y describe tus redes.",
-   "Según Oxford, *slopaganda* es la palabra del año 2026. Así se llama la propaganda de baja calidad creada con inteligencia artificial y difundida sobre todo en redes sociales.",
-   "Refleja la *preocupación* por una IA que persuade con emociones, a una escala nunca vista. Describir estos fenómenos, según el presidente de Oxford Languages, es el primer paso para *resistirlos*."
+   "Datos del gobierno de Canadá quedaron comprometidos en un ataque que habría usado IA.",
+   "El primer ministro Mark Carney no dijo *qué datos* son ni cuántos afectados hay. El gobierno no identificó a los atacantes. Según Defensa, varios sitios se cerraron temporalmente.",
+   "Carney advierte que amenazas así van a *aumentar* por los avances de la IA. Contactarán a las entidades afectadas. Esta semana dará más detalles sobre la respuesta."
   ]
  },
- "caption": "🧠 La palabra del año en inglés para Oxford es \"slopaganda\", y quizás ya la viste sin saber su nombre.\n\nMezcla \"slop\" (contenido de baja calidad) y propaganda: así se llama a la propaganda de baja calidad hecha con IA generativa que circula sobre todo en redes sociales. Según Oxford University Press, su uso creció 1.300 % frente a 2025. Les ganó a doomerism, microdrama y post-literate.\n\n¿Y esto a ti qué? Esos contenidos buscan convencerte por la emoción, y la IA los produce a una velocidad nunca vista, dice Casper Grathwohl, presidente de Oxford Languages. Ponerles nombre, afirma, es el primer paso para resistirlos.\n\n¿Cuál fue la última imagen hecha con IA que te cruzaste y que intentaba convencerte de algo?\n\nFuente: Al Jazeera, NBC News (AP) y USA Today\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Cullen328 / Wikimedia Commons (CC BY-SA 4.0)\n\n#Slopaganda #Oxford #PalabraDelAño",
+ "caption": "🛡️ Canadá lo confirma: algunos datos quedaron comprometidos en el ciberataque a las redes de su gobierno.\n\nEl primer ministro Mark Carney no dijo qué datos son ni cuántos afectados hay. El caso sigue en curso y el gobierno no identificó a los atacantes. Se habrían usado herramientas de IA, pero todavía no está confirmado.\n\nVarios sitios se cerraron temporalmente, incluido uno de Defensa ligado al reclutamiento, según el ministro David McGuinty.\n\n¿Y esto a ti qué? Carney advierte que amenazas así van a aumentar por los avances de la IA. El gobierno canadiense también usa IA para encontrar sus propias fallas.\n\n¿Confiarías en una IA para defender los sistemas de tu gobierno?\n\nFuente: Associated Press y Global News.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: World Economic Forum from Cologny, Switz / Wikimedia Commons (CC BY-SA 2.0)\n📸 Foto: SECWAR / Wikimedia Commons (Public domain)\n🎥 Video: Prime Minister of Canada / YouTube (CC BY)\n\n#Canada #Ciberseguridad #MarkCarney",
  "slides": [
-  "posts/20261201-1134/slide_1.jpg",
-  "posts/20261201-1134/slide_2.jpg",
-  "posts/20261201-1134/slide_3.jpg",
-  "posts/20261201-1134/slide_4.jpg"
+  "posts/20261201-1324/slide_1.jpg",
+  "posts/20261201-1324/slide_2.jpg",
+  "posts/20261201-1324/slide_3.jpg",
+  "posts/20261201-1324/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "La palabra del año 2026 de Oxford es... \"slopaganda\"",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0VZX3hqcnV0WmY4VjhnZk5sTWJ0ODJuaFZsaHZYQ2ExRWlCTnMta29CN3o2MTI4dlBfZjF0ODNIUlVzc0czdEdhbWZCMWt0ZktzeDQzTkhBYkZfd0tWWTQyNTNxZXVPNzJfLU03cms3Wk9scnFLMjctM2dSa2I0MWZYcmF4TENqYmFRTFZHelJUVHpDdGNZOFlWVklIb0VabUZGS1dCdG0zQ0RIRHE1LQ?oc=5",
-   "source": "Clarin.com"
+   "title": "Carney says data compromised in Canadian cyberattack, warns of growing AI national security threat - ABC News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdE5MZ3BicXQtNjB0WEJXdXgxdkFteHFUVmtIZjdCTF9TRjVuUkRPenBncFZKOWRDcm85SkRsWTgtOER2Smw2YjRfZ0dld3dxLUExelJQdmthcWFCMlNKOEo4dV9TZkxDM1hpUFZxS0l3ZVFXZ05zZTVJcVRwSHI5cG1sTFRQeXFrRUNvMWhTRm5xd2llNnlFUlFmS205eXlMWDJoS2pleXVqRVphdEJV0gG0AUFVX3lxTE51MzhhSENFYnVGWUlzTTBta2NHaXR1ZXFmOEtMWHdFYWgwTEFWZ3kzRXdTN1VfUk9tOVRaT04zV21FdTZELXVQdmtOeUtHNXpDbjhXSDROXzYzMnJNbnhwOFZXOVloQzRYQ3VBSy1MZld0bEppU1hHdmxPZld0dEZzOEVuRGFlMFRjMXNFSU14dDdzem54S0NoR09HMmhjNjk1WnFaQVFMZ0NkZ3JLWGh1MTNSVw?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos"
   },
   {
-   "title": "\"Slopaganda\", palabra del año 2026 para el Diccionario de Oxford",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkdob3Bkc21oSHZfUVdYdTFSam5Ib1dzSEZ6MWp2Y2hqdGV1NEJLTnpPd1lRTjhhZjk4VkV1cXNITWpqV2pac0xXRzlvOFJDbW84QzlJRmlYTXRCb3FjcTlfb3p4cm4wc29lVTZYNlNMa0k2UDEwQjVCZ01Bd0ZaNXJDbUxSUWg3cmlMTnlXb3hjM05XUXdObndfT25RTUZsZTdn?oc=5",
-   "source": "Yahoo Finanzas"
-  },
-  {
-   "title": "Eligen a “slopaganda” como la palabra del año en inglés: pone el foco en el impacto de la inteligencia artificial",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdVM3SWJuTVFON3VyUzJ2eEh0dzVFNGJ1N1lRR0xFOUxCTkh4QjZud1lqWjR5bWhUaWQ5NXV4RzZOXzRMR3ItZ0I0NWgwUldER2hMTzRpWHdYbGVfeDVKVWVGUEZwYVhXZUJ0eVdlREhvdXNFQWJQSTN4SmN1a2VJZ09BT2lkVFJ0M1hKRUZlZnBNYWpfTFNNYTRST01NQ1g5TkpKVjBxTS16bVJERVppdGc0T0ZEU1dBTll5dDM3Q3hwcWYwRUJCbFlXNS05RXoxUTJUUnpLY0VlSHRTUWc?oc=5",
-   "source": "La Voz del Interior"
+   "title": "AI Security Is Raising The Bar For Data Trust",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeGZCcDYya3A3dXZKWWk3RWhsVmwzTGY3Z2NMUVprblJYSkdxRkZ5azNOQVZQOWk0eHFGUGxJa1JvaUw5MGpkYlk1dWg2c1JhZE9ZU2VLbjNHTHFUY3BabXdKdUZzTENvbjBnSUhrcWl2TEUtVVFETEN3N2tsaU9iVnZPSjQ2dlBGZ2piX0xGQ0FPQTZYTTVZYU9mN19BZw?oc=5",
+   "source": "Forbes"
   }
  ]
 }
