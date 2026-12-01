@@ -1,0 +1,15 @@
+🔐 Una IA de Anthropic encontró una debilidad teórica en el cifrado pensado para resistir a las computadoras cuánticas.
+
+La halló un modelo de Claude aún no publicado, en la matemática detrás de ML-KEM y ML-DSA, dos estándares de EE. UU. Un panel de 21 expertos dice que está muy lejos de romperlos: con claves reales es mucho más lento que los métodos conocidos y requiere una gran computadora cuántica, que aún no existe.
+
+¿Y esto a ti qué? El cifrado protege tus mensajes y tu banco. Hoy no hay riesgo inmediato. Pero, según The Information, en OpenAI ya advertían en noviembre que un avance en cifrado podría "derretir internet".
+
+¿Las empresas de IA deberían publicar estos hallazgos o guardarlos hasta que haya defensas?
+
+Fuente: MIT Technology Review, BBC y The Decoder
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: National Institute of Standards and Tech / Wikimedia Commons (Public domain)
+
+#Anthropic #Cifrado #Ciberseguridad

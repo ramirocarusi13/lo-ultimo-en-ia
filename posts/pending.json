@@ -1,54 +1,64 @@
 {
- "id": "20261201-1004",
+ "id": "20261201-1124",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "NVIDIA PRESENTA CHIPS DE IA PARA LOS *SATÉLITES DE ELON MUSK*",
-  "badge": "NVIDIA",
+  "headline": "IA DE ANTHROPIC HALLA UNA *DEBILIDAD TEÓRICA* EN EL *CIFRADO* DEL FUTURO",
+  "badge": "Anthropic",
   "photos": [
-   "Elon Musk#2",
-   "Falcon 9 launch",
-   ""
+   "",
+   "",
+   "NIST Gaithersburg"
   ],
   "slides": [
-   "Nvidia presentó Kyber Galaxy, un sistema de IA con *72 procesadores Rubin* rediseñado junto a SpaceX para funcionar en el espacio. Ocupa un tercio de su equivalente terrestre y podría lanzarse *desde el próximo año*.",
-   "La promesa es sumar capacidad de IA con energía solar. Pero los críticos advierten sobre *el calor y la basura espacial*. Además, según Financial Times, los prestamistas de Musk piden resguardos para que no se envíen al espacio chips usados como garantía."
+   "Un modelo de Claude aún no publicado descubrió un *ataque teórico* contra la matemática detrás de ML-KEM y ML-DSA, dos estándares diseñados para resistir a computadoras cuánticas. Anthropic dice que *no afecta a la seguridad actual*.",
+   "El ataque exigiría una gran *computadora cuántica que aún no existe* y, con claves reales, es más lento que los métodos conocidos. Según The Information, en noviembre el jefe de investigación de OpenAI ya había pedido cautela: un avance en cifrado podría *\"derretir internet\"*."
   ],
-  "caption": "🛰️ Nvidia presentó un sistema con 72 procesadores de IA diseñado para viajar al espacio en satélites de SpaceX.\n\nSe llama Kyber Galaxy, lo desarrolló junto a la empresa de Elon Musk y ocupa un tercio del espacio de su versión terrestre. Podría lanzarse desde el próximo año, aunque Nvidia aclara que muchas de las funciones anunciadas siguen en desarrollo y no hay un compromiso firme de entrega.\n\n¿Y esto a mí qué? Si funciona, parte de las respuestas de la IA que usas podrían calcularse en órbita con energía solar. Los críticos advierten sobre el calor, los choques entre satélites y la basura espacial.\n\n¿Confiarías en una IA que funciona desde un satélite, o prefieres que los centros de datos se queden en la Tierra?\n\nFuente: The Decoder y Engadget\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🔐 Una IA de Anthropic encontró una debilidad teórica en el cifrado pensado para resistir a las computadoras cuánticas.\n\nLa halló un modelo de Claude aún no publicado, en la matemática detrás de ML-KEM y ML-DSA, dos estándares de EE. UU. Un panel de 21 expertos dice que está muy lejos de romperlos: con claves reales es mucho más lento que los métodos conocidos y requiere una gran computadora cuántica, que aún no existe.\n\n¿Y esto a ti qué? El cifrado protege tus mensajes y tu banco. Hoy no hay riesgo inmediato. Pero, según The Information, en OpenAI ya advertían en noviembre que un avance en cifrado podría \"derretir internet\".\n\n¿Las empresas de IA deberían publicar estos hallazgos o guardarlos hasta que haya defensas?\n\nFuente: MIT Technology Review, BBC y The Decoder\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Nvidia",
-   "SpaceX",
-   "CentrosDeDatos"
+   "Anthropic",
+   "Cifrado",
+   "Ciberseguridad"
   ],
   "image_prompts": [
-   "3D illustration of a glossy satellite with large deployed solar panels orbiting a blue planet, a glowing computer chip floating at its center, dramatic rim light, deep dark starry background, no text, no logos",
-   "3D illustration of a rocket rising through clouds at dusk carrying a glowing cargo bay filled with server modules, viewed from a low angle, warm orange exhaust, cinematic lighting, no text, no logos",
-   "3D illustration of a crowded ring of small satellites and drifting debris around a planet seen from above, red warm heat glow radiating from metal boxes, moody contrast, no text, no logos"
+   "3D illustration of a giant glowing padlock made of a crystalline lattice of blue points, a thin hairline crack of light running across one corner, dark background, dramatic rim light, front view, no people, no text, no logos",
+   "3D illustration of a vast multidimensional grid of glowing nodes stretching to the horizon, a small bright probe tracing a path through the maze, seen from above, teal and violet lighting, no people, no text, no logos",
+   "3D illustration of a golden chandelier-like quantum machine hanging over a sealed vault door, low angle close-up, soft fog, warm and cold contrast lighting, no people, no text, no logos"
   ],
   "reel_script": [
-   "Nvidia quiere llevar centros de datos de IA al espacio, en satélites de Musk.",
-   "El sistema se llama Kyber Galaxy y reúne *72 procesadores* Rubin. Lo diseñó junto a SpaceX y ocupa un tercio de su versión terrestre. Podría lanzarse *desde el próximo año*.",
-   "La idea es aprovechar la *energía solar* para sumar capacidad a la IA de la Tierra. Los críticos advierten sobre el calor, los choques entre satélites y la *basura espacial*."
+   "Una IA halló una grieta teórica en el cifrado considerado imposible de romper.",
+   "Un modelo de Claude aún no publicado halló un *ataque teórico*. Apunta a la matemática detrás de dos estándares creados para resistir computadoras cuánticas. Anthropic dice que hoy *no hay riesgo* práctico.",
+   "Exigiría una computadora cuántica enorme que *aún no existe* y, con claves reales, es más lento que lo conocido. Los expertos piden seguir con la transición, aunque puede *mejorar*."
   ]
  },
- "caption": "🛰️ Nvidia presentó un sistema con 72 procesadores de IA diseñado para viajar al espacio en satélites de SpaceX.\n\nSe llama Kyber Galaxy, lo desarrolló junto a la empresa de Elon Musk y ocupa un tercio del espacio de su versión terrestre. Podría lanzarse desde el próximo año, aunque Nvidia aclara que muchas de las funciones anunciadas siguen en desarrollo y no hay un compromiso firme de entrega.\n\n¿Y esto a mí qué? Si funciona, parte de las respuestas de la IA que usas podrían calcularse en órbita con energía solar. Los críticos advierten sobre el calor, los choques entre satélites y la basura espacial.\n\n¿Confiarías en una IA que funciona desde un satélite, o prefieres que los centros de datos se queden en la Tierra?\n\nFuente: The Decoder y Engadget\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: UK Government / Wikimedia Commons (CC BY 2.0)\n📸 Foto: NASA/Tony Gray and Kevin O'Connell / Wikimedia Commons (Public domain)\n\n#Nvidia #SpaceX #CentrosDeDatos",
+ "caption": "🔐 Una IA de Anthropic encontró una debilidad teórica en el cifrado pensado para resistir a las computadoras cuánticas.\n\nLa halló un modelo de Claude aún no publicado, en la matemática detrás de ML-KEM y ML-DSA, dos estándares de EE. UU. Un panel de 21 expertos dice que está muy lejos de romperlos: con claves reales es mucho más lento que los métodos conocidos y requiere una gran computadora cuántica, que aún no existe.\n\n¿Y esto a ti qué? El cifrado protege tus mensajes y tu banco. Hoy no hay riesgo inmediato. Pero, según The Information, en OpenAI ya advertían en noviembre que un avance en cifrado podría \"derretir internet\".\n\n¿Las empresas de IA deberían publicar estos hallazgos o guardarlos hasta que haya defensas?\n\nFuente: MIT Technology Review, BBC y The Decoder\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: National Institute of Standards and Tech / Wikimedia Commons (Public domain)\n\n#Anthropic #Cifrado #Ciberseguridad",
  "slides": [
-  "posts/20261201-1004/slide_1.jpg",
-  "posts/20261201-1004/slide_2.jpg",
-  "posts/20261201-1004/slide_3.jpg",
-  "posts/20261201-1004/slide_4.jpg"
+  "posts/20261201-1124/slide_1.jpg",
+  "posts/20261201-1124/slide_2.jpg",
+  "posts/20261201-1124/slide_3.jpg",
+  "posts/20261201-1124/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-   "link": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "source": "MIT Technology Review"
+  },
+  {
+   "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+   "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
    "source": "The Decoder"
   },
   {
-   "title": "NVIDIA's 'Kyber Galaxy' GPUs are designed for Elon Musk's orbiting AI data centers",
-   "link": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
-   "source": "Engadget"
+   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  {
+   "title": "Anthropic Reveals AI Cryptography Breakthrough—But Says Existing Encryption Remains Safe",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTHZ5VFFFVHdVRDFXQl9DVXA4b0NMaUJvT1BiUW1vdS1UTW1yLUU1aVB3aUdyWE95QTF3bnBmRkk0c21WeDcyQzY2eC03RGdhVGhmWlh5eFNjZEZrSmVSUFZ5MnNvNzNaZGV0aEhhUENuQkdvNjhLaW5XYmJvQVZEX1JwaFlDOFE5OFAxUHdfUnlHMnBGSGtBUWpuTFdZMWxwYTBlYTgxY2RGZEN1MGkxbWl3dzdxUnFiOGxkajlWeWN2MzJTWkROSlpBdGdrOWtGdGxWd0d1SGt3UQ?oc=5",
+   "source": "Forbes"
   }
  ]
 }
