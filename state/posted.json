@@ -977,7 +977,10 @@
   "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
   "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
   "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTHZ5VFFFVHdVRDFXQl9DVXA4b0NMaUJvT1BiUW1vdS1UTW1yLUU1aVB3aUdyWE95QTF3bnBmRkk0c21WeDcyQzY2eC03RGdhVGhmWlh5eFNjZEZrSmVSUFZ5MnNvNzNaZGV0aEhhUENuQkdvNjhLaW5XYmJvQVZEX1JwaFlDOFE5OFAxUHdfUnlHMnBGSGtBUWpuTFdZMWxwYTBlYTgxY2RGZEN1MGkxbWl3dzdxUnFiOGxkajlWeWN2MzJTWkROSlpBdGdrOWtGdGxWd0d1SGt3UQ?oc=5"
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTHZ5VFFFVHdVRDFXQl9DVXA4b0NMaUJvT1BiUW1vdS1UTW1yLUU1aVB3aUdyWE95QTF3bnBmRkk0c21WeDcyQzY2eC03RGdhVGhmWlh5eFNjZEZrSmVSUFZ5MnNvNzNaZGV0aEhhUENuQkdvNjhLaW5XYmJvQVZEX1JwaFlDOFE5OFAxUHdfUnlHMnBGSGtBUWpuTFdZMWxwYTBlYTgxY2RGZEN1MGkxbWl3dzdxUnFiOGxkajlWeWN2MzJTWkROSlpBdGdrOWtGdGxWd0d1SGt3UQ?oc=5",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0VZX3hqcnV0WmY4VjhnZk5sTWJ0ODJuaFZsaHZYQ2ExRWlCTnMta29CN3o2MTI4dlBfZjF0ODNIUlVzc0czdEdhbWZCMWt0ZktzeDQzTkhBYkZfd0tWWTQyNTNxZXVPNzJfLU03cms3Wk9scnFLMjctM2dSa2I0MWZYcmF4TENqYmFRTFZHelJUVHpDdGNZOFlWVklIb0VabUZGS1dCdG0zQ0RIRHE1LQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkdob3Bkc21oSHZfUVdYdTFSam5Ib1dzSEZ6MWp2Y2hqdGV1NEJLTnpPd1lRTjhhZjk4VkV1cXNITWpqV2pac0xXRzlvOFJDbW84QzlJRmlYTXRCb3FjcTlfb3p4cm4wc29lVTZYNlNMa0k2UDEwQjVCZ01Bd0ZaNXJDbUxSUWg3cmlMTnlXb3hjM05XUXdObndfT25RTUZsZTdn?oc=5",
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdVM3SWJuTVFON3VyUzJ2eEh0dzVFNGJ1N1lRR0xFOUxCTkh4QjZud1lqWjR5bWhUaWQ5NXV4RzZOXzRMR3ItZ0I0NWgwUldER2hMTzRpWHdYbGVfeDVKVWVGUEZwYVhXZUJ0eVdlREhvdXNFQWJQSTN4SmN1a2VJZ09BT2lkVFJ0M1hKRUZlZnBNYWpfTFNNYTRST01NQ1g5TkpKVjBxTS16bVJERVppdGc0T0ZEU1dBTll5dDM3Q3hwcWYwRUJCbFlXNS05RXoxUTJUUnpLY0VlSHRTUWc?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1398,7 +1401,8 @@
   "Jorge Marrale, presidente de SAGAI, critica el uso de Inteligencia Artificial en el arte",
   "Corrientes se suma a una red internacional para modernizar su gestión con datos e inteligencia artificial",
   "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-  "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually"
+  "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+  "La palabra del año 2026 de Oxford es... \"slopaganda\""
  ],
  "history": [
   {
@@ -3907,6 +3911,12 @@
   {
    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
    "at": 1796135897,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "La palabra del año 2026 de Oxford es... \"slopaganda\"",
+   "at": 1796136562,
    "permalink": null,
    "kind": "post"
   }

@@ -1,64 +1,59 @@
 {
- "id": "20261201-1124",
+ "id": "20261201-1134",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "IA DE ANTHROPIC HALLA UNA *DEBILIDAD TEÓRICA* EN EL *CIFRADO* DEL FUTURO",
-  "badge": "Anthropic",
+  "headline": "*\"SLOPAGANDA\"*: OXFORD ELIGE COMO PALABRA DEL AÑO LA *PROPAGANDA CON IA*",
+  "badge": "Oxford",
   "photos": [
+   "Oxford University Press",
    "",
-   "",
-   ""
+   "Oxford English Dictionary"
   ],
   "slides": [
-   "Un modelo de Claude aún no publicado descubrió un *ataque teórico* contra la matemática detrás de ML-KEM y ML-DSA, dos estándares diseñados para resistir a computadoras cuánticas. Anthropic dice que *no afecta a la seguridad actual*.",
-   "El ataque exigiría una gran *computadora cuántica que aún no existe* y, con claves reales, es más lento que los métodos conocidos. Según The Information, en noviembre el jefe de investigación de OpenAI ya había pedido cautela: un avance en cifrado podría *\"derretir internet\"*."
+   "Oxford eligió *\"slopaganda\"* como palabra del año 2026. Nombra a la *propaganda de baja calidad* creada con IA generativa y difundida sobre todo en redes sociales. Según la editorial, su uso creció 1.300 % frente a 2025.",
+   "La palabra nació en la década de 1920 y tomó su sentido actual a fines de 2025, en un estudio de tres investigadores. Para Oxford, refleja la *preocupación por la IA* usada para *persuadir con emociones* a una escala inédita."
   ],
-  "caption": "🔐 Una IA de Anthropic encontró una debilidad teórica en el cifrado pensado para resistir a las computadoras cuánticas.\n\nLa halló un modelo de Claude aún no publicado, en la matemática detrás de ML-KEM y ML-DSA, dos estándares de EE. UU. Un panel de 21 expertos dice que está muy lejos de romperlos: con claves reales es mucho más lento que los métodos conocidos y requiere una gran computadora cuántica, que aún no existe.\n\n¿Y esto a ti qué? El cifrado protege tus mensajes y tu banco. Hoy no hay riesgo inmediato. Pero, según The Information, en OpenAI ya advertían en noviembre que un avance en cifrado podría \"derretir internet\".\n\n¿Las empresas de IA deberían publicar estos hallazgos o guardarlos hasta que haya defensas?\n\nFuente: MIT Technology Review, BBC y The Decoder\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🧠 La palabra del año en inglés para Oxford es \"slopaganda\", y quizás ya la viste sin saber su nombre.\n\nMezcla \"slop\" (contenido de baja calidad) y propaganda: así se llama a la propaganda de baja calidad hecha con IA generativa que circula sobre todo en redes sociales. Según Oxford University Press, su uso creció 1.300 % frente a 2025. Les ganó a doomerism, microdrama y post-literate.\n\n¿Y esto a ti qué? Esos contenidos buscan convencerte por la emoción, y la IA los produce a una velocidad nunca vista, dice Casper Grathwohl, presidente de Oxford Languages. Ponerles nombre, afirma, es el primer paso para resistirlos.\n\n¿Cuál fue la última imagen hecha con IA que te cruzaste y que intentaba convencerte de algo?\n\nFuente: Al Jazeera, NBC News (AP) y USA Today\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Anthropic",
-   "Cifrado",
-   "Ciberseguridad"
+   "Slopaganda",
+   "Oxford",
+   "PalabraDelAño"
   ],
   "image_prompts": [
-   "3D illustration of a giant glowing padlock made of a crystalline lattice of blue points, a thin hairline crack of light running across one corner, dark background, dramatic rim light, front view, no people, no text, no logos",
-   "3D illustration of a vast multidimensional grid of glowing nodes stretching to the horizon, a small bright probe tracing a path through the maze, seen from above, teal and violet lighting, no people, no text, no logos",
-   "3D illustration of a golden chandelier-like quantum machine hanging over a sealed vault door, low angle close-up, soft fog, warm and cold contrast lighting, no people, no text, no logos"
+   "3D illustration of a giant blank-paged open dictionary from which a flood of glossy colorful gelatinous slime pours out over a dark floor, dramatic rim lighting, front view, no people, no text, no letters, no logos",
+   "3D illustration of a conveyor belt machine endlessly producing identical glossy megaphones coated in dripping neon slime, flowing towards a glowing blank smartphone, wide angle from above, teal and magenta light, no people, no text, no logos",
+   "3D illustration of a large magnifying glass standing over a pile of blank floating picture frames, revealing glowing circuit patterns behind one of them, close-up low angle, warm and cold contrast lighting, no people, no text, no logos"
   ],
   "reel_script": [
-   "Una IA halló una grieta teórica en el cifrado considerado imposible de romper.",
-   "Un modelo de Claude aún no publicado halló un *ataque teórico*. Apunta a la matemática detrás de dos estándares creados para resistir computadoras cuánticas. Anthropic dice que hoy *no hay riesgo* práctico.",
-   "Exigiría una computadora cuántica enorme que *aún no existe* y, con claves reales, es más lento que lo conocido. Los expertos piden seguir con la transición, aunque puede *mejorar*."
+   "El uso de esta palabra creció 1.300 por ciento y describe tus redes.",
+   "Según Oxford, *slopaganda* es la palabra del año 2026. Así se llama la propaganda de baja calidad creada con inteligencia artificial y difundida sobre todo en redes sociales.",
+   "Refleja la *preocupación* por una IA que persuade con emociones, a una escala nunca vista. Describir estos fenómenos, según el presidente de Oxford Languages, es el primer paso para *resistirlos*."
   ]
  },
- "caption": "🔐 Una IA de Anthropic encontró una debilidad teórica en el cifrado pensado para resistir a las computadoras cuánticas.\n\nLa halló un modelo de Claude aún no publicado, en la matemática detrás de ML-KEM y ML-DSA, dos estándares de EE. UU. Un panel de 21 expertos dice que está muy lejos de romperlos: con claves reales es mucho más lento que los métodos conocidos y requiere una gran computadora cuántica, que aún no existe.\n\n¿Y esto a ti qué? El cifrado protege tus mensajes y tu banco. Hoy no hay riesgo inmediato. Pero, según The Information, en OpenAI ya advertían en noviembre que un avance en cifrado podría \"derretir internet\".\n\n¿Las empresas de IA deberían publicar estos hallazgos o guardarlos hasta que haya defensas?\n\nFuente: MIT Technology Review, BBC y The Decoder\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#Anthropic #Cifrado #Ciberseguridad",
+ "caption": "🧠 La palabra del año en inglés para Oxford es \"slopaganda\", y quizás ya la viste sin saber su nombre.\n\nMezcla \"slop\" (contenido de baja calidad) y propaganda: así se llama a la propaganda de baja calidad hecha con IA generativa que circula sobre todo en redes sociales. Según Oxford University Press, su uso creció 1.300 % frente a 2025. Les ganó a doomerism, microdrama y post-literate.\n\n¿Y esto a ti qué? Esos contenidos buscan convencerte por la emoción, y la IA los produce a una velocidad nunca vista, dice Casper Grathwohl, presidente de Oxford Languages. Ponerles nombre, afirma, es el primer paso para resistirlos.\n\n¿Cuál fue la última imagen hecha con IA que te cruzaste y que intentaba convencerte de algo?\n\nFuente: Al Jazeera, NBC News (AP) y USA Today\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Txllxt TxllxT / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Cullen328 / Wikimedia Commons (CC BY-SA 4.0)\n\n#Slopaganda #Oxford #PalabraDelAño",
  "slides": [
-  "posts/20261201-1124/slide_1.jpg",
-  "posts/20261201-1124/slide_2.jpg",
-  "posts/20261201-1124/slide_3.jpg",
-  "posts/20261201-1124/slide_4.jpg"
+  "posts/20261201-1134/slide_1.jpg",
+  "posts/20261201-1134/slide_2.jpg",
+  "posts/20261201-1134/slide_3.jpg",
+  "posts/20261201-1134/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "source": "MIT Technology Review"
+   "title": "La palabra del año 2026 de Oxford es... \"slopaganda\"",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0VZX3hqcnV0WmY4VjhnZk5sTWJ0ODJuaFZsaHZYQ2ExRWlCTnMta29CN3o2MTI4dlBfZjF0ODNIUlVzc0czdEdhbWZCMWt0ZktzeDQzTkhBYkZfd0tWWTQyNTNxZXVPNzJfLU03cms3Wk9scnFLMjctM2dSa2I0MWZYcmF4TENqYmFRTFZHelJUVHpDdGNZOFlWVklIb0VabUZGS1dCdG0zQ0RIRHE1LQ?oc=5",
+   "source": "Clarin.com"
   },
   {
-   "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
-   "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
-   "source": "The Decoder"
+   "title": "\"Slopaganda\", palabra del año 2026 para el Diccionario de Oxford",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkdob3Bkc21oSHZfUVdYdTFSam5Ib1dzSEZ6MWp2Y2hqdGV1NEJLTnpPd1lRTjhhZjk4VkV1cXNITWpqV2pac0xXRzlvOFJDbW84QzlJRmlYTXRCb3FjcTlfb3p4cm4wc29lVTZYNlNMa0k2UDEwQjVCZ01Bd0ZaNXJDbUxSUWg3cmlMTnlXb3hjM05XUXdObndfT25RTUZsZTdn?oc=5",
+   "source": "Yahoo Finanzas"
   },
   {
-   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC"
-  },
-  {
-   "title": "Anthropic Reveals AI Cryptography Breakthrough—But Says Existing Encryption Remains Safe",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTHZ5VFFFVHdVRDFXQl9DVXA4b0NMaUJvT1BiUW1vdS1UTW1yLUU1aVB3aUdyWE95QTF3bnBmRkk0c21WeDcyQzY2eC03RGdhVGhmWlh5eFNjZEZrSmVSUFZ5MnNvNzNaZGV0aEhhUENuQkdvNjhLaW5XYmJvQVZEX1JwaFlDOFE5OFAxUHdfUnlHMnBGSGtBUWpuTFdZMWxwYTBlYTgxY2RGZEN1MGkxbWl3dzdxUnFiOGxkajlWeWN2MzJTWkROSlpBdGdrOWtGdGxWd0d1SGt3UQ?oc=5",
-   "source": "Forbes"
+   "title": "Eligen a “slopaganda” como la palabra del año en inglés: pone el foco en el impacto de la inteligencia artificial",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdVM3SWJuTVFON3VyUzJ2eEh0dzVFNGJ1N1lRR0xFOUxCTkh4QjZud1lqWjR5bWhUaWQ5NXV4RzZOXzRMR3ItZ0I0NWgwUldER2hMTzRpWHdYbGVfeDVKVWVGUEZwYVhXZUJ0eVdlREhvdXNFQWJQSTN4SmN1a2VJZ09BT2lkVFJ0M1hKRUZlZnBNYWpfTFNNYTRST01NQ1g5TkpKVjBxTS16bVJERVppdGc0T0ZEU1dBTll5dDM3Q3hwcWYwRUJCbFlXNS05RXoxUTJUUnpLY0VlSHRTUWc?oc=5",
+   "source": "La Voz del Interior"
   }
  ]
 }
