@@ -1,54 +1,54 @@
 {
- "id": "20261201-1324",
+ "id": "20261201-1334",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "CANADÁ CONFIRMA *DATOS COMPROMETIDOS* EN UN CIBERATAQUE *POSIBLEMENTE CON IA*",
-  "badge": "CANADÁ",
+  "headline": "HUANG AL *CONGRESO*: CREE QUE NVIDIA *CUMPLIÓ LAS LEYES* DE EXPORTACIÓN",
+  "badge": "NVIDIA",
   "photos": [
-   "Mark Carney",
-   "",
-   "David McGuinty"
+   "Jensen Huang#2",
+   "Rayburn House Office Building",
+   "Nvidia GPU"
   ],
   "slides": [
-   "El primer ministro Mark Carney confirmó que *algunos datos fueron comprometidos* en el ciberataque a redes del gobierno canadiense, aparentemente hecho con herramientas de IA. No precisó qué datos son, pero prometió *contactar a las entidades afectadas*. El gobierno no identificó a los atacantes.",
-   "Según el ministro de Defensa, David McGuinty, *varios sitios web se cerraron temporalmente*, incluido uno ligado al reclutamiento militar. Carney advierte que amenazas como esta *van a aumentar* por los avances de la IA y dará más detalles sobre la respuesta esta semana."
+   "Jensen Huang, jefe de Nvidia, llegó al Congreso de Estados Unidos para declarar a puertas cerradas. En su texto dice que cree que la empresa *cumplió las leyes de exportación* y no vendió chips restringidos a quien creyera que los desviaba o desviaría a China.",
+   "Legisladores de ambos partidos temen que Huang y Nvidia hayan puesto en riesgo la *seguridad nacional*. Según Engadget, Bloomberg halló indicios de chips Blackwell restringidos en un centro de datos chino. Huang hablará el jueves *ante el Senado* y los demócratas prometen ampliar la investigación."
   ],
-  "caption": "🛡️ Canadá lo confirma: algunos datos quedaron comprometidos en el ciberataque a las redes de su gobierno.\n\nEl primer ministro Mark Carney no dijo qué datos son ni cuántos afectados hay. El caso sigue en curso y el gobierno no identificó a los atacantes. Se habrían usado herramientas de IA, pero todavía no está confirmado.\n\nVarios sitios se cerraron temporalmente, incluido uno de Defensa ligado al reclutamiento, según el ministro David McGuinty.\n\n¿Y esto a ti qué? Carney advierte que amenazas así van a aumentar por los avances de la IA. El gobierno canadiense también usa IA para encontrar sus propias fallas.\n\n¿Confiarías en una IA para defender los sistemas de tu gobierno?\n\nFuente: Associated Press y Global News.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "⚖️ En un texto preparado para el Congreso de Estados Unidos, Jensen Huang dice que cree que Nvidia cumplió todas las leyes de exportación aplicables.\n\nEl jefe de Nvidia llegó este martes al Capitolio para declarar a puertas cerradas. Sostiene que la empresa no vendió chips restringidos a clientes de los que creyera que los desviaban o desviarían a China, y que, hasta donde sabe, la firma Megaspeed tampoco los desvió.\n\nLegisladores de ambos partidos expresaron alarma. Según Engadget, Bloomberg halló indicios de chips Blackwell restringidos en un centro de datos chino.\n\n¿Y esto a ti qué? Estos chips están en el centro de la carrera mundial por la IA.\n\n¿Crees que se puede controlar a dónde termina un chip después de venderlo?\n\nFuente: CNBC y Engadget.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Canada",
-   "Ciberseguridad",
-   "MarkCarney"
+   "Nvidia",
+   "JensenHuang",
+   "ChipsDeIA"
   ],
   "image_prompts": [
-   "A 3D illustration of a large glowing blue vault door slightly open in a dark digital landscape, streams of red light particles leaking out, dramatic low angle, cinematic lighting, no text, no people",
-   "A 3D illustration of rows of transparent data cubes on a dark platform, several cubes glowing red and drifting away into fog, isometric view, soft blue light, clean composition, no text, no people",
-   "A 3D illustration of a blank computer monitor behind a translucent energy shield, tiny red sparks striking the shield, dark room, close frontal view, cinematic rim lighting, no text, no people"
+   "A 3D illustration of a large glowing green microchip resting on a wooden courtroom lectern, dramatic spotlight from above, dark marble columns behind, low angle, cinematic lighting, no text, no people",
+   "A 3D illustration of a grand neoclassical domed government building at dusk with closed tall doors, thin lines of green circuit light running across the steps, wide frontal view, no text, no people",
+   "A 3D illustration of shipping containers and glowing plain microchips on a stylized world map, a translucent barrier of light crossing the ocean, isometric aerial view, deep blue palette, no text, no people"
   ],
   "reel_script": [
-   "Datos del gobierno de Canadá quedaron comprometidos en un ataque que habría usado IA.",
-   "El primer ministro Mark Carney no dijo *qué datos* son ni cuántos afectados hay. El gobierno no identificó a los atacantes. Según Defensa, varios sitios se cerraron temporalmente.",
-   "Carney advierte que amenazas así van a *aumentar* por los avances de la IA. Contactarán a las entidades afectadas. Esta semana dará más detalles sobre la respuesta."
+   "El jefe de Nvidia llegó al Congreso para declarar por los chips y China.",
+   "Jensen Huang dice por escrito que cree que Nvidia *cumplió las leyes* de exportación. Y que no vendió chips restringidos a quien creyera que los desviaba o desviaría a China.",
+   "Legisladores de ambos partidos temen un riesgo para la *seguridad nacional*. El jueves Huang hablará en público ante el Senado, y los demócratas prometen ampliar la investigación en enero."
   ]
  },
- "caption": "🛡️ Canadá lo confirma: algunos datos quedaron comprometidos en el ciberataque a las redes de su gobierno.\n\nEl primer ministro Mark Carney no dijo qué datos son ni cuántos afectados hay. El caso sigue en curso y el gobierno no identificó a los atacantes. Se habrían usado herramientas de IA, pero todavía no está confirmado.\n\nVarios sitios se cerraron temporalmente, incluido uno de Defensa ligado al reclutamiento, según el ministro David McGuinty.\n\n¿Y esto a ti qué? Carney advierte que amenazas así van a aumentar por los avances de la IA. El gobierno canadiense también usa IA para encontrar sus propias fallas.\n\n¿Confiarías en una IA para defender los sistemas de tu gobierno?\n\nFuente: Associated Press y Global News.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: World Economic Forum from Cologny, Switz / Wikimedia Commons (CC BY-SA 2.0)\n📸 Foto: SECWAR / Wikimedia Commons (Public domain)\n\n#Canada #Ciberseguridad #MarkCarney",
+ "caption": "⚖️ En un texto preparado para el Congreso de Estados Unidos, Jensen Huang dice que cree que Nvidia cumplió todas las leyes de exportación aplicables.\n\nEl jefe de Nvidia llegó este martes al Capitolio para declarar a puertas cerradas. Sostiene que la empresa no vendió chips restringidos a clientes de los que creyera que los desviaban o desviarían a China, y que, hasta donde sabe, la firma Megaspeed tampoco los desvió.\n\nLegisladores de ambos partidos expresaron alarma. Según Engadget, Bloomberg halló indicios de chips Blackwell restringidos en un centro de datos chino.\n\n¿Y esto a ti qué? Estos chips están en el centro de la carrera mundial por la IA.\n\n¿Crees que se puede controlar a dónde termina un chip después de venderlo?\n\nFuente: CNBC y Engadget.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)\n📸 Foto: dconvertini / Wikimedia Commons (CC BY-SA 2.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n🎥 Video: Narendra Modi / Wikimedia Commons (CC BY 3.0)\n\n#Nvidia #JensenHuang #ChipsDeIA",
  "slides": [
-  "posts/20261201-1324/slide_1.jpg",
-  "posts/20261201-1324/slide_2.jpg",
-  "posts/20261201-1324/slide_3.jpg",
-  "posts/20261201-1324/slide_4.jpg"
+  "posts/20261201-1334/slide_1.jpg",
+  "posts/20261201-1334/slide_2.jpg",
+  "posts/20261201-1334/slide_3.jpg",
+  "posts/20261201-1334/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Carney says data compromised in Canadian cyberattack, warns of growing AI national security threat - ABC News",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdE5MZ3BicXQtNjB0WEJXdXgxdkFteHFUVmtIZjdCTF9TRjVuUkRPenBncFZKOWRDcm85SkRsWTgtOER2Smw2YjRfZ0dld3dxLUExelJQdmthcWFCMlNKOEo4dV9TZkxDM1hpUFZxS0l3ZVFXZ05zZTVJcVRwSHI5cG1sTFRQeXFrRUNvMWhTRm5xd2llNnlFUlFmS205eXlMWDJoS2pleXVqRVphdEJV0gG0AUFVX3lxTE51MzhhSENFYnVGWUlzTTBta2NHaXR1ZXFmOEtMWHdFYWgwTEFWZ3kzRXdTN1VfUk9tOVRaT04zV21FdTZELXVQdmtOeUtHNXpDbjhXSDROXzYzMnJNbnhwOFZXOVloQzRYQ3VBSy1MZld0bEppU1hHdmxPZld0dEZzOEVuRGFlMFRjMXNFSU14dDdzem54S0NoR09HMmhjNjk1WnFaQVFMZ0NkZ3JLWGh1MTNSVw?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos"
+   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "source": "CNBC"
   },
   {
-   "title": "AI Security Is Raising The Bar For Data Trust",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeGZCcDYya3A3dXZKWWk3RWhsVmwzTGY3Z2NMUVprblJYSkdxRkZ5azNOQVZQOWk0eHFGUGxJa1JvaUw5MGpkYlk1dWg2c1JhZE9ZU2VLbjNHTHFUY3BabXdKdUZzTENvbjBnSUhrcWl2TEUtVVFETEN3N2tsaU9iVnZPSjQ2dlBGZ2piX0xGQ0FPQTZYTTVZYU9mN19BZw?oc=5",
-   "source": "Forbes"
+   "title": "Jensen Huang tells US lawmakers he didn't share sensitive information with Alice Huang",
+   "link": "https://www.engadget.com/2332041/nvidia-jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/",
+   "source": "Engadget"
   }
  ]
 }
