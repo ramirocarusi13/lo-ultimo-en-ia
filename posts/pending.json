@@ -1,54 +1,54 @@
 {
- "id": "20261201-0524",
+ "id": "20261201-1004",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "CANADÁ DETECTA UN *POSIBLE CIBERATAQUE CON IA* Y PODRÍA *SUSPENDER ALGUNOS SERVICIOS*",
-  "badge": "CANADÁ",
+  "headline": "NVIDIA PRESENTA CHIPS DE IA PARA LOS *SATÉLITES DE ELON MUSK*",
+  "badge": "NVIDIA",
   "photos": [
-   "Centre Block Peace Tower",
-   "",
-   "Anita Anand"
+   "Elon Musk#2",
+   "Starship launch",
+   ""
   ],
   "slides": [
-   "El gobierno de Canadá detectó *actividad no autorizada en sus redes* durante las últimas semanas, aparentemente con herramientas de IA. Algunos sitios y servicios públicos podrían quedar fuera de línea de forma temporal, como *medida preventiva*, mientras se instalan parches.",
-   "Según la ministra Anita Anand, el 25 de noviembre se halló *una brecha en el sistema de permisos de exportación*, que se apagó y ya fue restaurado. El gobierno no identificó a los atacantes ni dijo *si se robó información*."
+   "Nvidia presentó Kyber Galaxy, un sistema de IA con *72 procesadores Rubin* rediseñado junto a SpaceX para funcionar en el espacio. Ocupa un tercio de su equivalente terrestre y podría lanzarse *desde el próximo año*.",
+   "La promesa es sumar capacidad de IA con energía solar. Pero los críticos advierten sobre *el calor y la basura espacial*. Además, según Financial Times, los prestamistas de Musk piden resguardos para que no se envíen al espacio chips usados como garantía."
   ],
-  "caption": "🛡️ Canadá avisó que algunos de sus sitios y servicios públicos podrían quedar fuera de línea por un posible ciberataque con IA.\n\nEl gobierno detectó actividad no autorizada en sus redes durante las últimas semanas, aparentemente con herramientas de IA. Los cierres serían preventivos, mientras se instalan parches de seguridad. No identificó a los atacantes ni dijo si se robó información.\n\n¿Y esto a ti qué? El Centro Canadiense de Ciberseguridad advierte que la IA ayuda a los atacantes a encontrar y aprovechar fallas más rápido. Si hay datos de personas afectados, Canadá promete avisarles lo antes posible.\n\n¿Prefieres que apaguen un servicio público por precaución o que siga en línea mientras lo arreglan?\n\nFuente: The Guardian y Associated Press.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🛰️ Nvidia presentó un sistema con 72 procesadores de IA diseñado para viajar al espacio en satélites de SpaceX.\n\nSe llama Kyber Galaxy, lo desarrolló junto a la empresa de Elon Musk y ocupa un tercio del espacio de su versión terrestre. Podría lanzarse desde el próximo año, aunque Nvidia aclara que muchas de las funciones anunciadas siguen en desarrollo y no hay un compromiso firme de entrega.\n\n¿Y esto a mí qué? Si funciona, parte de las respuestas de la IA que usas podrían calcularse en órbita con energía solar. Los críticos advierten sobre el calor, los choques entre satélites y la basura espacial.\n\n¿Confiarías en una IA que funciona desde un satélite, o prefieres que los centros de datos se queden en la Tierra?\n\nFuente: The Decoder y Engadget\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Canada",
-   "Ciberseguridad",
-   "CiberataqueIA"
+   "Nvidia",
+   "SpaceX",
+   "CentrosDeDatos"
   ],
   "image_prompts": [
-   "A 3D illustration of a large glowing shield cracked by streams of red light particles, floating above a dark field of server towers, dramatic low angle, deep blue and red cinematic lighting, no text, no people",
-   "A 3D illustration of a blank server rack half switched off, a mechanical arm fitting a glowing patch over a broken panel, soft blue light, close isometric view, clean composition, no text, no people",
-   "A 3D illustration of a neoclassical government building wrapped in thin glowing network lines, some lines turning red and fading, foggy night, wide shot, cinematic lighting, no text, no people"
+   "3D illustration of a glossy satellite with large deployed solar panels orbiting a blue planet, a glowing computer chip floating at its center, dramatic rim light, deep dark starry background, no text, no logos",
+   "3D illustration of a rocket rising through clouds at dusk carrying a glowing cargo bay filled with server modules, viewed from a low angle, warm orange exhaust, cinematic lighting, no text, no logos",
+   "3D illustration of a crowded ring of small satellites and drifting debris around a planet seen from above, red warm heat glow radiating from metal boxes, moody contrast, no text, no logos"
   ],
   "reel_script": [
-   "Canadá podría apagar algunos servicios públicos por un posible ciberataque con inteligencia artificial.",
-   "El gobierno detectó *actividad no autorizada* en sus redes durante las últimas semanas, aparentemente con herramientas de IA. Los cierres serían temporales y preventivos, mientras instalan parches. No dijo quién está detrás.",
-   "Tampoco aclaró si se robó información. Sus expertos advierten que la IA ayuda a los atacantes a encontrar *fallas* más rápido. Si hay personas afectadas, Canadá promete avisarles."
+   "Nvidia quiere llevar centros de datos de IA al espacio, en satélites de Musk.",
+   "El sistema se llama Kyber Galaxy y reúne *72 procesadores* Rubin. Lo diseñó junto a SpaceX y ocupa un tercio de su versión terrestre. Podría lanzarse *desde el próximo año*.",
+   "La idea es aprovechar la *energía solar* para sumar capacidad a la IA de la Tierra. Los críticos advierten sobre el calor, los choques entre satélites y la *basura espacial*."
   ]
  },
- "caption": "🛡️ Canadá avisó que algunos de sus sitios y servicios públicos podrían quedar fuera de línea por un posible ciberataque con IA.\n\nEl gobierno detectó actividad no autorizada en sus redes durante las últimas semanas, aparentemente con herramientas de IA. Los cierres serían preventivos, mientras se instalan parches de seguridad. No identificó a los atacantes ni dijo si se robó información.\n\n¿Y esto a ti qué? El Centro Canadiense de Ciberseguridad advierte que la IA ayuda a los atacantes a encontrar y aprovechar fallas más rápido. Si hay datos de personas afectados, Canadá promete avisarles lo antes posible.\n\n¿Prefieres que apaguen un servicio público por precaución o que siga en línea mientras lo arreglan?\n\nFuente: The Guardian y Associated Press.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: EgorovaSvetlana / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Tech. Sgt. Jack Sanders via U.S. Secreta / Wikimedia Commons (Public domain)\n\n#Canada #Ciberseguridad #CiberataqueIA",
+ "caption": "🛰️ Nvidia presentó un sistema con 72 procesadores de IA diseñado para viajar al espacio en satélites de SpaceX.\n\nSe llama Kyber Galaxy, lo desarrolló junto a la empresa de Elon Musk y ocupa un tercio del espacio de su versión terrestre. Podría lanzarse desde el próximo año, aunque Nvidia aclara que muchas de las funciones anunciadas siguen en desarrollo y no hay un compromiso firme de entrega.\n\n¿Y esto a mí qué? Si funciona, parte de las respuestas de la IA que usas podrían calcularse en órbita con energía solar. Los críticos advierten sobre el calor, los choques entre satélites y la basura espacial.\n\n¿Confiarías en una IA que funciona desde un satélite, o prefieres que los centros de datos se queden en la Tierra?\n\nFuente: The Decoder y Engadget\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: UK Government / Wikimedia Commons (CC BY 2.0)\n📸 Foto: jurvetson / Wikimedia Commons (CC BY 2.0)\n🎥 Video: U.S. Space Force video by Gwendolyn Kurz / Wikimedia Commons (Public domain)\n\n#Nvidia #SpaceX #CentrosDeDatos",
  "slides": [
-  "posts/20261201-0524/slide_1.jpg",
-  "posts/20261201-0524/slide_2.jpg",
-  "posts/20261201-0524/slide_3.jpg",
-  "posts/20261201-0524/slide_4.jpg"
+  "posts/20261201-1004/slide_1.jpg",
+  "posts/20261201-1004/slide_2.jpg",
+  "posts/20261201-1004/slide_3.jpg",
+  "posts/20261201-1004/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlNVajFaUU0zb29ZeVJISGg4UE1Ic0xFVFctRllSM1BIZW5MUWxpbFJaSHBpWmc4eGFUaUhOX3Q5ckFfUHVXeDBfUF9ycC1ya1NrS3ZCUEdLNzF4WmtDRHhXT1hKWnpUeVV3eWRxUENFM0JhQVAxTndyUjk5aEtvWHpheVFSSjNyRDJZZEh3?oc=5",
-   "source": "The New York Times"
+   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+   "link": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+   "source": "The Decoder"
   },
   {
-   "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2ZPRTNIZnB0NTMyc1VYOUZ3elhNbGxoMXM5ME9WTG0teC10VWoxNlNNY0RvMzRwbFBPRGZvaEJwWjQ1UVpScUptR2JFRWhCeEcxTWxNRmNXTGl6d2NGOXhZNHFsd1VNLUVtNFNvcFhucW1lc2QzZEYwUXlDdFd4a09tN19DUGZmMGJOVmp3RGFPLUtsOU03NEc4SWVFWUlGalc5S1lNUklEZGYz?oc=5",
-   "source": "The Guardian"
+   "title": "NVIDIA's 'Kyber Galaxy' GPUs are designed for Elon Musk's orbiting AI data centers",
+   "link": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+   "source": "Engadget"
   }
  ]
 }

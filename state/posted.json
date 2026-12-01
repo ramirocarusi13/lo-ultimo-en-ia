@@ -961,7 +961,12 @@
   "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONXdGMmNPanZzdVFyRENDTGlCdjN0Qy1kRGd2N0xuUzIyek5zbmJackh2R2E3WkwyZWY0NlYtYW8tVlB2b1ZTMDEtdTFRQ3d0RjhOWUM0OG9abldTYVZ5dEZGRE9VUWJPc2NQWU1nOS1HbFFfb0R3NHBZYnp2dFJ1LVRaZVlQOEJuSlo3RkxEcXZfcndNdDZtaWxUempFYnF1ckE0dW5KV2RNQjJ2dVVWbTA4UHRJRC0yZVh6cm1ZTFdCdlFQNmFRT1J5WWc2YzBNU2dRdmVLTDBQTW9JWV9zYUVSbkJ6Q19OZFU4ZHVKUHNMUDlM?oc=5",
   "https://www.infobae.com/tecno/2026/11/30/debemos-garantizar-que-las-personas-sigan-teniendo-el-control-sam-altman-explico-por-que-pide-limites-a-la-superinteligencia/",
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlNVajFaUU0zb29ZeVJISGg4UE1Ic0xFVFctRllSM1BIZW5MUWxpbFJaSHBpWmc4eGFUaUhOX3Q5ckFfUHVXeDBfUF9ycC1ya1NrS3ZCUEdLNzF4WmtDRHhXT1hKWnpUeVV3eWRxUENFM0JhQVAxTndyUjk5aEtvWHpheVFSSjNyRDJZZEh3?oc=5",
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2ZPRTNIZnB0NTMyc1VYOUZ3elhNbGxoMXM5ME9WTG0teC10VWoxNlNNY0RvMzRwbFBPRGZvaEJwWjQ1UVpScUptR2JFRWhCeEcxTWxNRmNXTGl6d2NGOXhZNHFsd1VNLUVtNFNvcFhucW1lc2QzZEYwUXlDdFd4a09tN19DUGZmMGJOVmp3RGFPLUtsOU03NEc4SWVFWUlGalc5S1lNUklEZGYz?oc=5"
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2ZPRTNIZnB0NTMyc1VYOUZ3elhNbGxoMXM5ME9WTG0teC10VWoxNlNNY0RvMzRwbFBPRGZvaEJwWjQ1UVpScUptR2JFRWhCeEcxTWxNRmNXTGl6d2NGOXhZNHFsd1VNLUVtNFNvcFhucW1lc2QzZEYwUXlDdFd4a09tN19DUGZmMGJOVmp3RGFPLUtsOU03NEc4SWVFWUlGalc5S1lNUklEZGYz?oc=5",
+  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxONF94WjM3N1ROYU5OMEVHemVXdzlmYWIxa0RXZzQtZ2JYNHI2NUVlaFBHWlM5RG8xQzZ5WUpCZ3J3VUg0ekxMOUVxYnlsbldvVlZ2ZEtFMXNIMk5mWi13cjk5ZzJUcWRwcVlTMnBMcVVHU20tVTlHQXBuV2NsUENFT2dwMUdoSklTQy1mQWxLVWl1WE1qVjllYVdQWHYybjdr?oc=5",
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WNkVxRk0ybk1BMFVCNzR6TV9xM3hnODU2LUkteVBKa2tjYWNrRk45eS1BSEpnY2VfTER3b1pJY1czMVNHWFlVZDhBOTNmYVRPU0JBbkx2TmthU2JCOTRtWjQzb1ctZWg5SjQ2bkl2a0pDNTA?oc=5",
+  "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+  "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1374,7 +1379,10 @@
   "State of Open Source on Hugging Face: Fall 2026",
   "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
   "Sam Altman pidió establecer límites a la superinteligencia artificial para evitar que los humanos pierdan el control",
-  "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack"
+  "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+  "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+  "Trapped in an AI loop: Why recent college grads can’t land a human interview",
+  "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral"
  ],
  "history": [
   {
@@ -3835,6 +3843,24 @@
   {
    "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
    "at": 1796114177,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "at": 1796130321,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Trapped in an AI loop: Why recent college grads can’t land a human interview",
+   "at": 1796130322,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+   "at": 1796130807,
    "permalink": null,
    "kind": "post"
   }

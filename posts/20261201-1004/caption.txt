@@ -1,0 +1,17 @@
+🛰️ Nvidia presentó un sistema con 72 procesadores de IA diseñado para viajar al espacio en satélites de SpaceX.
+
+Se llama Kyber Galaxy, lo desarrolló junto a la empresa de Elon Musk y ocupa un tercio del espacio de su versión terrestre. Podría lanzarse desde el próximo año, aunque Nvidia aclara que muchas de las funciones anunciadas siguen en desarrollo y no hay un compromiso firme de entrega.
+
+¿Y esto a mí qué? Si funciona, parte de las respuestas de la IA que usas podrían calcularse en órbita con energía solar. Los críticos advierten sobre el calor, los choques entre satélites y la basura espacial.
+
+¿Confiarías en una IA que funciona desde un satélite, o prefieres que los centros de datos se queden en la Tierra?
+
+Fuente: The Decoder y Engadget
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: UK Government / Wikimedia Commons (CC BY 2.0)
+📸 Foto: jurvetson / Wikimedia Commons (CC BY 2.0)
+🎥 Video: U.S. Space Force video by Gwendolyn Kurz / Wikimedia Commons (Public domain)
+
+#Nvidia #SpaceX #CentrosDeDatos
