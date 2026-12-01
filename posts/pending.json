@@ -1,54 +1,64 @@
 {
- "id": "20261201-1334",
+ "id": "20261201-1624",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "HUANG AL *CONGRESO*: CREE QUE NVIDIA *CUMPLIÓ LAS LEYES* DE EXPORTACIÓN",
-  "badge": "NVIDIA",
+  "headline": "META VENDE UN APARATO DE *299 DÓLARES* QUE *PIDES A SU IA*",
+  "badge": "Meta",
   "photos": [
-   "Jensen Huang#2",
-   "Rayburn House Office Building",
-   "Nvidia GPU"
+   "Mark Zuckerberg",
+   "Meta headquarters",
+   ""
   ],
   "slides": [
-   "Jensen Huang, jefe de Nvidia, llegó al Congreso de Estados Unidos para declarar a puertas cerradas. En su texto dice que cree que la empresa *cumplió las leyes de exportación* y no vendió chips restringidos a quien creyera que los desviaba o desviaría a China.",
-   "Legisladores de ambos partidos temen que Huang y Nvidia hayan puesto en riesgo la *seguridad nacional*. Según Engadget, Bloomberg halló indicios de chips Blackwell restringidos en un centro de datos chino. Huang hablará el jueves *ante el Senado* y los demócratas prometen ampliar la investigación."
+   "Meta puso a la venta *Muse Charm*, un pequeño aparato para hablar con su agente de IA sin sacar el teléfono. Cuesta 299 dólares y ya *se puede encargar pidiéndoselo a Muse*. El jueves llega a las tiendas de Meta, según Bloomberg.",
+   "Tiene pantalla, micrófonos, cámaras y lector de huellas. Incluye *12 meses de 5G* de Verizon; según la propia Muse, solo en Estados Unidos. Para Engadget sigue siendo un experimento: podría mostrar *cuánto quiere la gente* integrar el agente a su vida."
   ],
-  "caption": "⚖️ En un texto preparado para el Congreso de Estados Unidos, Jensen Huang dice que cree que Nvidia cumplió todas las leyes de exportación aplicables.\n\nEl jefe de Nvidia llegó este martes al Capitolio para declarar a puertas cerradas. Sostiene que la empresa no vendió chips restringidos a clientes de los que creyera que los desviaban o desviarían a China, y que, hasta donde sabe, la firma Megaspeed tampoco los desvió.\n\nLegisladores de ambos partidos expresaron alarma. Según Engadget, Bloomberg halló indicios de chips Blackwell restringidos en un centro de datos chino.\n\n¿Y esto a ti qué? Estos chips están en el centro de la carrera mundial por la IA.\n\n¿Crees que se puede controlar a dónde termina un chip después de venderlo?\n\nFuente: CNBC y Engadget.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 Meta ya vende Muse Charm, un aparato de 299 dólares que puedes encargar pidiéndoselo a su propia IA.\n\nEs parecido a un Tamagotchi y sirve para hablar con Muse sin sacar el teléfono. Tiene hasta 24 horas de batería y funciona con iPhone y Android. Según Bloomberg, llega el jueves a las tiendas de Meta.\n\n¿Y esto a ti qué? Muse le explicó a Engadget que se encarga conectando una tarjeta de crédito para que la use el agente (si ya compraste con él, quizás no haga falta). Incluye 12 meses de 5G de Verizon; según Muse, solo en Estados Unidos, y luego es pago. La página oficial aún no lo muestra a la venta, según Engadget.\n\n¿Dejarías que una IA use tu tarjeta para hacer una compra?\n\nFuente: Engadget y The Verge.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Nvidia",
-   "JensenHuang",
-   "ChipsDeIA"
+   "MuseCharm",
+   "Meta",
+   "AgentesDeIA"
   ],
   "image_prompts": [
-   "A 3D illustration of a large glowing green microchip resting on a wooden courtroom lectern, dramatic spotlight from above, dark marble columns behind, low angle, cinematic lighting, no text, no people",
-   "A 3D illustration of a grand neoclassical domed government building at dusk with closed tall doors, thin lines of green circuit light running across the steps, wide frontal view, no text, no people",
-   "A 3D illustration of shipping containers and glowing plain microchips on a stylized world map, a translucent barrier of light crossing the ocean, isometric aerial view, deep blue palette, no text, no people"
+   "A 3D illustration of a small rounded handheld gadget with a blank glowing screen floating above an open gift box, soft blue and violet lighting, close-up low angle, playful glossy materials, no text, no people",
+   "A 3D illustration of a plain blank payment card gliding along a ribbon of light toward a small glowing robot-like orb, isometric view, deep blue background, shopping bags nearby, no text, no people",
+   "A 3D illustration of a tiny egg-shaped device with a blank luminous screen hanging from a keychain on a set of keys, radio waves spreading outward, top-down view, warm light, no text, no people"
   ],
   "reel_script": [
-   "El jefe de Nvidia llegó al Congreso para declarar por los chips y China.",
-   "Jensen Huang dice por escrito que cree que Nvidia *cumplió las leyes* de exportación. Y que no vendió chips restringidos a quien creyera que los desviaba o desviaría a China.",
-   "Legisladores de ambos partidos temen un riesgo para la *seguridad nacional*. El jueves Huang hablará en público ante el Senado, y los demócratas prometen ampliar la investigación en enero."
+   "Meta vende un aparato que puedes comprar pidiéndoselo a su propia IA.",
+   "Se llama *Muse Charm* y cuesta *299 dólares*. Es un dispositivo pequeño, parecido a un Tamagotchi, para hablar con el agente de Meta sin tener que sacar el teléfono.",
+   "Para comprarlo así, según Engadget, conectas una *tarjeta de crédito* para que la use el agente. Y dice que podría mostrar cuánto quiere la gente integrar el agente a su vida."
   ]
  },
- "caption": "⚖️ En un texto preparado para el Congreso de Estados Unidos, Jensen Huang dice que cree que Nvidia cumplió todas las leyes de exportación aplicables.\n\nEl jefe de Nvidia llegó este martes al Capitolio para declarar a puertas cerradas. Sostiene que la empresa no vendió chips restringidos a clientes de los que creyera que los desviaban o desviarían a China, y que, hasta donde sabe, la firma Megaspeed tampoco los desvió.\n\nLegisladores de ambos partidos expresaron alarma. Según Engadget, Bloomberg halló indicios de chips Blackwell restringidos en un centro de datos chino.\n\n¿Y esto a ti qué? Estos chips están en el centro de la carrera mundial por la IA.\n\n¿Crees que se puede controlar a dónde termina un chip después de venderlo?\n\nFuente: CNBC y Engadget.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)\n📸 Foto: dconvertini / Wikimedia Commons (CC BY-SA 2.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n🎥 Video: Narendra Modi / Wikimedia Commons (CC BY 3.0)\n\n#Nvidia #JensenHuang #ChipsDeIA",
+ "caption": "🤖 Meta ya vende Muse Charm, un aparato de 299 dólares que puedes encargar pidiéndoselo a su propia IA.\n\nEs parecido a un Tamagotchi y sirve para hablar con Muse sin sacar el teléfono. Tiene hasta 24 horas de batería y funciona con iPhone y Android. Según Bloomberg, llega el jueves a las tiendas de Meta.\n\n¿Y esto a ti qué? Muse le explicó a Engadget que se encarga conectando una tarjeta de crédito para que la use el agente (si ya compraste con él, quizás no haga falta). Incluye 12 meses de 5G de Verizon; según Muse, solo en Estados Unidos, y luego es pago. La página oficial aún no lo muestra a la venta, según Engadget.\n\n¿Dejarías que una IA use tu tarjeta para hacer una compra?\n\nFuente: Engadget y The Verge.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Anthony Quintano from Westminster, Unite / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Nokia621 / Wikimedia Commons (CC BY-SA 4.0)\n\n#MuseCharm #Meta #AgentesDeIA",
  "slides": [
-  "posts/20261201-1334/slide_1.jpg",
-  "posts/20261201-1334/slide_2.jpg",
-  "posts/20261201-1334/slide_3.jpg",
-  "posts/20261201-1334/slide_4.jpg"
+  "posts/20261201-1624/slide_1.jpg",
+  "posts/20261201-1624/slide_2.jpg",
+  "posts/20261201-1624/slide_3.jpg",
+  "posts/20261201-1624/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-   "source": "CNBC"
+   "title": "Meta's Muse Charm is on sale now for $299, but you have to ask your agent to buy one",
+   "link": "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/",
+   "source": "Engadget"
   },
   {
-   "title": "Jensen Huang tells US lawmakers he didn't share sensitive information with Alice Huang",
-   "link": "https://www.engadget.com/2332041/nvidia-jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/",
-   "source": "Engadget"
+   "title": "Muse Charm launches this week, and it’s going on sale today",
+   "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+   "source": "The Verge"
+  },
+  {
+   "title": "Deals: Best Buy launches Cyber Week sale, Pixel Watch 5 still $115 off, Pixel 11 $400 off, more",
+   "link": "https://9to5google.com/2026/12/01/deals-best-buy-cyber-week-sale-pixel-watch-5/",
+   "source": "9to5Google"
+  },
+  {
+   "title": "Why You Shouldn’t Let Meta’s Muse AI Agent Do Your Holiday Shopping",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
+   "source": "CNET"
   }
  ]
 }
