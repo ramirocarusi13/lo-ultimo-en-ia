@@ -1,0 +1,54 @@
+{
+ "id": "20261201-0524",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "CANADÁ DETECTA UN *POSIBLE CIBERATAQUE CON IA* Y PODRÍA *SUSPENDER ALGUNOS SERVICIOS*",
+  "badge": "CANADÁ",
+  "photos": [
+   "Parliament Hill Ottawa",
+   "Anita Anand",
+   "Global Affairs Canada building"
+  ],
+  "slides": [
+   "El gobierno de Canadá detectó *actividad no autorizada en sus redes* durante las últimas semanas, aparentemente con herramientas de IA. Algunos sitios y servicios públicos podrían quedar fuera de línea de forma temporal, como *medida preventiva*, mientras se instalan parches.",
+   "Según la ministra Anita Anand, el 25 de noviembre se halló *una brecha en el sistema de permisos de exportación*, que se apagó y ya fue restaurado. El gobierno no identificó a los atacantes ni dijo *si se robó información*."
+  ],
+  "caption": "🛡️ Canadá avisó que algunos de sus sitios y servicios públicos podrían quedar fuera de línea por un posible ciberataque con IA.\n\nEl gobierno detectó actividad no autorizada en sus redes durante las últimas semanas, aparentemente con herramientas de IA. Los cierres serían preventivos, mientras se instalan parches de seguridad. No identificó a los atacantes ni dijo si se robó información.\n\n¿Y esto a ti qué? El Centro Canadiense de Ciberseguridad advierte que la IA ayuda a los atacantes a encontrar y aprovechar fallas más rápido. Si hay datos de personas afectados, Canadá promete avisarles lo antes posible.\n\n¿Prefieres que apaguen un servicio público por precaución o que siga en línea mientras lo arreglan?\n\nFuente: The Guardian y Associated Press.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Canada",
+   "Ciberseguridad",
+   "CiberataqueIA"
+  ],
+  "image_prompts": [
+   "A 3D illustration of a large glowing shield cracked by streams of red light particles, floating above a dark field of server towers, dramatic low angle, deep blue and red cinematic lighting, no text, no people",
+   "A 3D illustration of a blank server rack half switched off, a mechanical arm fitting a glowing patch over a broken panel, soft blue light, close isometric view, clean composition, no text, no people",
+   "A 3D illustration of a neoclassical government building wrapped in thin glowing network lines, some lines turning red and fading, foggy night, wide shot, cinematic lighting, no text, no people"
+  ],
+  "reel_script": [
+   "Canadá podría apagar algunos servicios públicos por un posible ciberataque con inteligencia artificial.",
+   "El gobierno detectó *actividad no autorizada* en sus redes durante las últimas semanas, aparentemente con herramientas de IA. Los cierres serían temporales y preventivos, mientras instalan parches. No dijo quién está detrás.",
+   "Tampoco aclaró si se robó información. Sus expertos advierten que la IA ayuda a los atacantes a encontrar *fallas* más rápido. Si hay personas afectadas, Canadá promete avisarles."
+  ]
+ },
+ "caption": "🛡️ Canadá avisó que algunos de sus sitios y servicios públicos podrían quedar fuera de línea por un posible ciberataque con IA.\n\nEl gobierno detectó actividad no autorizada en sus redes durante las últimas semanas, aparentemente con herramientas de IA. Los cierres serían preventivos, mientras se instalan parches de seguridad. No identificó a los atacantes ni dijo si se robó información.\n\n¿Y esto a ti qué? El Centro Canadiense de Ciberseguridad advierte que la IA ayuda a los atacantes a encontrar y aprovechar fallas más rápido. Si hay datos de personas afectados, Canadá promete avisarles lo antes posible.\n\n¿Prefieres que apaguen un servicio público por precaución o que siga en línea mientras lo arreglan?\n\nFuente: The Guardian y Associated Press.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Acediscovery / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Tech. Sgt. Jack Sanders via U.S. Secreta / Wikimedia Commons (Public domain)\n\n#Canada #Ciberseguridad #CiberataqueIA",
+ "slides": [
+  "posts/20261201-0524/slide_1.jpg",
+  "posts/20261201-0524/slide_2.jpg",
+  "posts/20261201-0524/slide_3.jpg",
+  "posts/20261201-0524/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlNVajFaUU0zb29ZeVJISGg4UE1Ic0xFVFctRllSM1BIZW5MUWxpbFJaSHBpWmc4eGFUaUhOX3Q5ckFfUHVXeDBfUF9ycC1ya1NrS3ZCUEdLNzF4WmtDRHhXT1hKWnpUeVV3eWRxUENFM0JhQVAxTndyUjk5aEtvWHpheVFSSjNyRDJZZEh3?oc=5",
+   "source": "The New York Times"
+  },
+  {
+   "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2ZPRTNIZnB0NTMyc1VYOUZ3elhNbGxoMXM5ME9WTG0teC10VWoxNlNNY0RvMzRwbFBPRGZvaEJwWjQ1UVpScUptR2JFRWhCeEcxTWxNRmNXTGl6d2NGOXhZNHFsd1VNLUVtNFNvcFhucW1lc2QzZEYwUXlDdFd4a09tN19DUGZmMGJOVmp3RGFPLUtsOU03NEc4SWVFWUlGalc5S1lNUklEZGYz?oc=5",
+   "source": "The Guardian"
+  }
+ ]
+}

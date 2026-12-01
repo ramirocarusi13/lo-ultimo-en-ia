@@ -1,64 +1,54 @@
 {
- "id": "20261130-1925",
+ "id": "20261201-0524",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "NVIDIA EXIGIRÁ A CLIENTES EXTRANJEROS *RASTREAR SUS CHIPS* CONTRA EL *CONTRABANDO*",
-  "badge": "NVIDIA",
+  "headline": "CANADÁ DETECTA UN *POSIBLE CIBERATAQUE CON IA* Y PODRÍA *SUSPENDER ALGUNOS SERVICIOS*",
+  "badge": "CANADÁ",
   "photos": [
-   "Jensen Huang",
-   "Nvidia GPU",
-   "United States Capitol"
+   "Parliament Hill Ottawa",
+   "Anita Anand",
+   "Global Affairs Canada building"
   ],
   "slides": [
-   "Nvidia exigirá a sus clientes neocloud de fuera de Estados Unidos, que alquilan potencia de IA a otros, usar Fleet Intelligence: un software que *ayuda a verificar dónde están los chips*. Sumará tres cargos: cumplimiento, seguridad, y seguridad nacional e inteligencia global.",
-   "Según TechCrunch, sus chips Blackwell no se pueden exportar a China y crece el escrutinio por un *posible contrabando*. Jensen Huang, director ejecutivo de Nvidia, irá al Congreso: el martes a puerta cerrada y *el jueves en público*, ante un comité del Senado."
+   "El gobierno de Canadá detectó *actividad no autorizada en sus redes* durante las últimas semanas, aparentemente con herramientas de IA. Algunos sitios y servicios públicos podrían quedar fuera de línea de forma temporal, como *medida preventiva*, mientras se instalan parches.",
+   "Según la ministra Anita Anand, el 25 de noviembre se halló *una brecha en el sistema de permisos de exportación*, que se apagó y ya fue restaurado. El gobierno no identificó a los atacantes ni dijo *si se robó información*."
   ],
-  "caption": "🔎 Nvidia exigirá que parte de sus clientes use un software para verificar dónde están sus chips de IA.\n\nLa medida alcanza a los neoclouds de fuera de Estados Unidos, empresas que alquilan potencia de cómputo a otros. El programa, Fleet Intelligence, ya se usa en al menos 100.000 chips de centros de datos, según la compañía. No le envía los datos directamente a Nvidia ni detecta por sí solo el contrabando, explica TechCrunch: busca facilitar la verificación a los reguladores.\n\n¿Y esto a ti qué? Con estos chips funciona la IA, y los controles definen qué países pueden usar los más avanzados. Jensen Huang declara esta semana en el Congreso.\n\n¿Alcanza con rastrear los chips para frenar el contrabando, o siempre habrá cómo esquivarlo?\n\nFuente: TechCrunch, CNBC, The Verge y The New York Times.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🛡️ Canadá avisó que algunos de sus sitios y servicios públicos podrían quedar fuera de línea por un posible ciberataque con IA.\n\nEl gobierno detectó actividad no autorizada en sus redes durante las últimas semanas, aparentemente con herramientas de IA. Los cierres serían preventivos, mientras se instalan parches de seguridad. No identificó a los atacantes ni dijo si se robó información.\n\n¿Y esto a ti qué? El Centro Canadiense de Ciberseguridad advierte que la IA ayuda a los atacantes a encontrar y aprovechar fallas más rápido. Si hay datos de personas afectados, Canadá promete avisarles lo antes posible.\n\n¿Prefieres que apaguen un servicio público por precaución o que siga en línea mientras lo arreglan?\n\nFuente: The Guardian y Associated Press.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Nvidia",
-   "JensenHuang",
-   "ChipsIA"
+   "Canada",
+   "Ciberseguridad",
+   "CiberataqueIA"
   ],
   "image_prompts": [
-   "A 3D illustration of a large glowing green microchip on a dark reflective floor with a bright location pin hovering above it, thin light beams scanning its surface, dramatic low angle, cinematic lighting, no text, no people",
-   "A 3D illustration of rows of blank server racks in a dark data center, small glowing green location pins floating above each rack, connected by thin light lines, isometric view, clean composition, no text, no people",
-   "A 3D illustration of a domed neoclassical government building at dusk, a huge glowing blank processor resting on its front steps, soft fog, green and blue light, wide shot, cinematic lighting, no text, no people"
+   "A 3D illustration of a large glowing shield cracked by streams of red light particles, floating above a dark field of server towers, dramatic low angle, deep blue and red cinematic lighting, no text, no people",
+   "A 3D illustration of a blank server rack half switched off, a mechanical arm fitting a glowing patch over a broken panel, soft blue light, close isometric view, clean composition, no text, no people",
+   "A 3D illustration of a neoclassical government building wrapped in thin glowing network lines, some lines turning red and fading, foggy night, wide shot, cinematic lighting, no text, no people"
   ],
   "reel_script": [
-   "Nvidia quiere que se pueda comprobar dónde terminan sus chips de IA.",
-   "Exigirá a clientes extranjeros que alquilan potencia de IA a otros usar un *software de rastreo*. Según la empresa, ya funciona en al menos 100.000 chips de centros de datos.",
-   "El objetivo es frenar el *contrabando* hacia países restringidos. Jensen Huang, su director ejecutivo, dará explicaciones en el Congreso: el martes a puerta cerrada y el jueves en público."
+   "Canadá podría apagar algunos servicios públicos por un posible ciberataque con inteligencia artificial.",
+   "El gobierno detectó *actividad no autorizada* en sus redes durante las últimas semanas, aparentemente con herramientas de IA. Los cierres serían temporales y preventivos, mientras instalan parches. No dijo quién está detrás.",
+   "Tampoco aclaró si se robó información. Sus expertos advierten que la IA ayuda a los atacantes a encontrar *fallas* más rápido. Si hay personas afectadas, Canadá promete avisarles."
   ]
  },
- "caption": "🔎 Nvidia exigirá que parte de sus clientes use un software para verificar dónde están sus chips de IA.\n\nLa medida alcanza a los neoclouds de fuera de Estados Unidos, empresas que alquilan potencia de cómputo a otros. El programa, Fleet Intelligence, ya se usa en al menos 100.000 chips de centros de datos, según la compañía. No le envía los datos directamente a Nvidia ni detecta por sí solo el contrabando, explica TechCrunch: busca facilitar la verificación a los reguladores.\n\n¿Y esto a ti qué? Con estos chips funciona la IA, y los controles definen qué países pueden usar los más avanzados. Jensen Huang declara esta semana en el Congreso.\n\n¿Alcanza con rastrear los chips para frenar el contrabando, o siempre habrá cómo esquivarlo?\n\nFuente: TechCrunch, CNBC, The Verge y The New York Times.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Raydann / Wikimedia Commons (CC BY-SA 4.0)\n🎥 Video: Narendra Modi / Wikimedia Commons (CC BY 3.0)\n\n#Nvidia #JensenHuang #ChipsIA",
+ "caption": "🛡️ Canadá avisó que algunos de sus sitios y servicios públicos podrían quedar fuera de línea por un posible ciberataque con IA.\n\nEl gobierno detectó actividad no autorizada en sus redes durante las últimas semanas, aparentemente con herramientas de IA. Los cierres serían preventivos, mientras se instalan parches de seguridad. No identificó a los atacantes ni dijo si se robó información.\n\n¿Y esto a ti qué? El Centro Canadiense de Ciberseguridad advierte que la IA ayuda a los atacantes a encontrar y aprovechar fallas más rápido. Si hay datos de personas afectados, Canadá promete avisarles lo antes posible.\n\n¿Prefieres que apaguen un servicio público por precaución o que siga en línea mientras lo arreglan?\n\nFuente: The Guardian y Associated Press.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Acediscovery / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Tech. Sgt. Jack Sanders via U.S. Secreta / Wikimedia Commons (Public domain)\n\n#Canada #Ciberseguridad #CiberataqueIA",
  "slides": [
-  "posts/20261130-1925/slide_1.jpg",
-  "posts/20261130-1925/slide_2.jpg",
-  "posts/20261130-1925/slide_3.jpg",
-  "posts/20261130-1925/slide_4.jpg"
+  "posts/20261201-0524/slide_1.jpg",
+  "posts/20261201-0524/slide_2.jpg",
+  "posts/20261201-0524/slide_3.jpg",
+  "posts/20261201-0524/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-   "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-   "source": "TechCrunch"
-  },
-  {
-   "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
-   "link": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+   "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlNVajFaUU0zb29ZeVJISGg4UE1Ic0xFVFctRllSM1BIZW5MUWxpbFJaSHBpWmc4eGFUaUhOX3Q5ckFfUHVXeDBfUF9ycC1ya1NrS3ZCUEdLNzF4WmtDRHhXT1hKWnpUeVV3eWRxUENFM0JhQVAxTndyUjk5aEtvWHpheVFSSjNyRDJZZEh3?oc=5",
    "source": "The New York Times"
   },
   {
-   "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-   "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
-   "source": "CNBC"
-  },
-  {
-   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-   "source": "The Verge"
+   "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2ZPRTNIZnB0NTMyc1VYOUZ3elhNbGxoMXM5ME9WTG0teC10VWoxNlNNY0RvMzRwbFBPRGZvaEJwWjQ1UVpScUptR2JFRWhCeEcxTWxNRmNXTGl6d2NGOXhZNHFsd1VNLUVtNFNvcFhucW1lc2QzZEYwUXlDdFd4a09tN19DUGZmMGJOVmp3RGFPLUtsOU03NEc4SWVFWUlGalc5S1lNUklEZGYz?oc=5",
+   "source": "The Guardian"
   }
  ]
 }
