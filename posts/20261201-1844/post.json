@@ -1,0 +1,54 @@
+{
+ "id": "20261201-1844",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "UNA *IA DE GOOGLE* AYUDÓ A DEBILITAR *CÉLULAS DE CÁNCER* EN LABORATORIO",
+  "badge": "DeepMind",
+  "photos": [
+   "killer T cells",
+   "cancer cells",
+   "Google DeepMind"
+  ],
+  "slides": [
+   "Google DeepMind presentó *CellGemma*, un modelo abierto que predice cómo reaccionan las células humanas a posibles tratamientos. En el laboratorio, fármacos que priorizó volvieron sensibles a la inmunoterapia CAR T a *células tumorales de tiroides* antes resistentes, según Google.",
+   "El modelo se entrenó con más de *564 millones de estados celulares* y funciona en una sola GPU de estación de trabajo. El resultado es una prueba de concepto con células de laboratorio, *todavía no es un tratamiento* para pacientes."
+  ],
+  "caption": "🔬 Una IA de Google ayudó a encontrar fármacos que hicieron vulnerables a células de cáncer que antes resistían.\n\nSe llama CellGemma y la presentó Google DeepMind. Predice cómo reaccionan las células humanas a distintos tratamientos. Con más de un millón de simulaciones virtuales, ayudó a elegir qué fármacos probar. En células de cáncer de tiroides, tratarlas antes con algunos de esos fármacos permitió que las células CAR T (células inmunes modificadas) las eliminaran, según la empresa.\n\n¿Y esto a ti qué? Todavía nada llega al hospital: es una prueba de laboratorio con líneas celulares. Pero el modelo es abierto y corre en una sola GPU, así que los científicos pueden usarlo para decidir qué tratamientos probar primero.\n\n¿Contra qué enfermedad te gustaría que los científicos usaran esta IA?\n\nFuente: Google DeepMind, ZDNET\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "CellGemma",
+   "GoogleDeepMind",
+   "IAenSalud"
+  ],
+  "image_prompts": [
+   "3D illustration of a glowing blue immune cell approaching a spiky orange tumor cell inside a transparent glass laboratory dish, close-up, soft cinematic light, deep dark blue background, no text, no people",
+   "3D illustration of a wide array of floating translucent human cells connected by thin luminous threads like a neural network, some cells glowing green, isometric view, dark background, no text, no people",
+   "3D illustration of a single graphics processor with plain smooth surfaces on a clean laboratory bench, beside microscope and test tubes, tiny glowing cells rising above it, low angle, no text, no people"
+  ],
+  "reel_script": [
+   "Una IA de Google ayudó a volver vulnerables células de cáncer que resistían.",
+   "Google DeepMind presentó CellGemma. Tras más de un millón de simulaciones, ayudó a elegir fármacos que, según Google, volvieron vulnerables a células tumorales *en el laboratorio*.",
+   "Aún no es un tratamiento para pacientes. Pero el modelo es *abierto* y corre en una sola tarjeta gráfica, así que más científicos pueden usarlo para elegir qué fármacos probar primero."
+  ]
+ },
+ "caption": "🔬 Una IA de Google ayudó a encontrar fármacos que hicieron vulnerables a células de cáncer que antes resistían.\n\nSe llama CellGemma y la presentó Google DeepMind. Predice cómo reaccionan las células humanas a distintos tratamientos. Con más de un millón de simulaciones virtuales, ayudó a elegir qué fármacos probar. En células de cáncer de tiroides, tratarlas antes con algunos de esos fármacos permitió que las células CAR T (células inmunes modificadas) las eliminaran, según la empresa.\n\n¿Y esto a ti qué? Todavía nada llega al hospital: es una prueba de laboratorio con líneas celulares. Pero el modelo es abierto y corre en una sola GPU, así que los científicos pueden usarlo para decidir qué tratamientos probar primero.\n\n¿Contra qué enfermedad te gustaría que los científicos usaran esta IA?\n\nFuente: Google DeepMind, ZDNET\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: The National Institutes of Health / Wikimedia Commons (Public domain)\n📸 Foto: Laboratoires Servier / Wikimedia Commons (CC BY-SA 3.0)\n📸 Foto: DeepMind Technologies Limited (Alphabet, / Wikimedia Commons (Public domain)\n\n#CellGemma #GoogleDeepMind #IAenSalud",
+ "slides": [
+  "posts/20261201-1844/slide_1.jpg",
+  "posts/20261201-1844/slide_2.jpg",
+  "posts/20261201-1844/slide_3.jpg",
+  "posts/20261201-1844/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+   "source": "Google DeepMind"
+  },
+  {
+   "title": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
+   "link": "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/",
+   "source": "ZDNET"
+  }
+ ]
+}
