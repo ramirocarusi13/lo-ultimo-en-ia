@@ -8,8 +8,8 @@
   "badge": "DeepMind",
   "photos": [
    "killer T cells",
-   "cancer cells",
-   "Google DeepMind"
+   "",
+   ""
   ],
   "slides": [
    "Google DeepMind presentó *CellGemma*, un modelo abierto que predice cómo reaccionan las células humanas a posibles tratamientos. En el laboratorio, fármacos que priorizó volvieron sensibles a la inmunoterapia CAR T a *células tumorales de tiroides* antes resistentes, según Google.",
@@ -32,7 +32,7 @@
    "Aún no es un tratamiento para pacientes. Pero el modelo es *abierto* y corre en una sola tarjeta gráfica, así que más científicos pueden usarlo para elegir qué fármacos probar primero."
   ]
  },
- "caption": "🔬 Una IA de Google ayudó a encontrar fármacos que hicieron vulnerables a células de cáncer que antes resistían.\n\nSe llama CellGemma y la presentó Google DeepMind. Predice cómo reaccionan las células humanas a distintos tratamientos. Con más de un millón de simulaciones virtuales, ayudó a elegir qué fármacos probar. En células de cáncer de tiroides, tratarlas antes con algunos de esos fármacos permitió que las células CAR T (células inmunes modificadas) las eliminaran, según la empresa.\n\n¿Y esto a ti qué? Todavía nada llega al hospital: es una prueba de laboratorio con líneas celulares. Pero el modelo es abierto y corre en una sola GPU, así que los científicos pueden usarlo para decidir qué tratamientos probar primero.\n\n¿Contra qué enfermedad te gustaría que los científicos usaran esta IA?\n\nFuente: Google DeepMind, ZDNET\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: The National Institutes of Health / Wikimedia Commons (Public domain)\n📸 Foto: Laboratoires Servier / Wikimedia Commons (CC BY-SA 3.0)\n📸 Foto: DeepMind Technologies Limited (Alphabet, / Wikimedia Commons (Public domain)\n\n#CellGemma #GoogleDeepMind #IAenSalud",
+ "caption": "🔬 Una IA de Google ayudó a encontrar fármacos que hicieron vulnerables a células de cáncer que antes resistían.\n\nSe llama CellGemma y la presentó Google DeepMind. Predice cómo reaccionan las células humanas a distintos tratamientos. Con más de un millón de simulaciones virtuales, ayudó a elegir qué fármacos probar. En células de cáncer de tiroides, tratarlas antes con algunos de esos fármacos permitió que las células CAR T (células inmunes modificadas) las eliminaran, según la empresa.\n\n¿Y esto a ti qué? Todavía nada llega al hospital: es una prueba de laboratorio con líneas celulares. Pero el modelo es abierto y corre en una sola GPU, así que los científicos pueden usarlo para decidir qué tratamientos probar primero.\n\n¿Contra qué enfermedad te gustaría que los científicos usaran esta IA?\n\nFuente: Google DeepMind, ZDNET\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: The National Institutes of Health / Wikimedia Commons (Public domain)\n\n#CellGemma #GoogleDeepMind #IAenSalud",
  "slides": [
   "posts/20261201-1844/slide_1.jpg",
   "posts/20261201-1844/slide_2.jpg",
