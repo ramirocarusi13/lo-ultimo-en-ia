@@ -5,3 +5,8 @@
 - Revisor legal: OK, riesgo bajo, sin etiqueta de IA. Foto 3: ilustración.
 - Guionista: CAMBIOS, gancho 4 -> 8. No aplicado: "tienes que pedírselo" afirma que es la única vía y el jueves llega a tiendas.
 - Cazador de videos: sin clips con licencia libre -> no hay Reel. No se agregó línea de "video original": las notas solo mencionan un texto de Bosworth en X.
+- Productor: CARRUSEL (sin clips usables).
+- Director de arte: CAMBIOS, 7. Slide 2: el cartel de Meta dejaba texto fantasma; se cambió por ilustración y se rearmó una vez. Slides 1, 3 y 4 OK. El slide 2 nuevo lo revisó solo el jefe de redacción.
+- Etiqueta de IA: no (portada con foto real; slides 2 y 3 son ilustraciones 3D).
+- Dos fuentes centrales (Engadget, The Verge). La nota de CNET es solo un título y no se usó. El caption atribuye los datos de Bloomberg y de Muse.
+- Puntaje promedio del equipo: verificador 8, estilo 8, arte 7 (7,7).

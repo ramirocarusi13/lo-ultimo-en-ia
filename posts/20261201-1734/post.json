@@ -1,0 +1,64 @@
+{
+ "id": "20261201-1734",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "AMAZON LANZA ERGO, UN *MODELO DE IA ABIERTO* PARA COMPETIR CON CHINA",
+  "badge": "Amazon",
+  "photos": [
+   "Amazon Spheres",
+   "Amazon Web Services",
+   "White House"
+  ],
+  "slides": [
+   "Amazon presentó *Ergo, un modelo de pesos abiertos*, en la conferencia re:Invent de Las Vegas. Se puede descargar con licencia gratuita, modificar y usar en productos comerciales, aunque necesita hardware especializado para funcionar.",
+   "Las empresas chinas dominan hoy la IA abierta y, según reportes de prensa, *EE. UU. evaluó limitar su uso*. Según Amazon, en una prueba de programación Ergo cuesta *una décima parte que Claude Opus 5.5*, aunque sigue detrás de los mejores modelos cerrados."
+  ],
+  "caption": "🔓 Amazon acaba de lanzar Ergo, un modelo de pesos abiertos: ya se puede descargar y modificar.\n\nLo anunció en re:Invent, en Las Vegas. Tiene 1,1 billones de parámetros (millones de millones) y está pensado para programar y para agentes que resuelven tareas de muchos pasos. En un modo turbo que Amazon está probando en sus propios chips, genera 2.200 tokens (fragmentos de texto) por segundo, según la empresa.\n\n¿Y esto a ti qué? Si las empresas pueden usar IA en sus propios servidores, podrían mantener sus datos más protegidos, según Amazon. Eso sí: todavía está detrás de los mejores modelos cerrados.\n\n¿Confiarías más en una app si la IA corriera en los servidores de la propia empresa?\n\nFuente: Reuters, CNBC, TechCrunch y WIRED\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "AmazonErgo",
+   "AWSreInvent",
+   "ModelosAbiertos"
+  ],
+  "image_prompts": [
+   "3D illustration of a giant open vault door in a dark blue data center, glowing orange neural network spheres floating out freely toward the viewer, dramatic lighting, low angle wide shot, no text, no logos",
+   "3D illustration of two blank processor chips side by side on a circuit board, joined by a bright stream of orange light particles moving at high speed, extreme close-up macro view, glossy materials, no text, no logos",
+   "3D illustration of a balance scale seen from above, one side holding an open glowing cube full of light nodes, the other side a closed metallic locked cube, teal and orange background, isometric view, no text, no logos"
+  ],
+  "reel_script": [
+   "Amazon acaba de lanzar un modelo de IA abierto para competir con China.",
+   "Se llama Ergo y es un *modelo abierto*. Tiene 1,1 billones de parámetros, y las empresas pueden descargarlo, modificarlo y usarlo en productos comerciales con licencia gratuita.",
+   "Las empresas chinas *dominan la IA abierta* y, según reportes de prensa, Estados Unidos evaluó limitar su uso. Amazon dice que Ergo es una alternativa más barata."
+  ]
+ },
+ "caption": "🔓 Amazon acaba de lanzar Ergo, un modelo de pesos abiertos: ya se puede descargar y modificar.\n\nLo anunció en re:Invent, en Las Vegas. Tiene 1,1 billones de parámetros (millones de millones) y está pensado para programar y para agentes que resuelven tareas de muchos pasos. En un modo turbo que Amazon está probando en sus propios chips, genera 2.200 tokens (fragmentos de texto) por segundo, según la empresa.\n\n¿Y esto a ti qué? Si las empresas pueden usar IA en sus propios servidores, podrían mantener sus datos más protegidos, según Amazon. Eso sí: todavía está detrás de los mejores modelos cerrados.\n\n¿Confiarías más en una app si la IA corriera en los servidores de la propia empresa?\n\nFuente: Reuters, CNBC, TechCrunch y WIRED\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: SounderBruce from Seattle, United States / Wikimedia Commons (CC BY-SA 2.0)\n📸 Foto: dronepicr / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Benjamin Henry Latrobe / Wikimedia Commons (Public domain)\n\n#AmazonErgo #AWSreInvent #ModelosAbiertos",
+ "slides": [
+  "posts/20261201-1734/slide_1.jpg",
+  "posts/20261201-1734/slide_2.jpg",
+  "posts/20261201-1734/slide_3.jpg",
+  "posts/20261201-1734/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+   "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+   "source": "CNBC"
+  },
+  {
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "source": "TechCrunch"
+  },
+  {
+   "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+   "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+   "source": "WIRED"
+  },
+  {
+   "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+   "source": "Reuters"
+  }
+ ]
+}

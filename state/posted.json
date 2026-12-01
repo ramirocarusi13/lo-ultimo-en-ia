@@ -1,13 +1,5 @@
 {
  "links": [
-  "https://arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia/",
-  "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-  "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed",
-  "https://arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia/",
-  "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-  "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed",
-  "https://arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia/",
-  "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
   "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed",
   "https://arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia/",
   "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
@@ -999,7 +991,15 @@
   "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/",
   "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
   "https://9to5google.com/2026/12/01/deals-best-buy-cyber-week-sale-pixel-watch-5/",
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5"
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFlTMVdjanBVT1pLb0hBWjFkMWs2MDBxUGZuY1ZSWWJtakRWVFROY1M0VGJuakRkc3lVYnNTdTRuM0RSWjNYMWhqUng1WmZtTVBBQU03NEdjMG5qU1E0eTFrQWhUak1ZUkxkSUdrLWZycVVoelp6cGJkTGpCMFdaYnFsUmVfalQyekRqVGR4WldGcDlkUTlsWXZ5Z3JXRnR3RzFXcThMcFdHQVFGQlJ0d2RwVGxsUW8xVC02T2EyVHJMcmV2VEcw?oc=5",
+  "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+  "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+  "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+  "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+  "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+  "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1431,7 +1431,10 @@
   "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
   "Cerebras stock soars 19% on Nvidia AI inference partnership",
   "IQVIA launches AI model to ‘identify and mitigate risk’ for speedier clinical trial outcomes",
-  "Meta's Muse Charm is on sale now for $299, but you have to ask your agent to buy one"
+  "Meta's Muse Charm is on sale now for $299, but you have to ask your agent to buy one",
+  "Why Organizations Need an Agentic AI Detection and Response Strategy That Protects All Domains",
+  "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+  "Amazon releases open-weight AI model as potential China crackdown looms"
  ],
  "history": [
   {
@@ -4006,6 +4009,24 @@
   {
    "title": "Meta's Muse Charm is on sale now for $299, but you have to ask your agent to buy one",
    "at": 1796153630,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Why Organizations Need an Agentic AI Detection and Response Strategy That Protects All Domains",
+   "at": 1796157317,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+   "at": 1796157318,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+   "at": 1796157534,
    "permalink": null,
    "kind": "post"
   }

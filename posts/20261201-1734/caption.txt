@@ -1,0 +1,17 @@
+🔓 Amazon acaba de lanzar Ergo, un modelo de pesos abiertos: ya se puede descargar y modificar.
+
+Lo anunció en re:Invent, en Las Vegas. Tiene 1,1 billones de parámetros (millones de millones) y está pensado para programar y para agentes que resuelven tareas de muchos pasos. En un modo turbo que Amazon está probando en sus propios chips, genera 2.200 tokens (fragmentos de texto) por segundo, según la empresa.
+
+¿Y esto a ti qué? Si las empresas pueden usar IA en sus propios servidores, podrían mantener sus datos más protegidos, según Amazon. Eso sí: todavía está detrás de los mejores modelos cerrados.
+
+¿Confiarías más en una app si la IA corriera en los servidores de la propia empresa?
+
+Fuente: Reuters, CNBC, TechCrunch y WIRED
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: SounderBruce from Seattle, United States / Wikimedia Commons (CC BY-SA 2.0)
+📸 Foto: dronepicr / Wikimedia Commons (CC BY 2.0)
+📸 Foto: Benjamin Henry Latrobe / Wikimedia Commons (Public domain)
+
+#AmazonErgo #AWSreInvent #ModelosAbiertos

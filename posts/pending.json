@@ -1,64 +1,64 @@
 {
- "id": "20261201-1624",
+ "id": "20261201-1734",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "META VENDE UN APARATO DE *299 DÓLARES* QUE *PIDES A SU IA*",
-  "badge": "Meta",
+  "headline": "AMAZON LANZA ERGO, UN *MODELO DE IA ABIERTO* PARA COMPETIR CON CHINA",
+  "badge": "Amazon",
   "photos": [
-   "Mark Zuckerberg",
-   "",
-   ""
+   "Amazon Spheres",
+   "Amazon Web Services",
+   "White House"
   ],
   "slides": [
-   "Meta puso a la venta *Muse Charm*, un pequeño aparato para hablar con su agente de IA sin sacar el teléfono. Cuesta 299 dólares y ya *se puede encargar pidiéndoselo a Muse*. El jueves llega a las tiendas de Meta, según Bloomberg.",
-   "Tiene pantalla, micrófonos, cámaras y lector de huellas. Incluye *12 meses de 5G* de Verizon; según la propia Muse, solo en Estados Unidos. Para Engadget sigue siendo un experimento: podría mostrar *cuánto quiere la gente* integrar el agente a su vida."
+   "Amazon presentó *Ergo, un modelo de pesos abiertos*, en la conferencia re:Invent de Las Vegas. Se puede descargar con licencia gratuita, modificar y usar en productos comerciales, aunque necesita hardware especializado para funcionar.",
+   "Las empresas chinas dominan hoy la IA abierta y, según reportes de prensa, *EE. UU. evaluó limitar su uso*. Según Amazon, en una prueba de programación Ergo cuesta *una décima parte que Claude Opus 5.5*, aunque sigue detrás de los mejores modelos cerrados."
   ],
-  "caption": "🤖 Meta ya vende Muse Charm, un aparato de 299 dólares que puedes encargar pidiéndoselo a su propia IA.\n\nEs parecido a un Tamagotchi y sirve para hablar con Muse sin sacar el teléfono. Tiene hasta 24 horas de batería y funciona con iPhone y Android. Según Bloomberg, llega el jueves a las tiendas de Meta.\n\n¿Y esto a ti qué? Muse le explicó a Engadget que se encarga conectando una tarjeta de crédito para que la use el agente (si ya compraste con él, quizás no haga falta). Incluye 12 meses de 5G de Verizon; según Muse, solo en Estados Unidos, y luego es pago. La página oficial aún no lo muestra a la venta, según Engadget.\n\n¿Dejarías que una IA use tu tarjeta para hacer una compra?\n\nFuente: Engadget y The Verge.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🔓 Amazon acaba de lanzar Ergo, un modelo de pesos abiertos: ya se puede descargar y modificar.\n\nLo anunció en re:Invent, en Las Vegas. Tiene 1,1 billones de parámetros (millones de millones) y está pensado para programar y para agentes que resuelven tareas de muchos pasos. En un modo turbo que Amazon está probando en sus propios chips, genera 2.200 tokens (fragmentos de texto) por segundo, según la empresa.\n\n¿Y esto a ti qué? Si las empresas pueden usar IA en sus propios servidores, podrían mantener sus datos más protegidos, según Amazon. Eso sí: todavía está detrás de los mejores modelos cerrados.\n\n¿Confiarías más en una app si la IA corriera en los servidores de la propia empresa?\n\nFuente: Reuters, CNBC, TechCrunch y WIRED\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "MuseCharm",
-   "Meta",
-   "AgentesDeIA"
+   "AmazonErgo",
+   "AWSreInvent",
+   "ModelosAbiertos"
   ],
   "image_prompts": [
-   "A 3D illustration of a small rounded handheld gadget with a blank glowing screen floating above an open gift box, soft blue and violet lighting, close-up low angle, playful glossy materials, no text, no people",
-   "A 3D illustration of a plain blank payment card gliding along a ribbon of light toward a small glowing robot-like orb, isometric view, deep blue background, shopping bags nearby, no text, no people",
-   "A 3D illustration of a tiny egg-shaped device with a blank luminous screen hanging from a keychain on a set of keys, radio waves spreading outward, top-down view, warm light, no text, no people"
+   "3D illustration of a giant open vault door in a dark blue data center, glowing orange neural network spheres floating out freely toward the viewer, dramatic lighting, low angle wide shot, no text, no logos",
+   "3D illustration of two blank processor chips side by side on a circuit board, joined by a bright stream of orange light particles moving at high speed, extreme close-up macro view, glossy materials, no text, no logos",
+   "3D illustration of a balance scale seen from above, one side holding an open glowing cube full of light nodes, the other side a closed metallic locked cube, teal and orange background, isometric view, no text, no logos"
   ],
   "reel_script": [
-   "Meta vende un aparato que puedes comprar pidiéndoselo a su propia IA.",
-   "Se llama *Muse Charm* y cuesta *299 dólares*. Es un dispositivo pequeño, parecido a un Tamagotchi, para hablar con el agente de Meta sin tener que sacar el teléfono.",
-   "Para comprarlo así, según Engadget, conectas una *tarjeta de crédito* para que la use el agente. Y dice que podría mostrar cuánto quiere la gente integrar el agente a su vida."
+   "Amazon acaba de lanzar un modelo de IA abierto para competir con China.",
+   "Se llama Ergo y es un *modelo abierto*. Tiene 1,1 billones de parámetros, y las empresas pueden descargarlo, modificarlo y usarlo en productos comerciales con licencia gratuita.",
+   "Las empresas chinas *dominan la IA abierta* y, según reportes de prensa, Estados Unidos evaluó limitar su uso. Amazon dice que Ergo es una alternativa más barata."
   ]
  },
- "caption": "🤖 Meta ya vende Muse Charm, un aparato de 299 dólares que puedes encargar pidiéndoselo a su propia IA.\n\nEs parecido a un Tamagotchi y sirve para hablar con Muse sin sacar el teléfono. Tiene hasta 24 horas de batería y funciona con iPhone y Android. Según Bloomberg, llega el jueves a las tiendas de Meta.\n\n¿Y esto a ti qué? Muse le explicó a Engadget que se encarga conectando una tarjeta de crédito para que la use el agente (si ya compraste con él, quizás no haga falta). Incluye 12 meses de 5G de Verizon; según Muse, solo en Estados Unidos, y luego es pago. La página oficial aún no lo muestra a la venta, según Engadget.\n\n¿Dejarías que una IA use tu tarjeta para hacer una compra?\n\nFuente: Engadget y The Verge.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Anthony Quintano from Westminster, Unite / Wikimedia Commons (CC BY 2.0)\n\n#MuseCharm #Meta #AgentesDeIA",
+ "caption": "🔓 Amazon acaba de lanzar Ergo, un modelo de pesos abiertos: ya se puede descargar y modificar.\n\nLo anunció en re:Invent, en Las Vegas. Tiene 1,1 billones de parámetros (millones de millones) y está pensado para programar y para agentes que resuelven tareas de muchos pasos. En un modo turbo que Amazon está probando en sus propios chips, genera 2.200 tokens (fragmentos de texto) por segundo, según la empresa.\n\n¿Y esto a ti qué? Si las empresas pueden usar IA en sus propios servidores, podrían mantener sus datos más protegidos, según Amazon. Eso sí: todavía está detrás de los mejores modelos cerrados.\n\n¿Confiarías más en una app si la IA corriera en los servidores de la propia empresa?\n\nFuente: Reuters, CNBC, TechCrunch y WIRED\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: SounderBruce from Seattle, United States / Wikimedia Commons (CC BY-SA 2.0)\n📸 Foto: dronepicr / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Benjamin Henry Latrobe / Wikimedia Commons (Public domain)\n\n#AmazonErgo #AWSreInvent #ModelosAbiertos",
  "slides": [
-  "posts/20261201-1624/slide_1.jpg",
-  "posts/20261201-1624/slide_2.jpg",
-  "posts/20261201-1624/slide_3.jpg",
-  "posts/20261201-1624/slide_4.jpg"
+  "posts/20261201-1734/slide_1.jpg",
+  "posts/20261201-1734/slide_2.jpg",
+  "posts/20261201-1734/slide_3.jpg",
+  "posts/20261201-1734/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Meta's Muse Charm is on sale now for $299, but you have to ask your agent to buy one",
-   "link": "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/",
-   "source": "Engadget"
+   "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+   "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+   "source": "CNBC"
   },
   {
-   "title": "Muse Charm launches this week, and it’s going on sale today",
-   "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-   "source": "The Verge"
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "source": "TechCrunch"
   },
   {
-   "title": "Deals: Best Buy launches Cyber Week sale, Pixel Watch 5 still $115 off, Pixel 11 $400 off, more",
-   "link": "https://9to5google.com/2026/12/01/deals-best-buy-cyber-week-sale-pixel-watch-5/",
-   "source": "9to5Google"
+   "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+   "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+   "source": "WIRED"
   },
   {
-   "title": "Why You Shouldn’t Let Meta’s Muse AI Agent Do Your Holiday Shopping",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
-   "source": "CNET"
+   "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+   "source": "Reuters"
   }
  ]
 }
