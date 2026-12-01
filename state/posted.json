@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://www.zdnet.com/tech/google-ask-maps-new-features-holiday-travel/",
-  "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-  "https://www.theverge.com/tech/1034501/nvidia-board-jensen-huang-not-bringing-back",
-  "https://www.cnbc.com/2026/11/16/nvidia-ceo-jensen-huang.html",
-  "https://www.bbc.co.uk/news/articles/cry49plv8v3go?at_medium=RSS&at_campaign=rss",
-  "https://www.xataka.com/empresas-y-economia/guerra-interna-control-nvidia-vuelta-jensen-huang-como-ceo-esta-encima-mesa",
   "https://techcrunch.com/2026/11/16/google-maps-can-now-build-trip-itineraries-with-real-time-details-about-each-stop/",
   "https://www.theverge.com/tech/1034110/google-ask-maps-ai-trip-planning",
   "https://9to5google.com/2026/11/16/google-ask-maps-itineraries/",
@@ -999,7 +993,13 @@
   "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
   "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
-  "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/"
+  "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/",
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+  "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+  "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+  "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+  "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
+  "https://9to5google.com/2026/12/01/december-android-drop-2026/"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1436,7 +1436,11 @@
   "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
   "Amazon releases open-weight AI model as potential China crackdown looms",
   "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-  "CellGemma: Predicting cell responses to help accelerate cancer research"
+  "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+  "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+  "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+  "December's Android Drop brings Tap to Share and ASL transcription to more devices"
  ],
  "history": [
   {
@@ -4041,6 +4045,30 @@
   {
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "at": 1796161755,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "at": 1796164511,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+   "at": 1796164512,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+   "at": 1796164520,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "December's Android Drop brings Tap to Share and ASL transcription to more devices",
+   "at": 1796165031,
    "permalink": null,
    "kind": "post"
   }

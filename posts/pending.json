@@ -1,54 +1,54 @@
 {
- "id": "20261201-1844",
+ "id": "20261201-1934",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "UNA *IA DE GOOGLE* AYUDÓ A DEBILITAR *CÉLULAS DE CÁNCER* EN LABORATORIO",
-  "badge": "DeepMind",
+  "headline": "ANDROID PASA A TEXTO LA *LENGUA DE SEÑAS* ESTADOUNIDENSE EN MÁS CELULARES",
+  "badge": "Android",
   "photos": [
-   "killer T cells",
+   "Google Pixel",
    "",
-   ""
+   "Android Auto"
   ],
   "slides": [
-   "Google DeepMind presentó *CellGemma*, un modelo abierto que predice cómo reaccionan las células humanas a posibles tratamientos. En el laboratorio, fármacos que priorizó volvieron sensibles a la inmunoterapia CAR T a *células tumorales de tiroides* antes resistentes, según Google.",
-   "El modelo se entrenó con más de *564 millones de estados celulares* y funciona en una sola GPU de estación de trabajo. El resultado es una prueba de concepto con células de laboratorio, *todavía no es un tratamiento* para pacientes."
+   "Google anunció las novedades de diciembre para Android. *El teclado Gboard transcribirá a texto* la lengua de señas estadounidense, ASL, hecha frente a la cámara. Debutó en los Pixel 11 y llega a ciertos Samsung y Motorola con Gemini Intelligence y Android 17.",
+   "Además, en Android Auto, Gemini podrá *revisar y resumir tus correos de Gmail* por voz donde Gemini y Android Auto estén disponibles. Compartir archivos juntando dos celulares llega a modelos de Xiaomi, Oppo y Motorola. El soporte para Samsung vendrá después."
   ],
-  "caption": "🔬 Una IA de Google ayudó a encontrar fármacos que hicieron vulnerables a células de cáncer que antes resistían.\n\nSe llama CellGemma y la presentó Google DeepMind. Predice cómo reaccionan las células humanas a distintos tratamientos. Con más de un millón de simulaciones virtuales, ayudó a elegir qué fármacos probar. En células de cáncer de tiroides, tratarlas antes con algunos de esos fármacos permitió que las células CAR T (células inmunes modificadas) las eliminaran, según la empresa.\n\n¿Y esto a ti qué? Todavía nada llega al hospital: es una prueba de laboratorio con líneas celulares. Pero el modelo es abierto y corre en una sola GPU, así que los científicos pueden usarlo para decidir qué tratamientos probar primero.\n\n¿Contra qué enfermedad te gustaría que los científicos usaran esta IA?\n\nFuente: Google DeepMind, ZDNET\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤟 Android lleva a más celulares una función que pasa a texto la lengua de señas estadounidense.\n\nGoogle anunció este martes las novedades de diciembre. La más llamativa: haces señas frente a la cámara y el teclado Gboard las transcribe. Debutó en los Pixel 11 y ahora llega a ciertos Samsung y Motorola con Gemini Intelligence y Android 17.\n\n¿Y esto a ti qué? La función anunciada es para la lengua de señas estadounidense (ASL), pero muestra cómo la IA puede hacer más accesible el celular. Además, en Android Auto podrás pedirle a Gemini que resuma tus correos de Gmail con la voz, donde ambos estén disponibles.\n\n¿Qué lengua de señas debería sumar Google ahora?\n\nFuente: Engadget, 9to5Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "CellGemma",
-   "GoogleDeepMind",
-   "IAenSalud"
+   "Android",
+   "LenguaDeSeñas",
+   "Gemini"
   ],
   "image_prompts": [
-   "3D illustration of a glowing blue immune cell approaching a spiky orange tumor cell inside a transparent glass laboratory dish, close-up, soft cinematic light, deep dark blue background, no text, no people",
-   "3D illustration of a wide array of floating translucent human cells connected by thin luminous threads like a neural network, some cells glowing green, isometric view, dark background, no text, no people",
-   "3D illustration of a single graphics processor with plain smooth surfaces on a clean laboratory bench, beside microscope and test tubes, tiny glowing cells rising above it, low angle, no text, no people"
+   "3D illustration of a modern smartphone standing upright, its camera lens glowing, streams of soft colorful light flowing from the lens into blank floating speech bubbles, dark blue background, cinematic lighting, no people",
+   "3D illustration of a floating smartphone seen from the side, glowing abstract keyboard tiles without letters rising from its screen, ribbons of light entering the camera lens, violet and teal background, no people",
+   "3D illustration of a car dashboard interior at dusk with a glowing blank screen, floating envelope icons turning into a small bright spark, wide angle, warm lights outside, no people, no text"
   ],
   "reel_script": [
-   "Una IA de Google ayudó a volver vulnerables células de cáncer que resistían.",
-   "Google DeepMind presentó CellGemma. Tras más de un millón de simulaciones, ayudó a elegir fármacos que, según Google, volvieron vulnerables a células tumorales *en el laboratorio*.",
-   "Aún no es un tratamiento para pacientes. Pero el modelo es *abierto* y corre en una sola tarjeta gráfica, así que más científicos pueden usarlo para elegir qué fármacos probar primero."
+   "Haces señas frente a la cámara y ciertos celulares Android ya podrán escribirlas.",
+   "Google anunció que su teclado Gboard convertirá en texto la *lengua de señas* estadounidense. Debutó en los Pixel 11 y llega a ciertos Samsung y Motorola con Android 17.",
+   "La función anunciada es para la lengua de señas estadounidense. Además, en Android Auto, *Gemini* podrá resumir tus correos de Gmail si se lo pides por voz."
   ]
  },
- "caption": "🔬 Una IA de Google ayudó a encontrar fármacos que hicieron vulnerables a células de cáncer que antes resistían.\n\nSe llama CellGemma y la presentó Google DeepMind. Predice cómo reaccionan las células humanas a distintos tratamientos. Con más de un millón de simulaciones virtuales, ayudó a elegir qué fármacos probar. En células de cáncer de tiroides, tratarlas antes con algunos de esos fármacos permitió que las células CAR T (células inmunes modificadas) las eliminaran, según la empresa.\n\n¿Y esto a ti qué? Todavía nada llega al hospital: es una prueba de laboratorio con líneas celulares. Pero el modelo es abierto y corre en una sola GPU, así que los científicos pueden usarlo para decidir qué tratamientos probar primero.\n\n¿Contra qué enfermedad te gustaría que los científicos usaran esta IA?\n\nFuente: Google DeepMind, ZDNET\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: The National Institutes of Health / Wikimedia Commons (Public domain)\n\n#CellGemma #GoogleDeepMind #IAenSalud",
+ "caption": "🤟 Android lleva a más celulares una función que pasa a texto la lengua de señas estadounidense.\n\nGoogle anunció este martes las novedades de diciembre. La más llamativa: haces señas frente a la cámara y el teclado Gboard las transcribe. Debutó en los Pixel 11 y ahora llega a ciertos Samsung y Motorola con Gemini Intelligence y Android 17.\n\n¿Y esto a ti qué? La función anunciada es para la lengua de señas estadounidense (ASL), pero muestra cómo la IA puede hacer más accesible el celular. Además, en Android Auto podrás pedirle a Gemini que resuma tus correos de Gmail con la voz, donde ambos estén disponibles.\n\n¿Qué lengua de señas debería sumar Google ahora?\n\nFuente: Engadget, 9to5Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: IXTA9839 / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: İmmortalance / Wikimedia Commons (CC0)\n\n#Android #LenguaDeSeñas #Gemini",
  "slides": [
-  "posts/20261201-1844/slide_1.jpg",
-  "posts/20261201-1844/slide_2.jpg",
-  "posts/20261201-1844/slide_3.jpg",
-  "posts/20261201-1844/slide_4.jpg"
+  "posts/20261201-1934/slide_1.jpg",
+  "posts/20261201-1934/slide_2.jpg",
+  "posts/20261201-1934/slide_3.jpg",
+  "posts/20261201-1934/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
-   "source": "Google DeepMind"
+   "title": "December's Android Drop brings Tap to Share and ASL transcription to more devices",
+   "link": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
+   "source": "Engadget"
   },
   {
-   "title": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
-   "link": "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/",
-   "source": "ZDNET"
+   "title": "December Android Drop: Tap to Share expands (with Google Photos), Gmail comes to Gemini on Auto, more",
+   "link": "https://9to5google.com/2026/12/01/december-android-drop-2026/",
+   "source": "9to5Google"
   }
  ]
 }
