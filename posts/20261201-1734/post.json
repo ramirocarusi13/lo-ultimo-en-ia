@@ -7,9 +7,9 @@
   "headline": "AMAZON LANZA ERGO, UN *MODELO DE IA ABIERTO* PARA COMPETIR CON CHINA",
   "badge": "Amazon",
   "photos": [
-   "Amazon Spheres",
-   "Amazon Web Services",
-   "White House"
+   "Amazon Spheres#3",
+   "",
+   ""
   ],
   "slides": [
    "Amazon presentó *Ergo, un modelo de pesos abiertos*, en la conferencia re:Invent de Las Vegas. Se puede descargar con licencia gratuita, modificar y usar en productos comerciales, aunque necesita hardware especializado para funcionar.",
@@ -32,7 +32,7 @@
    "Las empresas chinas *dominan la IA abierta* y, según reportes de prensa, Estados Unidos evaluó limitar su uso. Amazon dice que Ergo es una alternativa más barata."
   ]
  },
- "caption": "🔓 Amazon acaba de lanzar Ergo, un modelo de pesos abiertos: ya se puede descargar y modificar.\n\nLo anunció en re:Invent, en Las Vegas. Tiene 1,1 billones de parámetros (millones de millones) y está pensado para programar y para agentes que resuelven tareas de muchos pasos. En un modo turbo que Amazon está probando en sus propios chips, genera 2.200 tokens (fragmentos de texto) por segundo, según la empresa.\n\n¿Y esto a ti qué? Si las empresas pueden usar IA en sus propios servidores, podrían mantener sus datos más protegidos, según Amazon. Eso sí: todavía está detrás de los mejores modelos cerrados.\n\n¿Confiarías más en una app si la IA corriera en los servidores de la propia empresa?\n\nFuente: Reuters, CNBC, TechCrunch y WIRED\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: SounderBruce from Seattle, United States / Wikimedia Commons (CC BY-SA 2.0)\n📸 Foto: dronepicr / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Benjamin Henry Latrobe / Wikimedia Commons (Public domain)\n\n#AmazonErgo #AWSreInvent #ModelosAbiertos",
+ "caption": "🔓 Amazon acaba de lanzar Ergo, un modelo de pesos abiertos: ya se puede descargar y modificar.\n\nLo anunció en re:Invent, en Las Vegas. Tiene 1,1 billones de parámetros (millones de millones) y está pensado para programar y para agentes que resuelven tareas de muchos pasos. En un modo turbo que Amazon está probando en sus propios chips, genera 2.200 tokens (fragmentos de texto) por segundo, según la empresa.\n\n¿Y esto a ti qué? Si las empresas pueden usar IA en sus propios servidores, podrían mantener sus datos más protegidos, según Amazon. Eso sí: todavía está detrás de los mejores modelos cerrados.\n\n¿Confiarías más en una app si la IA corriera en los servidores de la propia empresa?\n\nFuente: Reuters, CNBC, TechCrunch y WIRED\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Andy Li / Wikimedia Commons (CC0)\n\n#AmazonErgo #AWSreInvent #ModelosAbiertos",
  "slides": [
   "posts/20261201-1734/slide_1.jpg",
   "posts/20261201-1734/slide_2.jpg",
