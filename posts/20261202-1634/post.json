@@ -1,0 +1,54 @@
+{
+ "id": "20261202-1634",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "GOOGLE PRESENTA *GEMINI 4 LIVE*: EMPIEZA A RESPONDER *3 VECES MÁS RÁPIDO*",
+  "badge": "Gemini",
+  "photos": [
+   "Googleplex",
+   "Android XR",
+   ""
+  ],
+  "slides": [
+   "Google presentó *Gemini 4 Live*, su nuevo modelo de voz en tiempo real. Según la empresa, *empieza a responder más de 3 veces más rápido* que la versión anterior: la demora inicial baja de más de un segundo a 0,39 segundos.",
+   "También llegó *Gemini 4 Live Translate*, que inicia traducciones en vivo casi el doble de rápido en más de 70 idiomas. Gemini 4 Live ya mueve la app Gemini y llegará a los *anteojos de audio con Android XR*, que salen la semana próxima."
+  ],
+  "caption": "🤖 Google presentó Gemini 4 Live, su IA de voz que ahora empieza a responder más de 3 veces más rápido.\n\nSegún Google, la demora antes de que la IA empiece a hablar bajó de más de un segundo a 0,39 segundos. También suma respuestas visuales en tiempo real y ya impulsa las nuevas voces de la app Gemini en Brasil, India y Estados Unidos.\n\nAdemás llegó Gemini 4 Live Translate, que arranca las traducciones en vivo casi el doble de rápido en más de 70 idiomas y mejorará Google Traductor con auriculares y Google Meet.\n\n¿Y esto a mí qué? Hablar con una IA se va a sentir más como una conversación real, sin esas pausas incómodas.\n\n¿Usarías un traductor de voz con IA para hablar con alguien en otro idioma?\n\nFuente: Ars Technica, 9to5Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "GeminiLive",
+   "Google",
+   "AndroidXR"
+  ],
+  "image_prompts": [
+   "3D illustration of a glowing translucent sound wave bursting out of a sleek floating smartphone, bright speed streaks trailing behind it, deep blue and violet background, soft cinematic lighting, dynamic diagonal angle, no text, no logos, no people",
+   "3D illustration of a pair of minimalist smart glasses floating above a reflective surface, small glowing audio ripples and speech bubbles without letters around the lenses, purple and teal neon lighting, close-up side view, no text, no logos, no people",
+   "3D illustration of two blank speech bubbles connected by a glowing bridge of light over a stylized globe, tiny floating headphones nearby, warm orange and cool blue contrast, wide isometric view, no letters, no text, no logos, no people"
+  ],
+  "reel_script": [
+   "Esta IA de Google ya empieza a hablar en menos de medio segundo.",
+   "Es *Gemini 4 Live*. Según Google, antes tardaba más de un segundo en responder. Ahora tarda 39 centésimas, más de tres veces más rápido.",
+   "Su versión para traducir arranca casi al doble de velocidad en más de 70 idiomas. Y la semana próxima llegará a los *anteojos de audio* con Android XR."
+  ]
+ },
+ "caption": "🤖 Google presentó Gemini 4 Live, su IA de voz que ahora empieza a responder más de 3 veces más rápido.\n\nSegún Google, la demora antes de que la IA empiece a hablar bajó de más de un segundo a 0,39 segundos. También suma respuestas visuales en tiempo real y ya impulsa las nuevas voces de la app Gemini en Brasil, India y Estados Unidos.\n\nAdemás llegó Gemini 4 Live Translate, que arranca las traducciones en vivo casi el doble de rápido en más de 70 idiomas y mejorará Google Traductor con auriculares y Google Meet.\n\n¿Y esto a mí qué? Hablar con una IA se va a sentir más como una conversación real, sin esas pausas incómodas.\n\n¿Usarías un traductor de voz con IA para hablar con alguien en otro idioma?\n\nFuente: Ars Technica, 9to5Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: The Pancake of Heaven! / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: SsSeanChoi / Wikimedia Commons (CC BY-SA 4.0)\n\n#GeminiLive #Google #AndroidXR",
+ "slides": [
+  "posts/20261202-1634/slide_1.jpg",
+  "posts/20261202-1634/slide_2.jpg",
+  "posts/20261202-1634/slide_3.jpg",
+  "posts/20261202-1634/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "source": "Ars Technica"
+  },
+  {
+   "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+   "link": "https://9to5google.com/2026/12/02/gemini-4-live/",
+   "source": "9to5Google"
+  }
+ ]
+}

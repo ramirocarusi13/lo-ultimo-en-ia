@@ -1,13 +1,5 @@
 {
  "links": [
-  "https://www.nytimes.com/2026/11/17/technology/jensen-huang-nvidia-statement.html",
-  "https://www.infobae.com/tecno/2026/11/17/jensen-huang-se-ofrece-a-volver-como-director-ejecutivo-de-nvidia-tras-su-salida-por-presunto-espionaje/",
-  "https://www.cnbc.com/2026/11/17/nvidia-stock-earnings-jensen-huang-resignation.html",
-  "https://techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo/",
-  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNXzN0Y3Z5SWlQcnJheXNxVHdrak42WmlENkRLdl9TU0xnTW9NVDVKTjNPX0VFazZUOGFJUzlyZjQ2Zy1NQWxDYVVQaVhUWHBOemtVd0p3d1ZmSW1xVGlzRDl2dk1kc2NaYWllM3ExVmNsWjlPR0xheExqekc2ckhrcGpIUEFJUzZqSzVWSWlHd0RNZ0tieXhvWFJwZFpORnVteHA0ZjUyUm9jRHJJNTZ5UzBaR2l3dnJuN0V4RWZIZENQSUhSWmxVS20yejlXbHJNSnJZQmFxZXlYWlJGSEFtUnhfM09KT0dB0gGDAkFVX3lxTE9xTGd1MWxrVkxrLWtDQml4dkI0S1RTLUFMOUdjR0V0cHVIUXBNTThtcVU2Vl84RzBnRUxJa1NOb3VMQTVGRlhjY1NWVXJyLW5tbkdwaEItdnRQWEl1Yy1iNFA2cHA0My1uUVFUV1hKWktfSlY4OW8zcFBBQUduenEyam1pWFQzcjRCUV90RHBRNnQxTVQ5MjJwU3IyUVBWNFJxaWlJTVpLM0JfcU16eTByV2hZc0ZRZGkxa3lNRTZiU3lOUmNBam9oNVp4Qnc3OXpObDcteGk1SzVpOFV4LUNMckUzMWFQN1hCM3hOaHIzT1FCd25HZHJ2cURuVDhZckFXbW8?oc=5",
-  "https://www.engadget.com/2319262/nvidia-establishes-export-control-committee-following-jensen-huang-resignation/",
-  "https://9to5mac.com/2026/11/17/jensen-huang-says-hes-ready-to-rejoin-nvidia-as-ceo-if-asked/",
-  "https://www.theverge.com/tech/1035420/jensen-huang-nvidia-return-as-ceo-statement",
   "https://www.xataka.com/empresas-y-economia/nvidia-super-glue-industria-ia-huang-al-frente-temen-que-sea-pegamento-barra",
   "https://es.wired.com/articulos/nvidia-ya-tenia-problemas-antes-del-lio-de-jensen-huang",
   "https://techcrunch.com/2026/11/17/nvidias-first-big-move-after-jensen-huangs-exit-targets-national-security/",
@@ -999,7 +991,15 @@
   "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/",
   "https://9to5google.com/2026/12/02/iphone-duo-is-outselling-samsungs-galaxy-z-fold-8-it-was-always-going-to/",
   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQUQxRUgyYm91emFmdU16U19teW9wZi1pc05vcW0zY2U1WXBrOVM0WGpfbVJvRjIweUFPOF9CR290YnV0V0FtbGk5RGRDb290OFYwV2dHSGVvZEVqdG5pVGlVTXprWUtPWXRaSWxRVGhVSk5BVDF4UkppSDBsU1I3bjJ3QjNvOVd4d1NFcGlISE5MSWNhR3lSNU9Gc0ctR19HVnZYT2MwZXdhZUp4dGpLN2lPQ0I2T0lRamFJTVBkT1haSElfQjltQWRmTVE0a29QQ2prMXpldDV3bURBdkFaNDNQN1lXWkFaa25VR3ZHNXVhWEdaYjBZRjNONWLSAfwBQVVfeXFMTUFEMUVIMmJvdXphZnVNelNfbXlvcGYtaXNOb3FtM2NlNVlwazlTNFhqX21Sb0YyMHlBTzhfQkdvdGJ1dFdBbWxpOURkQ29vdDhWMFdnR0hlb2RFanRuaVRpVU16a1lLT1l0WklsUVRoVUpOQVQxeFJKaUgwbFNSN24yd0IzbzlXeHdTRXBpSEhOTEljYUd5UjVPRnNHLUdfR1Z2WE9jMGV3YWVKeHRqSzdpT0NCNk9JUWphSU1QZE9YWkhJX0I5bUFkZk1RNGtvUENqazF6ZXQ1d21EQXZBWjQzUDdZV1pBWmtuVUd2RzV1YVhHWmIwWUYzTjVi?oc=5",
-  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNV3RHN2t2VGtJRUxBdEt0ZURsOGpjZFI1Tjhqck9YSTl4clRfOFBfTUF0OTJGMUkxanlVQ3ljbGszUk5vZDFsNzdoZGZEcUsxT3NVcjUweW1mc3d5V1hMTzZLQ3AwdldCVTBENFV1alh5ekVqRW00TG9sdlFCdk1BUmh2VHhvbDllX19XaXdRZXJFYXpaZFhSazRvSGNfQUwxcEpyUlJMWWYwdFlacTBSdENJeVBNc2p1aXNUNGtNOTNxVmtudTd3SWY3RkxYZmdJSHFJa1ZZN21zdk1XamRNdFdEaC1BNmtsVENyMXRB0gHeAUFVX3lxTFBRRDJCUldBaDBfRDVIR1plTkxaX2dXc0R4UTBSemFELU4weVFFeF9VYldhQ2NGYjlLNHBTUndtWEI5ellFUEdEajZ2M1hHWUNBWHBaU01uQ21uNG1CZm9mcnh4dHE2d1JfRndaeUFzMFlIY2h1VUhmR3I4aGJZUExLYklRVDVKMXlMMFo1TlI3S3JiWWY5UW5ZT0ozUGhkYVctVmpWbU4yb0hFOG1UQllLZXBIQ25udTFMM2FOekZ3OGpYT1ZacUMtNk9veUc4Ny1pb1d4TDJjY25XTVhJdw?oc=5"
+  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNV3RHN2t2VGtJRUxBdEt0ZURsOGpjZFI1Tjhqck9YSTl4clRfOFBfTUF0OTJGMUkxanlVQ3ljbGszUk5vZDFsNzdoZGZEcUsxT3NVcjUweW1mc3d5V1hMTzZLQ3AwdldCVTBENFV1alh5ekVqRW00TG9sdlFCdk1BUmh2VHhvbDllX19XaXdRZXJFYXpaZFhSazRvSGNfQUwxcEpyUlJMWWYwdFlacTBSdENJeVBNc2p1aXNUNGtNOTNxVmtudTd3SWY3RkxYZmdJSHFJa1ZZN21zdk1XamRNdFdEaC1BNmtsVENyMXRB0gHeAUFVX3lxTFBRRDJCUldBaDBfRDVIR1plTkxaX2dXc0R4UTBSemFELU4weVFFeF9VYldhQ2NGYjlLNHBTUndtWEI5ellFUEdEajZ2M1hHWUNBWHBaU01uQ21uNG1CZm9mcnh4dHE2d1JfRndaeUFzMFlIY2h1VUhmR3I4aGJZUExLYklRVDVKMXlMMFo1TlI3S3JiWWY5UW5ZT0ozUGhkYVctVmpWbU4yb0hFOG1UQllLZXBIQ25udTFMM2FOekZ3OGpYT1ZacUMtNk9veUc4Ny1pb1d4TDJjY25XTVhJdw?oc=5",
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnR2lndFV1TFQtNnAycFYzamdSRDNONnVDemVhWVlGZmNyNzRaQWJBQXBQWTBtZWZyTndZaHMwa0g3N2x1R19CczdOQnJfUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUZVTTZXakRQb2hYZXlkajVDTTdJUjdvajdpdmVhTEY1ZHVLVVpLOXpZR0tUS0QwTEJSYW4xUkVUVTBqeHZqbS1vOGwzX0lLQkVjYU5BbVdVMEZiaXRkUW9Fb0pkS1BqYm9fOENPR1dMeWg3UWFLNlpwVERhWFJmVU5ZZXVnd3V3Z1ZxU3JxRHEtbGlrcFMwRzJvRmtzZFVFbmVwUFM3b3BPRHBNbjJhanZnRmxNaGVzTUdveWJKRQ?oc=5",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUW1fd09CbVZWSTJtMzhEdndwZnYzenFtS3dvNU8wZjFNQUpZWTBMbHI3MFZybFJkM0xJYUd3V2xqQ3Rad0RZblZVWkZ3cS1lRlhna3FrVUdGWl9MOTZTa2JCSFdiODZnR0ZGazVXMENZd3BZQnRPQ2EwbGNPTDNzZGNPcy1HdUFnc2NLVWdOWnRIWWpsLXZzbjRn?oc=5",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTDZYQS1OUWNvVVFkOEhvcGRkM293YnFXcGptdnJjZEdlbXpKWlQ2VVI2eDhxcWxzdVBjb3dzSl9UYzJ0eEhaSzVqZzhCSVFsMnF6aUZSS1h1MUYydXB0V0ROcy1oczBNOEV2T2d0ZmJxMkRKOUo1U1pEMGFEb3NQaVV3?oc=5",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcXFYbGJYeHFmRkJoN0xNLXdBTXFOS2ljWFBGWG9QQWRyS293OGd1VW1nVU1SbENoRXdxWU1fcFNXZHViREZnN29rMWx3Y1RLTkhVanRZZUNibGVvenkyNTRrUXhkWVBHNG9RWGNjTHpxN0V4S2hGWXpjN25kNnRXd0c0THZFazF4ektrdFR4MGFfclhhS2VPbkNQcVc4V2dUQnhxT1lNbVQ5V04zaGRJU3EtWE13OXlhUU5pMVpKekcyc0RFa2dXR2E4czhDa1NuN0HSAdcBQVVfeXFMUG5HUllfR3U1U01JeXczMDJQa2o0V29RUm8xaV90V2NFTVNNVC1mUU5vUUxZWnRjUDdHUU10b3BXSF95WHBvNVdYM0Rxd25WUlFfRnZzNzZmc2xnd1JEMFduaWJONzlzWWEzRzE3S0c5VkZSaHlkZzdVTWhjNFY5OVc2bGJKdWUxV1pjMTZ4Y2ZhSjh1bVFrbzl2YXNSNm9uR1FVUU1ISVc1MkZZc0FncG1Rc1RtS1EzbVNvbkNHbTZyc2I2aEpjY3ZTUHRfZVNIdGRfNGJ6QUE?oc=5",
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZUUtT2hsQTcyNTU1MUsxWVFFc2pscDNqLURKd0x1QVplT1hLaERBcVdSRDhaN1AyeXhQVUdILUZpVDJQN1NSV2szZTlNTDVJMlZmcGE1bThFTEQwT3dDeFZsZFNGTGRZR3lJTExvVFo2OE9KVmx4V2lXVU1UUWdMeHZYZ05jVGpzUXU3ZUx2UWZpRnNMczJFTHlGNHNuRHkzLWpKd3F2VXRjU3NuaTlkQXBROWNBRzVRZlFIaFZnMHdkV1d0aDlWS2ZUVGpqR2E0LWR5Tg?oc=5",
+  "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+  "https://9to5google.com/2026/12/02/gemini-4-live/"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1461,7 +1461,11 @@
   "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
   "Ora launches with $75M to build the internet for AI agents",
   "The iPhone Duo is outselling better foldables from Samsung – but why?",
-  "La Unión Europea prohibió los sistemas de inteligencia artificial que generan desnudos sin consentimiento"
+  "La Unión Europea prohibió los sistemas de inteligencia artificial que generan desnudos sin consentimiento",
+  "ATE lanzó su Observatorio de Inteligencia Artificial",
+  "UPDATE: Parents sue Google over ‘coerced’ AI product integration in schools",
+  "Científicos de la UBA descubrieron una paradoja de la inteligencia artificial: el debate la confunde",
+  "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost"
  ],
  "history": [
   {
@@ -4216,6 +4220,30 @@
   {
    "title": "La Unión Europea prohibió los sistemas de inteligencia artificial que generan desnudos sin consentimiento",
    "at": 1796234969,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "ATE lanzó su Observatorio de Inteligencia Artificial",
+   "at": 1796240115,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "UPDATE: Parents sue Google over ‘coerced’ AI product integration in schools",
+   "at": 1796240115,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Científicos de la UBA descubrieron una paradoja de la inteligencia artificial: el debate la confunde",
+   "at": 1796240116,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "at": 1796240693,
    "permalink": null,
    "kind": "post"
   }
