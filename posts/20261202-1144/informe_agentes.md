@@ -12,3 +12,12 @@
 - Revisor legal (sonnet): OK, riesgo bajo. Sin etiqueta de IA (ilustraciones sin personas/logos).
 - Guionista de reels (sonnet): CAMBIOS, gancho 6 -> 8. Guion nuevo aplicado (con "comparte tus gustos" del verificador).
 - Cazador de videos (sonnet): sin clips con licencia libre (solo tutoriales de terceros y videos sin relación). Sin Reel: va carrusel.
+
+## Armado y revisión visual
+- Productor (sonnet): CARRUSEL (no hay clips, así que no hay Reel).
+- Director de arte (sonnet): CAMBIOS, 4/10. En la portada, una captura de Wrapped con texto de interfaz que se pisaba con el titular. En el slide 2, un cartel del Levi's Stadium con marcas ajenas, sacado de la búsqueda "Bad Bunny". Slides 3 y 4 OK.
+- Jefe: puse photos = ["", "", ""] y rearmé una vez. Ahora los 3 slides llevan ilustraciones 3D (auriculares y globo, celular, vinilo de regalo) sin personas, logos ni texto. Revisé el resultado y está OK.
+
+## Decisión
+- Formato: CARRUSEL. Va sin etiqueta "Hecho con IA" según el revisor legal (ilustraciones 3D evidentes, sin fotos realistas). Si preferís, se puede marcar al subirlo.
+- No se agregó la línea "video original" porque el cazador no verificó que exista.

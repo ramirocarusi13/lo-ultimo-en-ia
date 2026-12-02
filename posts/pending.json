@@ -1,58 +1,63 @@
 {
- "id": "20261202-1144",
+ "id": "20261202-1244",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "SPOTIFY *WRAPPED 2026* YA LLEGÓ Y TE BUSCA UN *GEMELO MUSICAL*",
-  "badge": "Spotify",
+  "headline": "EL *AGENTE DOTS* DE CHATGPT LLEGA AL PLAN DE *20 DÓLARES*",
+  "badge": "OpenAI",
   "photos": [
-   "",
-   "",
+   "OpenAI headquarters",
+   "ChatGPT",
    ""
   ],
   "slides": [
-   "Spotify lanzó hoy *Wrapped 2026*, su resumen anual de lo más escuchado. La gran novedad es *Audio Twin*: te empareja de forma anónima con alguien de otro país que comparte tus gustos y te regala una de sus canciones favoritas.",
-   "También suma *Sound Status*, que define tu relación con la música en seis estados como «Casado» o «Triángulo amoroso», y recibos con tu detalle mes a mes. Según Engadget, *Bad Bunny* volvió a ser el artista más escuchado del mundo."
+   "OpenAI empezó a habilitar *Dots*, su agente personal, en *ChatGPT Plus*, el plan de 20 dólares al mes. Hasta ahora era sobre todo de Pro, desde 100 dólares. También llega por primera vez al Espacio Económico Europeo, el Reino Unido y Suiza.",
+   "Dots sigue trabajando *aunque cierres el chat*: usa su propia computadora en la nube y más de 10.000 plugins para reservar una mesa, pedir el súper o redactar un correo. Consulta antes de acciones importantes y pronto tendrá *su propio correo*."
   ],
-  "caption": "🎧 Spotify Wrapped 2026 ya está disponible y trae algo nuevo: un gemelo musical en otro país.\n\nSe llama Audio Twin. Spotify te empareja de forma anónima con alguien del mundo que comparte tus gustos: ves su ciudad, su edad y su signo, y te regala una canción de sus favoritas.\n\nTambién llegan Sound Status (seis estados de tu relación con la música), Listening Receipts con el detalle mes a mes, tu primera canción del año y un título de libro que resume tu año. Según Engadget, a nivel global Bad Bunny volvió a ser el artista más escuchado y End of Beginning, de Djo, fue la canción del año. Ya lo encuentras en la pestaña Inicio de la app.\n\n¿Te animarías a conocer a tu gemelo musical o prefieres que siga siendo anónimo?\n\nFuente: 9to5Google, 9to5Mac, Engadget\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 El agente personal de ChatGPT ya no es solo para quienes pagan 100 dólares: empieza a llegar al plan Plus, de 20 dólares al mes, aunque con límites de uso distintos a Pro.\n\nSe llama Dots y OpenAI lo presentó en septiembre. Trabaja en segundo plano con su propia computadora en la nube y se conecta a más de 10.000 plugins para reservar una mesa, pedir el súper o redactar un correo por ti. Antes de acciones importantes, te consulta.\n\nAdemás llega por primera vez al Espacio Económico Europeo (incluida España), el Reino Unido y Suiza. La activación es gradual, así que puede tardar en aparecerte. Para las cuentas gratis, OpenAI no dio fecha.\n\n¿Qué tarea le delegarías primero a Dots: reservas, compras o correos?\n\n🎬 El video del anuncio está en la cuenta de OpenAI en X.\n\nFuente: The Verge, TechCrunch, Engadget, 9to5Mac\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "SpotifyWrapped",
-   "Spotify",
-   "AudioTwin"
+   "ChatGPT",
+   "OpenAI",
+   "AgentesIA"
   ],
   "image_prompts": [
-   "3D illustration of two glowing headphones on opposite sides of a stylized globe, connected by a luminous arc of flowing sound waves, vibrant green and purple neon lighting, dark background, no text, no logos",
-   "3D illustration of a smartphone floating above a desk, its blank glowing screen releasing colorful blank cards and abstract sound wave ribbons, playful pastel colors, soft studio lighting, no letters, no logos",
-   "3D illustration of a vinyl record and a cassette tape wrapped like a gift box with a shiny ribbon, surrounded by floating abstract musical notes and confetti, warm festive lighting, close-up angle, no text"
+   "3D illustration of a small glowing floating orb assistant hovering above a smartphone with a blank bright screen, surrounded by orbiting app-like blank icons, soft purple and teal neon lighting, dark background, no text, no logos",
+   "3D illustration of a miniature cloud computer server floating inside a fluffy cloud, connected by glowing threads to tiny floating objects like a dinner plate, a shopping bag and an envelope, isometric view, pastel colors, no text",
+   "3D illustration of a stylized map of Europe made of glowing tiles with small luminous dots lighting up across it, a price tag shrinking in the foreground, cinematic wide angle, blue and gold lighting, no letters, no logos"
   ],
   "reel_script": [
-   "Spotify acaba de encontrarte un gemelo musical que vive en otro país.",
-   "*Wrapped 2026* ya está aquí. Su novedad, *Audio Twin*, te empareja de forma anónima con alguien que comparte tus gustos. Spotify te muestra su ciudad y su edad.",
-   "Además te regala una de sus *canciones favoritas*. Ya está en la pestaña Inicio. Tu próxima obsesión musical podría venir del otro lado del mundo."
+   "El agente de ChatGPT del plan de 100 dólares ahora llega al de 20.",
+   "OpenAI habilitó *Dots* en ChatGPT Plus. Trabaja en segundo plano, con su propia computadora en la nube. Y llega por primera vez a la *Unión Europea*, el Reino Unido y Suiza.",
+   "Reserva mesas, pide el súper o redacta correos, pero consulta antes de lo importante. Y pronto tendrá *su propio correo* para que le reenvíes mensajes."
   ]
  },
- "caption": "🎧 Spotify Wrapped 2026 ya está disponible y trae algo nuevo: un gemelo musical en otro país.\n\nSe llama Audio Twin. Spotify te empareja de forma anónima con alguien del mundo que comparte tus gustos: ves su ciudad, su edad y su signo, y te regala una canción de sus favoritas.\n\nTambién llegan Sound Status (seis estados de tu relación con la música), Listening Receipts con el detalle mes a mes, tu primera canción del año y un título de libro que resume tu año. Según Engadget, a nivel global Bad Bunny volvió a ser el artista más escuchado y End of Beginning, de Djo, fue la canción del año. Ya lo encuentras en la pestaña Inicio de la app.\n\n¿Te animarías a conocer a tu gemelo musical o prefieres que siga siendo anónimo?\n\nFuente: 9to5Google, 9to5Mac, Engadget\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#SpotifyWrapped #Spotify #AudioTwin",
+ "caption": "🤖 El agente personal de ChatGPT ya no es solo para quienes pagan 100 dólares: empieza a llegar al plan Plus, de 20 dólares al mes, aunque con límites de uso distintos a Pro.\n\nSe llama Dots y OpenAI lo presentó en septiembre. Trabaja en segundo plano con su propia computadora en la nube y se conecta a más de 10.000 plugins para reservar una mesa, pedir el súper o redactar un correo por ti. Antes de acciones importantes, te consulta.\n\nAdemás llega por primera vez al Espacio Económico Europeo (incluida España), el Reino Unido y Suiza. La activación es gradual, así que puede tardar en aparecerte. Para las cuentas gratis, OpenAI no dio fecha.\n\n¿Qué tarea le delegarías primero a Dots: reservas, compras o correos?\n\n🎬 El video del anuncio está en la cuenta de OpenAI en X.\n\nFuente: The Verge, TechCrunch, Engadget, 9to5Mac\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Artem.G / Wikimedia Commons (CC BY-SA 4.0)\n\n#ChatGPT #OpenAI #AgentesIA",
  "slides": [
-  "posts/20261202-1144/slide_1.jpg",
-  "posts/20261202-1144/slide_2.jpg",
-  "posts/20261202-1144/slide_3.jpg",
-  "posts/20261202-1144/slide_4.jpg"
+  "posts/20261202-1244/slide_1.jpg",
+  "posts/20261202-1244/slide_2.jpg",
+  "posts/20261202-1244/slide_3.jpg",
+  "posts/20261202-1244/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Spotify Wrapped 2026 rolls out with your ‘Audio Twin,’ more – here’s how to access it [Gallery]",
-   "link": "https://9to5google.com/2026/12/02/spotify-wrapped-2026/",
-   "source": "9to5Google"
-  },
-  {
-   "title": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more",
-   "link": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
+   "title": "OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability",
+   "link": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/",
    "source": "9to5Mac"
   },
   {
-   "title": "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes",
-   "link": "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "source": "TechCrunch"
+  },
+  {
+   "title": "OpenAI just dropped the cost of Dots by $80 a month",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+   "source": "The Verge"
+  },
+  {
+   "title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
+   "link": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
    "source": "Engadget"
   }
  ]
