@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://techcrunch.com/2026/11/16/google-maps-can-now-build-trip-itineraries-with-real-time-details-about-each-stop/",
-  "https://www.theverge.com/tech/1034110/google-ask-maps-ai-trip-planning",
-  "https://9to5google.com/2026/11/16/google-ask-maps-itineraries/",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYmFQTHJZS3RtRE05aU1kZkRJZm1fSzV1MXNZZmJILXZ4OUZWWFRNTjRKdUQ5SkFsVGRNVFRtbDJnZlNzZ215UGU3UUMxYkhnQmhzZlZvX3ZNNklkNlNieXdOVzh4V25XdWlkODZldXN6Q3YzNGJhLTZmbi02bmQzSTNENWZUNTAxZ2QyYkRxR2hVZXJnSUVZQk1rWFdoZllWZUVla3pqN0s5SDk2NFlXTThn?oc=5",
-  "https://www.nytimes.com/2026/11/16/us/politics/trump-china-ai-chip-loophole.html",
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0lsM1hzeXVWNWZKSmUtTlFNWnU5MlV4c2FfeEJPYkR2YjBFaGt6alJJd0JNZGh6ZHZDRDBsSnhXdnhhdWFkYkVPSjdHOXlEcXo3aXQxWmJRY1RQZVhJTWs0c3dGeWk2TzdBUE1PdVRmcTlzZGE0X1BHMnFnN1BCQWRtNW5YWkE?oc=5",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYU5GWVh2bE4xM0M3OE1Ca2ZEZFlKUzFWWDBSSHBnbElDRHowLVk4N0pMNEt4ZlJ0anR3Qlk3Z3JEUlNFc2tFT2YwN2dsMzJfa1ZVRzhnWXY2SFFmalVONW4zeXVGcG9MVGU3TDYtM3VUTWExU1ZreWdNNHZPTE01dmV5MXB4Zw?oc=5",
   "https://www.nytimes.com/2026/11/16/technology/california-openai-ai-safety.html",
   "https://www.engadget.com/2318268/california-sues-openai-after-hugging-face-rogue-hacking-incident/",
@@ -999,7 +993,13 @@
   "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
   "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
   "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
-  "https://9to5google.com/2026/12/01/december-android-drop-2026/"
+  "https://9to5google.com/2026/12/01/december-android-drop-2026/",
+  "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+  "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FVFBVYkhDQm5LYWpKYmZPdEtoc3lxSTZqb2xHN0hRQTNMOHFDZEo3bTZSbHJCbTlNS1Fnc3B0b0hLVWRpV0xHUkVIdlRtYTdybGlBTmtDNFdWY2dEZWhuUkpDUTIxOTNWeWNpdnhyUUYxLUU?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1440,7 +1440,11 @@
   "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
   "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
   "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-  "December's Android Drop brings Tap to Share and ASL transcription to more devices"
+  "December's Android Drop brings Tap to Share and ASL transcription to more devices",
+  "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+  "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+  "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+  "Google's push for AI in schools sparks class action suit from parents"
  ],
  "history": [
   {
@@ -4069,6 +4073,30 @@
   {
    "title": "December's Android Drop brings Tap to Share and ASL transcription to more devices",
    "at": 1796165031,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "at": 1796201113,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "at": 1796201113,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "at": 1796201114,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Google's push for AI in schools sparks class action suit from parents",
+   "at": 1796201658,
    "permalink": null,
    "kind": "post"
   }
