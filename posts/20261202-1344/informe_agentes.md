@@ -10,3 +10,8 @@
 - **cazador-videos** — sin clips con licencia libre (anuncio solo en blog de Meta). Va como carrusel.
 - **productor** — FORMATO: CARRUSEL (sin video real con licencia; noticia de reglas de plataforma, se lee mejor en carrusel).
 - **director-arte** — CAMBIOS, 7/10. El slide 2 mostraba el cartel con logo de Meta a pantalla completa y texto fantasma detrás del párrafo: cambiada la foto por ilustración generada y rearmado.
+
+## Cierre del jefe de redacción
+- Veredictos: analista 38/50 · verificador CAMBIOS 8 · estilo CAMBIOS 8 · legal CAMBIOS (riesgo bajo) · guionista CAMBIOS 8 · cazador sin clips · productor CARRUSEL · director de arte CAMBIOS 7.
+- Cambios aplicados: precisión "no se recomendará", fotos realistas como novedad, caption recortado, guion del Reel ajustado (no se usa: no hay Reel), slide 2 con ilustración propia en vez del cartel de Meta (rearmado; el primer intento falló porque se cortó ComfyUI).
+- Formato: CARRUSEL. Etiqueta de IA: no (ilustraciones 3D estilizadas, sin personas reales; la portada y los slides 2 y 3 son ilustraciones generadas).

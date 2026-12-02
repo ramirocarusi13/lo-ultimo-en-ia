@@ -1,54 +1,54 @@
 {
- "id": "20261202-1344",
+ "id": "20261202-1454",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "INSTAGRAM SACA DE RECOMENDACIONES LA *IA REALISTA* QUE NO TENGA *ETIQUETA*",
-  "badge": "Instagram",
+  "headline": "LA *UNIÓN EUROPEA* PROHÍBE LAS IA QUE *DESNUDAN* A PERSONAS SIN PERMISO",
+  "badge": "UE",
   "photos": [
-   "Instagram smartphone",
-   "",
-   ""
+   "European Commission Berlaymont",
+   "European Union flags Brussels",
+   "European Parliament Strasbourg"
   ],
   "slides": [
-   "Instagram amplió a las fotos realistas la obligación de etiquetar el contenido hecho con IA, que ya regía para video y audio. Si no lleva etiqueta, *no se recomendará* a nuevas audiencias. Los dibujos animados y los retoques menores quedan afuera.",
-   "Los perfiles que publiquen una y otra vez sin etiqueta podrán quedar *fuera de recomendaciones* con todo su contenido. Los creadores recibirán un aviso y podrán pedir una revisión. Meta admite que su detección *no es perfecta*: puede equivocarse o dejar pasar contenido."
+   "Desde el 2 de diciembre, la Unión Europea *prohíbe los sistemas de IA que generan desnudos* o escenas sexuales de personas reales sin su consentimiento. Alcanza imágenes, videos y audios realistas, y basta con crearlos aunque no se compartan.",
+   "El veto se suma a la Ley de IA europea, con *multas de hasta 35 millones de euros* o el 7% de la facturación mundial. Llega tras la polémica por los desnudos falsos creados con Grok, el chatbot de Elon Musk."
   ],
-  "caption": "📱 Instagram dejará de recomendar el contenido realista hecho con IA que no esté etiquetado.\n\nMeta anunció que toda imagen, video o audio generado con IA que pueda confundirse con algo real debe llevar etiqueta. Si no la tiene, no se recomendará a nuevas audiencias. Y los perfiles que lo hagan una y otra vez pueden quedar fuera de las recomendaciones. Los dibujos, la animación y los retoques menores no necesitan etiqueta.\n\n¿Y esto a mí qué? Debería ser más fácil saber si lo que ves en tu feed es real. Instagram también sumó hace poco la etiqueta \"Captured with a camera\" para fotos y videos que puede confirmar que salieron de una cámara.\n\n¿Te parece bien que solo le bajen el alcance a quien no etiqueta su IA, o deberían borrar esas publicaciones?\n\nFuente: TechCrunch, The Verge\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "⚖️ Europa acaba de prohibir los sistemas de IA que desnudan a personas sin su permiso.\n\nDesde este 2 de diciembre, la Unión Europea veta la inteligencia artificial que genera imágenes, videos o audios sexuales de una persona identificable sin su consentimiento. La regla se suma a la Ley de IA europea, con multas de hasta 35 millones de euros o el 7% de la facturación mundial.\n\n¿Y esto a mí qué? Que generar con IA un desnudo falso de alguien queda prohibido en la UE aunque nunca se comparta. Llega tras la polémica por Grok. La Comisión Europea pidió información a Apple, Google y Meta sobre cómo evitan su difusión, sin que implique infracción.\n\n¿Debería tu país copiar esta prohibición o alcanza con las leyes que ya existen?\n\nFuente: Rosario3, Elonce, BAE Negocios, Movilzona\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Instagram",
-   "InteligenciaArtificial",
-   "Deepfakes"
+   "UnionEuropea",
+   "Deepfakes",
+   "LeyDeIA"
   ],
   "image_prompts": [
-   "3D illustration of a glowing smartphone floating above a dark purple background, its blank screen split between a realistic landscape photo and a pixelated synthetic copy, a small blank tag icon hanging from the corner, soft neon lighting",
-   "3D illustration of a conveyor belt of floating photo frames, some passing through a glowing scanner gate while unlabeled frames drop into a dim side chute, isometric view, cool blue and magenta lighting, clean minimal style",
-   "3D illustration close-up of a magnifying glass hovering over a grid of blank photo cards, one card revealing a subtle digital wireframe beneath its surface, shallow depth of field, moody violet tones, no text"
+   "A glowing blue shield with a circle of golden stars protecting a stack of floating photo frames, digital particles dissolving around it, 3D illustration, soft studio lighting, deep navy background, cinematic composition, no text.",
+   "Close-up of a smartphone on a dark desk with a large red prohibition symbol hovering above blurred abstract image thumbnails, a small padlock beside it, 3D illustration, dramatic rim lighting, purple and blue tones, no text.",
+   "Wide view of a modern glass parliament building made of glowing translucent blocks, a giant gavel resting on a pedestal in front, floating data streams around it, 3D illustration, evening light, no people, no text."
   ],
   "reel_script": [
-   "Si subes imágenes realistas hechas con IA sin etiquetarlas, Instagram dejará de recomendarlas.",
-   "Meta exige una *etiqueta* en todo contenido de IA que parezca real. Sin ella, no se recomendará a nuevas audiencias. Dibujos y retoques menores quedan fuera.",
-   "Quien lo haga una y otra vez puede quedar fuera de las recomendaciones con todo su perfil. Ver qué es *real* debería ser más fácil, pero Meta admite que puede fallar."
+   "Crear un desnudo falso con IA ya está prohibido en la Unión Europea.",
+   "Desde el 2 de diciembre, la Unión Europea veta los sistemas de IA que generan *desnudos falsos* de personas reales. Las multas llegan a 35 millones de euros.",
+   "Basta con *crear* la imagen, aunque nunca se comparta. Tras la polémica de Grok, la Comisión Europea pidió información a Apple, Google y Meta sobre estas herramientas."
   ]
  },
- "caption": "📱 Instagram dejará de recomendar el contenido realista hecho con IA que no esté etiquetado.\n\nMeta anunció que toda imagen, video o audio generado con IA que pueda confundirse con algo real debe llevar etiqueta. Si no la tiene, no se recomendará a nuevas audiencias. Y los perfiles que lo hagan una y otra vez pueden quedar fuera de las recomendaciones. Los dibujos, la animación y los retoques menores no necesitan etiqueta.\n\n¿Y esto a mí qué? Debería ser más fácil saber si lo que ves en tu feed es real. Instagram también sumó hace poco la etiqueta \"Captured with a camera\" para fotos y videos que puede confirmar que salieron de una cámara.\n\n¿Te parece bien que solo le bajen el alcance a quien no etiqueta su IA, o deberían borrar esas publicaciones?\n\nFuente: TechCrunch, The Verge\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#Instagram #InteligenciaArtificial #Deepfakes",
+ "caption": "⚖️ Europa acaba de prohibir los sistemas de IA que desnudan a personas sin su permiso.\n\nDesde este 2 de diciembre, la Unión Europea veta la inteligencia artificial que genera imágenes, videos o audios sexuales de una persona identificable sin su consentimiento. La regla se suma a la Ley de IA europea, con multas de hasta 35 millones de euros o el 7% de la facturación mundial.\n\n¿Y esto a mí qué? Que generar con IA un desnudo falso de alguien queda prohibido en la UE aunque nunca se comparta. Llega tras la polémica por Grok. La Comisión Europea pidió información a Apple, Google y Meta sobre cómo evitan su difusión, sin que implique infracción.\n\n¿Debería tu país copiar esta prohibición o alcanza con las leyes que ya existen?\n\nFuente: Rosario3, Elonce, BAE Negocios, Movilzona\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: FrDr / Wikimedia Commons (CC BY-SA 4.0)\n\n#UnionEuropea #Deepfakes #LeyDeIA",
  "slides": [
-  "posts/20261202-1344/slide_1.jpg",
-  "posts/20261202-1344/slide_2.jpg",
-  "posts/20261202-1344/slide_3.jpg",
-  "posts/20261202-1344/slide_4.jpg"
+  "posts/20261202-1454/slide_1.jpg",
+  "posts/20261202-1454/slide_2.jpg",
+  "posts/20261202-1454/slide_3.jpg",
+  "posts/20261202-1454/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-   "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-   "source": "TechCrunch"
+   "title": "La Unión Europea prohibió los sistemas de inteligencia artificial que generan desnudos sin consentimiento",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQUQxRUgyYm91emFmdU16U19teW9wZi1pc05vcW0zY2U1WXBrOVM0WGpfbVJvRjIweUFPOF9CR290YnV0V0FtbGk5RGRDb290OFYwV2dHSGVvZEVqdG5pVGlVTXprWUtPWXRaSWxRVGhVSk5BVDF4UkppSDBsU1I3bjJ3QjNvOVd4d1NFcGlISE5MSWNhR3lSNU9Gc0ctR19HVnZYT2MwZXdhZUp4dGpLN2lPQ0I2T0lRamFJTVBkT1haSElfQjltQWRmTVE0a29QQ2prMXpldDV3bURBdkFaNDNQN1lXWkFaa25VR3ZHNXVhWEdaYjBZRjNONWLSAfwBQVVfeXFMTUFEMUVIMmJvdXphZnVNelNfbXlvcGYtaXNOb3FtM2NlNVlwazlTNFhqX21Sb0YyMHlBTzhfQkdvdGJ1dFdBbWxpOURkQ29vdDhWMFdnR0hlb2RFanRuaVRpVU16a1lLT1l0WklsUVRoVUpOQVQxeFJKaUgwbFNSN24yd0IzbzlXeHdTRXBpSEhOTEljYUd5UjVPRnNHLUdfR1Z2WE9jMGV3YWVKeHRqSzdpT0NCNk9JUWphSU1QZE9YWkhJX0I5bUFkZk1RNGtvUENqazF6ZXQ1d21EQXZBWjQzUDdZV1pBWmtuVUd2RzV1YVhHWmIwWUYzTjVi?oc=5",
+   "source": "Rosario3"
   },
   {
-   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-   "source": "The Verge"
+   "title": "La Unión Europea prohibió los sistemas de inteligencia artificial que generan imágenes sexuales sin consentimiento",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNV3RHN2t2VGtJRUxBdEt0ZURsOGpjZFI1Tjhqck9YSTl4clRfOFBfTUF0OTJGMUkxanlVQ3ljbGszUk5vZDFsNzdoZGZEcUsxT3NVcjUweW1mc3d5V1hMTzZLQ3AwdldCVTBENFV1alh5ekVqRW00TG9sdlFCdk1BUmh2VHhvbDllX19XaXdRZXJFYXpaZFhSazRvSGNfQUwxcEpyUlJMWWYwdFlacTBSdENJeVBNc2p1aXNUNGtNOTNxVmtudTd3SWY3RkxYZmdJSHFJa1ZZN21zdk1XamRNdFdEaC1BNmtsVENyMXRB0gHeAUFVX3lxTFBRRDJCUldBaDBfRDVIR1plTkxaX2dXc0R4UTBSemFELU4weVFFeF9VYldhQ2NGYjlLNHBTUndtWEI5ellFUEdEajZ2M1hHWUNBWHBaU01uQ21uNG1CZm9mcnh4dHE2d1JfRndaeUFzMFlIY2h1VUhmR3I4aGJZUExLYklRVDVKMXlMMFo1TlI3S3JiWWY5UW5ZT0ozUGhkYVctVmpWbU4yb0hFOG1UQllLZXBIQ25udTFMM2FOekZ3OGpYT1ZacUMtNk9veUc4Ny1pb1d4TDJjY25XTVhJdw?oc=5",
+   "source": "Elonce.com"
   }
  ]
 }
