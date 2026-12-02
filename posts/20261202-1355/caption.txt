@@ -1,0 +1,16 @@
+⌚ Claude, la IA de Anthropic, ya tiene app para el Apple Watch: le hablas desde la muñeca y te responde por voz.
+
+La app permite conversar con la voz, retomar chats anteriores y cambiar la voz, el idioma y la velocidad. Cuando Claude necesita hacer algo, como enviar un mensaje, el reloj te pide permiso: permitir una vez, siempre o rechazar. También puede leer tu calendario, tus recordatorios y tu ubicación si lo autorizas.
+
+Está en los planes gratis y de pago, y funciona sin el iPhone cerca con wifi o datos. Necesitas watchOS 26 o posterior (en Enterprise viene desactivada por defecto). Según Hipertextual, Claude se adelantó a ChatGPT en llegar al reloj.
+
+¿Le preguntarías algo a una IA desde el reloj en plena calle o te daría vergüenza?
+
+Fuente: Hipertextual, Infobae
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: MIKI Yoshihito / Wikimedia Commons (CC BY 2.0)
+📸 Foto: Pangalau / Wikimedia Commons (CC BY-SA 4.0)
+
+#Claude #AppleWatch #Anthropic

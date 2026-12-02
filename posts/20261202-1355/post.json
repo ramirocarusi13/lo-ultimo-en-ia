@@ -1,0 +1,54 @@
+{
+ "id": "20261202-1355",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "*CLAUDE* LLEGA AL *APPLE WATCH*: LE HABLAS DESDE LA MUÑECA",
+  "badge": "Claude",
+  "photos": [
+   "Apple Watch",
+   "Apple Watch Ultra",
+   ""
+  ],
+  "slides": [
+   "Anthropic lanzó la app de *Claude para Apple Watch*: permite conversar con la IA *usando la voz* desde la muñeca. Guarda el historial de chats, deja cambiar la voz, el idioma y la velocidad, y aprobar o rechazar acciones desde el reloj.",
+   "Está disponible *en planes gratis y de pago*, con watchOS 26 o posterior. Funciona *sin el iPhone cerca* si el reloj tiene wifi o datos, aunque cada 14 días pide acercarlo para volver a iniciar sesión. Según Hipertextual, se adelantó a ChatGPT."
+  ],
+  "caption": "⌚ Claude, la IA de Anthropic, ya tiene app para el Apple Watch: le hablas desde la muñeca y te responde por voz.\n\nLa app permite conversar con la voz, retomar chats anteriores y cambiar la voz, el idioma y la velocidad. Cuando Claude necesita hacer algo, como enviar un mensaje, el reloj te pide permiso: permitir una vez, siempre o rechazar. También puede leer tu calendario, tus recordatorios y tu ubicación si lo autorizas.\n\nEstá en los planes gratis y de pago, y funciona sin el iPhone cerca con wifi o datos. Necesitas watchOS 26 o posterior (en Enterprise viene desactivada por defecto). Según Hipertextual, Claude se adelantó a ChatGPT en llegar al reloj.\n\n¿Le preguntarías algo a una IA desde el reloj en plena calle o te daría vergüenza?\n\nFuente: Hipertextual, Infobae\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Claude",
+   "AppleWatch",
+   "Anthropic"
+  ],
+  "image_prompts": [
+   "3D illustration of a sleek smartwatch resting on a soft rounded pedestal, a glowing abstract sound wave rising from its blank dark screen, soft purple and orange neon lighting, dark gradient background, close-up, no text, no logos",
+   "3D illustration of floating translucent speech bubbles made of light orbiting a small smartwatch, tiny calendar, bell and map pin icons drifting around it, isometric view, pastel colors, clean studio background, no letters, no logos",
+   "3D illustration of a smartwatch and a smartphone far apart on a long minimalist table, a glowing wireless wave arc connecting the watch to a small cloud above, cinematic wide angle, teal and gold lighting, no text, no logos"
+  ],
+  "reel_script": [
+   "Claude llegó al Apple Watch antes que ChatGPT, según Hipertextual.",
+   "Anthropic lanzó la app de Claude para *Apple Watch*. Le hablas con la voz y retomas tus chats. También apruebas o rechazas acciones desde el reloj.",
+   "Está en los planes *gratis y de pago*. Funciona con wifi o datos aunque el iPhone no esté cerca, y cada 14 días pide acercarlo."
+  ]
+ },
+ "caption": "⌚ Claude, la IA de Anthropic, ya tiene app para el Apple Watch: le hablas desde la muñeca y te responde por voz.\n\nLa app permite conversar con la voz, retomar chats anteriores y cambiar la voz, el idioma y la velocidad. Cuando Claude necesita hacer algo, como enviar un mensaje, el reloj te pide permiso: permitir una vez, siempre o rechazar. También puede leer tu calendario, tus recordatorios y tu ubicación si lo autorizas.\n\nEstá en los planes gratis y de pago, y funciona sin el iPhone cerca con wifi o datos. Necesitas watchOS 26 o posterior (en Enterprise viene desactivada por defecto). Según Hipertextual, Claude se adelantó a ChatGPT en llegar al reloj.\n\n¿Le preguntarías algo a una IA desde el reloj en plena calle o te daría vergüenza?\n\nFuente: Hipertextual, Infobae\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: MIKI Yoshihito / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Pangalau / Wikimedia Commons (CC BY-SA 4.0)\n\n#Claude #AppleWatch #Anthropic",
+ "slides": [
+  "posts/20261202-1355/slide_1.jpg",
+  "posts/20261202-1355/slide_2.jpg",
+  "posts/20261202-1355/slide_3.jpg",
+  "posts/20261202-1355/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
+   "link": "https://hipertextual.com/inteligencia-artificial/claude-app-para-apple-watch/",
+   "source": "Hipertextual"
+  },
+  {
+   "title": "Cómo usar Claude en el Apple Watch: requisitos, activación y permisos para hablar con el asistente desde la muñeca",
+   "link": "https://www.infobae.com/tecno/2026/12/02/como-usar-claude-en-el-apple-watch-requisitos-activacion-y-permisos-para-hablar-con-el-asistente-desde-la-muneca/",
+   "source": "Infobae"
+  }
+ ]
+}

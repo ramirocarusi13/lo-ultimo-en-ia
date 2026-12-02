@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://www.engadget.com/2319280/google-pixel-tag-review/",
-  "https://9to5google.com/2026/11/17/pixel-tag-coming-to-europe-leak-says/",
   "https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/",
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSS1jZVhGcHo5bUV2U1RFTmhhaVpURXhZSXVwcFUxYkpLcHAzUG1yclpmNmxkQVR3SS1ndWprbGdZYThiRm12b2lMWmkzaUliVWRCSUs0QkVpZGFUUVQtUm9MUzg5QkhQaDlEcmVfakwzUE5yY0xNdUZOZkVxYTltMXRWbXBCb1pjZ0V2cll3bmtYRE1HQVZzbno0UWd1Q0tkd2hYWkFhSERSUGZjaldCdldaa2FsX2gyYmFIQzFkUQ?oc=5",
   "https://www.engadget.com/2319193/unified-disney-plus-and-hulu-app-is-set-to-arrive-in-december/",
@@ -999,7 +997,9 @@
   "https://huggingface.co/blog/allenai/molmoweb2",
   "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
   "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWUFDeHhocEZlUzRPQTJHT3NGbTd1Rm5lWHFxVUEyQkxXeHdBVzFpZVNrbWtOVUZkOTRNQXN4YlR1NFF1VlNnek53bUVWUW12WFBFZnhJNWMzamRWMVFUN3ZFN1hIMjNMN1JIal8xcXVMMDczMXB2dGx0RzNkOGtuSUs3cjBzZDVqWWRXU1dleFRGNm4zSS1MVTl6ZTd2UVNjclVYXw?oc=5"
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWUFDeHhocEZlUzRPQTJHT3NGbTd1Rm5lWHFxVUEyQkxXeHdBVzFpZVNrbWtOVUZkOTRNQXN4YlR1NFF1VlNnek53bUVWUW12WFBFZnhJNWMzamRWMVFUN3ZFN1hIMjNMN1JIal8xcXVMMDczMXB2dGx0RzNkOGtuSUs3cjBzZDVqWWRXU1dleFRGNm4zSS1MVTl6ZTd2UVNjclVYXw?oc=5",
+  "https://hipertextual.com/inteligencia-artificial/claude-app-para-apple-watch/",
+  "https://www.infobae.com/tecno/2026/12/02/como-usar-claude-en-el-apple-watch-requisitos-activacion-y-permisos-para-hablar-con-el-asistente-desde-la-muneca/"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1456,7 +1456,8 @@
   "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
   "OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability",
   "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-  "Instagram cracks down on undisclosed realistic AI-generated content"
+  "Instagram cracks down on undisclosed realistic AI-generated content",
+  "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch"
  ],
  "history": [
   {
@@ -4183,6 +4184,12 @@
    "at": 1796230540,
    "permalink": null,
    "kind": "skip"
+  },
+  {
+   "title": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
+   "at": 1796231024,
+   "permalink": null,
+   "kind": "post"
   }
  ]
 }

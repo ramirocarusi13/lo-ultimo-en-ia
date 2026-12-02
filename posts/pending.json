@@ -1,54 +1,54 @@
 {
- "id": "20261202-1344",
+ "id": "20261202-1355",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "INSTAGRAM SACA DE RECOMENDACIONES LA *IA REALISTA* QUE NO TENGA *ETIQUETA*",
-  "badge": "Instagram",
+  "headline": "*CLAUDE* LLEGA AL *APPLE WATCH*: LE HABLAS DESDE LA MUÑECA",
+  "badge": "Claude",
   "photos": [
-   "Instagram smartphone",
-   "Meta headquarters",
+   "Apple Watch",
+   "Apple Watch Ultra",
    ""
   ],
   "slides": [
-   "Instagram amplió a las fotos realistas la obligación de etiquetar el contenido hecho con IA, que ya regía para video y audio. Si no lleva etiqueta, *no se recomendará* a nuevas audiencias. Los dibujos animados y los retoques menores quedan afuera.",
-   "Los perfiles que publiquen una y otra vez sin etiqueta podrán quedar *fuera de recomendaciones* con todo su contenido. Los creadores recibirán un aviso y podrán pedir una revisión. Meta admite que su detección *no es perfecta*: puede equivocarse o dejar pasar contenido."
+   "Anthropic lanzó la app de *Claude para Apple Watch*: permite conversar con la IA *usando la voz* desde la muñeca. Guarda el historial de chats, deja cambiar la voz, el idioma y la velocidad, y aprobar o rechazar acciones desde el reloj.",
+   "Está disponible *en planes gratis y de pago*, con watchOS 26 o posterior. Funciona *sin el iPhone cerca* si el reloj tiene wifi o datos, aunque cada 14 días pide acercarlo para volver a iniciar sesión. Según Hipertextual, se adelantó a ChatGPT."
   ],
-  "caption": "📱 Instagram dejará de recomendar el contenido realista hecho con IA que no esté etiquetado.\n\nMeta anunció que toda imagen, video o audio generado con IA que pueda confundirse con algo real debe llevar etiqueta. Si no la tiene, no se recomendará a nuevas audiencias. Y los perfiles que lo hagan una y otra vez pueden quedar fuera de las recomendaciones. Los dibujos, la animación y los retoques menores no necesitan etiqueta.\n\n¿Y esto a mí qué? Debería ser más fácil saber si lo que ves en tu feed es real. Instagram también sumó hace poco la etiqueta \"Captured with a camera\" para fotos y videos que puede confirmar que salieron de una cámara.\n\n¿Te parece bien que solo le bajen el alcance a quien no etiqueta su IA, o deberían borrar esas publicaciones?\n\nFuente: TechCrunch, The Verge\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "⌚ Claude, la IA de Anthropic, ya tiene app para el Apple Watch: le hablas desde la muñeca y te responde por voz.\n\nLa app permite conversar con la voz, retomar chats anteriores y cambiar la voz, el idioma y la velocidad. Cuando Claude necesita hacer algo, como enviar un mensaje, el reloj te pide permiso: permitir una vez, siempre o rechazar. También puede leer tu calendario, tus recordatorios y tu ubicación si lo autorizas.\n\nEstá en los planes gratis y de pago, y funciona sin el iPhone cerca con wifi o datos. Necesitas watchOS 26 o posterior (en Enterprise viene desactivada por defecto). Según Hipertextual, Claude se adelantó a ChatGPT en llegar al reloj.\n\n¿Le preguntarías algo a una IA desde el reloj en plena calle o te daría vergüenza?\n\nFuente: Hipertextual, Infobae\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Instagram",
-   "InteligenciaArtificial",
-   "Deepfakes"
+   "Claude",
+   "AppleWatch",
+   "Anthropic"
   ],
   "image_prompts": [
-   "3D illustration of a glowing smartphone floating above a dark purple background, its blank screen split between a realistic landscape photo and a pixelated synthetic copy, a small blank tag icon hanging from the corner, soft neon lighting",
-   "3D illustration of a conveyor belt of floating photo frames, some passing through a glowing scanner gate while unlabeled frames drop into a dim side chute, isometric view, cool blue and magenta lighting, clean minimal style",
-   "3D illustration close-up of a magnifying glass hovering over a grid of blank photo cards, one card revealing a subtle digital wireframe beneath its surface, shallow depth of field, moody violet tones, no text"
+   "3D illustration of a sleek smartwatch resting on a soft rounded pedestal, a glowing abstract sound wave rising from its blank dark screen, soft purple and orange neon lighting, dark gradient background, close-up, no text, no logos",
+   "3D illustration of floating translucent speech bubbles made of light orbiting a small smartwatch, tiny calendar, bell and map pin icons drifting around it, isometric view, pastel colors, clean studio background, no letters, no logos",
+   "3D illustration of a smartwatch and a smartphone far apart on a long minimalist table, a glowing wireless wave arc connecting the watch to a small cloud above, cinematic wide angle, teal and gold lighting, no text, no logos"
   ],
   "reel_script": [
-   "Si subes imágenes realistas hechas con IA sin etiquetarlas, Instagram dejará de recomendarlas.",
-   "Meta exige una *etiqueta* en todo contenido de IA que parezca real. Sin ella, no se recomendará a nuevas audiencias. Dibujos y retoques menores quedan fuera.",
-   "Quien lo haga una y otra vez puede quedar fuera de las recomendaciones con todo su perfil. Ver qué es *real* debería ser más fácil, pero Meta admite que puede fallar."
+   "Claude llegó al Apple Watch antes que ChatGPT, según Hipertextual.",
+   "Anthropic lanzó la app de Claude para *Apple Watch*. Le hablas con la voz y retomas tus chats. También apruebas o rechazas acciones desde el reloj.",
+   "Está en los planes *gratis y de pago*. Funciona con wifi o datos aunque el iPhone no esté cerca, y cada 14 días pide acercarlo."
   ]
  },
- "caption": "📱 Instagram dejará de recomendar el contenido realista hecho con IA que no esté etiquetado.\n\nMeta anunció que toda imagen, video o audio generado con IA que pueda confundirse con algo real debe llevar etiqueta. Si no la tiene, no se recomendará a nuevas audiencias. Y los perfiles que lo hagan una y otra vez pueden quedar fuera de las recomendaciones. Los dibujos, la animación y los retoques menores no necesitan etiqueta.\n\n¿Y esto a mí qué? Debería ser más fácil saber si lo que ves en tu feed es real. Instagram también sumó hace poco la etiqueta \"Captured with a camera\" para fotos y videos que puede confirmar que salieron de una cámara.\n\n¿Te parece bien que solo le bajen el alcance a quien no etiqueta su IA, o deberían borrar esas publicaciones?\n\nFuente: TechCrunch, The Verge\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Nokia621 / Wikimedia Commons (CC BY-SA 4.0)\n\n#Instagram #InteligenciaArtificial #Deepfakes",
+ "caption": "⌚ Claude, la IA de Anthropic, ya tiene app para el Apple Watch: le hablas desde la muñeca y te responde por voz.\n\nLa app permite conversar con la voz, retomar chats anteriores y cambiar la voz, el idioma y la velocidad. Cuando Claude necesita hacer algo, como enviar un mensaje, el reloj te pide permiso: permitir una vez, siempre o rechazar. También puede leer tu calendario, tus recordatorios y tu ubicación si lo autorizas.\n\nEstá en los planes gratis y de pago, y funciona sin el iPhone cerca con wifi o datos. Necesitas watchOS 26 o posterior (en Enterprise viene desactivada por defecto). Según Hipertextual, Claude se adelantó a ChatGPT en llegar al reloj.\n\n¿Le preguntarías algo a una IA desde el reloj en plena calle o te daría vergüenza?\n\nFuente: Hipertextual, Infobae\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: MIKI Yoshihito / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Pangalau / Wikimedia Commons (CC BY-SA 4.0)\n\n#Claude #AppleWatch #Anthropic",
  "slides": [
-  "posts/20261202-1344/slide_1.jpg",
-  "posts/20261202-1344/slide_2.jpg",
-  "posts/20261202-1344/slide_3.jpg",
-  "posts/20261202-1344/slide_4.jpg"
+  "posts/20261202-1355/slide_1.jpg",
+  "posts/20261202-1355/slide_2.jpg",
+  "posts/20261202-1355/slide_3.jpg",
+  "posts/20261202-1355/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-   "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-   "source": "TechCrunch"
+   "title": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
+   "link": "https://hipertextual.com/inteligencia-artificial/claude-app-para-apple-watch/",
+   "source": "Hipertextual"
   },
   {
-   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-   "source": "The Verge"
+   "title": "Cómo usar Claude en el Apple Watch: requisitos, activación y permisos para hablar con el asistente desde la muñeca",
+   "link": "https://www.infobae.com/tecno/2026/12/02/como-usar-claude-en-el-apple-watch-requisitos-activacion-y-permisos-para-hablar-con-el-asistente-desde-la-muneca/",
+   "source": "Infobae"
   }
  ]
 }
