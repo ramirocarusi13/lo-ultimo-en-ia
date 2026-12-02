@@ -8,3 +8,12 @@
 - **Editor de estilo:** CAMBIOS, 7/10. Caption de 179 a 148 palabras; pregunta más corta; mismo ajuste de titular.
 - **Guionista de Reels:** CAMBIOS, gancho 6/10. Se tomó el cierre "Ahora lo decidirá un juez"; su gancho propuesto se descartó porque distorsionaba el hecho.
 - **Cazador de videos:** sin clips con licencia libre relacionados con la noticia → va como carrusel (sin Reel).
+
+## Después del armado
+- **Productor:** CARRUSEL (noticia legal, sin video real → sin Reel).
+- **Director de arte:** CAMBIOS, 5/10 → las 2 fotos reales no ilustraban la noticia (auto de Street View y placa madre de una notebook HP). Textos y diseño OK.
+- **Cambios aplicados:** portada → foto del cartel de Google en Mountain View (Carol M. Highsmith, dominio público); slide 2 → ilustración 3D (balanza con libros y orbe de luz). Rearmado 1 vez.
+- **Ojo:** en la portada se ve de fondo a un peatón anónimo de perfil (chico, no identificado). Revisalo antes de subir.
+
+**Etiqueta de IA:** no (los slides 2 y 3 son ilustraciones 3D, no fotos realistas).
+**Veredicto del jefe de redacción:** listo para revisar; confianza alta (Engadget + Claims Journal).

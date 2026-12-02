@@ -1,0 +1,54 @@
+{
+ "id": "20261202-1014",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "UBER YA LLEVA PASAJEROS EN TAXIS *SIN CONDUCTOR* EN *LAS VEGAS*",
+  "badge": "Uber",
+  "photos": [
+   "Motional robotaxi",
+   "Hyundai Ioniq 5",
+   "Las Vegas Strip"
+  ],
+  "slides": [
+   "Desde este miércoles, Motional, la empresa de autos autónomos controlada por Hyundai, ofrece viajes *sin nadie al volante* en Las Vegas con la app de Uber. Usa un Hyundai Ioniq 5 y *no cuesta más* que un viaje común.",
+   "Las Vegas es la *primera ciudad de EE.UU.* con dos robotaxis sin conductor en Uber: Motional y Zoox, de Amazon. Nevada aprobó permisos para *hasta 7.000 robotaxis* de Tesla, Uber y Waymo en total, aunque los expertos dudan de que lleguen a tanto."
+  ],
+  "caption": "🚗 En Las Vegas, tu Uber ya puede llegar sin nadie al volante.\n\nDesde este miércoles, Motional, la empresa controlada por Hyundai, opera robotaxis sin conductor en la app de Uber. Son Hyundai Ioniq 5 y no cuestan más que un viaje común. Si te toca uno, puedes aceptarlo o pedir un chofer humano. Por ahora la flota es chica y usa puntos fijos de recogida.\n\n¿Y esto a mí qué? Los taxis sin conductor dejan de ser una prueba y entran en la app de todos los días. Nevada aprobó permisos para hasta 7.000 robotaxis de Tesla, Uber y Waymo en total, aunque nadie espera llegar a tanto pronto.\n\nSi en tu próximo Uber te toca un auto sin conductor, ¿lo aceptas o pides un chofer humano?\n\nFuente: The New York Times, TechCrunch.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Uber",
+   "Motional",
+   "robotaxi"
+  ],
+  "image_prompts": [
+   "3D illustration of a sleek white electric car driving alone at night along a glowing desert city boulevard full of neon lights, empty driver seat visible through the window, soft reflections on the road, wide cinematic angle",
+   "3D illustration close-up of an empty car interior with a steering wheel and no driver, a blank glowing touchscreen on the dashboard, warm city lights blurred outside the windows, calm futuristic mood, clean render",
+   "3D illustration top-down view of a stylized city map with small autonomous cars following glowing route lines toward pickup pins, neon night palette in purple and teal, minimalist toy-like style, no text"
+  ],
+  "reel_script": [
+   "En Las Vegas, tu Uber ya puede llegar sin nadie al volante.",
+   "*Motional*, la empresa controlada por Hyundai, estrena viajes sin conductor dentro de la app de Uber. Es un Ioniq 5 y cuesta lo mismo que un viaje común.",
+   "Las Vegas es la primera ciudad de Estados Unidos con dos servicios así en Uber. Nevada permitió hasta *7.000 robotaxis* entre tres empresas. El taxi sin chofer deja de ser prueba."
+  ]
+ },
+ "caption": "🚗 En Las Vegas, tu Uber ya puede llegar sin nadie al volante.\n\nDesde este miércoles, Motional, la empresa controlada por Hyundai, opera robotaxis sin conductor en la app de Uber. Son Hyundai Ioniq 5 y no cuestan más que un viaje común. Si te toca uno, puedes aceptarlo o pedir un chofer humano. Por ahora la flota es chica y usa puntos fijos de recogida.\n\n¿Y esto a mí qué? Los taxis sin conductor dejan de ser una prueba y entran en la app de todos los días. Nevada aprobó permisos para hasta 7.000 robotaxis de Tesla, Uber y Waymo en total, aunque nadie espera llegar a tanto pronto.\n\nSi en tu próximo Uber te toca un auto sin conductor, ¿lo aceptas o pides un chofer humano?\n\nFuente: The New York Times, TechCrunch.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Dinkun Chen / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Allen Lubitz / Wikimedia Commons (Public domain)\n\n#Uber #Motional #robotaxi",
+ "slides": [
+  "posts/20261202-1014/slide_1.jpg",
+  "posts/20261202-1014/slide_2.jpg",
+  "posts/20261202-1014/slide_3.jpg",
+  "posts/20261202-1014/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+   "link": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+   "source": "The New York Times"
+  },
+  {
+   "title": "Motional goes driverless in Las Vegas",
+   "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+   "source": "TechCrunch"
+  }
+ ]
+}
