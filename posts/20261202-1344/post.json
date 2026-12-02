@@ -1,0 +1,54 @@
+{
+ "id": "20261202-1344",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "INSTAGRAM SACA DE RECOMENDACIONES LA *IA REALISTA* QUE NO TENGA *ETIQUETA*",
+  "badge": "Instagram",
+  "photos": [
+   "Instagram smartphone",
+   "Meta headquarters",
+   ""
+  ],
+  "slides": [
+   "Instagram amplió a las fotos realistas la obligación de etiquetar el contenido hecho con IA, que ya regía para video y audio. Si no lleva etiqueta, *no se recomendará* a nuevas audiencias. Los dibujos animados y los retoques menores quedan afuera.",
+   "Los perfiles que publiquen una y otra vez sin etiqueta podrán quedar *fuera de recomendaciones* con todo su contenido. Los creadores recibirán un aviso y podrán pedir una revisión. Meta admite que su detección *no es perfecta*: puede equivocarse o dejar pasar contenido."
+  ],
+  "caption": "📱 Instagram dejará de recomendar el contenido realista hecho con IA que no esté etiquetado.\n\nMeta anunció que toda imagen, video o audio generado con IA que pueda confundirse con algo real debe llevar etiqueta. Si no la tiene, no se recomendará a nuevas audiencias. Y los perfiles que lo hagan una y otra vez pueden quedar fuera de las recomendaciones. Los dibujos, la animación y los retoques menores no necesitan etiqueta.\n\n¿Y esto a mí qué? Debería ser más fácil saber si lo que ves en tu feed es real. Instagram también sumó hace poco la etiqueta \"Captured with a camera\" para fotos y videos que puede confirmar que salieron de una cámara.\n\n¿Te parece bien que solo le bajen el alcance a quien no etiqueta su IA, o deberían borrar esas publicaciones?\n\nFuente: TechCrunch, The Verge\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Instagram",
+   "InteligenciaArtificial",
+   "Deepfakes"
+  ],
+  "image_prompts": [
+   "3D illustration of a glowing smartphone floating above a dark purple background, its blank screen split between a realistic landscape photo and a pixelated synthetic copy, a small blank tag icon hanging from the corner, soft neon lighting",
+   "3D illustration of a conveyor belt of floating photo frames, some passing through a glowing scanner gate while unlabeled frames drop into a dim side chute, isometric view, cool blue and magenta lighting, clean minimal style",
+   "3D illustration close-up of a magnifying glass hovering over a grid of blank photo cards, one card revealing a subtle digital wireframe beneath its surface, shallow depth of field, moody violet tones, no text"
+  ],
+  "reel_script": [
+   "Si subes imágenes realistas hechas con IA sin etiquetarlas, Instagram dejará de recomendarlas.",
+   "Meta exige una *etiqueta* en todo contenido de IA que parezca real. Sin ella, no se recomendará a nuevas audiencias. Dibujos y retoques menores quedan fuera.",
+   "Quien lo haga una y otra vez puede quedar fuera de las recomendaciones con todo su perfil. Ver qué es *real* debería ser más fácil, pero Meta admite que puede fallar."
+  ]
+ },
+ "caption": "📱 Instagram dejará de recomendar el contenido realista hecho con IA que no esté etiquetado.\n\nMeta anunció que toda imagen, video o audio generado con IA que pueda confundirse con algo real debe llevar etiqueta. Si no la tiene, no se recomendará a nuevas audiencias. Y los perfiles que lo hagan una y otra vez pueden quedar fuera de las recomendaciones. Los dibujos, la animación y los retoques menores no necesitan etiqueta.\n\n¿Y esto a mí qué? Debería ser más fácil saber si lo que ves en tu feed es real. Instagram también sumó hace poco la etiqueta \"Captured with a camera\" para fotos y videos que puede confirmar que salieron de una cámara.\n\n¿Te parece bien que solo le bajen el alcance a quien no etiqueta su IA, o deberían borrar esas publicaciones?\n\nFuente: TechCrunch, The Verge\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Nokia621 / Wikimedia Commons (CC BY-SA 4.0)\n\n#Instagram #InteligenciaArtificial #Deepfakes",
+ "slides": [
+  "posts/20261202-1344/slide_1.jpg",
+  "posts/20261202-1344/slide_2.jpg",
+  "posts/20261202-1344/slide_3.jpg",
+  "posts/20261202-1344/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "source": "TechCrunch"
+  },
+  {
+   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+   "source": "The Verge"
+  }
+ ]
+}

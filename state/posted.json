@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-  "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc0xpbVB5RmotaFRiWTAybkZ5TzZQaDY1dWQ5YkQzeHhFX0VMekFmeldudFllZm85M2puZkE0cVFOTDdHSEIyVm82cnNKMDhQdml1bk9NbHEySWlFQ1FkQVVOUzUwZHRJTUo1M2ExcUtoUlE2MnNVVDVfY2F4V1BxbXlEUHVVakhIZTBCaG5IQlJ5V2RnX3ZIQUltdDdLMHRLQ0NzT2prenFSbTU0QlJ1QXFiNkRfOUVjQ1h3cVZ4TV9nWDFfMEx1RktjR04?oc=5",
-  "https://www.genbeta.com/actualidad/costco-preve-abrir-nueva-macrotienda-15-000-m2-madrid-asi-famoso-supermercado-estados-unidos-donde-solo-puedes-comprar-tarjeta-socio",
-  "https://www.infobae.com/estados-unidos/2026/11/17/estados-unidos-oficializa-la-investigacion-contra-megaspeed-por-el-presunto-desvio-de-chips-de-nvidia-hacia-china/",
   "https://www.engadget.com/2319280/google-pixel-tag-review/",
   "https://9to5google.com/2026/11/17/pixel-tag-coming-to-europe-leak-says/",
   "https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/",
@@ -999,7 +995,11 @@
   "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/",
   "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
   "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-  "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/"
+  "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+  "https://huggingface.co/blog/allenai/molmoweb2",
+  "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+  "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWUFDeHhocEZlUzRPQTJHT3NGbTd1Rm5lWHFxVUEyQkxXeHdBVzFpZVNrbWtOVUZkOTRNQXN4YlR1NFF1VlNnek53bUVWUW12WFBFZnhJNWMzamRWMVFUN3ZFN1hIMjNMN1JIal8xcXVMMDczMXB2dGx0RzNkOGtuSUs3cjBzZDVqWWRXU1dleFRGNm4zSS1MVTl6ZTd2UVNjclVYXw?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1454,7 +1454,9 @@
   "AWS is making Anthropic Claude available on-premises for the first time",
   "Spotify Wrapped 2026 rolls out with your ‘Audio Twin,’ more – here’s how to access it [Gallery]",
   "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-  "OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability"
+  "OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability",
+  "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "Instagram cracks down on undisclosed realistic AI-generated content"
  ],
  "history": [
   {
@@ -4169,6 +4171,18 @@
    "at": 1796227072,
    "permalink": null,
    "kind": "post"
+  },
+  {
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "at": 1796229913,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "at": 1796230540,
+   "permalink": null,
+   "kind": "skip"
   }
  ]
 }
