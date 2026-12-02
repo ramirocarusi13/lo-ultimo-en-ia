@@ -8,3 +8,6 @@
 - **editor-estilo** — CAMBIOS, 8/10. Caption pasaba de 150 palabras: recortada la frase de requisitos (aplicado, queda en 148).
 - **guionista-reels** — CAMBIOS, gancho 6→8. Aplicado el gancho "llegó antes que ChatGPT" pero con "según Hipertextual" (dato de una sola fuente) y la escena 2 partida; descartado el remate "la pelota está del lado de ChatGPT" (opinión, no está en las notas).
 - **cazador-videos** — sin clips con licencia libre (solo tutoriales, reseñas de terceros y canales de resúmenes). Va como carrusel, sin Reel.
+- **productor** — FORMATO: CARRUSEL (sin clips reales no hay Reel).
+- **director-arte** — OK, 8/10. Texto legible en los 4 slides; fotos de Apple Watch sin personas ni logos; ilustración 3D del slide 3 coherente. Detalle menor no bloqueante: la pastilla "CLAUDE" toca el borde del reloj en la portada.
+- **jefe de redacción** — revisé los slides: correctos. Etiqueta de IA: no (fotos reales de Wikimedia + una ilustración 3D claramente estilizada). Puntaje del equipo: ~8,5/10.
