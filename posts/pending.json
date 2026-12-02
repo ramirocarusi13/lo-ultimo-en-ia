@@ -1,54 +1,49 @@
 {
- "id": "20261202-1634",
+ "id": "20261202-1744",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "GOOGLE PRESENTA *GEMINI 4 LIVE*: EMPIEZA A RESPONDER *3 VECES MÁS RÁPIDO*",
-  "badge": "Gemini",
+  "headline": "EN *CHATGPT* EMPRESARIAL, LA IA QUE RAZONA SE USA *3,5 VECES MÁS*",
+  "badge": "OpenAI",
   "photos": [
+   "OpenAI headquarters",
    "",
-   "",
-   ""
+   "Data center servers"
   ],
   "slides": [
-   "Google presentó *Gemini 4 Live*, su nuevo modelo de voz en tiempo real. Según la empresa, *empieza a responder más de 3 veces más rápido* que la versión anterior: la demora inicial baja de más de un segundo a 0,39 segundos.",
-   "También llegó *Gemini 4 Live Translate*, que inicia traducciones en vivo casi el doble de rápido en más de 70 idiomas. Gemini 4 Live ya mueve la app Gemini y llegará a los *anteojos de audio con Android XR*, que salen la semana próxima."
+   "Un informe de *OpenAI Economic Research* analizó a usuarios de ChatGPT Business y Enterprise. Entre el 20 de abril y el 22 de noviembre, las consultas semanales por usuario a sus modelos de razonamiento más potentes *crecieron 3,5 veces*, frente a 1,4 veces del total.",
+   "Los que más usan estos modelos son los *equipos técnicos*, como ingeniería y sistemas, más que administración o ventas. Y donde GPT-5.6 mejoró más en las pruebas, su uso tendió a crecer más rápido. Eso muestra *dónde la IA encuentra lugar en el trabajo*."
   ],
-  "caption": "🤖 Google presentó Gemini 4 Live, su IA de voz que ahora empieza a responder más de 3 veces más rápido.\n\nSegún Google, la demora antes de que la IA empiece a hablar bajó de más de un segundo a 0,39 segundos. También suma respuestas visuales en tiempo real y ya impulsa las nuevas voces de la app Gemini en Brasil, India y Estados Unidos.\n\nAdemás llegó Gemini 4 Live Translate, que arranca las traducciones en vivo casi el doble de rápido en más de 70 idiomas y mejorará Google Traductor con auriculares y Google Meet.\n\n¿Y esto a mí qué? Hablar con una IA se va a sentir más como una conversación real, sin esas pausas incómodas.\n\n¿Usarías un traductor de voz con IA para hablar con alguien en otro idioma?\n\nFuente: Ars Technica, 9to5Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🧠 En siete meses, los usuarios de ChatGPT en empresas multiplicaron por 3,5 sus consultas semanales a los modelos de razonamiento más potentes.\n\nLo dice un informe de OpenAI Economic Research sobre usuarios de ChatGPT Business y Enterprise, entre el 20 de abril y el 22 de noviembre. En el mismo período, el total de consultas por usuario creció 1,4 veces.\n\nLos equipos técnicos, como ingeniería y sistemas, son los que más usan estos modelos; administración y ventas, menos. Y donde GPT-5.6 mejoró más en las pruebas, el uso tendió a crecer más rápido, aunque la relación es moderada.\n\n¿Y esto a mí qué? Según OpenAI, los usuarios de empresa recurren cada vez más a modelos que razonan, pensados para problemas más difíciles.\n\n¿En tu trabajo ya usas un modelo que razona o sigues con las respuestas rápidas?\n\nFuente: OpenAI\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "GeminiLive",
-   "Google",
-   "AndroidXR"
+   "OpenAI",
+   "ChatGPT",
+   "InteligenciaArtificial"
   ],
   "image_prompts": [
-   "3D illustration of a glowing translucent sound wave bursting out of a sleek floating smartphone, bright speed streaks trailing behind it, deep blue and violet background, soft cinematic lighting, dynamic diagonal angle, no text, no logos, no people",
-   "3D illustration of a pair of minimalist smart glasses floating above a reflective surface, small glowing audio ripples and speech bubbles without letters around the lenses, purple and teal neon lighting, close-up side view, no text, no logos, no people",
-   "3D illustration of two blank speech bubbles connected by a glowing bridge of light over a stylized globe, tiny floating headphones nearby, warm orange and cool blue contrast, wide isometric view, no letters, no text, no logos, no people"
+   "3D illustration of a glowing translucent brain made of circuit lines floating above a stack of office desks, with rising bar columns of light behind it, deep blue and violet palette, soft studio lighting, no text",
+   "3D isometric illustration of a modern office floor where engineering workstations glow brightly while other desks stay dim, thin light streams flowing toward a central server tower, clean minimal style, no text or logos",
+   "3D illustration of an upward curving arrow made of luminous cubes climbing over a calendar-like grid of seven blocks, abstract data particles around it, cool neon colors, dark background, no text or numbers"
   ],
   "reel_script": [
-   "Esta IA de Google ya empieza a hablar en menos de medio segundo.",
-   "Es *Gemini 4 Live*. Según Google, antes tardaba más de un segundo en responder. Ahora tarda 39 centésimas, más de tres veces más rápido.",
-   "Su versión para traducir arranca casi al doble de velocidad en más de 70 idiomas. Y la semana próxima llegará a los *anteojos de audio* con Android XR."
+   "Usuarios de ChatGPT en empresas usan 3,5 veces más la inteligencia artificial que razona.",
+   "Un informe de OpenAI midió a usuarios de ChatGPT en empresas. Entre abril y noviembre, sus consultas a los modelos que razonan crecieron *3,5 veces*, contra 1,4 del total.",
+   "Los *equipos técnicos*, como ingeniería, son quienes más los usan. Donde el modelo mejoró más, el uso tendió a crecer más. La IA que razona se gana un lugar en el *trabajo*."
   ]
  },
- "caption": "🤖 Google presentó Gemini 4 Live, su IA de voz que ahora empieza a responder más de 3 veces más rápido.\n\nSegún Google, la demora antes de que la IA empiece a hablar bajó de más de un segundo a 0,39 segundos. También suma respuestas visuales en tiempo real y ya impulsa las nuevas voces de la app Gemini en Brasil, India y Estados Unidos.\n\nAdemás llegó Gemini 4 Live Translate, que arranca las traducciones en vivo casi el doble de rápido en más de 70 idiomas y mejorará Google Traductor con auriculares y Google Meet.\n\n¿Y esto a mí qué? Hablar con una IA se va a sentir más como una conversación real, sin esas pausas incómodas.\n\n¿Usarías un traductor de voz con IA para hablar con alguien en otro idioma?\n\nFuente: Ars Technica, 9to5Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#GeminiLive #Google #AndroidXR",
+ "caption": "🧠 En siete meses, los usuarios de ChatGPT en empresas multiplicaron por 3,5 sus consultas semanales a los modelos de razonamiento más potentes.\n\nLo dice un informe de OpenAI Economic Research sobre usuarios de ChatGPT Business y Enterprise, entre el 20 de abril y el 22 de noviembre. En el mismo período, el total de consultas por usuario creció 1,4 veces.\n\nLos equipos técnicos, como ingeniería y sistemas, son los que más usan estos modelos; administración y ventas, menos. Y donde GPT-5.6 mejoró más en las pruebas, el uso tendió a crecer más rápido, aunque la relación es moderada.\n\n¿Y esto a mí qué? Según OpenAI, los usuarios de empresa recurren cada vez más a modelos que razonan, pensados para problemas más difíciles.\n\n¿En tu trabajo ya usas un modelo que razona o sigues con las respuestas rápidas?\n\nFuente: OpenAI\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#OpenAI #ChatGPT #InteligenciaArtificial",
  "slides": [
-  "posts/20261202-1634/slide_1.jpg",
-  "posts/20261202-1634/slide_2.jpg",
-  "posts/20261202-1634/slide_3.jpg",
-  "posts/20261202-1634/slide_4.jpg"
+  "posts/20261202-1744/slide_1.jpg",
+  "posts/20261202-1744/slide_2.jpg",
+  "posts/20261202-1744/slide_3.jpg",
+  "posts/20261202-1744/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "source": "Ars Technica"
-  },
-  {
-   "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
-   "link": "https://9to5google.com/2026/12/02/gemini-4-live/",
-   "source": "9to5Google"
+   "title": "The demand for frontier intelligence",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+   "source": "OpenAI"
   }
  ]
 }

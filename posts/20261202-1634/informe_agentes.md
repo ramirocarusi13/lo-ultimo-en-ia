@@ -11,3 +11,9 @@
 - Revisor legal: OK, riesgo bajo. No lleva etiqueta de IA (ilustraciones 3D sin personas).
 - Guionista de Reels: CAMBIOS, gancho 6 → 8. Se aplicó el nuevo guion con el dato de "menos de medio segundo" y se agregó "según Google".
 - Cazador de videos: no encontró clips con licencia libre (solo tutoriales y reseñas de terceros). Va como CARRUSEL. No se agregó la línea del video oficial porque no se verificó.
+
+## Formato y revisión visual
+- Productor: CARRUSEL (no hay clips con licencia, así que no hay Reel).
+- Director de arte: CAMBIOS, 6/10. La portada era un auto de Street View y el slide 2 un visor VR borroso: ninguno de los dos tenía que ver con la noticia. Se cambiaron por ilustraciones (photos = "") y se rearmó una vez. Ahora la portada es una onda de voz saliendo de un celular, el slide 2 muestra anteojos de audio y el slide 3 burbujas sobre el globo. Revisado: está bien.
+- Etiqueta de IA: no. Son ilustraciones 3D claramente no realistas, sin personas, como dijo el revisor legal.
+- Cambios aplicados: titular "EMPIEZA A RESPONDER"; "anteojos de audio con Android XR"; caption recortado a 150 palabras; guion nuevo del Reel (no se usa, porque no hay Reel).

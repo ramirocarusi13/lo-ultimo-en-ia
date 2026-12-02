@@ -1,0 +1,15 @@
+🧠 En siete meses, los usuarios de ChatGPT en empresas multiplicaron por 3,5 sus consultas semanales a los modelos de razonamiento más potentes.
+
+Lo dice un informe de OpenAI Economic Research sobre usuarios de ChatGPT Business y Enterprise, entre el 20 de abril y el 22 de noviembre. En el mismo período, el total de consultas por usuario creció 1,4 veces.
+
+Los equipos técnicos, como ingeniería y sistemas, son los que más usan estos modelos; administración y ventas, menos. Y donde GPT-5.6 mejoró más en las pruebas, el uso tendió a crecer más rápido, aunque la relación es moderada.
+
+¿Y esto a mí qué? Según OpenAI, los usuarios de empresa recurren cada vez más a modelos que razonan, pensados para problemas más difíciles.
+
+¿En tu trabajo ya usas un modelo que razona o sigues con las respuestas rápidas?
+
+Fuente: OpenAI
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+#OpenAI #ChatGPT #InteligenciaArtificial
