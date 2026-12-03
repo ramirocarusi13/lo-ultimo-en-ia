@@ -1,0 +1,15 @@
+🚗 Mistral AI presentó una inteligencia artificial que, según la empresa, calcula en segundos cómo se deforma un auto en un choque frontal.
+
+Se llama Crashtral y es su primer modelo de física. Se entrenó con más de 40.000 simulaciones de ocho diseños de vehículos. Hoy, una simulación detallada tarda varias horas, y hasta 24 horas en casos extremos.
+
+No reemplaza los ensayos reales ni las certificaciones: la idea es que los ingenieros prueben más diseños antes. Por ahora es una vista previa: Stellantis ya lo prueba y Mistral planea liberar el modelo en Hugging Face desde enero de 2027.
+
+¿Y esto a mí qué? Si probar diseños se vuelve más rápido, los ingenieros podrían revisar más opciones antes de fabricar.
+
+¿Confiarías en un auto diseñado con ayuda de una IA que simula choques?
+
+Fuente: Mistral AI, Reuters, The Decoder
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+#MistralAI #Crashtral #IAyAutos

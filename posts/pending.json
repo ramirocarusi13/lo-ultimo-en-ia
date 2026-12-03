@@ -1,64 +1,59 @@
 {
- "id": "20261203-1025",
+ "id": "20261203-1155",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "AMAZON INVIERTE CASI *USD 2.000 MILLONES* PARA COMPETIRLE A *STARLINK*",
-  "badge": "Amazon",
+  "headline": "MISTRAL CREA UNA IA QUE *SIMULA CHOQUES* DE AUTOS *EN SEGUNDOS*",
+  "badge": "Mistral",
   "photos": [
-   "Project Kuiper satellites",
+   "car crash test",
    "",
-   "Vulcan Centaur"
+   "Stellantis headquarters"
   ],
   "slides": [
-   "Amazon anunció una inversión de *casi USD 2.000 millones* para ampliar Amazon Leo, su red de internet satelital. Incluye una fábrica en el Puerto de Seattle y una sede en Bellevue, Washington, que abrirán en 2028. Según Amazon, la fábrica *triplicará con creces la producción*.",
-   "Leo, antes Proyecto Kuiper, compite con *Starlink de SpaceX*. Tiene más de 400 satélites en órbita, según la empresa, contra más de 11.000 de su rival, según GeekWire. Además va con atraso: *en noviembre una falla de cohete destruyó 40 satélites*."
+   "Mistral AI presentó *Crashtral*, su primer modelo de IA para física. Según la empresa, calcula *en segundos* cómo se deforma un auto en un choque frontal. Una simulación tradicional detallada suele tardar varias horas en grandes computadoras, y hasta 24 horas en casos extremos.",
+   "No reemplaza los ensayos reales ni las certificaciones: busca que los ingenieros prueben *más diseños antes*. Por ahora es una vista previa: Stellantis lo está probando y Tata Consultancy Services lo evalúa. Mistral planea *liberar el modelo en Hugging Face* desde enero de 2027."
   ],
-  "caption": "🛰️ Amazon pone casi USD 2.000 millones en su internet satelital para competirle a Starlink.\n\nLa empresa anunció una fábrica en el Puerto de Seattle y una nueva sede en Bellevue, en Washington. Abrirán en 2028 y, según Amazon, la fábrica triplicará con creces la producción de satélites de Amazon Leo, antes llamado Proyecto Kuiper.\n\nLeo tiene más de 400 satélites en órbita; Starlink, más de 11.000. Además viene con atraso: en noviembre, la falla de un cohete Vulcan destruyó 40 de sus satélites. Amazon dice que el servicio inicial arrancará antes de fin de año.\n\n¿Y esto a mí qué? Más competencia podría traer más opciones de conexión donde hoy no llega el cable ni la fibra.\n\n¿Cambiarías tu internet actual por uno satelital si llegara a tu zona?\n\nFuente: Infobae, con datos de GeekWire\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🚗 Mistral AI presentó una inteligencia artificial que, según la empresa, calcula en segundos cómo se deforma un auto en un choque frontal.\n\nSe llama Crashtral y es su primer modelo de física. Se entrenó con más de 40.000 simulaciones de ocho diseños de vehículos. Hoy, una simulación detallada tarda varias horas, y hasta 24 horas en casos extremos.\n\nNo reemplaza los ensayos reales ni las certificaciones: la idea es que los ingenieros prueben más diseños antes. Por ahora es una vista previa: Stellantis ya lo prueba y Mistral planea liberar el modelo en Hugging Face desde enero de 2027.\n\n¿Y esto a mí qué? Si probar diseños se vuelve más rápido, los ingenieros podrían revisar más opciones antes de fabricar.\n\n¿Confiarías en un auto diseñado con ayuda de una IA que simula choques?\n\nFuente: Mistral AI, Reuters, The Decoder\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "AmazonLeo",
-   "Starlink",
-   "InternetSatelital"
+   "MistralAI",
+   "Crashtral",
+   "IAyAutos"
   ],
   "image_prompts": [
-   "3D illustration of a sleek constellation of small satellites orbiting a glowing blue Earth at night, thin light beams connecting them in a network, deep space background, cinematic lighting, soft reflections, no text",
-   "3D illustration of a large modern factory hall by a harbor at dusk, rows of satellite panels being assembled on clean white workstations, robotic arms, cranes and cargo containers outside, warm and cool lighting, no text",
-   "3D illustration of two rival satellite swarms in low orbit, one small cluster facing a much larger dense swarm, a rocket launching from a distant coastline below, dramatic perspective, blue and orange tones, no text"
+   "3D illustration of a sleek generic car frozen mid-impact against a barrier, its front crumpling into a glowing wireframe mesh of thousands of tiny nodes, digital particles flying, dark studio background, cinematic blue and orange lighting, no text, no people",
+   "3D illustration of a futuristic engineering lab where a translucent holographic car model floats above a desk, colorful stress heatmap across its frame, rows of server racks glowing softly behind, clean modern atmosphere, no text, no people",
+   "3D illustration seen from above of many small generic car prototypes arranged in a grid on a dark surface, each surrounded by a faint digital mesh, one highlighted in bright light, sense of rapid testing at scale, no text"
   ],
   "reel_script": [
-   "Amazon pone casi 2.000 millones de dólares para competirle a Starlink.",
-   "Amazon construirá una fábrica en Seattle y una sede en Bellevue para su red Leo. Abrirán en 2028 y, según Amazon, la fábrica *triplicará con creces* la producción.",
-   "Leo tiene más de 400 satélites y Starlink más de 11.000. En noviembre la falla de un cohete destruyó 40 de ellos. Amazon promete *servicio inicial* antes de fin de año."
+   "Según Mistral, su IA simula en segundos choques que antes podían tardar horas.",
+   "Mistral presentó *Crashtral*, su primer modelo de física. Lo entrenó con más de 40 mil simulaciones. Según la empresa, calcula cómo se deforma un auto en un choque frontal.",
+   "No reemplaza los ensayos reales, pero deja probar *más diseños* antes de fabricar. Stellantis ya lo prueba y Mistral planea liberarlo desde enero de 2027."
   ]
  },
- "caption": "🛰️ Amazon pone casi USD 2.000 millones en su internet satelital para competirle a Starlink.\n\nLa empresa anunció una fábrica en el Puerto de Seattle y una nueva sede en Bellevue, en Washington. Abrirán en 2028 y, según Amazon, la fábrica triplicará con creces la producción de satélites de Amazon Leo, antes llamado Proyecto Kuiper.\n\nLeo tiene más de 400 satélites en órbita; Starlink, más de 11.000. Además viene con atraso: en noviembre, la falla de un cohete Vulcan destruyó 40 de sus satélites. Amazon dice que el servicio inicial arrancará antes de fin de año.\n\n¿Y esto a mí qué? Más competencia podría traer más opciones de conexión donde hoy no llega el cable ni la fibra.\n\n¿Cambiarías tu internet actual por uno satelital si llegara a tu zona?\n\nFuente: Infobae, con datos de GeekWire\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: NASA/Ben Smegelsky / Wikimedia Commons (Public domain)\n🎥 Video: U.S. Space Force video by Gwendolyn Kurz / Wikimedia Commons (Public domain)\n\n#AmazonLeo #Starlink #InternetSatelital",
+ "caption": "🚗 Mistral AI presentó una inteligencia artificial que, según la empresa, calcula en segundos cómo se deforma un auto en un choque frontal.\n\nSe llama Crashtral y es su primer modelo de física. Se entrenó con más de 40.000 simulaciones de ocho diseños de vehículos. Hoy, una simulación detallada tarda varias horas, y hasta 24 horas en casos extremos.\n\nNo reemplaza los ensayos reales ni las certificaciones: la idea es que los ingenieros prueben más diseños antes. Por ahora es una vista previa: Stellantis ya lo prueba y Mistral planea liberar el modelo en Hugging Face desde enero de 2027.\n\n¿Y esto a mí qué? Si probar diseños se vuelve más rápido, los ingenieros podrían revisar más opciones antes de fabricar.\n\n¿Confiarías en un auto diseñado con ayuda de una IA que simula choques?\n\nFuente: Mistral AI, Reuters, The Decoder\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#MistralAI #Crashtral #IAyAutos",
  "slides": [
-  "posts/20261203-1025/slide_1.jpg",
-  "posts/20261203-1025/slide_2.jpg",
-  "posts/20261203-1025/slide_3.jpg",
-  "posts/20261203-1025/slide_4.jpg"
+  "posts/20261203-1155/slide_1.jpg",
+  "posts/20261203-1155/slide_2.jpg",
+  "posts/20261203-1155/slide_3.jpg",
+  "posts/20261203-1155/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Amazon invertirá casi USD 2.000 millones en una fábrica y una sede para su internet satelital Leo",
-   "link": "https://www.infobae.com/tecno/2026/12/03/amazon-invertira-casi-usd-2000-millones-en-una-fabrica-y-una-sede-para-su-internet-satelital-leo/",
-   "source": "Infobae"
+   "title": "Mistral AI applies language model architecture to vehicle crash physics",
+   "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+   "source": "The Decoder"
   },
   {
-   "title": "Capacitación en inteligencia artificial en Mendoza: cómo será el programa virtual que licitó el Gobierno para la población general",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSHFQLU9tUVFYOENfVkZ2SnNxM1d1UUtnUEcySEkwdTdZdnlJdGVrUDNHdjRlQzBrYWxLd3c0VkN5TUhoWVJNck5aN2kzeHRXQ2pqT0hUN2tFTE5adXgxWXk3ZWszTGhXWFZuMGh2VDd0X1BNeV84OE1BcGFfdHN6bjN5eUgyWHRkUlJrUml1OE9KbC0tRlRBMkRINTZDb0xienNtQzJfakw3bkFKWEVCSklzdDZYSDNvRk1kb0hTdWE5TEs1d24tM2p0VG4wTVUwM012Z3dCOTRIVThPcUtrMF9wbHRmeDZUaHBNRGs4VFhkVHViMm1F?oc=5",
-   "source": "ADNPais"
+   "title": "Mistral unveils new AI model for car crash simulation",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5",
+   "source": "Reuters"
   },
   {
-   "title": "El Gobierno licitará un programa de capacitación en inteligencia artificial por más de US$1,5 millones",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUWZ4Rk5EZDdHMF9lXzZ0Z3o4UDRvbGVqalgxRHVQNWwyMHQtZXU2aTJlTnFiSGMxYThXVVhQQXRkN1M1UWdvUUlDWjY3UGdsX0NGdE16aUNxQXpwTzYzbHFSNXc0cS15QlpLaEhmVVVwQVI0MEJYVUpiUWJjbDJwSF9KemstbjczT0J6VjhYSU5hUEhZR1N4ejFoTm9ZOTVwQmp3bTNsWndkcXZ5OUdrNC1zc1NaeU5YTkJCVzJ4MS1fbGh6M0kwbVBoQWNSdw?oc=5",
-   "source": "Los Andes"
-  },
-  {
-   "title": "Mendoza invertirá US$1,5 millones en capacitación en inteligencia artificial",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanYtVGdCdXNFaG85Z1dGU0F5OW9zSno2bVcyMWtUNHExcVQwV0tZcmNKN2NSUHNETzBjZEdFWXIxdTJENjBrM1FvZXZhRjRVMDU3M1B6aXRXTTFtTFo2eFE1QW1fcmhjTkIwT29sMWlvLVowT09TZTVMaHpjcnh3OHU4dVlUZjUtT2pkV0JmQ1hjTTI4cWwwYlJsTVRFUHprOXhSU1VlM0k1ZmJENmQ4dWc1YWNqVUVVU1HSAb8BQVVfeXFMUDRXX0NDbzdWUmtDdzJqWnBwWmsyY2ZZemMtdjZsRlJEOXAyLTdsZkhQS09WVkE0TFJxbmExWi1jWm1FT0ZmeTc1bG5RUmw3aVdUcmswdlQyUXZIRllFcnZ2dDVDRW03UEYtVE1WeXd1d2VseGZmQU1MVW43ZjBXYlg5TEgxMm5idU1id3NMcm40bGNxbHpxUlFUY1ZDZGttbmxRa2FhRDFqWjlMMGhCekVVSXJHUWo3SGh0TUVXN3c?oc=5",
-   "source": "Diario Mendoza"
+   "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+   "source": "mistral.ai"
   }
  ]
 }

@@ -1,0 +1,59 @@
+{
+ "id": "20261203-1155",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "MISTRAL CREA UNA IA QUE *SIMULA CHOQUES* DE AUTOS *EN SEGUNDOS*",
+  "badge": "Mistral",
+  "photos": [
+   "car crash test",
+   "",
+   "Stellantis headquarters"
+  ],
+  "slides": [
+   "Mistral AI presentó *Crashtral*, su primer modelo de IA para física. Según la empresa, calcula *en segundos* cómo se deforma un auto en un choque frontal. Una simulación tradicional detallada suele tardar varias horas en grandes computadoras, y hasta 24 horas en casos extremos.",
+   "No reemplaza los ensayos reales ni las certificaciones: busca que los ingenieros prueben *más diseños antes*. Por ahora es una vista previa: Stellantis lo está probando y Tata Consultancy Services lo evalúa. Mistral planea *liberar el modelo en Hugging Face* desde enero de 2027."
+  ],
+  "caption": "🚗 Mistral AI presentó una inteligencia artificial que, según la empresa, calcula en segundos cómo se deforma un auto en un choque frontal.\n\nSe llama Crashtral y es su primer modelo de física. Se entrenó con más de 40.000 simulaciones de ocho diseños de vehículos. Hoy, una simulación detallada tarda varias horas, y hasta 24 horas en casos extremos.\n\nNo reemplaza los ensayos reales ni las certificaciones: la idea es que los ingenieros prueben más diseños antes. Por ahora es una vista previa: Stellantis ya lo prueba y Mistral planea liberar el modelo en Hugging Face desde enero de 2027.\n\n¿Y esto a mí qué? Si probar diseños se vuelve más rápido, los ingenieros podrían revisar más opciones antes de fabricar.\n\n¿Confiarías en un auto diseñado con ayuda de una IA que simula choques?\n\nFuente: Mistral AI, Reuters, The Decoder\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "MistralAI",
+   "Crashtral",
+   "IAyAutos"
+  ],
+  "image_prompts": [
+   "3D illustration of a sleek generic car frozen mid-impact against a barrier, its front crumpling into a glowing wireframe mesh of thousands of tiny nodes, digital particles flying, dark studio background, cinematic blue and orange lighting, no text, no people",
+   "3D illustration of a futuristic engineering lab where a translucent holographic car model floats above a desk, colorful stress heatmap across its frame, rows of server racks glowing softly behind, clean modern atmosphere, no text, no people",
+   "3D illustration seen from above of many small generic car prototypes arranged in a grid on a dark surface, each surrounded by a faint digital mesh, one highlighted in bright light, sense of rapid testing at scale, no text"
+  ],
+  "reel_script": [
+   "Según Mistral, su IA simula en segundos choques que antes podían tardar horas.",
+   "Mistral presentó *Crashtral*, su primer modelo de física. Lo entrenó con más de 40 mil simulaciones. Según la empresa, calcula cómo se deforma un auto en un choque frontal.",
+   "No reemplaza los ensayos reales, pero deja probar *más diseños* antes de fabricar. Stellantis ya lo prueba y Mistral planea liberarlo desde enero de 2027."
+  ]
+ },
+ "caption": "🚗 Mistral AI presentó una inteligencia artificial que, según la empresa, calcula en segundos cómo se deforma un auto en un choque frontal.\n\nSe llama Crashtral y es su primer modelo de física. Se entrenó con más de 40.000 simulaciones de ocho diseños de vehículos. Hoy, una simulación detallada tarda varias horas, y hasta 24 horas en casos extremos.\n\nNo reemplaza los ensayos reales ni las certificaciones: la idea es que los ingenieros prueben más diseños antes. Por ahora es una vista previa: Stellantis ya lo prueba y Mistral planea liberar el modelo en Hugging Face desde enero de 2027.\n\n¿Y esto a mí qué? Si probar diseños se vuelve más rápido, los ingenieros podrían revisar más opciones antes de fabricar.\n\n¿Confiarías en un auto diseñado con ayuda de una IA que simula choques?\n\nFuente: Mistral AI, Reuters, The Decoder\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#MistralAI #Crashtral #IAyAutos",
+ "slides": [
+  "posts/20261203-1155/slide_1.jpg",
+  "posts/20261203-1155/slide_2.jpg",
+  "posts/20261203-1155/slide_3.jpg",
+  "posts/20261203-1155/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Mistral AI applies language model architecture to vehicle crash physics",
+   "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+   "source": "The Decoder"
+  },
+  {
+   "title": "Mistral unveils new AI model for car crash simulation",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5",
+   "source": "Reuters"
+  },
+  {
+   "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+   "source": "mistral.ai"
+  }
+ ]
+}
