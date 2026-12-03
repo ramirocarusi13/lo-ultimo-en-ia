@@ -7,3 +7,7 @@
 - revisor-legal (sonnet): OK, riesgo bajo. Sin etiqueta de IA necesaria para las fotos; misma sugerencia de "esta amenaza" (aplicada).
 - guionista-reels (sonnet): CAMBIOS, gancho 5 -> 8. Guion nuevo aplicado (gancho recortado a 14 palabras).
 - cazador-videos (sonnet): ningún clip libre de NSA/CISA/Anthropic; sin video original con derechos. -> sin Reel, va carrusel.
+- productor (sonnet): CARRUSEL (aviso oficial sin nada que se vea en acción; sin clips).
+- director-arte (sonnet): OK, 8/10. Foto real de la sede de la NSA (dominio público) sin personas; slide 3 tiene garabatos matemáticos tenues de fondo, no pide regenerar.
+- editor-video: no aplica (sin Reel).
+- Jefe: revisé los 4 slides, OK. Etiqueta de IA: no obligatoria (ilustraciones 3D no realistas en slides 2 y 3). Puntaje del equipo: ~8/10. Va como CARRUSEL.
