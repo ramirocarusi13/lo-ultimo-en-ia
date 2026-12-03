@@ -11,3 +11,9 @@
 - Editor de estilo (sonnet): CAMBIOS, 8/10 — resaltado del titular a 4 palabras, recortar caption, "no people" en prompt 1. Aplicado (se mantuvo "¿Y esto a mí qué?").
 - Guionista de reels (sonnet): CAMBIOS, gancho 6→8 — guion más corto y con atribución. Aplicado (gancho ajustado a una oración).
 - Cazador de videos (sonnet): sin clips con licencia libre → va como carrusel, sin Reel.
+
+## Armado y revisión visual
+- Productor (sonnet): CARRUSEL — sin video real con licencia libre, no hay Reel.
+- Director de arte (sonnet): OK, 8/10 — texto legible, 3 ilustraciones 3D sin personas ni logos (no se encontraron fotos reales útiles). Opcional: más contraste detrás del titular.
+- Jefe de redacción: slides revisados, sin cambios. Va SIN etiqueta de IA según revisor legal (ilustraciones 3D, no fotorrealistas); opcional marcarla en Instagram.
+- Puntaje promedio del equipo: 8/10.

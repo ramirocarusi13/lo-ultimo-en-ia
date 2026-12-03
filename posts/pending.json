@@ -1,59 +1,59 @@
 {
- "id": "20261203-1205",
+ "id": "20261203-1305",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "*MISTRAL* CREA UNA IA QUE SIMULA *CHOQUES FRONTALES* EN SEGUNDOS",
-  "badge": "Mistral",
+  "headline": "EL *BITCOIN* SE DESPLOMA TRAS UNA ALERTA SOBRE *IA Y CIFRADO*",
+  "badge": "Bitcoin",
   "photos": [
-   "car crash test",
-   "Mistral AI",
-   "crash test dummy"
+   "Bitcoin",
+   "",
+   "National Security Agency headquarters"
   ],
   "slides": [
-   "Mistral AI presentó *Crashtral*, su primer modelo de física. Según la empresa, calcula en segundos cómo se deforma un auto en un choque frontal, algo que una simulación tradicional suele tardar horas en resolver, y *hasta 24 horas* en casos extremos.",
-   "No reemplaza las pruebas tradicionales ni las certificaciones oficiales: sirve para que los ingenieros prueben más diseños antes. *Stellantis ya lo está probando* y Mistral planea publicar el modelo abierto en Hugging Face desde *enero de 2027*."
+   "El precio del *Bitcoin cayó a unos 52.000 dólares*, su nivel más bajo desde septiembre de 2024. Pasó después de que Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare y Oracle apoyaran el pedido de Estados Unidos de pasar a criptografía poscuántica.",
+   "La NSA dijo que empresas de IA le informaron *descubrimientos recientes que afectan la seguridad* de algunos sistemas de cifrado en uso. Yi He, directiva de Binance, aseguró que *no hay una amenaza inmediata* para Bitcoin, pero las acciones ligadas a criptomonedas cayeron, según DW."
   ],
-  "caption": "🚗 Mistral creó una IA que calcula en segundos cómo se deforma un auto en un choque frontal.\n\nLa empresa presentó Crashtral, su primer modelo de física. Usa la misma arquitectura que los modelos de lenguaje, pero en vez de texto procesa la estructura digital del auto. Según The Decoder, se entrenó con más de 40.000 simulaciones, y una simulación clásica suele tardar horas, hasta 24 en casos extremos.\n\n¿Y esto a mí qué? No reemplaza las pruebas tradicionales ni las certificaciones, pero permite a los ingenieros probar más variantes de diseño antes de construir prototipos. Stellantis ya lo está probando y Mistral planea publicar el modelo en Hugging Face desde enero de 2027.\n\n¿Te subirías a un auto diseñado con ayuda de una IA que simula choques?\n\nFuente: Reuters, The Decoder, Mistral AI.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "💰 El Bitcoin cayó a su nivel más bajo en dos años tras una advertencia sobre IA y cifrado.\n\nSegún The Verge, el precio bajó a unos 52.000 dólares, y DW habla de una caída del 13%. Pasó después de que la NSA pidiera a las agencias acelerar el cambio a criptografía poscuántica, porque empresas de IA le revelaron descubrimientos que afectan la seguridad de algunos sistemas de cifrado. Amazon, Google, OpenAI, Microsoft y otras empresas apoyaron el pedido.\n\n¿Y esto a mí qué? Matthew Prince, director ejecutivo de Cloudflare, dijo que es urgente pasar a estándares poscuánticos y que cualquier sistema con cifrado RSA o de curvas elípticas podría verse afectado. Yi He, directiva de Binance, aseguró en cambio que no hay una amenaza inmediata para Bitcoin ni Ethereum.\n\n¿Crees que tu banco y tus apps actualizarán su cifrado a tiempo?\n\nFuente: The Verge, Business Insider, DW\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "MistralAI",
-   "Crashtral",
-   "SimulacionIA"
+   "bitcoin",
+   "ciberseguridad",
+   "criptografiapostcuantica"
   ],
   "image_prompts": [
-   "A 3D illustration of a sleek generic car made of glowing blue wireframe mesh crashing into a barrier, the front crumpling into geometric fragments, dark studio background, cinematic lighting, no text, no logos, no people.",
-   "A 3D illustration of a digital car body split into thousands of small glowing triangles floating above a futuristic computer server rack, data streams flowing between them, purple and cyan tones, no text, no logos, no people.",
-   "A 3D illustration of an engineering lab table with several miniature car prototypes in different shapes under soft spotlights, a holographic deformation heatmap hovering over one of them, clean modern style, no text, no logos, no people."
+   "3D illustration of a glowing golden coin cracking apart over a falling red market chart line, dark blue background with digital particles, dramatic lighting, no text, no symbols, no logos",
+   "3D illustration of a giant metallic padlock made of circuit patterns being scanned by beams of light from an abstract glowing neural network sphere, cool blue and violet tones, no text, no logos",
+   "3D illustration of a futuristic vault door with layered shields and hexagonal patterns being reinforced by robotic arms, server racks in the background, cinematic lighting, no text, no letters, no logos"
   ],
   "reel_script": [
-   "Una IA resuelve en segundos un choque que hoy puede tardar horas.",
-   "Según Mistral, *Crashtral* calcula cómo se deforma un auto en un choque frontal. Lo entrenó con más de 40.000 simulaciones de vehículos completos.",
-   "No reemplaza las pruebas tradicionales, pero permite probar más diseños antes de construir prototipos. *Stellantis* ya lo está probando y Mistral planea liberarlo en enero de 2027."
+   "Una alerta sobre inteligencia artificial hundió al Bitcoin a su mínimo en dos años.",
+   "La agencia de seguridad de Estados Unidos dijo que empresas de IA le revelaron *descubrimientos recientes* que afectan a algunos sistemas de cifrado. El Bitcoin cayó a unos 52.000 dólares.",
+   "Aún faltan detalles, pero el director ejecutivo de Cloudflare pide pasar ya al *cifrado poscuántico*. Una directiva de Binance asegura que no hay una amenaza inmediata."
   ]
  },
- "caption": "🚗 Mistral creó una IA que calcula en segundos cómo se deforma un auto en un choque frontal.\n\nLa empresa presentó Crashtral, su primer modelo de física. Usa la misma arquitectura que los modelos de lenguaje, pero en vez de texto procesa la estructura digital del auto. Según The Decoder, se entrenó con más de 40.000 simulaciones, y una simulación clásica suele tardar horas, hasta 24 en casos extremos.\n\n¿Y esto a mí qué? No reemplaza las pruebas tradicionales ni las certificaciones, pero permite a los ingenieros probar más variantes de diseño antes de construir prototipos. Stellantis ya lo está probando y Mistral planea publicar el modelo en Hugging Face desde enero de 2027.\n\n¿Te subirías a un auto diseñado con ayuda de una IA que simula choques?\n\nFuente: Reuters, The Decoder, Mistral AI.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Metus 01 / Wikimedia Commons (CC0)\n📸 Foto: Brady Holt / Wikimedia Commons (CC BY 3.0)\n\n#MistralAI #Crashtral #SimulacionIA",
+ "caption": "💰 El Bitcoin cayó a su nivel más bajo en dos años tras una advertencia sobre IA y cifrado.\n\nSegún The Verge, el precio bajó a unos 52.000 dólares, y DW habla de una caída del 13%. Pasó después de que la NSA pidiera a las agencias acelerar el cambio a criptografía poscuántica, porque empresas de IA le revelaron descubrimientos que afectan la seguridad de algunos sistemas de cifrado. Amazon, Google, OpenAI, Microsoft y otras empresas apoyaron el pedido.\n\n¿Y esto a mí qué? Matthew Prince, director ejecutivo de Cloudflare, dijo que es urgente pasar a estándares poscuánticos y que cualquier sistema con cifrado RSA o de curvas elípticas podría verse afectado. Yi He, directiva de Binance, aseguró en cambio que no hay una amenaza inmediata para Bitcoin ni Ethereum.\n\n¿Crees que tu banco y tus apps actualizarán su cifrado a tiempo?\n\nFuente: The Verge, Business Insider, DW\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: BitCoin / Wikimedia Commons (Public domain)\n📸 Foto: National Security Agency / Wikimedia Commons (Public domain)\n\n#bitcoin #ciberseguridad #criptografiapostcuantica",
  "slides": [
-  "posts/20261203-1205/slide_1.jpg",
-  "posts/20261203-1205/slide_2.jpg",
-  "posts/20261203-1205/slide_3.jpg",
-  "posts/20261203-1205/slide_4.jpg"
+  "posts/20261203-1305/slide_1.jpg",
+  "posts/20261203-1305/slide_2.jpg",
+  "posts/20261203-1305/slide_3.jpg",
+  "posts/20261203-1305/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Mistral AI applies language model architecture to vehicle crash physics",
-   "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-   "source": "The Decoder"
+   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+   "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+   "source": "The Verge"
   },
   {
-   "title": "Mistral unveils new AI model for car crash simulation",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5",
-   "source": "Reuters"
+   "title": "Bitcoin crashes on warnings of AI threatening encryption",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVG9oQUN1NFpLSlZsRXByMFRnVkZaSHJidjJIYUZVRzdVR1FGMThwMndQVGg2OGlHbTM5ZHhxVmlfTXVzb3FHQzA0U0dkd1d5aG16SmN4T0kwYUoxSlN3MnFqd3FCa0ZDN3dkVEg4LWJEb19WcFF4UUl6QjFzb3ZQeDNkTWRiSjF5M3U0RmdpLXNhU2RNVERsVVdZaHBmY1FfQWdR?oc=5",
+   "source": "Business Insider"
   },
   {
-   "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-   "source": "mistral.ai"
+   "title": "Bitcoin dips 13%, cryptocurrency shares tumble after AI giants' encryption warning",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhlWGJWLW0xek1vR2txVTF4ang2aFVnRDgwaXg3MExMZWNmWnJ1OTQ5TTI1RzVsYTdQVFpBSHpWbUdVLXFQUmZETGlkRDZtX1hQWkhza3Nad1NPSVhublhiaGNhTXRNQ2RqZXRycVNUUkwwVHVsb0s5VFh3dk55cEFaSnBMeDl6aFFPRmJOSWFJaldSMkVCLXlhNTfSAZwBQVVfeXFMTmlLNmN6MWVnYnlsbVJ6TzlRT09vdXkxUDA3RlBSSG96Z2YyemhxYUhmRjV0Y2FhbVAwTHdaTlM4d2hSQTRPS0hEalZGNThNckVELWx2YzJsekh6NzNDWHBWX2pVZXBTNi1lenJHTGs2Wms3X1VXdm5KMDRqa3pFYXYxU2hVQTlEZEl6SnhpYmZYVkFqU1F1ekpNTFFS?oc=5",
+   "source": "DW.com"
   }
  ]
 }

@@ -1,0 +1,16 @@
+💰 El Bitcoin cayó a su nivel más bajo en dos años tras una advertencia sobre IA y cifrado.
+
+Según The Verge, el precio bajó a unos 52.000 dólares, y DW habla de una caída del 13%. Pasó después de que la NSA pidiera a las agencias acelerar el cambio a criptografía poscuántica, porque empresas de IA le revelaron descubrimientos que afectan la seguridad de algunos sistemas de cifrado. Amazon, Google, OpenAI, Microsoft y otras empresas apoyaron el pedido.
+
+¿Y esto a mí qué? Matthew Prince, director ejecutivo de Cloudflare, dijo que es urgente pasar a estándares poscuánticos y que cualquier sistema con cifrado RSA o de curvas elípticas podría verse afectado. Yi He, directiva de Binance, aseguró en cambio que no hay una amenaza inmediata para Bitcoin ni Ethereum.
+
+¿Crees que tu banco y tus apps actualizarán su cifrado a tiempo?
+
+Fuente: The Verge, Business Insider, DW
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: BitCoin / Wikimedia Commons (Public domain)
+📸 Foto: National Security Agency / Wikimedia Commons (Public domain)
+
+#bitcoin #ciberseguridad #criptografiapostcuantica

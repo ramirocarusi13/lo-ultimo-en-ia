@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
-  "https://www.cnbc.com/2026/11/17/jensen-huang-may-be-gone-nvidia-shows-its-still-at-the-center-of-ai-.html",
-  "https://www.infobae.com/tecno/2026/11/18/como-jensen-huang-paso-de-limpiar-habitaciones-a-dirigir-nvidia-la-empresa-mas-valiosa-del-mundo/",
-  "https://www.xataka.com/empresas-y-economia/jensen-huang-rompe-su-silencio-dimitir-seria-honor-volver-como-ceo-nvidia",
-  "https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
   "https://www.cnbc.com/2026/11/17/jensen-huang-may-be-gone-nvidia-shows-its-still-at-the-center-of-ai-.html",
   "https://www.infobae.com/tecno/2026/11/18/como-jensen-huang-paso-de-limpiar-habitaciones-a-dirigir-nvidia-la-empresa-mas-valiosa-del-mundo/",
   "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
@@ -999,7 +994,12 @@
   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdDFCZU5NNHQ0cUk2MzNHQ05zdXBtTGZ3RV9BQkthc3QyTWpVUVB2UVZNLVZhLXdhMWMxTTUtOGtsbGRfVFlnS0c0cm56UjVTVDlPNXQ5OUotLVh3czZCMENQckFmeVVEckk2VDlqZ2U4QXBwakpsejlxeERmTnJONmREOVRUWEV1YUF0a2JpVkJEZk5YU0lKOGx3MjJVRnhmeDVhRkVINlZvYzVnd0tKVnNCYjUyZWZpR0FDQ1daNG5BSTRGRERSZy1uZkMzaUkxN29yeVpn0gHwAUFVX3lxTE53VHo4ZHRORGozNl9uSWVLUFE3QWhnZW4yWDlOZE55Mkk4QUdhMUNzUl9YcGxsdE5HcDR1aEZieGFfeFVZUGZ5RTBOdkJrM3hYU24zM2dpOTF4dmx5dE85VVV5Z2M0cDlGTUdNZXlhNFFITXBwRkFMQmpkVVktU1FJSFEtM0g4QzRiMmlreGpvaERJeFAzNzh0QkdyQWZlb0tnZmI1RktnazloZG9UaWVjOURrcVo4VkozS25wOG1kd1NYOF91ZlpDUm5hcGJNRzJHdHliLXRPdmplUzRXWEtBT3FFU1E2RDdncnN6bER1UQ?oc=5",
   "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5"
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+  "https://huggingface.co/blog/allenai/molmo3",
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+  "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVG9oQUN1NFpLSlZsRXByMFRnVkZaSHJidjJIYUZVRzdVR1FGMThwMndQVGg2OGlHbTM5ZHhxVmlfTXVzb3FHQzA0U0dkd1d5aG16SmN4T0kwYUoxSlN3MnFqd3FCa0ZDN3dkVEg4LWJEb19WcFF4UUl6QjFzb3ZQeDNkTWRiSjF5M3U0RmdpLXNhU2RNVERsVVdZaHBmY1FfQWdR?oc=5",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhlWGJWLW0xek1vR2txVTF4ang2aFVnRDgwaXg3MExMZWNmWnJ1OTQ5TTI1RzVsYTdQVFpBSHpWbUdVLXFQUmZETGlkRDZtX1hQWkhza3Nad1NPSVhublhiaGNhTXRNQ2RqZXRycVNUUkwwVHVsb0s5VFh3dk55cEFaSnBMeDl6aFFPRmJOSWFJaldSMkVCLXlhNTfSAZwBQVVfeXFMTmlLNmN6MWVnYnlsbVJ6TzlRT09vdXkxUDA3RlBSSG96Z2YyemhxYUhmRjV0Y2FhbVAwTHdaTlM4d2hSQTRPS0hEalZGNThNckVELWx2YzJsekh6NzNDWHBWX2pVZXBTNi1lenJHTGs2Wms3X1VXdm5KMDRqa3pFYXYxU2hVQTlEZEl6SnhpYmZYVkFqU1F1ekpNTFFS?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1495,7 +1495,10 @@
   "Intuit and OpenAI build NightFalcon to secure complex workflows",
   "Google, Anthropic, OpenAI, more back joint statement in a harrowing push for upgraded encryption",
   "Inteligencia artificial revoluciona las finanzas: de la velocidad de respuesta a la claridad para decidir",
-  "Mistral AI applies language model architecture to vehicle crash physics"
+  "Mistral AI applies language model architecture to vehicle crash physics",
+  "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+  "Bitcoin prices plunge after warnings of AI cryptography risks"
  ],
  "history": [
   {
@@ -4454,6 +4457,24 @@
   {
    "title": "Mistral AI applies language model architecture to vehicle crash physics",
    "at": 1796310901,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "at": 1796313929,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "at": 1796314539,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+   "at": 1796314543,
    "permalink": null,
    "kind": "post"
   }
