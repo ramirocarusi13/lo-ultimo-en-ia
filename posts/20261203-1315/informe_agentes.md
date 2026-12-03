@@ -6,3 +6,5 @@
 - **verificador** — CAMBIOS (8/10): atribuir lo de Binance a Yi He (Bitcoin y Ethereum); 'riesgos que no se revelaron'; en el Reel, es la NSA la que pide acelerar; 'descubrimientos recientes' en vez de 'hallaron algo'. Todo lo demás respaldado; 13% solo DW (atribuido). Confianza sugerida: alta.
 - **editor-estilo** — CAMBIOS (8/10): headline con demasiadas palabras resaltadas (7); 'pasar a' en vez de 'migrar'; texto 3 del Reel sin urgencia no atribuida.
 - **cazador-videos** — sin clips libres de la noticia (las declaraciones salieron en X). Va como carrusel, sin Reel.
+- **productor** — FORMATO: CARRUSEL (sin clips válidos, noticia de cifras y regulación).
+- **director-arte** — CAMBIOS (5/10): la foto de portada (moneda Casascius) traía una barra negra y texto ajeno; slides 2-4 bien.
