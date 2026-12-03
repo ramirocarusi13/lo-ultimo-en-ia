@@ -8,4 +8,6 @@
 - **editor-estilo** — CAMBIOS, 8/10. Tuteo en el caption ("buscas", "lees") y ajustes de ritmo en el guion.
 - **guionista-reels** — CAMBIOS, gancho 5/10. Propuso un gancho directo con el dato atribuido y el desglose por red en la escena 2.
 - **cazador-videos** — sin clips: no hay video libre relevante (descartó coaches de LinkedIn y temas ajenos). Sin video oficial con derechos. Sale sin Reel.
+- **productor** — FORMATO: CARRUSEL (noticia de cifras, sin video real: no hay Reel).
+- **director-arte** — CAMBIOS, 6/10. En el slide 3, la foto de la oficina mostraba a una recepcionista reconocible y con su nombre visible. Se cambió por una ilustración (photos[2] = "") y se rearmó. Los slides 1, 2 y 4 estaban OK.
 - **Cambios aplicados:** gancho atribuido al detector ("42 de cada 100"), 40% atribuido a LinkedIn vía Bloomberg y "desde abril", 38% vs 5% en el caption, botón fechado en julio, tuteo, confianza alta.
