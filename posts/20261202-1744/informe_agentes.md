@@ -12,3 +12,10 @@
 - Editor de estilo: CAMBIOS, 8/10. Máx. 4 palabras en asteriscos, sujeto en slide 2, reel 3 <=32 palabras. Aplicado.
 - Guionista de reels: CAMBIOS, gancho 6 -> 8. Gancho reescrito (combinado con lo del legal).
 - Cazador de videos: sin clips (solo canales de terceros o videos de Sora sin relación). Sin Reel: va carrusel.
+
+## Armado y formato
+- Productor: CARRUSEL (informe de datos, sin video real).
+- Director de arte: OK, 8/10. Ilustraciones 3D sin personas, logos ni texto; buena legibilidad.
+  Opcional: "GPT-5.6" se corta en dos líneas en el slide 3 (no corregido, menor).
+- Jefe: revisé los 4 slides, OK. Etiqueta de IA: no obligatoria (ilustraciones 3D no realistas),
+  aunque podés marcarla al subir si preferís.

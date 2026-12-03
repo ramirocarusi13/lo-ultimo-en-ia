@@ -1,0 +1,16 @@
+🔐 La NSA pidió a las empresas actualizar ya sus sistemas, tras un hallazgo de la IA sobre el cifrado.
+
+La agencia de seguridad de EE. UU. lo pidió en un aviso conjunto con CISA y la Oficina del Director Nacional de Ciberseguridad. Advierte que este avance de la IA, sumado a la computación cuántica, pone en riesgo los sistemas que protegen información sensible.
+
+Según CNBC, el aviso llega tras el anuncio de Anthropic: un modelo interno de Claude encontró cómo resolver problemas matemáticos clave del cifrado poscuántico.
+
+¿Y esto a ti qué? El cifrado protege tus datos. Según CNBC, no es una amenaza inminente, pero la NSA quiere que las empresas se adelanten.
+
+¿Crees que la IA obligará a cambiar la seguridad de internet antes que la computación cuántica?
+
+Fuente: CNBC, The Hill
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: National Security Agency / Wikimedia Commons (Public domain)
+
+#NSA #ciberseguridad #criptografia

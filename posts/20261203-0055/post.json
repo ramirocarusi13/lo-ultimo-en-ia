@@ -1,0 +1,59 @@
+{
+ "id": "20261203-0055",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "*BERNIE SANDERS* CALIFICA A LA IA DE *EMERGENCIA NACIONAL*",
+  "badge": "EE.UU.",
+  "photos": [
+   "Bernie Sanders",
+   "Geoffrey Hinton",
+   "United States Capitol"
+  ],
+  "slides": [
+   "El senador estadounidense Bernie Sanders habló en el Senado y calificó a la inteligencia artificial de *emergencia nacional*. Acusó al Congreso de permitir su desarrollo sin protecciones básicas y anunció que impulsará una ley para *pausar la IA avanzada* y prohibir la superinteligencia.",
+   "Sanders citó a Geoffrey Hinton y Yoshua Bengio, pioneros de la IA que advierten que podría *dañar gravemente a la humanidad*. Su discurso llegó dos días después de que líderes de OpenAI y Anthropic dijeran que la industria debe *ir más despacio*."
+  ],
+  "caption": "⚖️ Bernie Sanders calificó a la inteligencia artificial de emergencia nacional y le pidió al Congreso estadounidense que actúe para evitar una catástrofe.\n\nEn un discurso en el Senado, dijo que expertos advierten que la IA podría llegar a acabar con la humanidad y que se desarrolla sin protecciones básicas. Citó a Geoffrey Hinton y Yoshua Bengio y anunció una ley para pausar la IA avanzada y prohibir la superinteligencia.\n\n¿Y esto a mí qué? Gran parte de las empresas líderes de IA son estadounidenses: una ley así podría cambiar el ritmo de las herramientas que usamos todos. Según TechCrunch, no está claro cómo funcionaría una pausa mientras China sigue avanzando.\n\n¿Una pausa de la IA avanzada nos protegería o solo dejaría la carrera en manos de otros países?\n\nFuente: TechCrunch, The Guardian, A News\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "BernieSanders",
+   "InteligenciaArtificial",
+   "Superinteligencia"
+  ],
+  "image_prompts": [
+   "A glowing red emergency siren on top of a white classical government dome building at night, surrounded by floating holographic neural network nodes and connecting light lines, dramatic 3D illustration, cinematic lighting, vertical composition",
+   "A giant transparent glass brain made of glowing circuits held back by heavy steel chains, next to a large pause symbol made of light, dark blue background, stylized 3D render, soft volumetric light, close-up framing",
+   "An empty government assembly chamber with curved rows of wooden desks and a huge glowing hourglass in the center whose sand is made of tiny blue data particles, warm lighting, wide angle 3D illustration"
+  ],
+  "reel_script": [
+   "Bernie Sanders acaba de calificar a la inteligencia artificial de emergencia nacional.",
+   "Habló en el Senado y dijo que expertos advierten que la *inteligencia artificial* podría llegar a acabar con la humanidad. Según él, se desarrolla sin las protecciones más básicas.",
+   "Sanders quiere una ley que *pause* la IA avanzada y prohíba la superinteligencia. Aún no está claro cómo se aplicaría, sobre todo con China avanzando."
+  ]
+ },
+ "caption": "⚖️ Bernie Sanders calificó a la inteligencia artificial de emergencia nacional y le pidió al Congreso estadounidense que actúe para evitar una catástrofe.\n\nEn un discurso en el Senado, dijo que expertos advierten que la IA podría llegar a acabar con la humanidad y que se desarrolla sin protecciones básicas. Citó a Geoffrey Hinton y Yoshua Bengio y anunció una ley para pausar la IA avanzada y prohibir la superinteligencia.\n\n¿Y esto a mí qué? Gran parte de las empresas líderes de IA son estadounidenses: una ley así podría cambiar el ritmo de las herramientas que usamos todos. Según TechCrunch, no está claro cómo funcionaría una pausa mientras China sigue avanzando.\n\n¿Una pausa de la IA avanzada nos protegería o solo dejaría la carrera en manos de otros países?\n\nFuente: TechCrunch, The Guardian, A News\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Jake Bucci / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Jennifer 8. Lee / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Raydann / Wikimedia Commons (CC BY-SA 4.0)\n🎥 Video: Bernie Sanders / Wikimedia Commons (Public domain)\n\n#BernieSanders #InteligenciaArtificial #Superinteligencia",
+ "slides": [
+  "posts/20261203-0055/slide_1.jpg",
+  "posts/20261203-0055/slide_2.jpg",
+  "posts/20261203-0055/slide_3.jpg",
+  "posts/20261203-0055/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "source": "TechCrunch"
+  },
+  {
+   "title": "US senator calls artificial intelligence a ‘national emergency’",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1R6VjhQMkJMTFF1Z0ZQM1JpUS1RQ1ktSVFrNTZWa0V6NUd1UmZjNUlrZU5qU0x2cHZsTFVqbV84MXdBS1dES3l5NG5fYnpVZU54VWtKbmt6QlU3aXpfMklWcHZYLWtBTFdjX3NCZllzQUwtbENIOURIOEFweklCZTJyWng4Y3NqVnNfYm5uVE1zc0tMS2JJeTh3dVlMVUdLQXlwbmdnd29kUQ?oc=5",
+   "source": "A News"
+  },
+  {
+   "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTQ5aUNQVWc3SEpwSGNqbGVOWk5FaXlLVFR2aTBZbTIzbWdTS3JsdDUxYkFhOG03SDJHc0hVdm90ZzczRmtQRmtPTWEwUloxWFA0NUJteDdsWU01ZFhSLWpVeHprLTg5WS1RdThVN2M2LVVDd05ad1g3Q2FVdVdPN05kM0VPUmM5TGN0SWQ5SXBSSlpsTWdaRkhOcHI?oc=5",
+   "source": "The Guardian"
+  }
+ ]
+}
