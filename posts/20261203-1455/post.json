@@ -1,0 +1,59 @@
+{
+ "id": "20261203-1455",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "LOS *AGENTES DE IA* CASI *NO COMPRARON* EN BLACK FRIDAY",
+  "badge": "Meta Muse",
+  "photos": [
+   "Walmart Supercenter",
+   "Meta Platforms headquarters",
+   "Amazon fulfillment center"
+  ],
+  "slides": [
+   "Black Friday era la gran prueba de los *agentes de IA* que compran por ti. Según Adyen, *menos del 0,5%* de las transacciones que procesó fueron de agentes. Un periodista de The Verge probó Muse, de Meta, y su compra en Walmart falló.",
+   "La gente sí usa la IA para *buscar ofertas*, pero prefiere hacer la compra final por su cuenta. Además, Amazon bloquea a estos agentes. Según Forter, los pedidos hechos por IA se multiplicaron por 203 frente al año pasado, pero siguen siendo *muy pocos*."
+  ],
+  "caption": "🛒 Los agentes de IA que compran por ti tuvieron su gran prueba en Black Friday… y casi no se usaron.\n\nSegún la empresa de pagos Adyen, menos del 0,5% de las transacciones que procesó entre Black Friday y Cyber Monday fueron hechas por agentes. Y según Forter, aunque los pedidos hechos por IA se multiplicaron por 203 frente al año pasado, siguen siendo una porción mínima.\n\nUn periodista de The Verge probó Muse, el agente de Meta, para comprar en Walmart: estuvo 16 minutos intentando pagar y la compra falló. Además, Amazon bloquea a estos agentes.\n\n¿Y esto a ti qué? La IA ya sirve para buscar ofertas y avisarte cuando baja un precio, pero por ahora la compra final la sigue haciendo la gente.\n\n¿Le darías tu tarjeta a una IA para que compre tus regalos de Navidad?\n\nFuente: The Verge, CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "AgentesDeIA",
+   "BlackFriday",
+   "ComprasOnline"
+  ],
+  "image_prompts": [
+   "A 3D illustration of a small friendly robot pushing an empty shopping cart through a giant glowing online store made of floating product boxes, soft purple and blue lighting, playful symbolic scene, no text.",
+   "A 3D illustration of a robotic hand hesitating over a large glowing checkout button on an abstract screen, tiny error warning shapes floating around, shopping bags in the background, clean studio lighting, no letters.",
+   "A 3D illustration of a magnifying glass hovering over colorful price tags and gift boxes, with a padlocked store door beside them, symbolizing AI searching deals but blocked from buying, warm holiday lights, no text."
+  ],
+  "reel_script": [
+   "Una IA estuvo dieciséis minutos intentando comprar un regalo, y la compra falló.",
+   "Era *Muse*, el agente de Meta, en Walmart. Y según la empresa de pagos Adyen, entre Black Friday y Cyber Monday los agentes hicieron *menos de medio por ciento* de sus transacciones.",
+   "La gente sí usa la IA para *buscar ofertas*, pero prefiere pagar por su cuenta. Y Amazon *bloquea* a estos agentes. Por ahora, la compra final sigue siendo tuya."
+  ]
+ },
+ "caption": "🛒 Los agentes de IA que compran por ti tuvieron su gran prueba en Black Friday… y casi no se usaron.\n\nSegún la empresa de pagos Adyen, menos del 0,5% de las transacciones que procesó entre Black Friday y Cyber Monday fueron hechas por agentes. Y según Forter, aunque los pedidos hechos por IA se multiplicaron por 203 frente al año pasado, siguen siendo una porción mínima.\n\nUn periodista de The Verge probó Muse, el agente de Meta, para comprar en Walmart: estuvo 16 minutos intentando pagar y la compra falló. Además, Amazon bloquea a estos agentes.\n\n¿Y esto a ti qué? La IA ya sirve para buscar ofertas y avisarte cuando baja un precio, pero por ahora la compra final la sigue haciendo la gente.\n\n¿Le darías tu tarjeta a una IA para que compre tus regalos de Navidad?\n\nFuente: The Verge, CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Winnebaggo / Wikimedia Commons (CC0)\n📸 Foto: LPS.1 / Wikimedia Commons (CC0)\n📸 Foto: Sdogg7159 / Wikimedia Commons (CC BY-SA 4.0)\n\n#AgentesDeIA #BlackFriday #ComprasOnline",
+ "slides": [
+  "posts/20261203-1455/slide_1.jpg",
+  "posts/20261203-1455/slide_2.jpg",
+  "posts/20261203-1455/slide_3.jpg",
+  "posts/20261203-1455/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "My AI shopping agent failed me on Black Friday",
+   "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "source": "The Verge"
+  },
+  {
+   "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+   "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+   "source": "CNBC"
+  },
+  {
+   "title": "Si no compraste la Nintendo Switch 2 en el Black Friday, todavía puedes hacerlo al mismo precio",
+   "link": "https://www.xataka.com/seleccion/no-compraste-nintendo-switch-2-black-friday-todavia-puedes-hacerlo-al-precio",
+   "source": "Xataka"
+  }
+ ]
+}
