@@ -7,3 +7,5 @@
 - **editor-estilo**: CAMBIOS, puntaje 8. Titular con demasiadas palabras resaltadas (7; máx. 4).
 - **cazador-videos**: sin clips libres de la noticia (es una declaración escrita) -> va CARRUSEL, sin Reel.
 - **Cambios aplicados**: titular con 4 palabras resaltadas; slide 3 y caption con 'el llamado llega tras un hallazgo' y 'base matemática' de los estándares; el gobierno de EE.UU. y Anthropic aclaran que no hay amenaza inmediata; gancho del caption más preciso (cifrado resistente a la computación cuántica); guion del Reel del guionista, con los ajustes del verificador; caption recortado a 150 palabras.
+- **productor**: CARRUSEL (es una declaración escrita, no hay clips validados, no corresponde Reel).
+- **director-arte**: CAMBIOS, puntaje 7. Slide 2 con un tercero visible (hombre al teléfono en la sede de Google) y el logo detrás del texto; portada poco reconocible. Aplicado: slide 2 pasa a ilustración (photos[1]=''), portada 'Apple Park aerial'. Se rearmó una vez.

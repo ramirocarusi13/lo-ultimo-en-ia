@@ -7,8 +7,8 @@
   "headline": "*APPLE, GOOGLE Y OPENAI* PIDEN BLINDAR EL CIFRADO ANTE LA IA",
   "badge": "",
   "photos": [
-   "Apple Park",
-   "Google headquarters Mountain View",
+   "Apple Park aerial",
+   "",
    "Quantum computer"
   ],
   "slides": [
@@ -32,7 +32,7 @@
    "Anthropic halló esa grieta con modelos de Claude aún no lanzados. No hay amenaza inmediata, pero tus chats y compras dependen del *cifrado*, así que toca *acelerar* el cambio."
   ]
  },
- "caption": "🔐 Apple, Google, OpenAI y otros cinco gigantes piden acelerar el paso a un cifrado resistente a la computación cuántica, tras los avances de la IA.\n\nAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firmaron una declaración que apoya la guía del gobierno de EE.UU.: migrar cuanto antes a la criptografía poscuántica del NIST.\n\nEl llamado llega después de que Anthropic usara modelos de Claude no lanzados para hallar un ataque cuántico teórico contra la base matemática de dos de esos estándares. El gobierno de EE.UU. y Anthropic aclaran que no hay una amenaza inmediata.\n\n¿Y esto a mí qué? El cifrado protege tus chats, compras y cuentas. Apple ya usa protección poscuántica en iMessage desde iOS 17.4.\n\n¿Te tranquiliza este acuerdo o te preocupa lo que la IA puede descubrir?\n\nFuente: 9to5Mac, Bloomberg, Fortune\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Gregory Varnum / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Carol M. Highsmith / Wikimedia Commons (Public domain)\n📸 Foto: Ragsxl / Wikimedia Commons (CC BY-SA 4.0)\n\n#criptografiaposcuantica #ciberseguridad #anthropic",
+ "caption": "🔐 Apple, Google, OpenAI y otros cinco gigantes piden acelerar el paso a un cifrado resistente a la computación cuántica, tras los avances de la IA.\n\nAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firmaron una declaración que apoya la guía del gobierno de EE.UU.: migrar cuanto antes a la criptografía poscuántica del NIST.\n\nEl llamado llega después de que Anthropic usara modelos de Claude no lanzados para hallar un ataque cuántico teórico contra la base matemática de dos de esos estándares. El gobierno de EE.UU. y Anthropic aclaran que no hay una amenaza inmediata.\n\n¿Y esto a mí qué? El cifrado protege tus chats, compras y cuentas. Apple ya usa protección poscuántica en iMessage desde iOS 17.4.\n\n¿Te tranquiliza este acuerdo o te preocupa lo que la IA puede descubrir?\n\nFuente: 9to5Mac, Bloomberg, Fortune\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: FASTILY / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Ragsxl / Wikimedia Commons (CC BY-SA 4.0)\n\n#criptografiaposcuantica #ciberseguridad #anthropic",
  "slides": [
   "posts/20261203-0554/slide_1.jpg",
   "posts/20261203-0554/slide_2.jpg",
