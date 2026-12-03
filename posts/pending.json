@@ -1,54 +1,54 @@
 {
- "id": "20261203-1555",
+ "id": "20261203-1655",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "alta",
-  "headline": "UN DETECTOR MARCA EL *42%* DE LOS POSTS DE *LINKEDIN* COMO *IA*",
-  "badge": "LinkedIn",
+  "confidence": "media",
+  "headline": "META YA VENDE *MUSE CHARM*, SU COLGANTE CON IA, A *US$299*",
+  "badge": "Meta",
   "photos": [
-   "LinkedIn headquarters",
+   "Meta Platforms headquarters",
    "",
    ""
   ],
   "slides": [
-   "La empresa GPTZero analizó publicaciones de X, Reddit, Facebook, YouTube y LinkedIn con su herramienta AI Vision. *LinkedIn quedó primera: 42% de sus posts marcados como hechos con IA*, contra 25% en Facebook, 13% en X y cerca de 5% en Reddit y YouTube.",
-   "Ojo: *los detectores de IA pueden fallar* y marcar textos humanos como artificiales. Aun así, LinkedIn ya reaccionó: sumó un botón para reportar contenido que parece basura de IA y, según dijo a Bloomberg, *redujo 40% las vistas* de esos posts desde abril."
+   "Meta puso precio a *Muse Charm*, un dispositivo con inteligencia artificial que se lleva colgado, como un dije. Por ahora solo se consigue en Estados Unidos, según La Nación y Rosario Finanzas; este último medio informó que cuesta *US$299*.",
+   "Con este colgante, Meta apuesta a que la inteligencia artificial se lleve puesta, como un accesorio más. Por ahora *no se vende en Latinoamérica*: los medios coinciden en que solo se consigue en Estados Unidos, así que habrá que *esperar* para verlo por acá."
   ],
-  "caption": "🤖 Un detector marcó el 42% de los posts de LinkedIn como escritos por IA.\n\nSegún un informe de GPTZero, LinkedIn es la red con más contenido marcado, por encima de Facebook (25%), X (13%) y Reddit o YouTube (cerca de 5%). Los posts de 1.000 a 2.000 caracteres fueron marcados el 38% de las veces, contra 5% en los de menos de 300.\n\n¿Y esto a mí qué? Si buscas trabajo o lees consejos de carrera, mucho de lo que ves podría no salir de una persona real. Ojo: los detectores pueden equivocarse.\n\nLinkedIn sumó en julio un botón para reportar contenido que parece basura de IA, y dijo a Bloomberg que redujo 40% las vistas de esos posts desde abril.\n\n¿Publicarías en LinkedIn un post escrito por IA para conseguir trabajo?\n\nFuente: ZDNET, The Verge\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "📱 Meta ya le puso precio a Muse Charm, su “colgante con inteligencia artificial”: US$299, según Rosario Finanzas.\n\nEl dispositivo se lleva colgado, como un dije, y por ahora solo se consigue en Estados Unidos, según La Nación y Rosario Finanzas.\n\n¿Y esto a mí qué? La inteligencia artificial empieza a salir del celular y a convertirse en un accesorio que se lleva puesto. Por ahora no se vende en Latinoamérica, así que quien quiera probarlo tendrá que esperar.\n\n¿Pagarías US$299 por un colgante con IA, o prefieres seguir usando solo el celular?\n\nFuente: La Nación, Rosario Finanzas.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "LinkedIn",
-   "GPTZero",
-   "InteligenciaArtificial"
+   "Meta",
+   "MuseCharm",
+   "wearables"
   ],
   "image_prompts": [
-   "3D illustration of a glowing professional social media feed floating in a dark blue space, with stacked blank post cards where several cards are softly tinted neon pink to suggest machine-written content, cinematic lighting, no text",
-   "3D illustration of a large magnifying glass scanning a column of blank paper cards, a small friendly robot arm typing on a keyboard beside them, purple and blue neon palette, soft depth of field, no letters or symbols",
-   "3D illustration of a pile of identical shiny blank cards pouring out of a machine onto a conveyor belt, a single red flag marker standing on top, moody violet lighting, isometric view, no text or logos"
+   "A sleek minimalist pendant with a soft glowing blue light hanging from a thin silver chain, floating against a dark purple gradient background, stylized 3D illustration, dramatic studio lighting, close-up framing, no text, no logos, no people.",
+   "A small round wearable pendant resting on a white pedestal, surrounded by floating abstract sound waves and glowing circular icons, clean 3D render style, soft pastel lighting, wide shot, no text, no letters, no logos, no people.",
+   "Top-down view of a stylized globe made of glowing tiles where only one region is brightly lit, a tiny pendant and a blank price tag floating beside it, playful 3D illustration, warm lighting, no text, no logos, no people."
   ],
   "reel_script": [
-   "Un detector marcó 42 de cada 100 posts de LinkedIn como hechos con IA.",
-   "Según un informe de la empresa GPTZero, *LinkedIn* quedó primera entre cinco redes. Facebook tuvo 25 por ciento, X tuvo 13, y Reddit y YouTube cerca de 5.",
-   "Ojo, los detectores pueden fallar. Pero LinkedIn sumó un *botón para reportar* basura de IA y, según dijo a Bloomberg, bajó 40 por ciento las vistas de esos posts desde abril."
+   "Meta ya vende un colgante con inteligencia artificial por 299 dólares.",
+   "Se llama *Muse Charm*. Es un dispositivo con inteligencia artificial que se lleva colgado, como un dije. Por ahora solo se consigue en Estados Unidos.",
+   "La inteligencia artificial empieza a salir del celular para convertirse en un *accesorio*. Por ahora *solo se vende* en Estados Unidos, así que en Latinoamérica habrá que esperar."
   ]
  },
- "caption": "🤖 Un detector marcó el 42% de los posts de LinkedIn como escritos por IA.\n\nSegún un informe de GPTZero, LinkedIn es la red con más contenido marcado, por encima de Facebook (25%), X (13%) y Reddit o YouTube (cerca de 5%). Los posts de 1.000 a 2.000 caracteres fueron marcados el 38% de las veces, contra 5% en los de menos de 300.\n\n¿Y esto a mí qué? Si buscas trabajo o lees consejos de carrera, mucho de lo que ves podría no salir de una persona real. Ojo: los detectores pueden equivocarse.\n\nLinkedIn sumó en julio un botón para reportar contenido que parece basura de IA, y dijo a Bloomberg que redujo 40% las vistas de esos posts desde abril.\n\n¿Publicarías en LinkedIn un post escrito por IA para conseguir trabajo?\n\nFuente: ZDNET, The Verge\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: LPS.1 / Wikimedia Commons (CC0)\n\n#LinkedIn #GPTZero #InteligenciaArtificial",
+ "caption": "📱 Meta ya le puso precio a Muse Charm, su “colgante con inteligencia artificial”: US$299, según Rosario Finanzas.\n\nEl dispositivo se lleva colgado, como un dije, y por ahora solo se consigue en Estados Unidos, según La Nación y Rosario Finanzas.\n\n¿Y esto a mí qué? La inteligencia artificial empieza a salir del celular y a convertirse en un accesorio que se lleva puesto. Por ahora no se vende en Latinoamérica, así que quien quiera probarlo tendrá que esperar.\n\n¿Pagarías US$299 por un colgante con IA, o prefieres seguir usando solo el celular?\n\nFuente: La Nación, Rosario Finanzas.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: LPS.1 / Wikimedia Commons (CC0)\n\n#Meta #MuseCharm #wearables",
  "slides": [
-  "posts/20261203-1555/slide_1.jpg",
-  "posts/20261203-1555/slide_2.jpg",
-  "posts/20261203-1555/slide_3.jpg",
-  "posts/20261203-1555/slide_4.jpg"
+  "posts/20261203-1655/slide_1.jpg",
+  "posts/20261203-1655/slide_2.jpg",
+  "posts/20261203-1655/slide_3.jpg",
+  "posts/20261203-1655/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
-   "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
-   "source": "ZDNET"
+   "title": "Precio de Muse Charm, el \"colgante con inteligencia artificial\" de Meta: por ahora solo se consigue en Estados Unidos a US$299",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeURYV3ZqRUFiQnZ4b1piV2M1NWowNl9UZ3F2eXZuczNkNTNVVXlqemNyQTk5OUZxUVNoaDI0cTdXR05ZVEpRSEJhQmdyV1Rad3JYREFCelNRQjQ4ZnRoUUVERVJlN1ZiMmFZR3o3Uy1DZFpYX183WmtjQnlGZGNQaEVmajFQanloek9EVG9XLWFRYjBwYlAwS0Z3aE0yWTBOZTRQcHpRMFlQdTRUV0xlY1pDTmZnYkljdzdVeFUtV1BVMzl3TERuVzFvMDI4N3RSZU1xQlQ0T3dUd0ZmVGloZjRaZ3cxOV9nZlIyTQ?oc=5",
+   "source": "Rosario Finanzas"
   },
   {
-   "title": "LinkedIn still has a ton of AI posts",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-   "source": "The Verge"
+   "title": "Precio de Muse Charm, el “colgante con inteligencia artificial” de Meta: por ahora solo se consigue en Estados Unidos",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeUxrSng2ekMzMURQZ0tIUEdmLVNLZlNCbFNPaFdTSnU0Q2VXNlFlaG8xU255ZFljdmVlcHk0UGRNRk8wRWpaOHhlRXV6d0ZrLUhsd0JIUGpLT2diNUhEaVNVbW5rdWlIT2JnRXhPbDlIM3pRNk1ZYl9fRV9zRnpyU3NZR1NGWnE5WmZwc202R2Z1YlRyaG13M3JPUzFJX0RkaWRQS3gxUkNUc3d1cllSdlFaWTBOeHh0cnhaWTJlZ0U3Y0YxdHNZWHpvQnBiQ1QxTEJDdWd4V05SUFlhNXhIQk5LZVY?oc=5",
+   "source": "La Nación"
   }
  ]
 }
