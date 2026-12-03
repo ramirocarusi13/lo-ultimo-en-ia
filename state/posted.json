@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2dFZTNGUzlKbW1WVmZwbUx1c20yS2paUDF2U3ZpclNOdDZ3cHFmbDM1RFRZZ2xoYzdpN2l1TnVORG1vWlBSQW1mLU00RjdZcDlFT2w2eGhSVWpMejgyTFdnd0RqTFA3d1BSR3RLcUo3WlhYUWxZN092QTNaNXNXS1RpTzdlYU5hRlBldGdtbktjNDA5Q2xBa2lVWnBBUnd0RGdkY3J4QmNKQmlkRXBnSmlFRnhSQ2kxamdwczBaaTNmTER3UG9EZVhKYTRURGtGVE5uMVNyWkw0dDTSAeABQVVfeXFMT2kwVUJlcXYxbHV2S0hHNEtwUUNfdFBTZVdGNUt3Skd5MW44UkFkQ0pVT2p4WTMyeHpybHE0WXRkdjFuZWNDalNnMjhPMDBzeTY1VzlnQW9pb2l6enRpUjRPQkpqaV9qWnROdUs4cWVTcEhzQ0NZUnp0c2NMM3FkX1dZcENOb3BqNTVfVDhWQjRjUUpqaXFlSjBIRHFiT0dLNkdPcGpCblJEUjVaSDlvZ05BbFRRT2p2OW54NGFNWE5TQTZGQzlLd3pCRlBUMlNuR1l3elNZemVzZ215akpzU2g?oc=5",
   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOalJILVVuc0pwSk5KYkxlaXdfY0Q0YTFGZTlaZ2lSTlAwa0EyZ1VxUEpCb09id3c1OHRJQzVQYjJfZzRqSDlOMEwtbzV2MkxRdkdOYVdfb2Y2Qk1nMWFKYXJKUDZnWWhZR2I1dlBnUzB0bGEyVmpNd3RaODIxc0JsYmk4TTlpNVkyeDlVelVYMGtDeDNXUThsLWYwRm8zcGgyTnJJUnFrOWp0MUZHdW5tOFJYQ1JENW9ZVlhrcTQ3SnFmNXExZ3BScERRVl9BWVYzRjZ0cUhhUQ?oc=5",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxONkZkRVdESVU1UERiQmhZWmp5cl9Vel9VQlJOOWtLM3ZfVjFVVU5rYUZVWk5UVF8xU0t3SU0ybEF4UDNBOWFNeVI3RjlGMzZVdUhMbnV4UU9JQXpqM1FxZk1reHJGbFM5Qm1VcTMwTl81SEtvWVRYNjJRa0JPZ2xkamZfR3I2elFGWnhlNUFsMWNYMW5MeWJYR3o4SFg5NWhxa0tjYzJtMVpaelVhMUREQnZJa0huN1pzSlUzdTBHWm9ackd6Q0w4?oc=5",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjNPcUg4R3d6V3l1NFd4cVFfY2Mta1o1QkJjQnVZeU5seldlaXo4S2ZldXhiRGxwZlBsT2ZaY0dXYTB1S2tSNWlJM25fcGE1U3V3dHMwdld6SGIyUnNoVU1WeTR2NDVJZkFDNXdPMnh3cmhtcUFNYmktekR3M2hnRnpMWE4?oc=5",
@@ -999,7 +997,9 @@
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUmZvS1hCYTlULU16VXg4Q2tiY1gySW91YWpHQVNtaEF3WXZEVmJaSTFtWDM4WGRWSUN3S2hpZGVNNTdFQklsQzl1VlYwRVktMlFpZ0EwNDMzcXdLMm45bzMzVzRzYWpGLUI5T3F0S1Rkb0hqMHJFUnBpT0Y5QkZtNjRsbW0zd1FRWlA2bC1FUExwWTRlWUpxNlU3WDNBX21xU1JoSHBpbGRXY0lqeDE2RnJ0WVBLS0xqeTRHdy1oVVF6TDljMnhXTkQxSldwdDRFWS1MYU5SbDRSa2FKU1E?oc=5",
   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWjZnRk5KRnpreVZSMTRoWlgzVHREQ0JVRFRzY3R5RkpEUTJhbl9MODFpWkNMU3JjM0dFZDdSMGVLTVRfbXJjQk9QOC1QWG45d2RScmtsWUhKbkFqeVRkUl9xWVk5cXJXX3FHYzFOUDVOWUk4TFVTczNhT1hWY09GNFRBRmYzODkxbGVwdE1hSnNFUFFWRmp0NXZLeDN4MmxpX3VnT2Q0Z2ZNZ0dPRVFHRk1sYVdzaGJMeWRNRkRvQk5zaFRCaFhPb3JiZ3dteENuakhHWUFsR240UmtMSmR1TDh30gHnAUFVX3lxTE1kdGNvT0dGOVFSak1fdVRZMjJWeVBOUDRGTU5Ha05idngzUGhtZHhHNFZMVnEwWGNidW9SbVdPM0tvX2ExT2doVERsUVFWYzlZZWlUdk5oOTNodmMwcE5pbDRWU2VmVXM0Y2sweUJKX1hiYlRCX2ZVV0hmeU15NjN6bWpMUE5iejB4aWdvcF84cTF0ZG0yMVpUZGxmOTBWMlJRemZuVmdfMnhHRHJnVU5NV1RMRld2VnBueGdTNWNtbFVlZFpfVFhlM25EcHFEMTVRSjFFZVpvOE41YzlBZkhyWmp0NXVWUQ?oc=5",
   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeURYV3ZqRUFiQnZ4b1piV2M1NWowNl9UZ3F2eXZuczNkNTNVVXlqemNyQTk5OUZxUVNoaDI0cTdXR05ZVEpRSEJhQmdyV1Rad3JYREFCelNRQjQ4ZnRoUUVERVJlN1ZiMmFZR3o3Uy1DZFpYX183WmtjQnlGZGNQaEVmajFQanloek9EVG9XLWFRYjBwYlAwS0Z3aE0yWTBOZTRQcHpRMFlQdTRUV0xlY1pDTmZnYkljdzdVeFUtV1BVMzl3TERuVzFvMDI4N3RSZU1xQlQ0T3dUd0ZmVGloZjRaZ3cxOV9nZlIyTQ?oc=5",
-  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeUxrSng2ekMzMURQZ0tIUEdmLVNLZlNCbFNPaFdTSnU0Q2VXNlFlaG8xU255ZFljdmVlcHk0UGRNRk8wRWpaOHhlRXV6d0ZrLUhsd0JIUGpLT2diNUhEaVNVbW5rdWlIT2JnRXhPbDlIM3pRNk1ZYl9fRV9zRnpyU3NZR1NGWnE5WmZwc202R2Z1YlRyaG13M3JPUzFJX0RkaWRQS3gxUkNUc3d1cllSdlFaWTBOeHh0cnhaWTJlZ0U3Y0YxdHNZWHpvQnBiQ1QxTEJDdWd4V05SUFlhNXhIQk5LZVY?oc=5"
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeUxrSng2ekMzMURQZ0tIUEdmLVNLZlNCbFNPaFdTSnU0Q2VXNlFlaG8xU255ZFljdmVlcHk0UGRNRk8wRWpaOHhlRXV6d0ZrLUhsd0JIUGpLT2diNUhEaVNVbW5rdWlIT2JnRXhPbDlIM3pRNk1ZYl9fRV9zRnpyU3NZR1NGWnE5WmZwc202R2Z1YlRyaG13M3JPUzFJX0RkaWRQS3gxUkNUc3d1cllSdlFaWTBOeHh0cnhaWTJlZ0U3Y0YxdHNZWHpvQnBiQ1QxTEJDdWd4V05SUFlhNXhIQk5LZVY?oc=5",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGpuaVNsVUZaVkNCakUxTTNfdzNNOVVaQUdGN1U1Y1kzanhZMk1PMkZnZEctMVlXOXh4b2pRQmNnZFRpQ0FHLUtGekFxTnZVTGlZdmhWOFFCUGxUQkxOS29rTDMwT3RJV0tVVUxfMUN5ZFN2MkRSMlpUeFlMMWFjZ1dR?oc=5",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcy0yQTV3VWlzY1VnY3gza24yWVBXU2dDNFJJSlRxNTdDR0pCaDE3bnVqVnFiUDJOVmYyb2FDazhyS242VmhLVkhvcDMtSnlCTFRMRmx4dHJoTGFqODVuajJUUDItWlRqZDI3bmdMUnJjNUZwektqQVVwelN5bUx6TTVQUnNaUmVYcWU5SDA2Vmo?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1515,7 +1515,8 @@
   "Ocho gigantes tecnológicos alertaron por una amenaza de la inteligencia artificial a la seguridad de Internet",
   "3 Gemini holiday trends — and prompts to try",
   "Polémica por un video creado con inteligencia artificial que difundió Javier Milei golpeando a periodistas",
-  "Precio de Muse Charm, el \"colgante con inteligencia artificial\" de Meta: por ahora solo se consigue en Estados Unidos a US$299"
+  "Precio de Muse Charm, el \"colgante con inteligencia artificial\" de Meta: por ahora solo se consigue en Estados Unidos a US$299",
+  "Google faces lawsuit from parents over AI in schools - WBAL-TV"
  ],
  "history": [
   {
@@ -4596,6 +4597,12 @@
    "at": 1796328373,
    "permalink": null,
    "kind": "skip"
+  },
+  {
+   "title": "Google faces lawsuit from parents over AI in schools - WBAL-TV",
+   "at": 1796329699,
+   "permalink": null,
+   "kind": "post"
   }
  ]
 }

@@ -1,0 +1,54 @@
+{
+ "id": "20261203-1715",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "media",
+  "headline": "PADRES DE *8 ESTADOS* DEMANDAN A *GOOGLE* POR IA EN LAS ESCUELAS",
+  "badge": "Google",
+  "photos": [
+   "Googleplex",
+   "",
+   ""
+  ],
+  "slides": [
+   "Familias de *ocho estados de Estados Unidos* presentaron una demanda contra Google por el uso de inteligencia artificial en las escuelas, según Stateline. WBAL-TV también informó sobre la demanda, que cuestiona la *IA que llega a las aulas*.",
+   "Por ahora es una demanda, no una condena: será la justicia la que decida. Pero el caso pone sobre la mesa una discusión de fondo: *cómo se usa la IA* en las escuelas y *qué lugar tienen las familias* en esa decisión."
+  ],
+  "caption": "⚖️ Padres de 8 estados de Estados Unidos demandaron a Google por la inteligencia artificial en las escuelas.\n\nSegún Stateline, familias de ocho estados llevaron a Google a la justicia por el uso de IA en las aulas de sus hijos. WBAL-TV también informó sobre la demanda. Todavía es solo un reclamo: ningún juez decidió nada y Google podrá defenderse en el proceso.\n\n¿Y esto a mí qué? Las escuelas están incorporando herramientas de IA en clase, y este caso lleva a la justicia una pregunta que muchas familias se hacen: qué lugar tienen los padres cuando la tecnología entra al aula.\n\nSi la escuela de tus hijos empezara a usar IA en clase, ¿te gustaría que te pidieran permiso antes?\n\nFuente: Stateline, WBAL-TV\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Google",
+   "IAenEducacion",
+   "InteligenciaArtificial"
+  ],
+  "image_prompts": [
+   "3D illustration of an empty school classroom with wooden desks, a glowing abstract AI orb floating above the teacher's desk, a judge's gavel resting on a stack of blank notebooks, soft blue and purple lighting, no text",
+   "3D illustration of a balance scale on a desk, one side holding a small glowing laptop with a blank screen, the other side holding a stack of colorful blank school books and an apple, warm dramatic light, no text or letters",
+   "3D illustration seen from above of a school backpack with a tablet showing an abstract glowing neural network pattern, next to a closed legal folder with a red ribbon, minimal pastel background, no text, no logos"
+  ],
+  "reel_script": [
+   "Familias de ocho estados demandaron a Google por la inteligencia artificial en clase.",
+   "Según Stateline, padres de *ocho estados* de Estados Unidos llevaron a Google a la justicia. El reclamo es por la inteligencia artificial en las aulas de sus hijos.",
+   "Por ahora es solo una demanda y la justicia aún no decidió nada. Pero abre una gran pregunta. *Cómo se usa* la inteligencia artificial con los niños en clase."
+  ]
+ },
+ "caption": "⚖️ Padres de 8 estados de Estados Unidos demandaron a Google por la inteligencia artificial en las escuelas.\n\nSegún Stateline, familias de ocho estados llevaron a Google a la justicia por el uso de IA en las aulas de sus hijos. WBAL-TV también informó sobre la demanda. Todavía es solo un reclamo: ningún juez decidió nada y Google podrá defenderse en el proceso.\n\n¿Y esto a mí qué? Las escuelas están incorporando herramientas de IA en clase, y este caso lleva a la justicia una pregunta que muchas familias se hacen: qué lugar tienen los padres cuando la tecnología entra al aula.\n\nSi la escuela de tus hijos empezara a usar IA en clase, ¿te gustaría que te pidieran permiso antes?\n\nFuente: Stateline, WBAL-TV\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: The Pancake of Heaven! / Wikimedia Commons (CC BY-SA 4.0)\n\n#Google #IAenEducacion #InteligenciaArtificial",
+ "slides": [
+  "posts/20261203-1715/slide_1.jpg",
+  "posts/20261203-1715/slide_2.jpg",
+  "posts/20261203-1715/slide_3.jpg",
+  "posts/20261203-1715/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Google faces lawsuit from parents over AI in schools - WBAL-TV",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGpuaVNsVUZaVkNCakUxTTNfdzNNOVVaQUdGN1U1Y1kzanhZMk1PMkZnZEctMVlXOXh4b2pRQmNnZFRpQ0FHLUtGekFxTnZVTGlZdmhWOFFCUGxUQkxOS29rTDMwT3RJV0tVVUxfMUN5ZFN2MkRSMlpUeFlMMWFjZ1dR?oc=5",
+   "source": "WBAL-TV"
+  },
+  {
+   "title": "Parents across 8 states sue Google over AI in schools",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcy0yQTV3VWlzY1VnY3gza24yWVBXU2dDNFJJSlRxNTdDR0pCaDE3bnVqVnFiUDJOVmYyb2FDazhyS242VmhLVkhvcDMtSnlCTFRMRmx4dHJoTGFqODVuajJUUDItWlRqZDI3bmdMUnJjNUZwektqQVVwelN5bUx6TTVQUnNaUmVYcWU5SDA2Vmo?oc=5",
+   "source": "Stateline"
+  }
+ ]
+}
