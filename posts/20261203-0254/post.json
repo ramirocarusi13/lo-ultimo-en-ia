@@ -1,0 +1,59 @@
+{
+ "id": "20261203-0254",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "EL *ABOGADO DE NVIDIA* CONTRADIJO A JENSEN HUANG, SEGÚN LEGISLADORES",
+  "badge": "NVIDIA",
+  "photos": [
+   "Jensen Huang#3",
+   "Gregory Meeks",
+   "Nvidia headquarters"
+  ],
+  "slides": [
+   "Según legisladores de EE.UU., Tim Teter, abogado principal de Nvidia, *contradijo a Jensen Huang* en el Congreso. Contó que una ejecutiva de Megaspeed, *sospechada de espionaje para China* según reportes, le pidió trabajo a Huang. Según Meeks, Huang no lo había mencionado.",
+   "Según legisladores, Huang admitió que *hubo desvío de chips a China*, pese a que EE.UU. prohíbe desde 2022 vender allí los chips más avanzados, como los Blackwell. Este jueves declara en una *audiencia pública* del Senado, transmitida en vivo."
+  ],
+  "caption": "⚖️ El abogado de Nvidia contradijo a Jensen Huang ante el Congreso de EE.UU., según legisladores.\n\nTim Teter declaró a puerta cerrada que Alice Huang (sin parentesco), ejecutiva de Megaspeed sospechada de espiar para China según legisladores y medios, le pidió a Jensen Huang un trabajo en relaciones gubernamentales en China. Según Meeks, Huang no lo había mencionado. China niega las acusaciones de espionaje.\n\nSegún los legisladores, Huang también admitió que hubo desvío de chips a China, donde EE.UU. prohíbe desde 2022 vender los más avanzados, como los Blackwell. Este jueves declara en público ante el Senado.\n\n¿Y esto a mí qué? Estos chips son el motor de la IA que usas a diario.\n\n¿Crees que el Congreso logrará aclarar cómo llegaron los chips a China?\n\nFuente: BBC, CNBC, The New York Times\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Nvidia",
+   "JensenHuang",
+   "ChipsIA"
+  ],
+  "image_prompts": [
+   "3D illustration of a sleek glowing computer chip resting on a polished wooden hearing table under dramatic spotlight, empty leather chairs and microphones in the background, deep green and dark blue tones, cinematic lighting",
+   "3D illustration of two blank speech bubbles facing each other with a jagged crack between them, floating above a stylized government building with columns, soft purple and teal palette, clean minimal composition, no text",
+   "3D illustration of tiny cargo boxes carrying glowing processor chips sliding along a winding path across a stylized world map, a magnifying glass hovering above, moody blue lighting, isometric view, no labels or text"
+  ],
+  "reel_script": [
+   "Según legisladores, el abogado de Nvidia contradijo a su propio jefe frente al Congreso.",
+   "Tim Teter contó que una ejecutiva de Megaspeed le pidió trabajo a Jensen Huang. Según reportes, se la sospecha de *espionaje para China*. Huang no lo mencionó.",
+   "Según legisladores, Huang admitió que hubo *desvío de chips* a China, algo que antes negaba. Este jueves declara en público ante el Senado, en vivo."
+  ]
+ },
+ "caption": "⚖️ El abogado de Nvidia contradijo a Jensen Huang ante el Congreso de EE.UU., según legisladores.\n\nTim Teter declaró a puerta cerrada que Alice Huang (sin parentesco), ejecutiva de Megaspeed sospechada de espiar para China según legisladores y medios, le pidió a Jensen Huang un trabajo en relaciones gubernamentales en China. Según Meeks, Huang no lo había mencionado. China niega las acusaciones de espionaje.\n\nSegún los legisladores, Huang también admitió que hubo desvío de chips a China, donde EE.UU. prohíbe desde 2022 vender los más avanzados, como los Blackwell. Este jueves declara en público ante el Senado.\n\n¿Y esto a mí qué? Estos chips son el motor de la IA que usas a diario.\n\n¿Crees que el Congreso logrará aclarar cómo llegaron los chips a China?\n\nFuente: BBC, CNBC, The New York Times\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)\n📸 Foto: US House of Representatives / Wikimedia Commons (Public domain)\n📸 Foto: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)\n\n#Nvidia #JensenHuang #ChipsIA",
+ "slides": [
+  "posts/20261203-0254/slide_1.jpg",
+  "posts/20261203-0254/slide_2.jpg",
+  "posts/20261203-0254/slide_3.jpg",
+  "posts/20261203-0254/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  {
+   "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+   "link": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+   "source": "The New York Times"
+  },
+  {
+   "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+   "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "source": "CNBC"
+  }
+ ]
+}
