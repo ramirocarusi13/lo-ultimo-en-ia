@@ -8,3 +8,9 @@
 - **cazador-videos** — sin clips libres de la noticia (las declaraciones salieron en X). Va como carrusel, sin Reel.
 - **productor** — FORMATO: CARRUSEL (sin clips válidos, noticia de cifras y regulación).
 - **director-arte** — CAMBIOS (5/10): la foto de portada (moneda Casascius) traía una barra negra y texto ajeno; slides 2-4 bien.
+
+## Decisión del jefe de redacción
+- Cambios aplicados: los 5 del verificador (Yi He de Binance, riesgos 'no revelados', NSA pide acelerar, 'descubrimientos recientes'); confianza subida a alta; headline con menos palabras resaltadas; 'pasar a' y gancho con dato concreto en el guion; caption ajustado a 150 palabras.
+- Portada: la foto Casascius con barra negra se cambió por la ilustración 3D (moneda dorada rota) y se rearmó una vez. Slides 2 (sede NSA) y 3 (Matthew Prince) quedan con foto real.
+- Formato: CARRUSEL (sin Reel: no hay video real libre).
+- Etiqueta de IA: SÍ, porque la portada es una ilustración generada con IA.

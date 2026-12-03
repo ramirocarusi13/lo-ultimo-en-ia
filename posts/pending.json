@@ -1,59 +1,59 @@
 {
- "id": "20261203-1315",
+ "id": "20261203-1445",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "*BITCOIN SE DESPLOMA* TRAS LA ALERTA DE LOS GIGANTES DE LA *IA*",
-  "badge": "Bitcoin",
+  "headline": "LOS AGENTES DE IA *APENAS COMPRARON* EN EL *BLACK FRIDAY*",
+  "badge": "",
   "photos": [
    "",
-   "National Security Agency headquarters",
-   "Matthew Prince"
+   "",
+   "Walmart Supercenter"
   ],
   "slides": [
-   "Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare y Oracle apoyaron la guía de EE. UU. para pasar a *criptografía poscuántica* por riesgos de IA no revelados. Después, el *Bitcoin cayó a unos 52.000 dólares*, su nivel más bajo desde septiembre de 2024.",
-   "La NSA dijo que empresas de IA le informaron *descubrimientos recientes* que afectan algunos sistemas de cifrado. Matthew Prince, de Cloudflare, advirtió que podrían afectar a sistemas con RSA o curva elíptica. Yi He, de Binance, dijo que *no son una amenaza inmediata*."
+   "Las empresas tecnológicas prometían que sus agentes de IA harían las compras del Black Friday por nosotros. Pero, según la empresa de pagos Adyen, *menos del 0,5% de las transacciones* que procesó entre el Black Friday y el Cyber Monday las hicieron agentes.",
+   "Un periodista de The Verge probó el agente Muse de Meta en Walmart: estuvo *16 minutos* intentando pagar y la compra falló. La gente sí usa la IA para buscar ofertas, pero, según analistas, muchos todavía *no le confían su tarjeta*."
   ],
-  "caption": "💰 El Bitcoin cayó a su nivel más bajo en dos años tras una alerta de gigantes de la IA sobre el cifrado.\n\nAmazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare y Oracle apoyaron la guía de EE. UU. para migrar a criptografía poscuántica. Según la NSA, las empresas de IA le informaron descubrimientos que afectan a algunos sistemas de cifrado. El Bitcoin cayó a unos 52.000 dólares y, según DW, la baja fue del 13%.\n\n¿Y esto a mí qué? Matthew Prince, director ejecutivo de Cloudflare, advirtió que el cifrado RSA o de curva elíptica podría verse afectado. Yi He, de Binance, sostuvo que no son una amenaza inmediata para Bitcoin.\n\n¿Las empresas deberían contar ya qué descubrió la IA, o es mejor mantenerlo en secreto hasta actualizar el cifrado?\n\nFuente: The Verge, Business Insider, DW\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🛒 Los agentes de IA que prometían hacer tus compras del Black Friday apenas compraron.\n\nSegún Adyen, menos del 0,5% de las transacciones que procesó del Black Friday al Cyber Monday fueron de agentes de IA. Según The New York Times, los agentes que pagaron con Link, de Stripe, gastaron solo 20 millones de dólares. Adobe calcula que se gastaron 48.600 millones en línea entre Acción de Gracias y el Cyber Monday.\n\nUn periodista de The Verge probó el agente Muse de Meta en Walmart: pasó 16 minutos intentando pagar y la compra falló. Walmart dice que ya lo corrigió.\n\n¿Y a mí qué? La IA ya sirve para buscar ofertas, pero dejarla pagar es otra historia.\n\n¿Le darías tu tarjeta a una IA para que compre tus regalos de Navidad?\n\nFuente: The Verge, CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Bitcoin",
-   "CriptografiaPoscuantica",
-   "Ciberseguridad"
+   "AgentesDeIA",
+   "BlackFriday",
+   "ComprasOnline"
   ],
   "image_prompts": [
-   "A 3D illustration of a shattered golden coin with blank smooth faces falling over a glowing red downward chart line, dark navy background, dramatic rim lighting, cracked padlock fragments floating around, cinematic composition, no text, no symbols.",
-   "A 3D illustration of a giant glowing padlock made of circuit patterns being scanned by a beam of light from an abstract neural network sphere, deep purple and cyan palette, wide angle view, smooth surfaces without any inscriptions.",
-   "A 3D illustration of a heavy vault door transforming into a crystalline shield with geometric lattice patterns, symbolizing upgraded encryption, softly lit server racks in the background, close-up low angle, blank surfaces without any text."
+   "A stylized 3D illustration of a small friendly robot standing beside an empty shopping cart in a glowing online store, shopping bags left untouched on shelves, soft purple and blue lighting, playful mood, no text.",
+   "A 3D illustration of a giant blank glowing payment card floating above a laptop, with a cautious robotic hand hovering just before touching it, a small padlock nearby, dramatic side lighting, clean background, no letters or logos.",
+   "A 3D isometric illustration of a robot stuck at a maze-like online checkout path with spinning loading circles, pop-up windows without text and a frozen hourglass, colorful neon palette, top-down view."
   ],
   "reel_script": [
-   "El Bitcoin tocó su mínimo en dos años tras una alerta sobre IA.",
-   "Amazon, Google, OpenAI, Apple y otras apoyaron pasar a *criptografía poscuántica* por riesgos de la IA. El Bitcoin cayó a unos *52.000 dólares*, su nivel más bajo desde septiembre de 2024.",
-   "Según la agencia de seguridad estadounidense, empresas de IA le informaron descubrimientos que afectan a algunos *sistemas de cifrado*, y pide acelerar el cambio. Desde Binance dicen que no hay amenaza inmediata."
+   "La IA iba a hacer tus compras de Black Friday y casi no compró.",
+   "Según la empresa de pagos Adyen, menos del medio por ciento de sus transacciones las hicieron *agentes de IA*. Un periodista vio a uno tardar dieciséis minutos y fallar al pagar.",
+   "La IA ya te ayuda a buscar ofertas. Pero dejarle *tu tarjeta* todavía es una apuesta, y Amazon bloquea a estos agentes. Pagar, por ahora, lo sigues haciendo tú."
   ]
  },
- "caption": "💰 El Bitcoin cayó a su nivel más bajo en dos años tras una alerta de gigantes de la IA sobre el cifrado.\n\nAmazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare y Oracle apoyaron la guía de EE. UU. para migrar a criptografía poscuántica. Según la NSA, las empresas de IA le informaron descubrimientos que afectan a algunos sistemas de cifrado. El Bitcoin cayó a unos 52.000 dólares y, según DW, la baja fue del 13%.\n\n¿Y esto a mí qué? Matthew Prince, director ejecutivo de Cloudflare, advirtió que el cifrado RSA o de curva elíptica podría verse afectado. Yi He, de Binance, sostuvo que no son una amenaza inmediata para Bitcoin.\n\n¿Las empresas deberían contar ya qué descubrió la IA, o es mejor mantenerlo en secreto hasta actualizar el cifrado?\n\nFuente: The Verge, Business Insider, DW\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: National Security Agency / Wikimedia Commons (Public domain)\n📸 Foto: Web Summit / Wikimedia Commons (CC BY 4.0)\n\n#Bitcoin #CriptografiaPoscuantica #Ciberseguridad",
+ "caption": "🛒 Los agentes de IA que prometían hacer tus compras del Black Friday apenas compraron.\n\nSegún Adyen, menos del 0,5% de las transacciones que procesó del Black Friday al Cyber Monday fueron de agentes de IA. Según The New York Times, los agentes que pagaron con Link, de Stripe, gastaron solo 20 millones de dólares. Adobe calcula que se gastaron 48.600 millones en línea entre Acción de Gracias y el Cyber Monday.\n\nUn periodista de The Verge probó el agente Muse de Meta en Walmart: pasó 16 minutos intentando pagar y la compra falló. Walmart dice que ya lo corrigió.\n\n¿Y a mí qué? La IA ya sirve para buscar ofertas, pero dejarla pagar es otra historia.\n\n¿Le darías tu tarjeta a una IA para que compre tus regalos de Navidad?\n\nFuente: The Verge, CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Winnebaggo / Wikimedia Commons (CC0)\n\n#AgentesDeIA #BlackFriday #ComprasOnline",
  "slides": [
-  "posts/20261203-1315/slide_1.jpg",
-  "posts/20261203-1315/slide_2.jpg",
-  "posts/20261203-1315/slide_3.jpg",
-  "posts/20261203-1315/slide_4.jpg"
+  "posts/20261203-1445/slide_1.jpg",
+  "posts/20261203-1445/slide_2.jpg",
+  "posts/20261203-1445/slide_3.jpg",
+  "posts/20261203-1445/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+   "title": "My AI shopping agent failed me on Black Friday",
+   "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
    "source": "The Verge"
   },
   {
-   "title": "Bitcoin crashes on warnings of AI threatening encryption",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVG9oQUN1NFpLSlZsRXByMFRnVkZaSHJidjJIYUZVRzdVR1FGMThwMndQVGg2OGlHbTM5ZHhxVmlfTXVzb3FHQzA0U0dkd1d5aG16SmN4T0kwYUoxSlN3MnFqd3FCa0ZDN3dkVEg4LWJEb19WcFF4UUl6QjFzb3ZQeDNkTWRiSjF5M3U0RmdpLXNhU2RNVERsVVdZaHBmY1FfQWdR?oc=5",
-   "source": "Business Insider"
+   "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+   "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+   "source": "CNBC"
   },
   {
-   "title": "Bitcoin dips 13%, cryptocurrency shares tumble after AI giants' encryption warning",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhlWGJWLW0xek1vR2txVTF4ang2aFVnRDgwaXg3MExMZWNmWnJ1OTQ5TTI1RzVsYTdQVFpBSHpWbUdVLXFQUmZETGlkRDZtX1hQWkhza3Nad1NPSVhublhiaGNhTXRNQ2RqZXRycVNUUkwwVHVsb0s5VFh3dk55cEFaSnBMeDl6aFFPRmJOSWFJaldSMkVCLXlhNTfSAZwBQVVfeXFMTmlLNmN6MWVnYnlsbVJ6TzlRT09vdXkxUDA3RlBSSG96Z2YyemhxYUhmRjV0Y2FhbVAwTHdaTlM4d2hSQTRPS0hEalZGNThNckVELWx2YzJsekh6NzNDWHBWX2pVZXBTNi1lenJHTGs2Wms3X1VXdm5KMDRqa3pFYXYxU2hVQTlEZEl6SnhpYmZYVkFqU1F1ekpNTFFS?oc=5",
-   "source": "DW.com"
+   "title": "Si no compraste la Nintendo Switch 2 en el Black Friday, todavía puedes hacerlo al mismo precio",
+   "link": "https://www.xataka.com/seleccion/no-compraste-nintendo-switch-2-black-friday-todavia-puedes-hacerlo-al-precio",
+   "source": "Xataka"
   }
  ]
 }
