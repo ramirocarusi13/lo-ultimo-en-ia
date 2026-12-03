@@ -1,59 +1,64 @@
 {
- "id": "20261203-0554",
+ "id": "20261203-1025",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "*APPLE, GOOGLE Y OPENAI* PIDEN BLINDAR EL CIFRADO ANTE LA IA",
-  "badge": "",
+  "headline": "AMAZON INVIERTE CASI *USD 2.000 MILLONES* PARA COMPETIRLE A *STARLINK*",
+  "badge": "Amazon",
   "photos": [
-   "Apple Park aerial",
-   "",
-   "Quantum computer"
+   "Project Kuiper satellites",
+   "Port of Seattle",
+   "Vulcan Centaur"
   ],
   "slides": [
-   "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firmaron una declaración conjunta que *apoya la guía del gobierno de EE.UU.*: pasar cuanto antes a la *criptografía poscuántica*, los estándares del NIST pensados para resistir a las futuras computadoras cuánticas.",
-   "El llamado llega tras un hallazgo de Anthropic: con modelos de Claude aún no lanzados, encontró un *ataque cuántico teórico* contra la base matemática de dos estándares poscuánticos. El gobierno de EE.UU. dice que *no hay una amenaza inmediata*, pero pide acelerar la migración."
+   "Amazon anunció una inversión de *casi USD 2.000 millones* para ampliar Amazon Leo, su red de internet satelital. Incluye una fábrica en el Puerto de Seattle y una sede en Bellevue, Washington, que abrirán en 2028. Según Amazon, la fábrica *triplicará con creces la producción*.",
+   "Leo, antes Proyecto Kuiper, compite con *Starlink de SpaceX*. Tiene más de 400 satélites en órbita, según la empresa, contra más de 11.000 de su rival, según GeekWire. Además va con atraso: *en noviembre una falla de cohete destruyó 40 satélites*."
   ],
-  "caption": "🔐 Apple, Google, OpenAI y otros cinco gigantes piden acelerar el paso a un cifrado resistente a la computación cuántica, tras los avances de la IA.\n\nAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firmaron una declaración que apoya la guía del gobierno de EE.UU.: migrar cuanto antes a la criptografía poscuántica del NIST.\n\nEl llamado llega después de que Anthropic usara modelos de Claude no lanzados para hallar un ataque cuántico teórico contra la base matemática de dos de esos estándares. El gobierno de EE.UU. y Anthropic aclaran que no hay una amenaza inmediata.\n\n¿Y esto a mí qué? El cifrado protege tus chats, compras y cuentas. Apple ya usa protección poscuántica en iMessage desde iOS 17.4.\n\n¿Te tranquiliza este acuerdo o te preocupa lo que la IA puede descubrir?\n\nFuente: 9to5Mac, Bloomberg, Fortune\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🛰️ Amazon pone casi USD 2.000 millones en su internet satelital para competirle a Starlink.\n\nLa empresa anunció una fábrica en el Puerto de Seattle y una nueva sede en Bellevue, en Washington. Abrirán en 2028 y, según Amazon, la fábrica triplicará con creces la producción de satélites de Amazon Leo, antes llamado Proyecto Kuiper.\n\nLeo tiene más de 400 satélites en órbita; Starlink, más de 11.000. Además viene con atraso: en noviembre, la falla de un cohete Vulcan destruyó 40 de sus satélites. Amazon dice que el servicio inicial arrancará antes de fin de año.\n\n¿Y esto a mí qué? Más competencia podría traer más opciones de conexión donde hoy no llega el cable ni la fibra.\n\n¿Cambiarías tu internet actual por uno satelital si llegara a tu zona?\n\nFuente: Infobae, con datos de GeekWire\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "criptografiaposcuantica",
-   "ciberseguridad",
-   "anthropic"
+   "AmazonLeo",
+   "Starlink",
+   "InternetSatelital"
   ],
   "image_prompts": [
-   "A glowing 3D padlock made of interlocking crystal shields floating above a dark city grid, eight beams of colored light converging on it, deep blue and violet tones, cinematic lighting, stylized 3D illustration.",
-   "Close-up of a futuristic quantum processor with golden cooling rings and glowing qubits, surrounded by floating abstract geometric lattices, soft neon purple light, clean stylized 3D render, no text or markings.",
-   "A smartphone lying on a desk wrapped in a translucent glowing shield bubble, tiny envelope and shopping cart icons orbiting around it, warm and cool light contrast, wide angle stylized 3D illustration."
+   "3D illustration of a sleek constellation of small satellites orbiting a glowing blue Earth at night, thin light beams connecting them in a network, deep space background, cinematic lighting, soft reflections, no text",
+   "3D illustration of a large modern factory hall by a harbor at dusk, rows of satellite panels being assembled on clean white workstations, robotic arms, cranes and cargo containers outside, warm and cool lighting, no text",
+   "3D illustration of two rival satellite swarms in low orbit, one small cluster facing a much larger dense swarm, a rocket launching from a distant coastline below, dramatic perspective, blue and orange tones, no text"
   ],
   "reel_script": [
-   "Una inteligencia artificial acaba de encontrar una grieta teórica en el cifrado del futuro.",
-   "*Ocho gigantes*, entre ellos Apple, Google y OpenAI, piden pasar cuanto antes a la *criptografía poscuántica*. Está pensada para resistir a las computadoras cuánticas.",
-   "Anthropic halló esa grieta con modelos de Claude aún no lanzados. No hay amenaza inmediata, pero tus chats y compras dependen del *cifrado*, así que toca *acelerar* el cambio."
+   "Amazon pone casi 2.000 millones de dólares para competirle a Starlink.",
+   "Amazon construirá una fábrica en Seattle y una sede en Bellevue para su red Leo. Abrirán en 2028 y, según Amazon, la fábrica *triplicará con creces* la producción.",
+   "Leo tiene más de 400 satélites y Starlink más de 11.000. En noviembre la falla de un cohete destruyó 40 de ellos. Amazon promete *servicio inicial* antes de fin de año."
   ]
  },
- "caption": "🔐 Apple, Google, OpenAI y otros cinco gigantes piden acelerar el paso a un cifrado resistente a la computación cuántica, tras los avances de la IA.\n\nAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firmaron una declaración que apoya la guía del gobierno de EE.UU.: migrar cuanto antes a la criptografía poscuántica del NIST.\n\nEl llamado llega después de que Anthropic usara modelos de Claude no lanzados para hallar un ataque cuántico teórico contra la base matemática de dos de esos estándares. El gobierno de EE.UU. y Anthropic aclaran que no hay una amenaza inmediata.\n\n¿Y esto a mí qué? El cifrado protege tus chats, compras y cuentas. Apple ya usa protección poscuántica en iMessage desde iOS 17.4.\n\n¿Te tranquiliza este acuerdo o te preocupa lo que la IA puede descubrir?\n\nFuente: 9to5Mac, Bloomberg, Fortune\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: FASTILY / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Ragsxl / Wikimedia Commons (CC BY-SA 4.0)\n\n#criptografiaposcuantica #ciberseguridad #anthropic",
+ "caption": "🛰️ Amazon pone casi USD 2.000 millones en su internet satelital para competirle a Starlink.\n\nLa empresa anunció una fábrica en el Puerto de Seattle y una nueva sede en Bellevue, en Washington. Abrirán en 2028 y, según Amazon, la fábrica triplicará con creces la producción de satélites de Amazon Leo, antes llamado Proyecto Kuiper.\n\nLeo tiene más de 400 satélites en órbita; Starlink, más de 11.000. Además viene con atraso: en noviembre, la falla de un cohete Vulcan destruyó 40 de sus satélites. Amazon dice que el servicio inicial arrancará antes de fin de año.\n\n¿Y esto a mí qué? Más competencia podría traer más opciones de conexión donde hoy no llega el cable ni la fibra.\n\n¿Cambiarías tu internet actual por uno satelital si llegara a tu zona?\n\nFuente: Infobae, con datos de GeekWire\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Seattle Municipal Archives from Seattle, / Wikimedia Commons (CC BY 2.0)\n📸 Foto: NASA/Ben Smegelsky / Wikimedia Commons (Public domain)\n🎥 Video: U.S. Space Force video by Gwendolyn Kurz / Wikimedia Commons (Public domain)\n\n#AmazonLeo #Starlink #InternetSatelital",
  "slides": [
-  "posts/20261203-0554/slide_1.jpg",
-  "posts/20261203-0554/slide_2.jpg",
-  "posts/20261203-0554/slide_3.jpg",
-  "posts/20261203-0554/slide_4.jpg"
+  "posts/20261203-1025/slide_1.jpg",
+  "posts/20261203-1025/slide_2.jpg",
+  "posts/20261203-1025/slide_3.jpg",
+  "posts/20261203-1025/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Apple and other tech giants back US government’s new encryption guidance",
-   "link": "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/",
-   "source": "9to5Mac"
+   "title": "Amazon invertirá casi USD 2.000 millones en una fábrica y una sede para su internet satelital Leo",
+   "link": "https://www.infobae.com/tecno/2026/12/03/amazon-invertira-casi-usd-2000-millones-en-una-fabrica-y-una-sede-para-su-internet-satelital-leo/",
+   "source": "Infobae"
   },
   {
-   "title": "Anthropic, Apple Join Call For Encryption Overhaul on AI Threat",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMC1KdkRQblJsZ2dZekxIZTJJaWlNbGZpdDl0SXpsSzcyc09MZDFvYXJfQnJpWENXMDFmOFFldzVFVlZuRU0xSzB2ZmlCcU41S3dFYmVwR041TUg3YmxJNGotQXVlaHFmQnl4LVh6YVhhamVQZEhuNDgzN2hSUFNkR3dSOHFXT2xZcENmQnMzWGZZazNGNkhKME5ubnF4V2dFQXdKUF92UlVCRUZOOTlYWU1Raw?oc=5",
-   "source": "Bloomberg.com"
+   "title": "Capacitación en inteligencia artificial en Mendoza: cómo será el programa virtual que licitó el Gobierno para la población general",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSHFQLU9tUVFYOENfVkZ2SnNxM1d1UUtnUEcySEkwdTdZdnlJdGVrUDNHdjRlQzBrYWxLd3c0VkN5TUhoWVJNck5aN2kzeHRXQ2pqT0hUN2tFTE5adXgxWXk3ZWszTGhXWFZuMGh2VDd0X1BNeV84OE1BcGFfdHN6bjN5eUgyWHRkUlJrUml1OE9KbC0tRlRBMkRINTZDb0xienNtQzJfakw3bkFKWEVCSklzdDZYSDNvRk1kb0hTdWE5TEs1d24tM2p0VG4wTVUwM012Z3dCOTRIVThPcUtrMF9wbHRmeDZUaHBNRGs4VFhkVHViMm1F?oc=5",
+   "source": "ADNPais"
   },
   {
-   "title": "Amazon, Apple, OpenAI, Anthropic and other top AI, tech companies urge moving to stronger encryption",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOejlJVmYtSVcycm5yNWt4QjRaNTJ5UWdBTWZZd2hsY3ZtWVc0d1JwZk1TQWFYR3Jzd3VBMFRVaWxCOTROVks1UkJpR3FLdTJYdGw3bXNWRFpXZnJRTW5GbVJpaXNHRlpySWwwcFZIM2I4ZmVwRkNEYXBFaGNLRmZrdGJqc2NDbjFMOGFEaHZ4c2NiTXBEUlR3aUg2cWdZQm9fNHNiRENTaGpUZ2dTbjZYS2gxbktSZnpIcW1wVklkOGhyUFFZb2xIWl94MDJTb005TWZaay1mMUVVNGgxelJhRWdpQTRmN0xkdHZJX1dDYkU3SV9WUGh5cnp1RzVtS3hyYWRpVjhQZw?oc=5",
-   "source": "Fortune"
+   "title": "El Gobierno licitará un programa de capacitación en inteligencia artificial por más de US$1,5 millones",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUWZ4Rk5EZDdHMF9lXzZ0Z3o4UDRvbGVqalgxRHVQNWwyMHQtZXU2aTJlTnFiSGMxYThXVVhQQXRkN1M1UWdvUUlDWjY3UGdsX0NGdE16aUNxQXpwTzYzbHFSNXc0cS15QlpLaEhmVVVwQVI0MEJYVUpiUWJjbDJwSF9KemstbjczT0J6VjhYSU5hUEhZR1N4ejFoTm9ZOTVwQmp3bTNsWndkcXZ5OUdrNC1zc1NaeU5YTkJCVzJ4MS1fbGh6M0kwbVBoQWNSdw?oc=5",
+   "source": "Los Andes"
+  },
+  {
+   "title": "Mendoza invertirá US$1,5 millones en capacitación en inteligencia artificial",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanYtVGdCdXNFaG85Z1dGU0F5OW9zSno2bVcyMWtUNHExcVQwV0tZcmNKN2NSUHNETzBjZEdFWXIxdTJENjBrM1FvZXZhRjRVMDU3M1B6aXRXTTFtTFo2eFE1QW1fcmhjTkIwT29sMWlvLVowT09TZTVMaHpjcnh3OHU4dVlUZjUtT2pkV0JmQ1hjTTI4cWwwYlJsTVRFUHprOXhSU1VlM0k1ZmJENmQ4dWc1YWNqVUVVU1HSAb8BQVVfeXFMUDRXX0NDbzdWUmtDdzJqWnBwWmsyY2ZZemMtdjZsRlJEOXAyLTdsZkhQS09WVkE0TFJxbmExWi1jWm1FT0ZmeTc1bG5RUmw3aVdUcmswdlQyUXZIRllFcnZ2dDVDRW03UEYtVE1WeXd1d2VseGZmQU1MVW43ZjBXYlg5TEgxMm5idU1id3NMcm40bGNxbHpxUlFUY1ZDZGttbmxRa2FhRDFqWjlMMGhCekVVSXJHUWo3SGh0TUVXN3c?oc=5",
+   "source": "Diario Mendoza"
   }
  ]
 }
