@@ -1,43 +1,43 @@
 {
- "id": "20261203-1545",
+ "id": "20261203-1555",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "EL *42%* DE LOS POSTS DE LINKEDIN SERÍA *HECHO CON IA*",
+  "headline": "UN DETECTOR MARCA EL *42%* DE LOS POSTS DE *LINKEDIN* COMO *IA*",
   "badge": "LinkedIn",
   "photos": [
    "LinkedIn headquarters",
    "",
-   ""
+   "LinkedIn office"
   ],
   "slides": [
-   "Según un informe de *GPTZero*, el *42% de los posts de LinkedIn* fue marcado como hecho con IA entre julio y octubre. Es la cifra más alta entre las redes analizadas: Facebook tuvo 25%, X 13%, y Reddit y YouTube cerca de 5%.",
-   "LinkedIn lanzó en julio un botón para reportar posts que parecen *contenido basura hecho con IA*, y dice que desde abril redujo un 40% las vistas de esos posts. Ojo: los detectores *no son infalibles* y pueden equivocarse."
+   "La empresa GPTZero analizó publicaciones de X, Reddit, Facebook, YouTube y LinkedIn con su herramienta AI Vision. *LinkedIn quedó primera: 42% de sus posts marcados como hechos con IA*, contra 25% en Facebook, 13% en X y cerca de 5% en Reddit y YouTube.",
+   "Ojo: *los detectores de IA pueden fallar* y marcar textos humanos como artificiales. Aun así, LinkedIn ya reaccionó: sumó un botón para reportar contenido que parece basura de IA y, según dijo a Bloomberg, *redujo 40% las vistas* de esos posts desde abril."
   ],
-  "caption": "🤖 Más de 4 de cada 10 posts de LinkedIn fueron marcados como IA por el detector GPTZero: el 42%.\n\nGPTZero analizó publicaciones de X, Reddit, Facebook, YouTube y LinkedIn entre julio y octubre. LinkedIn quedó primera por lejos, seguida de Facebook con 25% y X con 13%.\n\nLinkedIn lanzó en julio un botón para reportar el “contenido basura” hecho con IA y dice que, desde abril, redujo un 40% las vistas de esos posts. Aun así, según GPTZero, en octubre la cifra seguía en 41%. Ojo: estos detectores pueden equivocarse y marcar textos humanos como IA.\n\nEse consejo de carrera o esa historia inspiradora que te apareció hoy quizás no la escribió una persona.\n\n¿Alguna vez te diste cuenta de que un post de LinkedIn lo había escrito una IA?\n\nFuente: ZDNet, The Verge\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 Un detector marcó el 42% de los posts de LinkedIn como escritos por IA.\n\nSegún un informe de GPTZero, LinkedIn es la red con más contenido marcado, por encima de Facebook (25%), X (13%) y Reddit o YouTube (cerca de 5%). Los posts de 1.000 a 2.000 caracteres fueron marcados el 38% de las veces, contra 5% en los de menos de 300.\n\n¿Y esto a mí qué? Si buscas trabajo o lees consejos de carrera, mucho de lo que ves podría no salir de una persona real. Ojo: los detectores pueden equivocarse.\n\nLinkedIn sumó en julio un botón para reportar contenido que parece basura de IA, y dijo a Bloomberg que redujo 40% las vistas de esos posts desde abril.\n\n¿Publicarías en LinkedIn un post escrito por IA para conseguir trabajo?\n\nFuente: ZDNET, The Verge\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
    "LinkedIn",
    "GPTZero",
    "InteligenciaArtificial"
   ],
   "image_prompts": [
-   "A 3D illustration of a glowing professional social media feed floating in a dark blue space, where almost half of the blank post cards are made of shiny chrome robot parts, soft neon lighting, wide angle view",
-   "A 3D illustration of a giant magnifying glass hovering over a stack of blank paper cards, some glowing warm orange as human written and others cold blue with tiny circuit patterns, clean studio lighting, close-up perspective",
-   "A 3D illustration of a friendly small robot sitting at an office desk typing on a laptop with a blank screen, surrounded by floating empty speech bubbles and briefcases, isometric view, soft pastel colors"
+   "3D illustration of a glowing professional social media feed floating in a dark blue space, with stacked blank post cards where several cards are softly tinted neon pink to suggest machine-written content, cinematic lighting, no text",
+   "3D illustration of a large magnifying glass scanning a column of blank paper cards, a small friendly robot arm typing on a keyboard beside them, purple and blue neon palette, soft depth of field, no letters or symbols",
+   "3D illustration of a pile of identical shiny blank cards pouring out of a machine onto a conveyor belt, a single red flag marker standing on top, moody violet lighting, isometric view, no text or logos"
   ],
   "reel_script": [
-   "Un detector marcó cuatro de cada diez posts de LinkedIn como escritos por IA.",
-   "El detector *GPTZero* revisó posts entre julio y octubre. En LinkedIn marcó el *42 por ciento* como escritos con IA. Facebook tuvo 25 y X solo 13.",
-   "LinkedIn lanzó un botón para *reportar* contenido basura hecho con IA. Pero los detectores pueden *equivocarse*. La próxima vez que leas un consejo inspirador, piensa quién lo escribió."
+   "Un detector marcó 42 de cada 100 posts de LinkedIn como hechos con IA.",
+   "Según un informe de la empresa GPTZero, *LinkedIn* quedó primera entre cinco redes. Facebook tuvo 25 por ciento, X tuvo 13, y Reddit y YouTube cerca de 5.",
+   "Ojo, los detectores pueden fallar. Pero LinkedIn sumó un *botón para reportar* basura de IA y, según dijo a Bloomberg, bajó 40 por ciento las vistas de esos posts desde abril."
   ]
  },
- "caption": "🤖 Más de 4 de cada 10 posts de LinkedIn fueron marcados como IA por el detector GPTZero: el 42%.\n\nGPTZero analizó publicaciones de X, Reddit, Facebook, YouTube y LinkedIn entre julio y octubre. LinkedIn quedó primera por lejos, seguida de Facebook con 25% y X con 13%.\n\nLinkedIn lanzó en julio un botón para reportar el “contenido basura” hecho con IA y dice que, desde abril, redujo un 40% las vistas de esos posts. Aun así, según GPTZero, en octubre la cifra seguía en 41%. Ojo: estos detectores pueden equivocarse y marcar textos humanos como IA.\n\nEse consejo de carrera o esa historia inspiradora que te apareció hoy quizás no la escribió una persona.\n\n¿Alguna vez te diste cuenta de que un post de LinkedIn lo había escrito una IA?\n\nFuente: ZDNet, The Verge\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: LPS.1 / Wikimedia Commons (CC0)\n\n#LinkedIn #GPTZero #InteligenciaArtificial",
+ "caption": "🤖 Un detector marcó el 42% de los posts de LinkedIn como escritos por IA.\n\nSegún un informe de GPTZero, LinkedIn es la red con más contenido marcado, por encima de Facebook (25%), X (13%) y Reddit o YouTube (cerca de 5%). Los posts de 1.000 a 2.000 caracteres fueron marcados el 38% de las veces, contra 5% en los de menos de 300.\n\n¿Y esto a mí qué? Si buscas trabajo o lees consejos de carrera, mucho de lo que ves podría no salir de una persona real. Ojo: los detectores pueden equivocarse.\n\nLinkedIn sumó en julio un botón para reportar contenido que parece basura de IA, y dijo a Bloomberg que redujo 40% las vistas de esos posts desde abril.\n\n¿Publicarías en LinkedIn un post escrito por IA para conseguir trabajo?\n\nFuente: ZDNET, The Verge\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: LPS.1 / Wikimedia Commons (CC0)\n📸 Foto: Sylvain Kalache from San Francisco, USA / Wikimedia Commons (CC BY 2.0)\n\n#LinkedIn #GPTZero #InteligenciaArtificial",
  "slides": [
-  "posts/20261203-1545/slide_1.jpg",
-  "posts/20261203-1545/slide_2.jpg",
-  "posts/20261203-1545/slide_3.jpg",
-  "posts/20261203-1545/slide_4.jpg"
+  "posts/20261203-1555/slide_1.jpg",
+  "posts/20261203-1555/slide_2.jpg",
+  "posts/20261203-1555/slide_3.jpg",
+  "posts/20261203-1555/slide_4.jpg"
  ],
  "sources": [
   {

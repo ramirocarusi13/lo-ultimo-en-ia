@@ -7,3 +7,5 @@
 - **revisor-legal** — CAMBIOS, riesgo bajo. Lo mismo para el gancho, más atribuir el 40% a LinkedIn vía Bloomberg y fechar el botón en julio. Sin etiqueta de IA (ilustraciones 3D).
 - **editor-estilo** — CAMBIOS, 8/10. Tuteo en el caption ("buscas", "lees") y ajustes de ritmo en el guion.
 - **guionista-reels** — CAMBIOS, gancho 5/10. Propuso un gancho directo con el dato atribuido y el desglose por red en la escena 2.
+- **cazador-videos** — sin clips: no hay video libre relevante (descartó coaches de LinkedIn y temas ajenos). Sin video oficial con derechos. Sale sin Reel.
+- **Cambios aplicados:** gancho atribuido al detector ("42 de cada 100"), 40% atribuido a LinkedIn vía Bloomberg y "desde abril", 38% vs 5% en el caption, botón fechado en julio, tuteo, confianza alta.
