@@ -1,15 +1,5 @@
 {
  "links": [
-  "https://www.infobae.com/tecno/2026/11/18/nvidia-lanza-rtx-spark-las-nuevas-pc-para-usar-inteligencia-artificial-sin-depender-de-la-nube/",
-  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORzJBQ09jZmZmakNidkppV3lnOWJTWFBMbmJSdVpKTHVDRVRmMW9icHBpQzVUNS13bFhsRnVZcTZrLTd2RTJKSk10Z0Nma01IeXlLNFNGRFRpYUZfVXg5MlJTR3JjcnR2WV95UFNXa1loT011LWJWdTVoaEtseVFhZnVsZlkxMUJ5Z1RJVzliZFJ3S1hiWmNKUUt6R2hSU0RrcUl5SXhzQTBWM2Y3eUZ5dVdHdWktbDFKTDl2RzNOXzRfVGZjWVVFTERXZUl2NmIzYVHSAewBQVVfeXFMT3U4bnpLNFNtUkVuS2E2ZFJJcHFKZXV3OVEyTjl5UTZobmF4dWtkWmxqWXhfbEZMZXNGNXBfMnNaQlR6U3dTSXFIX1owVjV1TkNLb2lEMndnZmNYb2RTVXFKU3Nubl9WbGVDOVllbWZOMkk1QzRoeHJaX1A4Y0t1b09xQ2lpeXBJM2hNWHBCZXlvY2NMY2hHM2kwZ3F6eU1NVDdtMXFWdldCTVZjOE5qZHdSSFAxWnhqb3liazZaX19jS3JiS1RzbHcwZVFOamtCMzF5SFphSThwTndfWFQzWUk4NXJpNnA5VW1pQTg?oc=5",
-  "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
-  "https://arstechnica.com/gaming/2026/11/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories/",
-  "https://www.theverge.com/games/1036140/will-wright-mymems-ai-game-interview",
-  "https://www.engadget.com/2320797/ai-found-a-hole-in-java-and-it-starts-with-aaaaaaaa/",
-  "https://www.bbc.co.uk/news/articles/cke89jevqm1vo?at_medium=RSS&at_campaign=rss",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaEN4b0hWRXdzX25LX05NUW14b0xPOU5WX0ZMWk15alhPX3J6TXpuZF9oc0Q5Z3pRVUVQdU1Kc3hXTjJvZXVGVDluZ19USFlJRkNmeXpRZEhLVi0wSEpvSlFpal92cUVNT3AtZnlyV1p5QzhoZGRfdXc5QVpTMTdERW55RUlHV0tLVWR2NGx3djlXZDUteWhUak95QXNzNGFtNElxQ3JPYjRVVDJNR2ZqNnRB?oc=5",
-  "https://www.infobae.com/estados-unidos/2026/11/18/los-siete-fundadores-de-anthropic-que-estan-a-punto-de-volverse-multimillonarios-con-la-salida-a-bolsa-de-la-empresa/",
-  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
   "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
   "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
   "https://www.bbc.co.uk/news/articles/cw8r75xm8v4po?at_medium=RSS&at_campaign=rss",
@@ -999,7 +989,17 @@
   "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
   "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
   "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
-  "https://www.xataka.com/seleccion/no-compraste-nintendo-switch-2-black-friday-todavia-puedes-hacerlo-al-precio"
+  "https://www.xataka.com/seleccion/no-compraste-nintendo-switch-2-black-friday-todavia-puedes-hacerlo-al-precio",
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTFBScS1jOExYTXlVc1hyTWdpRXRhel9kZXBCOFU4cnRWdUw5T21pMy1RX3dNU2ZiR0ZhVlR3Z29ycXExX2ZrLUpLMUZ0aFZnRUx5dFhlZC1kNHY0aG5UXy1HZ0psX0tLeW5RMjVQUk1DVDdsdUJtUy1YaGNYWWp5Zw?oc=5",
+  "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "https://openai.com/index/how-we-measure-alignment",
+  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNjdFNmJIQ0NFRXladm9wSm9PTTdreUVzM1NYQWZYc284SkhwckJ6SFV0d21Id3FUanRGNjRlWlo0Ti13LTNQMHhjeVgwX19Eb09nNDVXTDRTLWJ3VEZnbUpYRXkybU1LdmRyMGlBN1dCbWh3MEEwV3JvNEdmVkR0bW9jZ1VvbHBWMFE0a2w3d1ZlRHQ0SGVZdHk5Q2NlWmxMYXFwRlRaTVowYjRkREdMeldlNG80c21TRkU4WWhHUmhDY2ZtTjMzb0hfWEJTQ01FTWxCb196MjExN0NQV1dGQXdWaWR1SGlUNUZBNm5sUXhwUENXRGhn?oc=5",
+  "https://www.infobae.com/tecno/2026/12/03/mercado-de-criptomonedas-cual-es-el-valor-de-bitcoin/",
+  "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/",
+  "https://9to5google.com/2026/12/03/youtube-tv-standard-plan-90-price-hike/",
+  "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+  "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1504,7 +1504,13 @@
   "AI, quantum computing and encryption security explained",
   "Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption",
   "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-  "My AI shopping agent failed me on Black Friday"
+  "My AI shopping agent failed me on Black Friday",
+  "What to Know About the Growing AI Encryption Threat",
+  "Introducing mid-conversation instructions in the Gemini API",
+  "How we measure alignment",
+  "El bitcoin se hunde por el temor a que la inteligencia artificial quiebre la seguridad de las criptomonedas",
+  "YouTube TV's base plan now costs $90 per month after the latest price hike",
+  "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself"
  ],
  "history": [
   {
@@ -4517,6 +4523,42 @@
   {
    "title": "My AI shopping agent failed me on Black Friday",
    "at": 1796320722,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "What to Know About the Growing AI Encryption Threat",
+   "at": 1796323532,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "at": 1796323532,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "How we measure alignment",
+   "at": 1796323533,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "El bitcoin se hunde por el temor a que la inteligencia artificial quiebre la seguridad de las criptomonedas",
+   "at": 1796324144,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "YouTube TV's base plan now costs $90 per month after the latest price hike",
+   "at": 1796324144,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+   "at": 1796324288,
    "permalink": null,
    "kind": "post"
   }

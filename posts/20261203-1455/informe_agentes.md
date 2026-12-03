@@ -10,3 +10,9 @@
 - **cazador-videos:** sin clips con licencia libre (solo resúmenes, reseñas y promos de terceros). Va como carrusel, sin Reel.
 
 **Cambios aplicados:** titular nuevo ("LOS AGENTES DE IA CASI NO COMPRARON EN BLACK FRIDAY"); 0,5% atribuido a la plataforma de Adyen; Forter x203 frente al año pasado; saqué del caption la frase Link/Stripe vs. Adobe (períodos distintos, engañosa); slide 2 recortado a 44 palabras; guion del Reel con el gancho del guionista (sin uso: no hay video).
+- **productor:** FORMATO CARRUSEL (noticia de cifras, sin video real).
+- **director-arte:** CAMBIOS, 6/10. La foto del slide 2 ("Meta Platforms headquarters") era solo cielo y árboles. La del slide 3 (Amazon) está algo borrosa, pero es aceptable.
+
+**Revisión visual:** en el slide 2 cambié la foto por la ilustración 3D (photos[1] = "") y rearmé una vez. Portada (Walmart) y slide 3 (Amazon) siguen siendo fotos reales CC. Ojo: la ilustración del slide 2 tiene unas letras ilegibles ("CUDHN") en el botón. Es un detalle menor, pero si molesta se puede regenerar.
+**Etiqueta de IA:** no hace falta según el revisor legal (es una ilustración 3D simbólica). Igual es opcional marcar "Hecho con IA", porque el slide 2 es una imagen generada.
+**Puntaje del equipo:** verificador 8, estilo 8, legal OK, director de arte 6 (corregido). Confianza alta.

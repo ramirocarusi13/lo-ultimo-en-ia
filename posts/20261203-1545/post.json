@@ -1,0 +1,54 @@
+{
+ "id": "20261203-1545",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "EL *42%* DE LOS POSTS DE LINKEDIN SERÍA *HECHO CON IA*",
+  "badge": "LinkedIn",
+  "photos": [
+   "LinkedIn headquarters",
+   "",
+   ""
+  ],
+  "slides": [
+   "Según un informe de *GPTZero*, el *42% de los posts de LinkedIn* fue marcado como hecho con IA entre julio y octubre. Es la cifra más alta entre las redes analizadas: Facebook tuvo 25%, X 13%, y Reddit y YouTube cerca de 5%.",
+   "LinkedIn lanzó en julio un botón para reportar posts que parecen *contenido basura hecho con IA*, y dice que desde abril redujo un 40% las vistas de esos posts. Ojo: los detectores *no son infalibles* y pueden equivocarse."
+  ],
+  "caption": "🤖 Más de 4 de cada 10 posts de LinkedIn fueron marcados como IA por el detector GPTZero: el 42%.\n\nGPTZero analizó publicaciones de X, Reddit, Facebook, YouTube y LinkedIn entre julio y octubre. LinkedIn quedó primera por lejos, seguida de Facebook con 25% y X con 13%.\n\nLinkedIn lanzó en julio un botón para reportar el “contenido basura” hecho con IA y dice que, desde abril, redujo un 40% las vistas de esos posts. Aun así, según GPTZero, en octubre la cifra seguía en 41%. Ojo: estos detectores pueden equivocarse y marcar textos humanos como IA.\n\nEse consejo de carrera o esa historia inspiradora que te apareció hoy quizás no la escribió una persona.\n\n¿Alguna vez te diste cuenta de que un post de LinkedIn lo había escrito una IA?\n\nFuente: ZDNet, The Verge\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "LinkedIn",
+   "GPTZero",
+   "InteligenciaArtificial"
+  ],
+  "image_prompts": [
+   "A 3D illustration of a glowing professional social media feed floating in a dark blue space, where almost half of the blank post cards are made of shiny chrome robot parts, soft neon lighting, wide angle view",
+   "A 3D illustration of a giant magnifying glass hovering over a stack of blank paper cards, some glowing warm orange as human written and others cold blue with tiny circuit patterns, clean studio lighting, close-up perspective",
+   "A 3D illustration of a friendly small robot sitting at an office desk typing on a laptop with a blank screen, surrounded by floating empty speech bubbles and briefcases, isometric view, soft pastel colors"
+  ],
+  "reel_script": [
+   "Un detector marcó cuatro de cada diez posts de LinkedIn como escritos por IA.",
+   "El detector *GPTZero* revisó posts entre julio y octubre. En LinkedIn marcó el *42 por ciento* como escritos con IA. Facebook tuvo 25 y X solo 13.",
+   "LinkedIn lanzó un botón para *reportar* contenido basura hecho con IA. Pero los detectores pueden *equivocarse*. La próxima vez que leas un consejo inspirador, piensa quién lo escribió."
+  ]
+ },
+ "caption": "🤖 Más de 4 de cada 10 posts de LinkedIn fueron marcados como IA por el detector GPTZero: el 42%.\n\nGPTZero analizó publicaciones de X, Reddit, Facebook, YouTube y LinkedIn entre julio y octubre. LinkedIn quedó primera por lejos, seguida de Facebook con 25% y X con 13%.\n\nLinkedIn lanzó en julio un botón para reportar el “contenido basura” hecho con IA y dice que, desde abril, redujo un 40% las vistas de esos posts. Aun así, según GPTZero, en octubre la cifra seguía en 41%. Ojo: estos detectores pueden equivocarse y marcar textos humanos como IA.\n\nEse consejo de carrera o esa historia inspiradora que te apareció hoy quizás no la escribió una persona.\n\n¿Alguna vez te diste cuenta de que un post de LinkedIn lo había escrito una IA?\n\nFuente: ZDNet, The Verge\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: LPS.1 / Wikimedia Commons (CC0)\n\n#LinkedIn #GPTZero #InteligenciaArtificial",
+ "slides": [
+  "posts/20261203-1545/slide_1.jpg",
+  "posts/20261203-1545/slide_2.jpg",
+  "posts/20261203-1545/slide_3.jpg",
+  "posts/20261203-1545/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+   "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+   "source": "ZDNET"
+  },
+  {
+   "title": "LinkedIn still has a ton of AI posts",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+   "source": "The Verge"
+  }
+ ]
+}

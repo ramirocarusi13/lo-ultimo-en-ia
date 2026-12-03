@@ -1,59 +1,54 @@
 {
- "id": "20261203-1455",
+ "id": "20261203-1545",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "LOS *AGENTES DE IA* CASI *NO COMPRARON* EN BLACK FRIDAY",
-  "badge": "Meta Muse",
+  "headline": "EL *42%* DE LOS POSTS DE LINKEDIN SERÍA *HECHO CON IA*",
+  "badge": "LinkedIn",
   "photos": [
-   "Walmart Supercenter",
+   "LinkedIn headquarters",
    "",
-   "Amazon fulfillment center"
+   ""
   ],
   "slides": [
-   "Black Friday era la gran prueba de los *agentes de IA* que compran por ti. Según Adyen, *menos del 0,5%* de las transacciones que procesó fueron de agentes. Un periodista de The Verge probó Muse, de Meta, y su compra en Walmart falló.",
-   "La gente sí usa la IA para *buscar ofertas*, pero prefiere hacer la compra final por su cuenta. Además, Amazon bloquea a estos agentes. Según Forter, los pedidos hechos por IA se multiplicaron por 203 frente al año pasado, pero siguen siendo *muy pocos*."
+   "Según un informe de *GPTZero*, el *42% de los posts de LinkedIn* fue marcado como hecho con IA entre julio y octubre. Es la cifra más alta entre las redes analizadas: Facebook tuvo 25%, X 13%, y Reddit y YouTube cerca de 5%.",
+   "LinkedIn lanzó en julio un botón para reportar posts que parecen *contenido basura hecho con IA*, y dice que desde abril redujo un 40% las vistas de esos posts. Ojo: los detectores *no son infalibles* y pueden equivocarse."
   ],
-  "caption": "🛒 Los agentes de IA que compran por ti tuvieron su gran prueba en Black Friday… y casi no se usaron.\n\nSegún la empresa de pagos Adyen, menos del 0,5% de las transacciones que procesó entre Black Friday y Cyber Monday fueron hechas por agentes. Y según Forter, aunque los pedidos hechos por IA se multiplicaron por 203 frente al año pasado, siguen siendo una porción mínima.\n\nUn periodista de The Verge probó Muse, el agente de Meta, para comprar en Walmart: estuvo 16 minutos intentando pagar y la compra falló. Además, Amazon bloquea a estos agentes.\n\n¿Y esto a ti qué? La IA ya sirve para buscar ofertas y avisarte cuando baja un precio, pero por ahora la compra final la sigue haciendo la gente.\n\n¿Le darías tu tarjeta a una IA para que compre tus regalos de Navidad?\n\nFuente: The Verge, CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 Más de 4 de cada 10 posts de LinkedIn fueron marcados como IA por el detector GPTZero: el 42%.\n\nGPTZero analizó publicaciones de X, Reddit, Facebook, YouTube y LinkedIn entre julio y octubre. LinkedIn quedó primera por lejos, seguida de Facebook con 25% y X con 13%.\n\nLinkedIn lanzó en julio un botón para reportar el “contenido basura” hecho con IA y dice que, desde abril, redujo un 40% las vistas de esos posts. Aun así, según GPTZero, en octubre la cifra seguía en 41%. Ojo: estos detectores pueden equivocarse y marcar textos humanos como IA.\n\nEse consejo de carrera o esa historia inspiradora que te apareció hoy quizás no la escribió una persona.\n\n¿Alguna vez te diste cuenta de que un post de LinkedIn lo había escrito una IA?\n\nFuente: ZDNet, The Verge\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "AgentesDeIA",
-   "BlackFriday",
-   "ComprasOnline"
+   "LinkedIn",
+   "GPTZero",
+   "InteligenciaArtificial"
   ],
   "image_prompts": [
-   "A 3D illustration of a small friendly robot pushing an empty shopping cart through a giant glowing online store made of floating product boxes, soft purple and blue lighting, playful symbolic scene, no text.",
-   "A 3D illustration of a robotic hand hesitating over a large glowing checkout button on an abstract screen, tiny error warning shapes floating around, shopping bags in the background, clean studio lighting, no letters.",
-   "A 3D illustration of a magnifying glass hovering over colorful price tags and gift boxes, with a padlocked store door beside them, symbolizing AI searching deals but blocked from buying, warm holiday lights, no text."
+   "A 3D illustration of a glowing professional social media feed floating in a dark blue space, where almost half of the blank post cards are made of shiny chrome robot parts, soft neon lighting, wide angle view",
+   "A 3D illustration of a giant magnifying glass hovering over a stack of blank paper cards, some glowing warm orange as human written and others cold blue with tiny circuit patterns, clean studio lighting, close-up perspective",
+   "A 3D illustration of a friendly small robot sitting at an office desk typing on a laptop with a blank screen, surrounded by floating empty speech bubbles and briefcases, isometric view, soft pastel colors"
   ],
   "reel_script": [
-   "Una IA estuvo dieciséis minutos intentando comprar un regalo, y la compra falló.",
-   "Era *Muse*, el agente de Meta, en Walmart. Y según la empresa de pagos Adyen, entre Black Friday y Cyber Monday los agentes hicieron *menos de medio por ciento* de sus transacciones.",
-   "La gente sí usa la IA para *buscar ofertas*, pero prefiere pagar por su cuenta. Y Amazon *bloquea* a estos agentes. Por ahora, la compra final sigue siendo tuya."
+   "Un detector marcó cuatro de cada diez posts de LinkedIn como escritos por IA.",
+   "El detector *GPTZero* revisó posts entre julio y octubre. En LinkedIn marcó el *42 por ciento* como escritos con IA. Facebook tuvo 25 y X solo 13.",
+   "LinkedIn lanzó un botón para *reportar* contenido basura hecho con IA. Pero los detectores pueden *equivocarse*. La próxima vez que leas un consejo inspirador, piensa quién lo escribió."
   ]
  },
- "caption": "🛒 Los agentes de IA que compran por ti tuvieron su gran prueba en Black Friday… y casi no se usaron.\n\nSegún la empresa de pagos Adyen, menos del 0,5% de las transacciones que procesó entre Black Friday y Cyber Monday fueron hechas por agentes. Y según Forter, aunque los pedidos hechos por IA se multiplicaron por 203 frente al año pasado, siguen siendo una porción mínima.\n\nUn periodista de The Verge probó Muse, el agente de Meta, para comprar en Walmart: estuvo 16 minutos intentando pagar y la compra falló. Además, Amazon bloquea a estos agentes.\n\n¿Y esto a ti qué? La IA ya sirve para buscar ofertas y avisarte cuando baja un precio, pero por ahora la compra final la sigue haciendo la gente.\n\n¿Le darías tu tarjeta a una IA para que compre tus regalos de Navidad?\n\nFuente: The Verge, CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Winnebaggo / Wikimedia Commons (CC0)\n📸 Foto: Sdogg7159 / Wikimedia Commons (CC BY-SA 4.0)\n\n#AgentesDeIA #BlackFriday #ComprasOnline",
+ "caption": "🤖 Más de 4 de cada 10 posts de LinkedIn fueron marcados como IA por el detector GPTZero: el 42%.\n\nGPTZero analizó publicaciones de X, Reddit, Facebook, YouTube y LinkedIn entre julio y octubre. LinkedIn quedó primera por lejos, seguida de Facebook con 25% y X con 13%.\n\nLinkedIn lanzó en julio un botón para reportar el “contenido basura” hecho con IA y dice que, desde abril, redujo un 40% las vistas de esos posts. Aun así, según GPTZero, en octubre la cifra seguía en 41%. Ojo: estos detectores pueden equivocarse y marcar textos humanos como IA.\n\nEse consejo de carrera o esa historia inspiradora que te apareció hoy quizás no la escribió una persona.\n\n¿Alguna vez te diste cuenta de que un post de LinkedIn lo había escrito una IA?\n\nFuente: ZDNet, The Verge\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: LPS.1 / Wikimedia Commons (CC0)\n\n#LinkedIn #GPTZero #InteligenciaArtificial",
  "slides": [
-  "posts/20261203-1455/slide_1.jpg",
-  "posts/20261203-1455/slide_2.jpg",
-  "posts/20261203-1455/slide_3.jpg",
-  "posts/20261203-1455/slide_4.jpg"
+  "posts/20261203-1545/slide_1.jpg",
+  "posts/20261203-1545/slide_2.jpg",
+  "posts/20261203-1545/slide_3.jpg",
+  "posts/20261203-1545/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "My AI shopping agent failed me on Black Friday",
-   "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+   "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+   "source": "ZDNET"
+  },
+  {
+   "title": "LinkedIn still has a ton of AI posts",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
    "source": "The Verge"
-  },
-  {
-   "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-   "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
-   "source": "CNBC"
-  },
-  {
-   "title": "Si no compraste la Nintendo Switch 2 en el Black Friday, todavía puedes hacerlo al mismo precio",
-   "link": "https://www.xataka.com/seleccion/no-compraste-nintendo-switch-2-black-friday-todavia-puedes-hacerlo-al-precio",
-   "source": "Xataka"
   }
  ]
 }

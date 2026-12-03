@@ -1,0 +1,9 @@
+# Informe de agentes — post 20261203-1555
+
+**Noticia:** 42% de los posts de LinkedIn marcados como IA por GPTZero (ZDNET, The Verge)
+
+- **analista-tendencias** — RECOMENDADA candidata 3 (34/50). Descartadas: 1 (bitcoin, ya publicado dos veces hoy), 2 (suba de YouTube TV, no es IA). Ángulo: "casi la mitad de lo que leés en LinkedIn lo escribió una IA". Cuenta como "IA en la vida cotidiana".
+- **verificador** — CAMBIOS, 8/10. Todo con respaldo. Pidió atribuir el gancho del Reel al detector (42% no es "casi la mitad"), aclarar "desde abril" y "esos posts" en el 40%, y sumar 38% vs 5% al caption. Confianza: alta.
+- **revisor-legal** — CAMBIOS, riesgo bajo. Lo mismo para el gancho, más atribuir el 40% a LinkedIn vía Bloomberg y fechar el botón en julio. Sin etiqueta de IA (ilustraciones 3D).
+- **editor-estilo** — CAMBIOS, 8/10. Tuteo en el caption ("buscas", "lees") y ajustes de ritmo en el guion.
+- **guionista-reels** — CAMBIOS, gancho 5/10. Propuso un gancho directo con el dato atribuido y el desglose por red en la escena 2.
