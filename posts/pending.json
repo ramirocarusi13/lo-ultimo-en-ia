@@ -1,43 +1,43 @@
 {
- "id": "20261203-1305",
+ "id": "20261203-1315",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "EL *BITCOIN* SE DESPLOMA TRAS UNA ALERTA SOBRE *IA Y CIFRADO*",
+  "headline": "*BITCOIN SE DESPLOMA* TRAS LA ALERTA DE LOS GIGANTES DE LA *IA*",
   "badge": "Bitcoin",
   "photos": [
-   "Bitcoin",
-   "",
-   "National Security Agency headquarters"
+   "Bitcoin coin",
+   "National Security Agency headquarters",
+   "Matthew Prince"
   ],
   "slides": [
-   "El precio del *Bitcoin cayó a unos 52.000 dólares*, su nivel más bajo desde septiembre de 2024. Pasó después de que Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare y Oracle apoyaran el pedido de Estados Unidos de pasar a criptografía poscuántica.",
-   "La NSA dijo que empresas de IA le informaron *descubrimientos recientes que afectan la seguridad* de algunos sistemas de cifrado en uso. Yi He, directiva de Binance, aseguró que *no hay una amenaza inmediata* para Bitcoin, pero las acciones ligadas a criptomonedas cayeron, según DW."
+   "Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare y Oracle apoyaron la guía de EE. UU. para pasar a *criptografía poscuántica* por riesgos de IA no revelados. Después, el *Bitcoin cayó a unos 52.000 dólares*, su nivel más bajo desde septiembre de 2024.",
+   "La NSA dijo que empresas de IA le informaron *descubrimientos recientes* que afectan algunos sistemas de cifrado. Matthew Prince, de Cloudflare, advirtió que podrían afectar a sistemas con RSA o curva elíptica. Yi He, de Binance, dijo que *no son una amenaza inmediata*."
   ],
-  "caption": "💰 El Bitcoin cayó a su nivel más bajo en dos años tras una advertencia sobre IA y cifrado.\n\nSegún The Verge, el precio bajó a unos 52.000 dólares, y DW habla de una caída del 13%. Pasó después de que la NSA pidiera a las agencias acelerar el cambio a criptografía poscuántica, porque empresas de IA le revelaron descubrimientos que afectan la seguridad de algunos sistemas de cifrado. Amazon, Google, OpenAI, Microsoft y otras empresas apoyaron el pedido.\n\n¿Y esto a mí qué? Matthew Prince, director ejecutivo de Cloudflare, dijo que es urgente pasar a estándares poscuánticos y que cualquier sistema con cifrado RSA o de curvas elípticas podría verse afectado. Yi He, directiva de Binance, aseguró en cambio que no hay una amenaza inmediata para Bitcoin ni Ethereum.\n\n¿Crees que tu banco y tus apps actualizarán su cifrado a tiempo?\n\nFuente: The Verge, Business Insider, DW\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "💰 El Bitcoin cayó a su nivel más bajo en dos años tras una alerta de gigantes de la IA sobre el cifrado.\n\nAmazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare y Oracle apoyaron la guía de EE. UU. para migrar a criptografía poscuántica. Según la NSA, las empresas de IA le informaron descubrimientos que afectan a algunos sistemas de cifrado. El Bitcoin cayó a unos 52.000 dólares y, según DW, la baja fue del 13%.\n\n¿Y esto a mí qué? Matthew Prince, director ejecutivo de Cloudflare, advirtió que el cifrado RSA o de curva elíptica podría verse afectado. Yi He, de Binance, sostuvo que no son una amenaza inmediata para Bitcoin.\n\n¿Las empresas deberían contar ya qué descubrió la IA, o es mejor mantenerlo en secreto hasta actualizar el cifrado?\n\nFuente: The Verge, Business Insider, DW\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "bitcoin",
-   "ciberseguridad",
-   "criptografiapostcuantica"
+   "Bitcoin",
+   "CriptografiaPoscuantica",
+   "Ciberseguridad"
   ],
   "image_prompts": [
-   "3D illustration of a glowing golden coin cracking apart over a falling red market chart line, dark blue background with digital particles, dramatic lighting, no text, no symbols, no logos",
-   "3D illustration of a giant metallic padlock made of circuit patterns being scanned by beams of light from an abstract glowing neural network sphere, cool blue and violet tones, no text, no logos",
-   "3D illustration of a futuristic vault door with layered shields and hexagonal patterns being reinforced by robotic arms, server racks in the background, cinematic lighting, no text, no letters, no logos"
+   "A 3D illustration of a shattered golden coin with blank smooth faces falling over a glowing red downward chart line, dark navy background, dramatic rim lighting, cracked padlock fragments floating around, cinematic composition, no text, no symbols.",
+   "A 3D illustration of a giant glowing padlock made of circuit patterns being scanned by a beam of light from an abstract neural network sphere, deep purple and cyan palette, wide angle view, smooth surfaces without any inscriptions.",
+   "A 3D illustration of a heavy vault door transforming into a crystalline shield with geometric lattice patterns, symbolizing upgraded encryption, softly lit server racks in the background, close-up low angle, blank surfaces without any text."
   ],
   "reel_script": [
-   "Una alerta sobre inteligencia artificial hundió al Bitcoin a su mínimo en dos años.",
-   "La agencia de seguridad de Estados Unidos dijo que empresas de IA le revelaron *descubrimientos recientes* que afectan a algunos sistemas de cifrado. El Bitcoin cayó a unos 52.000 dólares.",
-   "Aún faltan detalles, pero el director ejecutivo de Cloudflare pide pasar ya al *cifrado poscuántico*. Una directiva de Binance asegura que no hay una amenaza inmediata."
+   "El Bitcoin tocó su mínimo en dos años tras una alerta sobre IA.",
+   "Amazon, Google, OpenAI, Apple y otras apoyaron pasar a *criptografía poscuántica* por riesgos de la IA. El Bitcoin cayó a unos *52.000 dólares*, su nivel más bajo desde septiembre de 2024.",
+   "Según la agencia de seguridad estadounidense, empresas de IA le informaron descubrimientos que afectan a algunos *sistemas de cifrado*, y pide acelerar el cambio. Desde Binance dicen que no hay amenaza inmediata."
   ]
  },
- "caption": "💰 El Bitcoin cayó a su nivel más bajo en dos años tras una advertencia sobre IA y cifrado.\n\nSegún The Verge, el precio bajó a unos 52.000 dólares, y DW habla de una caída del 13%. Pasó después de que la NSA pidiera a las agencias acelerar el cambio a criptografía poscuántica, porque empresas de IA le revelaron descubrimientos que afectan la seguridad de algunos sistemas de cifrado. Amazon, Google, OpenAI, Microsoft y otras empresas apoyaron el pedido.\n\n¿Y esto a mí qué? Matthew Prince, director ejecutivo de Cloudflare, dijo que es urgente pasar a estándares poscuánticos y que cualquier sistema con cifrado RSA o de curvas elípticas podría verse afectado. Yi He, directiva de Binance, aseguró en cambio que no hay una amenaza inmediata para Bitcoin ni Ethereum.\n\n¿Crees que tu banco y tus apps actualizarán su cifrado a tiempo?\n\nFuente: The Verge, Business Insider, DW\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: BitCoin / Wikimedia Commons (Public domain)\n📸 Foto: National Security Agency / Wikimedia Commons (Public domain)\n\n#bitcoin #ciberseguridad #criptografiapostcuantica",
+ "caption": "💰 El Bitcoin cayó a su nivel más bajo en dos años tras una alerta de gigantes de la IA sobre el cifrado.\n\nAmazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare y Oracle apoyaron la guía de EE. UU. para migrar a criptografía poscuántica. Según la NSA, las empresas de IA le informaron descubrimientos que afectan a algunos sistemas de cifrado. El Bitcoin cayó a unos 52.000 dólares y, según DW, la baja fue del 13%.\n\n¿Y esto a mí qué? Matthew Prince, director ejecutivo de Cloudflare, advirtió que el cifrado RSA o de curva elíptica podría verse afectado. Yi He, de Binance, sostuvo que no son una amenaza inmediata para Bitcoin.\n\n¿Las empresas deberían contar ya qué descubrió la IA, o es mejor mantenerlo en secreto hasta actualizar el cifrado?\n\nFuente: The Verge, Business Insider, DW\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Tiberiandusk / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: National Security Agency / Wikimedia Commons (Public domain)\n📸 Foto: Web Summit / Wikimedia Commons (CC BY 4.0)\n\n#Bitcoin #CriptografiaPoscuantica #Ciberseguridad",
  "slides": [
-  "posts/20261203-1305/slide_1.jpg",
-  "posts/20261203-1305/slide_2.jpg",
-  "posts/20261203-1305/slide_3.jpg",
-  "posts/20261203-1305/slide_4.jpg"
+  "posts/20261203-1315/slide_1.jpg",
+  "posts/20261203-1315/slide_2.jpg",
+  "posts/20261203-1315/slide_3.jpg",
+  "posts/20261203-1315/slide_4.jpg"
  ],
  "sources": [
   {
