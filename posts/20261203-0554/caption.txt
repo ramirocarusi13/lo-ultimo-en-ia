@@ -1,0 +1,18 @@
+🔐 Apple, Google, OpenAI y otros cinco gigantes piden acelerar el paso a un cifrado resistente a la computación cuántica, tras los avances de la IA.
+
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firmaron una declaración que apoya la guía del gobierno de EE.UU.: migrar cuanto antes a la criptografía poscuántica del NIST.
+
+El llamado llega después de que Anthropic usara modelos de Claude no lanzados para hallar un ataque cuántico teórico contra la base matemática de dos de esos estándares. El gobierno de EE.UU. y Anthropic aclaran que no hay una amenaza inmediata.
+
+¿Y esto a mí qué? El cifrado protege tus chats, compras y cuentas. Apple ya usa protección poscuántica en iMessage desde iOS 17.4.
+
+¿Te tranquiliza este acuerdo o te preocupa lo que la IA puede descubrir?
+
+Fuente: 9to5Mac, Bloomberg, Fortune
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Gregory Varnum / Wikimedia Commons (CC BY-SA 4.0)
+📸 Foto: Carol M. Highsmith / Wikimedia Commons (Public domain)
+📸 Foto: Ragsxl / Wikimedia Commons (CC BY-SA 4.0)
+
+#criptografiaposcuantica #ciberseguridad #anthropic

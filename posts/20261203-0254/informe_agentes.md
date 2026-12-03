@@ -7,3 +7,7 @@
 - revisor-legal: CAMBIOS, riesgo medio. Atribuir la sospecha de espionaje (persona privada) a reportes/legisladores; pregunta neutral que no presuponga culpa. Aplicado. Etiqueta IA: no.
 - guionista-reels: CAMBIOS, gancho 7/10. Gancho con atribución, texto 2 en frases cortas, "algo que antes negaba" (respaldado por Meeks). Aplicado.
 - cazador-videos: 1 clip (Huang en mesa redonda con Modi, 2024, CC BY 3.0, Wikimedia). Lo saqué con noclip: contexto ajeno y el nombre de Modi de fondo asociaría a un tercero con el escándalo. Sin video real → sin Reel. No hay video oficial reutilizable.
+- productor: CARRUSEL. Noticia de declaraciones a puerta cerrada, sin nada que se vea; sin clips válidos no hay Reel.
+- director-arte: CAMBIOS, 7/10. La cara de Meeks en el slide 2, bajo "Tim Teter…", podía leerse como si fuera Teter. Cambié esa foto por "" (va la ilustración 3D de dos globos de diálogo con una grieta) y rearmé. Portada, slide 3 y CTA OK.
+
+**Veredicto del jefe:** sale como CARRUSEL (sin Reel). Confianza alta (BBC + CNBC, titular de NYT). Todo lo dicho por legisladores queda atribuido; la sospecha de espionaje se atribuye a reportes y se aclara que China lo niega. Etiqueta de IA: no (el slide 2 es una ilustración 3D no realista; las otras fotos son reales de Wikimedia, con crédito en el caption).

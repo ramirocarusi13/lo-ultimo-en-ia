@@ -1,14 +1,5 @@
 {
  "links": [
-  "https://www.nytimes.com/2026/11/17/technology/apple-down-outage-issues.html",
-  "https://www.engadget.com/2319673/google-wallet-is-launching-on-ios/",
-  "https://9to5google.com/2026/11/17/google-wallet-ios-app/",
-  "https://9to5google.com/2026/11/17/google-wallet-ios-app/",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQVg3V1dEQVNwMUFueGFmczVVUzE2RUd4UUtkNWtBakFoMG9ILVhNU1M3WXVZSXNXdlpYRzFfVWx0X3pKX3NuM1RXckowRzktMUpzWHphbUJZWlJXX2ZOTk9JOE44U1hnNDZudU10dVI2UWhQV3hWcHNWVHpTLU4zV2VUZFAyZkFhYS1BWUVET3h4SHpyNW96aXdYVUxpMHZPeXRUMVc5LWM?oc=5",
-  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbkNKMUFRQTMxY0FqblVHQnpjdk9jN2RtendDd0NRamRMVHNlcHFLcXRKS1p4NEVESElqUzNsRmJnd1o2WS1fbTY2Qkgxc2YwbFZXWGhUQUh4dE5DZC11Tmg4RUxLckJQYTl5QUZpZFdVMHpLSWFjMC12Zlh5WjJIeHltUnZ5OVlkUGF6b3FEVW92ZHZpM1dzMGJLRWlKejJ6?oc=5",
-  "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMWlQOWZidFNnWHBJUzFBTjRCQjBxTUN4Q1RuVGNPRWRIVERLRFhUTzR4ZlF0OEZhNFh4RTVRdTd0bl9aMnpLVXFKQUsxVkZUUUNUVTgwNFBFb1lzWXM4ZlR2YzZpckpTdEJaOGd1bFNSbzRGQnZPRzBfWmxscXlOU05FWmM4THo2TWo0a0ZCamxJdVpKZHJ2eEdBNVpwTU1lZnNFQ0NvUnBTTWpQbUhlc1FXZDdSdm5Zc256OWxrZV8wSG5uWTBwNGU4SjlKQQ?oc=5",
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0JaNVc1QTIwc1hnb0w5Tnpvb3VCYXNEc3gwODY5M1EwMUdTUS1WRWJ2bjNTRkNRTTRBVFduMnZ6SkY2Mmk5VjJ0cWlmOXBsbGdEZFZERm9rUlM4ajRDTXJjQzFIOF95NDBuVjRNZm1NRGhaZzZrdGE3a0ZKWXRKQnlHemdmd0k1bnNvUm9XN1F1OHlLMUZzYS13NlA2ejkzU2Q1Q2o0RHRsZDh1czJR?oc=5",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaElfTklwV2VTY0NPOVBrRVkyNUczMnNGTVJPM1Q2N2FYTFAxZDBUR0ZURGl6UlBFc19iTF9SSlRZSEIwc3ZBV2pydTN3MVZXTVl6TzJwU2k4YlJRUTlzbllXNDdWV2JqMm1tdi1CclBQMDNGUkhXbHA5UGhOak9jcW12UHA5X1d6LXlvYU5CQUE3MUNHakVScFB6OXRydFh1?oc=5",
   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRjl2VnMyMVRKS1pqRGVEVU9XZHlyNmNUb0JwSUtzeVlOX21JVEF5SlJ3dGxMd0FHMzF1WjNDYzRxcVZCbkNVQVZWYmhZZWl6MXBsdk1pT1UxaDQwRlJEUlluUVRLNkhUMEQ3Y3FvSmxMX2xLdFpPZTNES0ZONGJDc3N1dzlqdXF2Qm1qa2VuT1pvWXpFb09DcjBWbWgtalRQaG1lN3lBY1BXbFI0NlVkbC1QWDRSRG15UlhYQlJ3TWJ5YTlxejNPemg1OWZ1M1hqemNOSWxJSnNJYnM5WnE1WmhoQQ?oc=5",
   "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
@@ -999,7 +990,16 @@
   "https://huggingface.co/blog/qvac/visionpsy2-blog",
   "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
   "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
-  "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+  "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKbmo0QVJBeUU4d2VINTc2NlRlYlJyU0toaUY5bnVENnYtSXpMc21ad3pKbUZINnZEdlRTdU5qME9kc1hmdlk4NXp1ZVNMZ0F3ZWNoSWl6NVhfNzZyall3ZXg3Q09LQkEzVzRET0liczZLMWxOOXpJbUV2YnQtM3c?oc=5",
+  "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaGUzTWxkMndjbTRCYno0MkFOcFE0dWNXbmhpZ1VvcGY4VjNHc3RxVkFNaDJld1U5T0pBbE0xYy1rQnhONV80Y3F1YW5NMjFOWjlZT1A3dU9DWFF0WjliQW5fZXAzWUhpR01jbzBxNEN0T2FrSTRvZ1hwWFQ5U2NmUFhjcUZJekx0R2FpQU5aQzl4cGRlOXF3bmRETDF3M3p6UndhdXlqVWNZWU5rVjQ1OUk5SjFmMVk?oc=5",
+  "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVlkQ2FhRmZTRXh3X0tZUGRYZGFlNzFURFRLV3E2VFpidm1XX2E3RndtZE9LNjZYS1Nka1dLZ19pYnkzdHFOdWY5RG5jM2VPNF95anNFTFFMTTRmOXFHdmhuMjhGek9CQ1NJOW8xSTA3ZTBiVEFrVXlMdjIxSGVTbmEyMFB4WE1G?oc=5",
+  "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMC1KdkRQblJsZ2dZekxIZTJJaWlNbGZpdDl0SXpsSzcyc09MZDFvYXJfQnJpWENXMDFmOFFldzVFVlZuRU0xSzB2ZmlCcU41S3dFYmVwR041TUg3YmxJNGotQXVlaHFmQnl4LVh6YVhhamVQZEhuNDgzN2hSUFNkR3dSOHFXT2xZcENmQnMzWGZZazNGNkhKME5ubnF4V2dFQXdKUF92UlVCRUZOOTlYWU1Raw?oc=5",
+  "https://news.google.com/rss/articles/CBMihwJBVV95cUxOejlJVmYtSVcycm5yNWt4QjRaNTJ5UWdBTWZZd2hsY3ZtWVc0d1JwZk1TQWFYR3Jzd3VBMFRVaWxCOTROVks1UkJpR3FLdTJYdGw3bXNWRFpXZnJRTW5GbVJpaXNHRlpySWwwcFZIM2I4ZmVwRkNEYXBFaGNLRmZrdGJqc2NDbjFMOGFEaHZ4c2NiTXBEUlR3aUg2cWdZQm9fNHNiRENTaGpUZ2dTbjZYS2gxbktSZnpIcW1wVklkOGhyUFFZb2xIWl94MDJTb005TWZaay1mMUVVNGgxelJhRWdpQTRmN0xkdHZJX1dDYkU3SV9WUGh5cnp1RzVtS3hyYWRpVjhQZw?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1483,7 +1483,10 @@
   "NSA urges faster encryption upgrades as AI discovery raises security risks",
   "Advierten sobre juguetes con inteligencia artificial que podrían representar riesgos esta Navidad",
   "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-  "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing"
+  "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+  "How I Manage 13 AI Coding Agents Across 10 Projects",
+  "‘Do not ignore this’: Tech giants issue urgent call to upgrade encryption as AI advances",
+  "Apple and other tech giants back US government’s new encryption guidance"
  ],
  "history": [
   {
@@ -4370,6 +4373,24 @@
   {
    "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
    "at": 1796277601,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "How I Manage 13 AI Coding Agents Across 10 Projects",
+   "at": 1796288124,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "‘Do not ignore this’: Tech giants issue urgent call to upgrade encryption as AI advances",
+   "at": 1796288124,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Apple and other tech giants back US government’s new encryption guidance",
+   "at": 1796288460,
    "permalink": null,
    "kind": "post"
   }
