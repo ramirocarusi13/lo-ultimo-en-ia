@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjNPcUg4R3d6V3l1NFd4cVFfY2Mta1o1QkJjQnVZeU5seldlaXo4S2ZldXhiRGxwZlBsT2ZaY0dXYTB1S2tSNWlJM25fcGE1U3V3dHMwdld6SGIyUnNoVU1WeTR2NDVJZkFDNXdPMnh3cmhtcUFNYmktekR3M2hnRnpMWE4?oc=5",
-  "https://9to5mac.com/2026/11/18/instagram-finally-lets-users-edit-stories-after-publishing-but-theres-a-catch/",
-  "https://www.engadget.com/2320953/you-can-finally-edit-an-instagram-story-without-deleting-it/",
-  "https://www.infobae.com/tecno/2026/11/18/lebron-james-demando-a-una-app-de-apuestas-por-un-anuncio-con-su-imagen-y-voz-creados-con-ia/",
-  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcWdXLUEwN25KSWNlUU1NaV9KSVFfaXNieXRiRU9mYU5EY1NIZWdsOEZjNkEwR3JaNk84clE3ckQwaXVIMlVqZUVLVzFldzM3cm41bkp5OE5WenoxejFuQmNGQTdoYTJjQ3FhdmFOemx1U0lsNWtscnNSYXlVck13WHJSV1h0eklUbUhPRzBmQm1TeDlEWXNWSTRweDZLUGl5SDVTNzFBR2VuX0sySGltZlRoSWdEUmlkVlNPejlTRVpFdzZibkZyeThlZDJGVVNJZDJ6UTFnYkRmc3hFTjhJdXBQN2pZODhzM3VENFFSbXlnaXc?oc=5",
-  "https://es.wired.com/review/resena-apple-homeview-apple-acierta-con-el-diseno-pero-falla-con-siri",
   "https://9to5mac.com/2026/11/18/apple-releases-new-homeview-27-2-1-software-update/",
   "https://9to5mac.com/2026/11/18/new-siri-remote-for-apple-tv-4k-just-got-a-firmware-update/",
   "https://openai.com/index/the-silent-consensus",
@@ -999,7 +993,13 @@
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGpuaVNsVUZaVkNCakUxTTNfdzNNOVVaQUdGN1U1Y1kzanhZMk1PMkZnZEctMVlXOXh4b2pRQmNnZFRpQ0FHLUtGekFxTnZVTGlZdmhWOFFCUGxUQkxOS29rTDMwT3RJV0tVVUxfMUN5ZFN2MkRSMlpUeFlMMWFjZ1dR?oc=5",
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcy0yQTV3VWlzY1VnY3gza24yWVBXU2dDNFJJSlRxNTdDR0pCaDE3bnVqVnFiUDJOVmYyb2FDazhyS242VmhLVkhvcDMtSnlCTFRMRmx4dHJoTGFqODVuajJUUDItWlRqZDI3bmdMUnJjNUZwektqQVVwelN5bUx6TTVQUnNaUmVYcWU5SDA2Vmo?oc=5",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUppVVJ2M29LWnFhQlVOYmc4eDZOZERVVWdYeXJIcmhrOUxJTVF1SWZsMm1hTEt3QmF2aDJzSlh2a3lnb2I0SkNwY1N4dzVlX25MWGhkdkhLcFlibkd5Yy1qbnRuTnlvWE1FUVdqSXBvNzVmZERmT3g2allVb09vWkNOcEtNY1R1MlJlcEtGM3J6Z1JCY3hlb0JSMXBITzlwUlhRLU1GMmVvUmNQaXlsUFJB?oc=5"
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUppVVJ2M29LWnFhQlVOYmc4eDZOZERVVWdYeXJIcmhrOUxJTVF1SWZsMm1hTEt3QmF2aDJzSlh2a3lnb2I0SkNwY1N4dzVlX25MWGhkdkhLcFlibkd5Yy1qbnRuTnlvWE1FUVdqSXBvNzVmZERmT3g2allVb09vWkNOcEtNY1R1MlJlcEtGM3J6Z1JCY3hlb0JSMXBITzlwUlhRLU1GMmVvUmNQaXlsUFJB?oc=5",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdVFuMldXd0xaMWRrdzdScHN4ZDk3NldldWZMN2dQdlFHUUtmODJpazJCejhKcWd0T29DT012bEVpaUdYTlB6WVlRaGlLT3hZdC1kdEdoUFAwejJiTjAybW5JS29Id0pvSlczTHVrM2lLdGRSQUdiQUZQZjJZdHpBN0lEcV9aV3VCMzBXeUY2WkpaNDZHaTBvZzVkNlFJODB6ZkFpeVRvM2E1WTNC?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEpsX3NkTHVHMVBwY2lKOXoxa3dQUEIxcTNXOTlfQzJodnkxVGd6em1NSzV5VjhQVUhLbFNLdDJpcjY2ZFJ5cW5HRmpvaVJYaFNRLXVaRld6dnF6eU9EcFpkTHcta1FiMXh5TXZtZjBpOHBULVFRNzNXMW5fTEJMVThGV0U1NkpXekROWE1Cd01Pd08xa0M5SjlOaU80MDVObTBHRUJfeE8yZ2F3TmxRN2RUa2I0OEM4T2ZFZW9vSQ?oc=5",
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+  "https://blogs.nvidia.com/blog/grid-data-centers/",
+  "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+  "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1517,7 +1517,11 @@
   "Polémica por un video creado con inteligencia artificial que difundió Javier Milei golpeando a periodistas",
   "Precio de Muse Charm, el \"colgante con inteligencia artificial\" de Meta: por ahora solo se consigue en Estados Unidos a US$299",
   "Google faces lawsuit from parents over AI in schools - WBAL-TV",
-  "AI startup Cognition valued at $78 billion in $3 billion funding round"
+  "AI startup Cognition valued at $78 billion in $3 billion funding round",
+  "Bitcoin Hovers Around Two-Year Low After AI, Quantum Panic",
+  "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+  "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+  "Amazon tightens safety rules after AI toys teach kids about knives and sex"
  ],
  "history": [
   {
@@ -4608,6 +4612,30 @@
   {
    "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
    "at": 1796330050,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Bitcoin Hovers Around Two-Year Low After AI, Quantum Panic",
+   "at": 1796357138,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "at": 1796357138,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "at": 1796357139,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "at": 1796357981,
    "permalink": null,
    "kind": "post"
   }
