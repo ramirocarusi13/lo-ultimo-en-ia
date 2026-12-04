@@ -1,54 +1,64 @@
 {
- "id": "20261204-0635",
+ "id": "20261204-1035",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "*DOORDASH* CONFIRMA QUE ATACANTES USARON *IA* PARA ACCEDER A DATOS DE USUARIOS",
-  "badge": "DoorDash",
+  "headline": "*JENSEN HUANG* CREE QUE CHIPS DE NVIDIA LLEGAN DE *CONTRABANDO* A CHINA",
+  "badge": "NVIDIA",
   "photos": [
-   "",
-   "",
-   ""
+   "Jensen Huang",
+   "Nvidia GPU",
+   "United States Capitol"
   ],
   "slides": [
-   "DoorDash confirmó que *atacantes usaron herramientas de IA* para entrar a sus sistemas. Entre el 22 de octubre y el 25 de noviembre accedieron a números de teléfono, correos, direcciones de domicilio y otros datos de sus usuarios.",
-   "La empresa asegura que *no se accedió a tarjetas, cuentas bancarias ni contraseñas* y que avisó a todos los afectados, aunque no dijo cuántos son. Recomienda estar atentos a *mensajes de estafa (phishing)* y dice que refuerza sus defensas contra ataques con IA."
+   "El director ejecutivo de Nvidia, Jensen Huang, dijo ante el Senado de Estados Unidos que *cree que sus chips de IA llegan de contrabando a China*. Aclaró que eso no viene de la empresa sino de clientes, porque *la cadena de suministro es muy compleja*.",
+   "En una audiencia de unas *tres horas*, senadores *de ambos partidos* lo acusaron, según la BBC, de poner en riesgo la seguridad nacional. Nvidia respondió que verifica la ubicación de sus chips con Fleet Intelligence, y el comité anticipó que citará a su directorio."
   ],
-  "caption": "🔐 DoorDash confirmó que atacantes usaron herramientas de inteligencia artificial para acceder a datos de sus usuarios.\n\nSegún la empresa, entre el 22 de octubre y el 25 de noviembre se accedió a números de teléfono, correos, direcciones de domicilio y otros datos de clientes. No se tocaron documentos de identidad, cuentas bancarias, tarjetas ni contraseñas. No dijo cuántas cuentas fueron afectadas, pero ya avisó a todas.\n\n¿Y esto a mí qué? DoorDash dice no tener evidencia de que esos datos se hayan usado para dañar a nadie, pero recomienda estar atentos a mensajes de estafa y actividad sospechosa. Según Engadget, se suma a una lista creciente de empresas atacadas con ayuda de IA, como Hugging Face y John Deere.\n\n¿Alguna vez te llegó un mensaje sospechoso haciéndose pasar por una app que usas?\n\nFuente: Engadget, CNN\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "⚖️ Jensen Huang, director ejecutivo de Nvidia, reconoció ante el Senado de EE.UU. que cree que sus chips de IA llegan de contrabando a China.\n\nEn una audiencia de unas tres horas, Huang dijo que eso no viene de la empresa sino de clientes. Según la BBC, senadores republicanos y demócratas coincidieron en que puso en riesgo la seguridad nacional.\n\nNvidia asegura que controla la ubicación de sus chips con Fleet Intelligence, un sistema que sigue más de 100.000 GPU. El comité anticipó que citará a su directorio.\n\n¿Y esto a mí qué? Los chips de Nvidia mueven la IA que usas todos los días, y a dónde van ya es un tema de seguridad entre potencias.\n\n¿Crees que una empresa puede controlar dónde terminan sus chips?\n\n🎬 La audiencia completa está en el sitio del Comité Bancario del Senado.\n\nFuente: BBC, The New York Times, CNBC, Engadget\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "DoorDash",
-   "ciberseguridad",
-   "filtraciondedatos"
+   "Nvidia",
+   "JensenHuang",
+   "ChipsIA"
   ],
   "image_prompts": [
-   "3D illustration of a glowing digital padlock cracked open, with streams of small abstract data cubes flowing out of a smartphone into a dark blue void, neon pink and violet lighting, dramatic close-up, no text",
-   "3D illustration of a stylized robotic hand made of circuitry reaching through a broken firewall of glowing bricks toward floating envelope icons, map pins and phone icons, moody cyberpunk lighting, wide angle, no text",
-   "3D illustration of a shield made of light protecting a row of server racks in a dark data center, small warning triangles hovering around it, cool blue and magenta tones, isometric view, no text or letters"
+   "A glossy blank computer chip on a dark wooden table under a single dramatic spotlight, surrounded by an empty formal hearing room with rows of leather chairs, 3D illustration, cinematic shadows, deep blue and amber tones",
+   "Stacks of plain cardboard shipping boxes on a dim cargo dock at night, one box slightly open revealing glowing green circuit boards inside, 3D illustration, moody lighting, wide angle, no labels or markings",
+   "A stylized world map made of glowing circuit lines with small blank microchips traveling along winding routes between continents, some paths fading into shadow, 3D illustration, dark navy background, neon green accents"
   ],
   "reel_script": [
-   "Según DoorDash, atacantes usaron IA durante más de un mes para entrar a sus sistemas.",
-   "Entre el 22 de octubre y el 25 de noviembre accedieron a teléfonos, correos y direcciones de usuarios de *DoorDash*. La empresa no dijo cuántos afectados hay.",
-   "Según la empresa, no se accedió a tarjetas ni contraseñas, pero pide *estar atentos a mensajes de estafa*. Y según Engadget, ya van varias empresas atacadas con ayuda de IA."
+   "Jensen Huang cree que chips de Nvidia llegan de contrabando a China.",
+   "En una audiencia de unas tres horas, *Jensen Huang* dijo que cree que sus chips se contrabandean a China. Aclaró que eso viene de clientes, no de la empresa.",
+   "Senadores de *ambos partidos* lo acusaron de poner en riesgo la seguridad nacional. El comité anticipó que citará al *directorio* de Nvidia."
   ]
  },
- "caption": "🔐 DoorDash confirmó que atacantes usaron herramientas de inteligencia artificial para acceder a datos de sus usuarios.\n\nSegún la empresa, entre el 22 de octubre y el 25 de noviembre se accedió a números de teléfono, correos, direcciones de domicilio y otros datos de clientes. No se tocaron documentos de identidad, cuentas bancarias, tarjetas ni contraseñas. No dijo cuántas cuentas fueron afectadas, pero ya avisó a todas.\n\n¿Y esto a mí qué? DoorDash dice no tener evidencia de que esos datos se hayan usado para dañar a nadie, pero recomienda estar atentos a mensajes de estafa y actividad sospechosa. Según Engadget, se suma a una lista creciente de empresas atacadas con ayuda de IA, como Hugging Face y John Deere.\n\n¿Alguna vez te llegó un mensaje sospechoso haciéndose pasar por una app que usas?\n\nFuente: Engadget, CNN\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#DoorDash #ciberseguridad #filtraciondedatos",
+ "caption": "⚖️ Jensen Huang, director ejecutivo de Nvidia, reconoció ante el Senado de EE.UU. que cree que sus chips de IA llegan de contrabando a China.\n\nEn una audiencia de unas tres horas, Huang dijo que eso no viene de la empresa sino de clientes. Según la BBC, senadores republicanos y demócratas coincidieron en que puso en riesgo la seguridad nacional.\n\nNvidia asegura que controla la ubicación de sus chips con Fleet Intelligence, un sistema que sigue más de 100.000 GPU. El comité anticipó que citará a su directorio.\n\n¿Y esto a mí qué? Los chips de Nvidia mueven la IA que usas todos los días, y a dónde van ya es un tema de seguridad entre potencias.\n\n¿Crees que una empresa puede controlar dónde terminan sus chips?\n\n🎬 La audiencia completa está en el sitio del Comité Bancario del Senado.\n\nFuente: BBC, The New York Times, CNBC, Engadget\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Raydann / Wikimedia Commons (CC BY-SA 4.0)\n\n#Nvidia #JensenHuang #ChipsIA",
  "slides": [
-  "posts/20261204-0635/slide_1.jpg",
-  "posts/20261204-0635/slide_2.jpg",
-  "posts/20261204-0635/slide_3.jpg",
-  "posts/20261204-0635/slide_4.jpg"
+  "posts/20261204-1035/slide_1.jpg",
+  "posts/20261204-1035/slide_2.jpg",
+  "posts/20261204-1035/slide_3.jpg",
+  "posts/20261204-1035/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "DoorDash confirms user data was lost in AI-enabled data breach",
-   "link": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  {
+   "title": "The Public Interrogation of Jensen Huang",
+   "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+   "source": "The New York Times"
+  },
+  {
+   "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+   "link": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
    "source": "Engadget"
   },
   {
-   "title": "DoorDash says customer data exposed in AI-assisted breach",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXZoSHhzLTZNUVdoOWlWdHQ1ZDRORGxoaFhsYVdKN2dqRVpENHZqNEFBYk5YdFkxTzRkeXpObUtWbkgyRmFLWGJydWNSZlRGTFRSSFZYbnlLdGFXNldKY0l4c2lCZEFOd3YzN2FHQXhBb1FoR3lQaDZQT2FqOXBDOG1B?oc=5",
-   "source": "CNN"
+   "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "source": "CNBC"
   }
  ]
 }

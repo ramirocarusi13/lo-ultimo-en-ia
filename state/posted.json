@@ -1,12 +1,5 @@
 {
  "links": [
-  "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/",
-  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMlo4OXVTbXlqamlkdFA2ZW9ET1hOWFEzRXNBaWo2SkFPQ0dPQ1ZhaVdDWlJqd21IWU80aHczMUV0ZjNINzJqTVRmMDBfd0pIUFhZRTl4aFRZeVBzUHdwbE1yVnlTbUI0RkhJOXRwNlJSWEl4bmt6Vmc4dWtqSzhOeF9pOThfWUhfYW5tSXFSbklfbzZINkZhVUVHckQzcUJ1Q1UtSGRZd2NMUm5fQ1dQVHIyc242WldzMzZveXlvRlgxR05tOF83SWFQN3pkTEpha3Zz?oc=5",
-  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRTUtOXJPcnpweklCMkk4R1JheDB3bFE0VHpqVExNaGRNR3lVMXh5a1FjUUdGSjFlQi01WURQWlJILUZaaGRXYmRpYndhOUhrNHRVY21HZnNqN2RaSEFOZEJEaGJHbnlSSFdDck4wRmhxMkVlTUtPYWxwWTdVSExNOE5WbTZuMFhzQ1A3bGtMWENIamVsLW9xcU5mSjBnSDJMbGdjWnE0b3pzTjRRaF9nWmNwQ3czQ3I3STBRQVVDVHV2ZklndUJnRE5DZHM1cXFWS2RwanVYVXlkd9IB3wFBVV95cUxQbjdwbmJKRWtPLWhmamV0WWRRWUpFS1F1cWlFUGVMVXJVUS1pMkZkM3Jkclduc29FbHZFaUpjajJSWXNST1kxcTRablR2OW9Kb2dJdTJYazhnd1V2SlY4c0pWTXRxNzZieGVMeE5jQ29zbkVZTUZ4QThFaVJBM2ppMjFzT1Y3V0trZktLYnFLcEFOR3ZkUG8zMWNVQ1lMblU2SWNpTDkwT1MxRjFGWk92TDFPVko1SDRYY2RGVHJsVnFMWFIzZy1kNXd2Q2h6Yi11QTUwTHpHNHduU3hVWVFF?oc=5",
-  "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-  "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
-  "https://es.wired.com/articulos/el-escandalo-de-jensen-huang-reabre-la-gran-disputa-sobre-los-chips-de-nvidia-en-china",
-  "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
   "https://www.nytimes.com/2026/11/18/technology/google-gemini-ai-search-schools-nyc-la-chicago.html",
   "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
   "https://www.nytimes.com/2026/11/18/technology/nvidia-jensen-huang-affair-colette-kress.html",
@@ -999,7 +992,14 @@
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2JTVi1MTjlhR0VQTlV6eDJEYUN5ZWFvdzNKNGxEUV9tdlF1N09kXzg5dmN0bVhHSlEyNmFxeWVaTHVKcGtNUDcwUHZzVl9LQ3hpY19xSzl1MGdFcDZLLWJzM2R1aUtrOXNseWpPb0htSXdScnBjSWhaMjNKNVN0WEpjaFpBZw?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPNGJtMWwzcU1GUW5rU3NGRWR4YW5OTkhnRzhubDIzYW9tNGIxRGZZcWpHcE1FVENGZzNESjJxNU1ZX0c0SFNwOWxuMnNKQTRiclkyRTZKbFBzS3FpRElGa3pRZnRIMWhaM2VqRjBwT0g5ZTJFc3RHOWVnb3c?oc=5",
   "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
-  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXZoSHhzLTZNUVdoOWlWdHQ1ZDRORGxoaFhsYVdKN2dqRVpENHZqNEFBYk5YdFkxTzRkeXpObUtWbkgyRmFLWGJydWNSZlRGTFRSSFZYbnlLdGFXNldKY0l4c2lCZEFOd3YzN2FHQXhBb1FoR3lQaDZQT2FqOXBDOG1B?oc=5"
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXZoSHhzLTZNUVdoOWlWdHQ1ZDRORGxoaFhsYVdKN2dqRVpENHZqNEFBYk5YdFkxTzRkeXpObUtWbkgyRmFLWGJydWNSZlRGTFRSSFZYbnlLdGFXNldKY0l4c2lCZEFOd3YzN2FHQXhBb1FoR3lQaDZQT2FqOXBDOG1B?oc=5",
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3pmb2hLbTAwajQzNE1kclVma004T1dQRzVnWkxSano4ZlVLTERhc2FoNjBBTzNyNFZHRzVHUXdhb2tqd0d6VDRmVEhWczl1SlFubEpnTWpRcGhYOFFudThmdVdXZmQwYVE1TjlYekRqNmpyQVc0blBXeXFva0JzYjhBdDVJUzlIRFBXaDR3?oc=5",
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNzJjaFBXRWlfY1JtY245aTdXUG95ZFpVckhSdXpDMGljc2JOVlBYaGFNbnBnTXRhb3RVME9IbkZjTW5kUWpMZ1ZWb1AxVUs5UjZSa0trb0lKVTBENmVzSUVfN0VrS0JiUjUxSjgzcWdnUUE3bUtKbUtFOWduMUhaOHR6VlF0aFVrcUk0Q3ZEWENaYy1za3lkX2tPaVVfNy1ZQU1mN01iNVdEQjM3d2taMnhyS3VHT21reVRHamw3czkyTHNDc1ZDVkZTM1FOc0taNkdqQXpB?oc=5",
+  "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRWQ0NmxPRVE3NXMxRTJFcTNYTmg3cmxQZnZrWUJSQUQtaGUyZHdINzJzcVJUUk1DQWQ4Q2NxMVlEaERFQV9Hc3ZrWFVOdHRONEd5R0U5SkpVT29IdFNNRnYzTUxETzNPWm8yM2I1WFZOMUNRenNWeGdITkFySjZLQXg3MUFRYlV1Uk5GR2poTTJTZkV5UmxnX3BkclZ5S0tkUFBsUVZpNURfZGZQLTZmdGpjX3N4YXJFSXdTQ3FibzI1SlBIUHVQOWFELVNrWG9xZGd4ek96Y3k5dzBZZzVzd2JFazQ4Z1hWaEJON3ZDUTA?oc=5",
+  "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+  "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+  "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1525,7 +1525,9 @@
   "Welcome Qwen 4: Cutting-edge intelligence on-device",
   "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
   "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws",
-  "DoorDash confirms user data was lost in AI-enabled data breach"
+  "DoorDash confirms user data was lost in AI-enabled data breach",
+  "Tiendanube invierte US$20M al año en IA para e-commerce",
+  "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
  ],
  "history": [
   {
@@ -4664,6 +4666,18 @@
   {
    "title": "DoorDash confirms user data was lost in AI-enabled data breach",
    "at": 1796377751,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Tiendanube invierte US$20M al año en IA para e-commerce",
+   "at": 1796391338,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "at": 1796391862,
    "permalink": null,
    "kind": "post"
   }
