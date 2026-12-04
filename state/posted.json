@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://9to5mac.com/2026/11/18/new-siri-remote-for-apple-tv-4k-just-got-a-firmware-update/",
-  "https://openai.com/index/the-silent-consensus",
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
-  "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/",
-  "https://the-decoder.com/google-ships-gemini-4-neon-its-fourth-new-gemini-model-in-a-month/",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYXpOQVNUU3h1VzhZczdJVmpnM1pHbTBQdEl3TjhQaHREaEkxY29TQlVNZFJMdENJQ0swbjRWa0FreHJRR19kNGxXdGR1eUdXWXI4eWxTODlZVVo0M0RXbXRVNDAySWJnZFo5TDY5NFFBa1VpQ0tCSWh0YzRNTVhBaXJibE9uMWFDbUE?oc=5",
   "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/",
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMlo4OXVTbXlqamlkdFA2ZW9ET1hOWFEzRXNBaWo2SkFPQ0dPQ1ZhaVdDWlJqd21IWU80aHczMUV0ZjNINzJqTVRmMDBfd0pIUFhZRTl4aFRZeVBzUHdwbE1yVnlTbUI0RkhJOXRwNlJSWEl4bmt6Vmc4dWtqSzhOeF9pOThfWUhfYW5tSXFSbklfbzZINkZhVUVHckQzcUJ1Q1UtSGRZd2NMUm5fQ1dQVHIyc242WldzMzZveXlvRlgxR05tOF83SWFQN3pkTEpha3Zz?oc=5",
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRTUtOXJPcnpweklCMkk4R1JheDB3bFE0VHpqVExNaGRNR3lVMXh5a1FjUUdGSjFlQi01WURQWlJILUZaaGRXYmRpYndhOUhrNHRVY21HZnNqN2RaSEFOZEJEaGJHbnlSSFdDck4wRmhxMkVlTUtPYWxwWTdVSExNOE5WbTZuMFhzQ1A3bGtMWENIamVsLW9xcU5mSjBnSDJMbGdjWnE0b3pzTjRRaF9nWmNwQ3czQ3I3STBRQVVDVHV2ZklndUJnRE5DZHM1cXFWS2RwanVYVXlkd9IB3wFBVV95cUxQbjdwbmJKRWtPLWhmamV0WWRRWUpFS1F1cWlFUGVMVXJVUS1pMkZkM3Jkclduc29FbHZFaUpjajJSWXNST1kxcTRablR2OW9Kb2dJdTJYazhnd1V2SlY4c0pWTXRxNzZieGVMeE5jQ29zbkVZTUZ4QThFaVJBM2ppMjFzT1Y3V0trZktLYnFLcEFOR3ZkUG8zMWNVQ1lMblU2SWNpTDkwT1MxRjFGWk92TDFPVko1SDRYY2RGVHJsVnFMWFIzZy1kNXd2Q2h6Yi11QTUwTHpHNHduU3hVWVFF?oc=5",
@@ -999,7 +993,13 @@
   "https://blogs.nvidia.com/blog/grid-data-centers/",
   "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
   "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-  "https://huggingface.co/blog/qwen4"
+  "https://huggingface.co/blog/qwen4",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2JTVi1MTjlhR0VQTlV6eDJEYUN5ZWFvdzNKNGxEUV9tdlF1N09kXzg5dmN0bVhHSlEyNmFxeWVaTHVKcGtNUDcwUHZzVl9LQ3hpY19xSzl1MGdFcDZLLWJzM2R1aUtrOXNseWpPb0htSXdScnBjSWhaMjNKNVN0WEpjaFpBZw?oc=5",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPNGJtMWwzcU1GUW5rU3NGRWR4YW5OTkhnRzhubDIzYW9tNGIxRGZZcWpHcE1FVENGZzNESjJxNU1ZX0c0SFNwOWxuMnNKQTRiclkyRTZKbFBzS3FpRElGa3pRZnRIMWhaM2VqRjBwT0g5ZTJFc3RHOWVnb3c?oc=5",
+  "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXZoSHhzLTZNUVdoOWlWdHQ1ZDRORGxoaFhsYVdKN2dqRVpENHZqNEFBYk5YdFkxTzRkeXpObUtWbkgyRmFLWGJydWNSZlRGTFRSSFZYbnlLdGFXNldKY0l4c2lCZEFOd3YzN2FHQXhBb1FoR3lQaDZQT2FqOXBDOG1B?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1522,7 +1522,10 @@
   "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
   "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
   "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-  "Welcome Qwen 4: Cutting-edge intelligence on-device"
+  "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
+  "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws",
+  "DoorDash confirms user data was lost in AI-enabled data breach"
  ],
  "history": [
   {
@@ -4643,6 +4646,24 @@
   {
    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
    "at": 1796365240,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
+   "at": 1796375140,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws",
+   "at": 1796375148,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+   "at": 1796377751,
    "permalink": null,
    "kind": "post"
   }

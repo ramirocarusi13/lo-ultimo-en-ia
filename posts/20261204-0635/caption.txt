@@ -1,0 +1,14 @@
+🔐 DoorDash confirmó que atacantes usaron herramientas de inteligencia artificial para acceder a datos de sus usuarios.
+
+Según la empresa, entre el 22 de octubre y el 25 de noviembre se accedió a números de teléfono, correos, direcciones de domicilio y otros datos de clientes. No se tocaron documentos de identidad, cuentas bancarias, tarjetas ni contraseñas. No dijo cuántas cuentas fueron afectadas, pero ya avisó a todas.
+
+¿Y esto a mí qué? DoorDash dice no tener evidencia de que esos datos se hayan usado para dañar a nadie, pero recomienda estar atentos a mensajes de estafa y actividad sospechosa. Según Engadget, se suma a una lista creciente de empresas atacadas con ayuda de IA, como Hugging Face y John Deere.
+
+¿Alguna vez te llegó un mensaje sospechoso haciéndose pasar por una app que usas?
+
+Fuente: Engadget, CNN
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Missvain / Wikimedia Commons (CC BY 4.0)
+
+#DoorDash #ciberseguridad #filtraciondedatos
