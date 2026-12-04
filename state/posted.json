@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://9to5mac.com/2026/11/18/apple-releases-new-homeview-27-2-1-software-update/",
   "https://9to5mac.com/2026/11/18/new-siri-remote-for-apple-tv-4k-just-got-a-firmware-update/",
   "https://openai.com/index/the-silent-consensus",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
@@ -999,7 +998,8 @@
   "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
   "https://blogs.nvidia.com/blog/grid-data-centers/",
   "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-  "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+  "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+  "https://huggingface.co/blog/qwen4"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1521,7 +1521,8 @@
   "Bitcoin Hovers Around Two-Year Low After AI, Quantum Panic",
   "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
   "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-  "Amazon tightens safety rules after AI toys teach kids about knives and sex"
+  "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+  "Welcome Qwen 4: Cutting-edge intelligence on-device"
  ],
  "history": [
   {
@@ -4636,6 +4637,12 @@
   {
    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
    "at": 1796357981,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "at": 1796365240,
    "permalink": null,
    "kind": "post"
   }

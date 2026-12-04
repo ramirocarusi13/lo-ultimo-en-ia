@@ -1,0 +1,15 @@
+🧠 Alibaba lanzó Qwen 4, una IA abierta que entiende texto, imágenes y video y puede correr en una computadora potente, sin la nube.
+
+El modelo tiene unos 56.000 millones de parámetros, pero solo activa 3.800 millones por cada fragmento de texto que procesa. Eso lo hace mucho más eficiente. Además, puede leer documentos larguísimos, de hasta un millón de tokens, y se publicó en Hugging Face con licencia abierta Apache 2.0.
+
+¿Y esto a mí qué? Una IA de alto nivel ya no tiene que vivir solo en la nube. Según Hugging Face, rinde a la par o mejor en algunas tareas que un modelo mucho más grande de Alibaba, y ya lo probaron en un chip Apple M5 con una versión comprimida. Cualquiera puede descargarla y adaptarla.
+
+¿Usarías una IA que corre en tu computadora, sin mandar tus datos a internet?
+
+Fuente: Hugging Face
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Thomas LOMBARD, designed by HASSELL (arc / Wikimedia Commons (CC BY-SA 3.0)
+
+#Qwen #Alibaba #IAdeCodigoAbierto

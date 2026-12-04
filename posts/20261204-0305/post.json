@@ -1,0 +1,49 @@
+{
+ "id": "20261204-0305",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "media",
+  "headline": "ALIBABA LANZA *QWEN 4*: IA ABIERTA QUE PUEDE CORRER *SIN NUBE*",
+  "badge": "Qwen",
+  "photos": [
+   "Alibaba Group headquarters",
+   "Alibaba Hangzhou",
+   ""
+  ],
+  "slides": [
+   "Alibaba presentó *Qwen 4*, su nuevo modelo de inteligencia artificial, y lo publicó en Hugging Face. Entiende *texto, imágenes y video*, puede leer documentos enormes de hasta un millón de tokens y se distribuye con licencia abierta Apache 2.0.",
+   "El truco: aunque tiene unos 56.000 millones de parámetros, *solo usa 3.800 millones por fragmento de texto*. Por eso puede funcionar en una computadora potente, sin depender de la nube. Según Hugging Face, *rinde a la par de un modelo mucho más grande* de Alibaba."
+  ],
+  "caption": "🧠 Alibaba lanzó Qwen 4, una IA abierta que entiende texto, imágenes y video y puede correr en una computadora potente, sin la nube.\n\nEl modelo tiene unos 56.000 millones de parámetros, pero solo activa 3.800 millones por cada fragmento de texto que procesa. Eso lo hace mucho más eficiente. Además, puede leer documentos larguísimos, de hasta un millón de tokens, y se publicó en Hugging Face con licencia abierta Apache 2.0.\n\n¿Y esto a mí qué? Una IA de alto nivel ya no tiene que vivir solo en la nube. Según Hugging Face, rinde a la par o mejor en algunas tareas que un modelo mucho más grande de Alibaba, y ya lo probaron en un chip Apple M5 con una versión comprimida. Cualquiera puede descargarla y adaptarla.\n\n¿Usarías una IA que corre en tu computadora, sin mandar tus datos a internet?\n\nFuente: Hugging Face\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Qwen",
+   "Alibaba",
+   "IAdeCodigoAbierto"
+  ],
+  "image_prompts": [
+   "A glowing 3D illustration of a compact laptop on a dark desk with a luminous holographic brain made of interconnected nodes rising from its blank glowing screen, soft violet and cyan lighting, no text, no logos, cinematic wide shot.",
+   "Isometric 3D illustration of a huge library of glowing crystal blocks where only a few small blocks light up brightly in sequence, symbolizing an efficient mixture of experts model, deep blue background, soft glow, no text or symbols.",
+   "Stylized 3D scene of a small personal computer floating among drifting clouds while a bright beam of data stays inside a transparent protective bubble around it, symbolizing local private AI, pastel purple tones, no text, no logos."
+  ],
+  "reel_script": [
+   "Alibaba acaba de liberar una IA enorme que puede correr sin la nube.",
+   "Se llama *Qwen 4*. Entiende texto, imágenes y video. Tiene 56.000 millones de parámetros, pero solo usa *3.800 millones* por cada fragmento de texto.",
+   "Su licencia es *abierta*, así que cualquiera puede descargarla y adaptarla. Una IA de alto nivel ya no vive solo en la nube. Puede correr en *una computadora potente*."
+  ]
+ },
+ "caption": "🧠 Alibaba lanzó Qwen 4, una IA abierta que entiende texto, imágenes y video y puede correr en una computadora potente, sin la nube.\n\nEl modelo tiene unos 56.000 millones de parámetros, pero solo activa 3.800 millones por cada fragmento de texto que procesa. Eso lo hace mucho más eficiente. Además, puede leer documentos larguísimos, de hasta un millón de tokens, y se publicó en Hugging Face con licencia abierta Apache 2.0.\n\n¿Y esto a mí qué? Una IA de alto nivel ya no tiene que vivir solo en la nube. Según Hugging Face, rinde a la par o mejor en algunas tareas que un modelo mucho más grande de Alibaba, y ya lo probaron en un chip Apple M5 con una versión comprimida. Cualquiera puede descargarla y adaptarla.\n\n¿Usarías una IA que corre en tu computadora, sin mandar tus datos a internet?\n\nFuente: Hugging Face\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Thomas LOMBARD, designed by HASSELL (arc / Wikimedia Commons (CC BY-SA 3.0)\n\n#Qwen #Alibaba #IAdeCodigoAbierto",
+ "slides": [
+  "posts/20261204-0305/slide_1.jpg",
+  "posts/20261204-0305/slide_2.jpg",
+  "posts/20261204-0305/slide_3.jpg",
+  "posts/20261204-0305/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "link": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face"
+  }
+ ]
+}

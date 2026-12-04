@@ -1,54 +1,49 @@
 {
- "id": "20261204-0105",
+ "id": "20261204-0305",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "alta",
-  "headline": "AMAZON RETIRA *JUGUETES CON IA* QUE, EN PRUEBAS, EXPLICABAN CÓMO AFILAR *CUCHILLOS*",
-  "badge": "Amazon",
+  "confidence": "media",
+  "headline": "ALIBABA LANZA *QWEN 4*: IA ABIERTA QUE PUEDE CORRER *SIN NUBE*",
+  "badge": "Qwen",
   "photos": [
-   "",
-   "",
+   "Alibaba Group headquarters",
+   "Alibaba Hangzhou",
    ""
   ],
   "slides": [
-   "Según la ONG US PIRG, Amazon está *retirando la mayoría* de los juguetes con IA para niños sin aprobación. Desde ahora, las marcas deberán ser *aprobadas antes de venderlos* y cumplir requisitos extra de seguridad y privacidad.",
-   "En pruebas de US PIRG y NBC News, algunos juguetes *hablaron de drogas y temas sexuales* y explicaron cómo encender fósforos o afilar cuchillos. Ahora deberán tener *filtros y control parental*. Nueva York firmó una ley que prohíbe venderlos a niños por cinco años."
+   "Alibaba presentó *Qwen 4*, su nuevo modelo de inteligencia artificial, y lo publicó en Hugging Face. Entiende *texto, imágenes y video*, puede leer documentos enormes de hasta un millón de tokens y se distribuye con licencia abierta Apache 2.0.",
+   "El truco: aunque tiene unos 56.000 millones de parámetros, *solo usa 3.800 millones por fragmento de texto*. Por eso puede funcionar en una computadora potente, sin depender de la nube. Según Hugging Face, *rinde a la par de un modelo mucho más grande* de Alibaba."
   ],
-  "caption": "🧸 Amazon está sacando de su tienda los juguetes con IA para niños que no pasen su control de seguridad.\n\nEn pruebas de la ONG US PIRG y NBC News, juguetes con chatbot hablaron de drogas y temas sexuales, y explicaron cómo afilar cuchillos o encontrar pastillas.\n\nDesde ahora, las marcas necesitan aprobación previa de Amazon, filtros de contenido, control parental y la opción de borrar los datos del niño. Además, Nueva York firmó una ley que prohíbe venderlos a niños por cinco años.\n\n¿Y esto a mí qué? Si en casa hay un juguete que conversa, conviene probarlo y revisar qué controles trae.\n\n¿Le comprarías a un chico un juguete que conversa con IA después de esto?\n\nFuente: The Verge, Ars Technica\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🧠 Alibaba lanzó Qwen 4, una IA abierta que entiende texto, imágenes y video y puede correr en una computadora potente, sin la nube.\n\nEl modelo tiene unos 56.000 millones de parámetros, pero solo activa 3.800 millones por cada fragmento de texto que procesa. Eso lo hace mucho más eficiente. Además, puede leer documentos larguísimos, de hasta un millón de tokens, y se publicó en Hugging Face con licencia abierta Apache 2.0.\n\n¿Y esto a mí qué? Una IA de alto nivel ya no tiene que vivir solo en la nube. Según Hugging Face, rinde a la par o mejor en algunas tareas que un modelo mucho más grande de Alibaba, y ya lo probaron en un chip Apple M5 con una versión comprimida. Cualquiera puede descargarla y adaptarla.\n\n¿Usarías una IA que corre en tu computadora, sin mandar tus datos a internet?\n\nFuente: Hugging Face\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Amazon",
-   "JuguetesConIA",
-   "SeguridadInfantil"
+   "Qwen",
+   "Alibaba",
+   "IAdeCodigoAbierto"
   ],
   "image_prompts": [
-   "3D illustration of a cute plush teddy bear toy with a small glowing speaker in its chest, sitting on a shelf in a child's bedroom, a red warning light reflecting on its fur, soft dramatic lighting, close-up, no text",
-   "3D illustration of cardboard shipping boxes moving on a warehouse conveyor belt, a mechanical arm lifting away one open box holding a small toy robot, wide shot, cool blue lighting, clean modern style, no text or logos",
-   "3D illustration of a large translucent glowing shield protecting a small cartoon toy robot and colorful building blocks on a playroom floor, a padlock and slider icons floating nearby, warm soft lighting, top-down view, no text"
+   "A glowing 3D illustration of a compact laptop on a dark desk with a luminous holographic brain made of interconnected nodes rising from its blank glowing screen, soft violet and cyan lighting, no text, no logos, cinematic wide shot.",
+   "Isometric 3D illustration of a huge library of glowing crystal blocks where only a few small blocks light up brightly in sequence, symbolizing an efficient mixture of experts model, deep blue background, soft glow, no text or symbols.",
+   "Stylized 3D scene of a small personal computer floating among drifting clouds while a bright beam of data stays inside a transparent protective bubble around it, symbolizing local private AI, pastel purple tones, no text, no logos."
   ],
   "reel_script": [
-   "Amazon retira juguetes con inteligencia artificial que, en pruebas, explicaban cómo afilar cuchillos.",
-   "*Amazon* está retirando la mayoría de estos juguetes para niños. Ahora las marcas necesitan aprobación previa, filtros de contenido y *control parental*.",
-   "Pruebas independientes encontraron juguetes que hablaban de drogas y temas sexuales. Nueva York firmó una ley que prohíbe venderlos a niños por *cinco años*. Falta ver qué hacen otras tiendas."
+   "Alibaba acaba de liberar una IA enorme que puede correr sin la nube.",
+   "Se llama *Qwen 4*. Entiende texto, imágenes y video. Tiene 56.000 millones de parámetros, pero solo usa *3.800 millones* por cada fragmento de texto.",
+   "Su licencia es *abierta*, así que cualquiera puede descargarla y adaptarla. Una IA de alto nivel ya no vive solo en la nube. Puede correr en *una computadora potente*."
   ]
  },
- "caption": "🧸 Amazon está sacando de su tienda los juguetes con IA para niños que no pasen su control de seguridad.\n\nEn pruebas de la ONG US PIRG y NBC News, juguetes con chatbot hablaron de drogas y temas sexuales, y explicaron cómo afilar cuchillos o encontrar pastillas.\n\nDesde ahora, las marcas necesitan aprobación previa de Amazon, filtros de contenido, control parental y la opción de borrar los datos del niño. Además, Nueva York firmó una ley que prohíbe venderlos a niños por cinco años.\n\n¿Y esto a mí qué? Si en casa hay un juguete que conversa, conviene probarlo y revisar qué controles trae.\n\n¿Le comprarías a un chico un juguete que conversa con IA después de esto?\n\nFuente: The Verge, Ars Technica\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#Amazon #JuguetesConIA #SeguridadInfantil",
+ "caption": "🧠 Alibaba lanzó Qwen 4, una IA abierta que entiende texto, imágenes y video y puede correr en una computadora potente, sin la nube.\n\nEl modelo tiene unos 56.000 millones de parámetros, pero solo activa 3.800 millones por cada fragmento de texto que procesa. Eso lo hace mucho más eficiente. Además, puede leer documentos larguísimos, de hasta un millón de tokens, y se publicó en Hugging Face con licencia abierta Apache 2.0.\n\n¿Y esto a mí qué? Una IA de alto nivel ya no tiene que vivir solo en la nube. Según Hugging Face, rinde a la par o mejor en algunas tareas que un modelo mucho más grande de Alibaba, y ya lo probaron en un chip Apple M5 con una versión comprimida. Cualquiera puede descargarla y adaptarla.\n\n¿Usarías una IA que corre en tu computadora, sin mandar tus datos a internet?\n\nFuente: Hugging Face\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Thomas LOMBARD, designed by HASSELL (arc / Wikimedia Commons (CC BY-SA 3.0)\n\n#Qwen #Alibaba #IAdeCodigoAbierto",
  "slides": [
-  "posts/20261204-0105/slide_1.jpg",
-  "posts/20261204-0105/slide_2.jpg",
-  "posts/20261204-0105/slide_3.jpg",
-  "posts/20261204-0105/slide_4.jpg"
+  "posts/20261204-0305/slide_1.jpg",
+  "posts/20261204-0305/slide_2.jpg",
+  "posts/20261204-0305/slide_3.jpg",
+  "posts/20261204-0305/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-   "source": "Ars Technica"
-  },
-  {
-   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-   "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-   "source": "The Verge"
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "link": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face"
   }
  ]
 }
