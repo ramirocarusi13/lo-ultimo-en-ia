@@ -7,3 +7,6 @@
 - **Editor de estilo** — CAMBIOS (8/10): el titular resaltaba 5 palabras (máx. 4) y el gancho del Reel decía "reemplazar". Los largos y la fórmula del caption están OK.
 - **Cazador de videos** — sin clips: 12 candidatos descartados (canales de terceros, reseñas, nada en Commons ni NASA). Sin video real, va como carrusel sin Reel.
 - **Cambios aplicados**: gancho del Reel sin "reemplazar"; precio "desde 299 dólares" en el slide y en el Reel; titular con 4 palabras resaltadas. No sumé la línea del video oficial porque no está verificado.
+- **Productor** — CARRUSEL (no hay clips válidos, así que no hay Reel).
+- **Director de arte** — CAMBIOS (5/10): la portada y el slide 3 mostraban un celular como protagonista, y la foto del slide 2 (cielo y semáforos) no identificaba a Meta. Aplicado: las 3 posiciones van con ilustración y nuevos prompts centrados en el aparato chico; rearmé una vez. No usé la foto de las gafas Ray-Ban que sugirió porque son otro producto.
+- **Etiqueta de IA**: no (ilustraciones 3D, sin fotos realistas ni personas).
