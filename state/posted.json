@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://www.wired.com/story/guys-really-we-got-this/",
-  "https://www.cnbc.com/2026/11/18/nvidia-interim-ceo-kress-addresses-staff-after-jensen-huang-exit-.html",
-  "https://www.cnbc.com/2026/11/18/nvidia-kress-jensen-huang-return.html",
-  "https://www.wired.com/story/inside-nvidias-first-all-hands-without-jensen-huang-as-ceo/",
   "https://www.cnbc.com/2026/11/17/nvidias-colette-kress-tells-cramer-customers-and-employees-are-not-going-anywhere.html",
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUlPb1V1MVNTNVIyR3NlWmg5QV9qZ1FPbUY1OG9NeUFjcnBVbFpreml6M1VGM2c4OGd0ckkzR2JjSTFsbHM2cDFkRHpEMGx0RzM1dVdjMVZSak8tcXlaVDVCV0hIS1ZQY2xhdjdERnJSQ1lHSHRsc1FmM2VkbWtWNA?oc=5",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYjhncHZEanhZT1N3aEtyem4xX0tDMzJOb3d2WUtQcW4wNjlYZUh0ZlRuanJQdDRnMGhTVExHUWtGQWNtZm1xZDhBbFN2SldqVGJULXlDLTJLbUxob1hobmcyZFhtNkJCeHNMbi1ZSllDaDFyVFRhTF81TjJRcDYzSmxOZ0o0VURTWmstc2lhNXBhdzROakZ4S2VVOHU2bGNSLU14U3doOXhBbjdHZGc4R09jOTdSYWt1NHc?oc=5",
@@ -999,7 +995,11 @@
   "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
   "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
   "https://www.xataka.com/magnet/warren-buffett-ha-muerto-dejando-fortuna-tarjeta-dorada-insolita-que-unia-a-bill-gates-que-te-permite-comer-gratis-mcdonald-s",
-  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNamRteHpTS0d3QnRXeVBEQTA2Tm0ybjY4cmYtcWZJN3hmeDQxbkhxQkp5eGtFdHIxWWRheGJiaXJJR2FFemV3TnVneGFFS0xfczc2UkxoWk1YVEN2RXJuTGdyMTNHM1NjclJUMU9vWGtMMWFvVFpOdGRXOFdPODhodHBCSjN0ZUNDdlBOTnV1Yk1DT0kybjNobE4tTk80US1jZ0J2ZXpuRHJlRkJIV1NVZlE5c1Vtb0NLZnpJQ2JmaWQ3R1hrT084eXlBWE8tM1VtOXBNbVVB?oc=5"
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNamRteHpTS0d3QnRXeVBEQTA2Tm0ybjY4cmYtcWZJN3hmeDQxbkhxQkp5eGtFdHIxWWRheGJiaXJJR2FFemV3TnVneGFFS0xfczc2UkxoWk1YVEN2RXJuTGdyMTNHM1NjclJUMU9vWGtMMWFvVFpOdGRXOFdPODhodHBCSjN0ZUNDdlBOTnV1Yk1DT0kybjNobE4tTk80US1jZ0J2ZXpuRHJlRkJIV1NVZlE5c1Vtb0NLZnpJQ2JmaWQ3R1hrT084eXlBWE8tM1VtOXBNbVVB?oc=5",
+  "https://openai.com/index/expanding-ai-access-california-government",
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "https://www.infobae.com/tecno/2026/12/04/openai-no-cumple-su-meta-de-ingresos-del-cuarto-trimestre-y-las-acciones-tecnologicas-caen/",
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONDdicVRyR0tqQUxCMTdMXzhNak9vUU4tUHRrYlkyMXlZcUdkWDJYbG1NMDBlOTBYbFd0TEozWWRkWkJ5Yi1WZEkyWHBEV0ppX2dKSVdtWnBmVVFzV1BsZ2J4b1h3QlY4bXRxUnAzN0hKWlcxTEYzdGZFUi1IRWlYdjcxVVBHVUR3LUVLSkVxbnBCUV9Ua2VLa3cxQUg3VkpfLVlsLTZ5Q2Rlak9JZkR5cUMzMzBHaEJPVW0wWDJoT2l2X2VvNi1RQkV4ZjRDbHBwRnhoNC1KTDjSAd4BQVVfeXFMTnQ4Q0tWRHlrcFQwQXNfR0tIc3Q3Zi1nQmxjN09HU241WWpHdzZJZFVEVS1adjVoQkp5LWlLeUlxaFNjMlVTbmgxalIwNGZKN3BNNTczbW9lMFBZMjBpZXQ1N0tHN2xabEN3aHZlWmVWcFVXaFVvclVRaVpSQjktT09NUWdVZDBRYmFiWVFrRDlmNW5oOUpMT3lVaFQ4V0dTczY0bUZ5SVVRcTlpSl9lMzJMaGwzem16b1QxVUp1R1NtcjFVVWFNUGdKVlB3ZmN2Z3RfN0c3Wi1QTGhDaEdn?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1528,7 +1528,10 @@
   "DoorDash confirms user data was lost in AI-enabled data breach",
   "Tiendanube invierte US$20M al año en IA para e-commerce",
   "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-  "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them"
+  "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+  "Expanding AI access for California’s public servants",
+  "Ash: a leading Physical AI model built for the edge",
+  "OpenAI no cumple su meta de ingresos del cuarto trimestre y las acciones tecnológicas caen"
  ],
  "history": [
   {
@@ -4685,6 +4688,24 @@
   {
    "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
    "at": 1796399011,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Expanding AI access for California’s public servants",
+   "at": 1796402137,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "at": 1796402137,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "OpenAI no cumple su meta de ingresos del cuarto trimestre y las acciones tecnológicas caen",
+   "at": 1796402613,
    "permalink": null,
    "kind": "post"
   }

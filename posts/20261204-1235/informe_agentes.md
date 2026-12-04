@@ -27,3 +27,9 @@
 
 ## Editor de video — OK, 7/10
 - Reel técnicamente correcto (30,7 s, zonas seguras OK), pero un solo clip de archivo repetido. Prevalece el productor: va como carrusel.
+
+## Decisión del jefe de redacción
+- Formato: CARRUSEL (sin Reel). Portada rearmada con retrato real de Gates (European Commission, CC BY 4.0): revisada, OK.
+- Cambios aplicados: verificador y legal completos; titular y caption del editor de estilo; guion reescrito (no se usa).
+- Etiqueta de IA: no (fotos reales + 1 ilustración 3D sin personas).
+- Puntajes: tendencias 33/50, verificador 8, estilo 7, legal OK (riesgo bajo), guionista 7, director de arte 5 -> corregido, editor de video 7.
