@@ -10,3 +10,4 @@
 - **Productor** — CARRUSEL (no hay clips válidos, así que no hay Reel).
 - **Director de arte** — CAMBIOS (5/10): la portada y el slide 3 mostraban un celular como protagonista, y la foto del slide 2 (cielo y semáforos) no identificaba a Meta. Aplicado: las 3 posiciones van con ilustración y nuevos prompts centrados en el aparato chico; rearmé una vez. No usé la foto de las gafas Ray-Ban que sugirió porque son otro producto.
 - **Etiqueta de IA**: no (ilustraciones 3D, sin fotos realistas ni personas).
+- **Nota técnica**: en el rearmado ComfyUI se cayó con la imagen 3; un segundo build generó solo esa (reutilizó la 1 y la 2). El carrusel final no lleva fotos de Wikimedia, así que el caption no tiene créditos.

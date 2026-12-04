@@ -1,54 +1,54 @@
 {
- "id": "20261204-1505",
+ "id": "20261204-1605",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "media",
-  "headline": "META LANZA *MUSE CHARM*, UN APARATO CON IA PARA DEJAR *EL CELULAR*",
-  "badge": "Meta",
+  "confidence": "alta",
+  "headline": "*BITCOIN* CAE BAJO LOS *50.000 DÓLARES* POR MIEDO A LA *IA*",
+  "badge": "Bitcoin",
   "photos": [
-   "",
-   "",
-   ""
+   "Bitcoin coin",
+   "National Security Agency headquarters",
+   "Quantum computer"
   ],
   "slides": [
-   "Meta lanzó *Muse Charm*, un dispositivo para hablar con Muse, su asistente de inteligencia artificial. Cuesta *desde 299 dólares*, se vende solo en Estados Unidos para mayores de 18 años y tiene pantalla táctil, huella dactilar y batería de hasta 24 horas.",
-   "La idea es que, tras configurarlo con el teléfono, puedas *dejar el celular durante el día*. Muse investiga, sigue precios, redacta correos y organiza la agenda, pero *pide tu aprobación* antes de publicar algo o gastar dinero."
+   "*Bitcoin cayó por debajo de los 50.000 dólares* por primera vez en dos años. Según CoinMetrics, llegó a 49.639 dólares. Se desplomó el jueves, después de que la NSA advirtiera sobre la IA y ocho gigantes tecnológicos, como OpenAI y Google, pidieran *reforzar el cifrado*.",
+   "Se teme que la IA rompa la matemática de las billeteras cripto. La NSA aclaró que no hay una *amenaza inmediata y generalizada*, y según la BBC no hay pruebas de que hoy sea posible. Pero Glassnode registró *pérdidas récord de 4.000 millones de dólares*."
   ],
-  "caption": "📱 Meta lanzó Muse Charm, un dispositivo de 299 dólares pensado para que puedas dejar el celular durante el día.\n\nSegún Infobae, el aparato cabe en un bolsillo y sirve para hablar en tiempo real con Muse, el asistente de inteligencia artificial de Meta. Tiene pantalla táctil, sensor de huellas, 5G y batería de hasta 24 horas. Por ahora se vende solo en Estados Unidos, para mayores de 18 años.\n\n¿Y esto a mí qué? Muse puede investigar, seguir precios, redactar correos y organizar tu agenda en segundo plano, y te pide permiso antes de publicar algo o gastar dinero. Eso sí: para configurarlo hace falta un teléfono.\n\n¿Le darías a un asistente de IA acceso a tus correos y tu agenda con tal de no sacar el celular del bolsillo?\n\nFuente: Infobae, El Litoral\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "💰 Bitcoin cayó por debajo de los 50.000 dólares por primera vez en dos años, por miedo a que la inteligencia artificial pueda romper su cifrado.\n\nTodo empezó cuando la NSA advirtió que avances de la IA podrían ser una amenaza para el cifrado, y ocho grandes tecnológicas, entre ellas OpenAI, Anthropic, Microsoft y Google, pidieron actualizar la seguridad \"lo antes posible\". Desde el jueves, Bitcoin perdió más del 14%.\n\n¿Y esto a mí qué? El cifrado no solo protege las criptomonedas: también cuida tus transferencias bancarias y tus mensajes. La NSA aclaró que no hay una amenaza inmediata y generalizada, y según la BBC no hay pruebas de que hoy se pueda romper, pero ya se estudian nuevas formas de protección.\n\n¿Crees que la IA podrá romper algún día el cifrado que protege a Bitcoin?\n\nFuente: CNBC, BBC.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "MuseCharm",
-   "Meta",
-   "AsistenteIA"
+   "Bitcoin",
+   "Ciberseguridad",
+   "InteligenciaArtificial"
   ],
   "image_prompts": [
-   "A tiny round pocket gadget with a small glowing blank touchscreen floating above a soft pedestal, soft purple and blue lighting, 3D illustration, no smartphone anywhere in the frame, no text, no letters, no logos",
-   "Isometric 3D illustration of a compact wearable device surrounded by floating abstract icons of a calendar, envelope, price tag and checklist connected by glowing lines, dark navy background, no letters or logos",
-   "Minimalist 3D illustration of a small glowing round gadget in the center of a dark wooden table emitting soft sound waves, a smartphone lying face down and out of focus in the far background, warm evening light, no text or brand marks"
+   "A plain golden coin without any markings cracking apart into glowing fragments above a dark glass surface, a translucent digital padlock shattering beside it, dramatic blue and orange rim lighting, stylized 3D illustration, cinematic composition.",
+   "Isometric 3D illustration of a glowing neural network shaped like a brain made of light, hovering over a giant steel vault door covered in abstract geometric patterns, cool blue tones, soft shadows, clean minimal background.",
+   "Wide 3D illustration of a falling line chart made of glowing red glass bars on a dark desk, plain metallic coins scattered around, a futuristic quantum processor with golden cables in the background, moody cinematic lighting."
   ],
   "reel_script": [
-   "Meta lanzó un aparato de bolsillo para que dejes el celular durante el día.",
-   "Se llama *Muse Charm* y cuesta desde 299 dólares. Hablas con él en tiempo real, y su asistente Muse sigue precios, redacta correos y organiza tu agenda.",
-   "Por ahora solo se vende en Estados Unidos. Antes de gastar dinero o publicar algo, te *pide permiso*. Falta ver si te atreverías a dejar el teléfono."
+   "Bitcoin se desplomó bajo los 50.000 dólares porque la IA podría romper su cifrado.",
+   "La agencia de seguridad estadounidense advirtió que la IA podría amenazar el cifrado. Desde el jueves, Bitcoin cayó más de *14 por ciento* y tocó su nivel más bajo en *dos años*.",
+   "No hay pruebas de que hoy se pueda romper. Pero ese cifrado también protege tus *transferencias bancarias* y mensajes. Ya se preparan nuevas defensas."
   ]
  },
- "caption": "📱 Meta lanzó Muse Charm, un dispositivo de 299 dólares pensado para que puedas dejar el celular durante el día.\n\nSegún Infobae, el aparato cabe en un bolsillo y sirve para hablar en tiempo real con Muse, el asistente de inteligencia artificial de Meta. Tiene pantalla táctil, sensor de huellas, 5G y batería de hasta 24 horas. Por ahora se vende solo en Estados Unidos, para mayores de 18 años.\n\n¿Y esto a mí qué? Muse puede investigar, seguir precios, redactar correos y organizar tu agenda en segundo plano, y te pide permiso antes de publicar algo o gastar dinero. Eso sí: para configurarlo hace falta un teléfono.\n\n¿Le darías a un asistente de IA acceso a tus correos y tu agenda con tal de no sacar el celular del bolsillo?\n\nFuente: Infobae, El Litoral\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#MuseCharm #Meta #AsistenteIA",
+ "caption": "💰 Bitcoin cayó por debajo de los 50.000 dólares por primera vez en dos años, por miedo a que la inteligencia artificial pueda romper su cifrado.\n\nTodo empezó cuando la NSA advirtió que avances de la IA podrían ser una amenaza para el cifrado, y ocho grandes tecnológicas, entre ellas OpenAI, Anthropic, Microsoft y Google, pidieron actualizar la seguridad \"lo antes posible\". Desde el jueves, Bitcoin perdió más del 14%.\n\n¿Y esto a mí qué? El cifrado no solo protege las criptomonedas: también cuida tus transferencias bancarias y tus mensajes. La NSA aclaró que no hay una amenaza inmediata y generalizada, y según la BBC no hay pruebas de que hoy se pueda romper, pero ya se estudian nuevas formas de protección.\n\n¿Crees que la IA podrá romper algún día el cifrado que protege a Bitcoin?\n\nFuente: CNBC, BBC.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Tiberiandusk / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: National Security Agency / Wikimedia Commons (Public domain)\n📸 Foto: Ragsxl / Wikimedia Commons (CC BY-SA 4.0)\n\n#Bitcoin #Ciberseguridad #InteligenciaArtificial",
  "slides": [
-  "posts/20261204-1505/slide_1.jpg",
-  "posts/20261204-1505/slide_2.jpg",
-  "posts/20261204-1505/slide_3.jpg",
-  "posts/20261204-1505/slide_4.jpg"
+  "posts/20261204-1605/slide_1.jpg",
+  "posts/20261204-1605/slide_2.jpg",
+  "posts/20261204-1605/slide_3.jpg",
+  "posts/20261204-1605/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Muse Charm: para qué sirve el dispositivo de Meta que quiere eliminar celulares",
-   "link": "https://www.infobae.com/tecno/2026/12/04/muse-charm-para-que-sirve-el-dispositivo-de-meta-que-quiere-eliminar-celulares/",
-   "source": "Infobae"
+   "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+   "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "source": "CNBC"
   },
   {
-   "title": "Meta lanzó Muse Charm, el dispositivo con inteligencia artificial que busca desafiar al celular",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGM0QlVCVTltTkROZ2ZwaUFHSGxPWF9NY3lTMENxSEROMzlmSjdTV0VzNkxiNWJvdkR4LVBfWS03SGR0RDZETE84QlFVb2dXTmdwSUdqUDFfR3QxNjlfUzc1enMxVngzakhtM25Hc0lreElkQnVOR3VzMG9OeVBaZXhJdWhfNUVZR1NSSk8xNks4bE0wZk5pQmlLSVdmSWNXei05aUEwZENhbTRWN1AtNkJiUHJFM1BPeXdKa21OdXJHdw?oc=5",
-   "source": "El Litoral"
+   "title": "Bitcoin hits two-year low over AI encryption fears",
+   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
   }
  ]
 }
