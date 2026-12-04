@@ -1,54 +1,54 @@
 {
- "id": "20261204-1335",
+ "id": "20261204-1505",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "alta",
-  "headline": "*OPENAI* NO LLEGA A SU META DE INGRESOS Y *LAS TECNOLÓGICAS CAEN*",
-  "badge": "OpenAI",
+  "confidence": "media",
+  "headline": "META LANZA *MUSE CHARM*, UN APARATO CON IA PARA DEJAR *EL CELULAR*",
+  "badge": "Meta",
   "photos": [
-   "OpenAI headquarters",
-   "",
+   "Meta Muse Charm",
+   "Meta Platforms headquarters",
    ""
   ],
   "slides": [
-   "Según *The Wall Street Journal*, OpenAI cerró noviembre con *USD 50.000 millones anualizados*, casi un 20% menos de lo esperado. Las ventas casi no crecieron en dos meses, en parte por el debut poco exitoso de GPT-6.2.",
-   "Los mercados lo tomaron como una *señal de alerta sobre el negocio de la IA*: las acciones tecnológicas cayeron y SoftBank, inversor de OpenAI, llegó a caer hasta un 10% en Tokio. OpenAI factura mucho, pero en el tercer trimestre siguió con *pérdidas operativas elevadas*."
+   "Meta lanzó *Muse Charm*, un dispositivo para hablar con Muse, su asistente de inteligencia artificial. Cuesta *desde 299 dólares*, se vende solo en Estados Unidos para mayores de 18 años y tiene pantalla táctil, huella dactilar y batería de hasta 24 horas.",
+   "La idea es que, tras configurarlo con el teléfono, puedas *dejar el celular durante el día*. Muse investiga, sigue precios, redacta correos y organiza la agenda, pero *pide tu aprobación* antes de publicar algo o gastar dinero."
   ],
-  "caption": "💰 OpenAI no está alcanzando su meta de ingresos del cuarto trimestre, según The Wall Street Journal, y las acciones tecnológicas cayeron.\n\nEn noviembre, la creadora de ChatGPT llegó a USD 50.000 millones de ingresos anualizados (proyección a 12 meses), casi un 20% menos de lo previsto. Las ventas casi no crecieron desde septiembre, en parte por el debut poco exitoso de GPT-6.2. SoftBank, inversor de OpenAI, llegó a caer hasta un 10% en Tokio.\n\n¿Y esto a mí qué? Según el diario, OpenAI tiene más de USD 130.000 millones, lo que le permite sostener sus inversiones pese a las pérdidas. Pero busca nuevas fuentes de ingresos, como la publicidad dentro de ChatGPT, que ya suma USD 3.000 millones anualizados.\n\n¿Pagarías por ChatGPT o usarías una alternativa si tuviera más publicidad?\n\nFuente: Infobae, Ámbito, The Wall Street Journal\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "📱 Meta lanzó Muse Charm, un dispositivo de 299 dólares pensado para que puedas dejar el celular durante el día.\n\nSegún Infobae, el aparato cabe en un bolsillo y sirve para hablar en tiempo real con Muse, el asistente de inteligencia artificial de Meta. Tiene pantalla táctil, sensor de huellas, 5G y batería de hasta 24 horas. Por ahora se vende solo en Estados Unidos, para mayores de 18 años.\n\n¿Y esto a mí qué? Muse puede investigar, seguir precios, redactar correos y organizar tu agenda en segundo plano, y te pide permiso antes de publicar algo o gastar dinero. Eso sí: para configurarlo hace falta un teléfono.\n\n¿Le darías a un asistente de IA acceso a tus correos y tu agenda con tal de no sacar el celular del bolsillo?\n\nFuente: Infobae, El Litoral\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "OpenAI",
-   "ChatGPT",
-   "InteligenciaArtificial"
+   "MuseCharm",
+   "Meta",
+   "AsistenteIA"
   ],
   "image_prompts": [
-   "3D illustration of a glowing translucent glass arrow pointing down, falling toward a pile of shiny coins, dark navy background with neon purple and cyan lighting, cinematic depth of field, no text, no logos",
-   "3D illustration of a large chat bubble icon resting on a balance scale opposite a stack of gold coins, the scale tilting slightly, clean studio lighting, deep navy background with subtle violet glow",
-   "3D illustration of a city skyline of server towers with red downward arrows floating above them, dramatic evening light, glossy surfaces, wide angle view, no text, moody blue and magenta tones"
+   "A small sleek pocket-sized gadget with a glowing blank touchscreen floating above an open palm-shaped pedestal, soft purple and blue lighting, 3D illustration, smartphone silhouette fading away in the background, no text",
+   "Isometric 3D illustration of a compact wearable device surrounded by floating abstract icons of a calendar, envelope, price tag and checklist connected by glowing lines, dark navy background, no letters or logos",
+   "3D illustration of a smartphone resting face down on a wooden table while a tiny glowing round gadget emits soft sound waves beside it, warm evening light, minimalist composition, no text or brand marks"
   ],
   "reel_script": [
-   "Las ventas de OpenAI se frenaron y la bolsa tecnológica lo pagó.",
-   "Según The Wall Street Journal, OpenAI cerró noviembre con *50.000 millones* de dólares anualizados. Es casi un 20 por ciento menos de lo esperado, y casi igual que dos meses antes.",
-   "Las acciones de SoftBank, inversor de OpenAI, llegaron a caer hasta un 10 por ciento en Tokio. Ahora la empresa busca más ingresos, como la *publicidad* en ChatGPT."
+   "Meta lanzó un aparato de bolsillo para que dejes el celular durante el día.",
+   "Se llama *Muse Charm* y cuesta desde 299 dólares. Hablas con él en tiempo real, y su asistente Muse sigue precios, redacta correos y organiza tu agenda.",
+   "Por ahora solo se vende en Estados Unidos. Antes de gastar dinero o publicar algo, te *pide permiso*. Falta ver si te atreverías a dejar el teléfono."
   ]
  },
- "caption": "💰 OpenAI no está alcanzando su meta de ingresos del cuarto trimestre, según The Wall Street Journal, y las acciones tecnológicas cayeron.\n\nEn noviembre, la creadora de ChatGPT llegó a USD 50.000 millones de ingresos anualizados (proyección a 12 meses), casi un 20% menos de lo previsto. Las ventas casi no crecieron desde septiembre, en parte por el debut poco exitoso de GPT-6.2. SoftBank, inversor de OpenAI, llegó a caer hasta un 10% en Tokio.\n\n¿Y esto a mí qué? Según el diario, OpenAI tiene más de USD 130.000 millones, lo que le permite sostener sus inversiones pese a las pérdidas. Pero busca nuevas fuentes de ingresos, como la publicidad dentro de ChatGPT, que ya suma USD 3.000 millones anualizados.\n\n¿Pagarías por ChatGPT o usarías una alternativa si tuviera más publicidad?\n\nFuente: Infobae, Ámbito, The Wall Street Journal\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#OpenAI #ChatGPT #InteligenciaArtificial",
+ "caption": "📱 Meta lanzó Muse Charm, un dispositivo de 299 dólares pensado para que puedas dejar el celular durante el día.\n\nSegún Infobae, el aparato cabe en un bolsillo y sirve para hablar en tiempo real con Muse, el asistente de inteligencia artificial de Meta. Tiene pantalla táctil, sensor de huellas, 5G y batería de hasta 24 horas. Por ahora se vende solo en Estados Unidos, para mayores de 18 años.\n\n¿Y esto a mí qué? Muse puede investigar, seguir precios, redactar correos y organizar tu agenda en segundo plano, y te pide permiso antes de publicar algo o gastar dinero. Eso sí: para configurarlo hace falta un teléfono.\n\n¿Le darías a un asistente de IA acceso a tus correos y tu agenda con tal de no sacar el celular del bolsillo?\n\nFuente: Infobae, El Litoral\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: LPS.1 / Wikimedia Commons (CC0)\n\n#MuseCharm #Meta #AsistenteIA",
  "slides": [
-  "posts/20261204-1335/slide_1.jpg",
-  "posts/20261204-1335/slide_2.jpg",
-  "posts/20261204-1335/slide_3.jpg",
-  "posts/20261204-1335/slide_4.jpg"
+  "posts/20261204-1505/slide_1.jpg",
+  "posts/20261204-1505/slide_2.jpg",
+  "posts/20261204-1505/slide_3.jpg",
+  "posts/20261204-1505/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "OpenAI no cumple su meta de ingresos del cuarto trimestre y las acciones tecnológicas caen",
-   "link": "https://www.infobae.com/tecno/2026/12/04/openai-no-cumple-su-meta-de-ingresos-del-cuarto-trimestre-y-las-acciones-tecnologicas-caen/",
+   "title": "Muse Charm: para qué sirve el dispositivo de Meta que quiere eliminar celulares",
+   "link": "https://www.infobae.com/tecno/2026/12/04/muse-charm-para-que-sirve-el-dispositivo-de-meta-que-quiere-eliminar-celulares/",
    "source": "Infobae"
   },
   {
-   "title": "OpenAI no alcanza su meta de ingresos para el cuarto trimestre y alerta al sector de la inteligencia artificial",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONDdicVRyR0tqQUxCMTdMXzhNak9vUU4tUHRrYlkyMXlZcUdkWDJYbG1NMDBlOTBYbFd0TEozWWRkWkJ5Yi1WZEkyWHBEV0ppX2dKSVdtWnBmVVFzV1BsZ2J4b1h3QlY4bXRxUnAzN0hKWlcxTEYzdGZFUi1IRWlYdjcxVVBHVUR3LUVLSkVxbnBCUV9Ua2VLa3cxQUg3VkpfLVlsLTZ5Q2Rlak9JZkR5cUMzMzBHaEJPVW0wWDJoT2l2X2VvNi1RQkV4ZjRDbHBwRnhoNC1KTDjSAd4BQVVfeXFMTnQ4Q0tWRHlrcFQwQXNfR0tIc3Q3Zi1nQmxjN09HU241WWpHdzZJZFVEVS1adjVoQkp5LWlLeUlxaFNjMlVTbmgxalIwNGZKN3BNNTczbW9lMFBZMjBpZXQ1N0tHN2xabEN3aHZlWmVWcFVXaFVvclVRaVpSQjktT09NUWdVZDBRYmFiWVFrRDlmNW5oOUpMT3lVaFQ4V0dTczY0bUZ5SVVRcTlpSl9lMzJMaGwzem16b1QxVUp1R1NtcjFVVWFNUGdKVlB3ZmN2Z3RfN0c3Wi1QTGhDaEdn?oc=5",
-   "source": "Ambito"
+   "title": "Meta lanzó Muse Charm, el dispositivo con inteligencia artificial que busca desafiar al celular",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGM0QlVCVTltTkROZ2ZwaUFHSGxPWF9NY3lTMENxSEROMzlmSjdTV0VzNkxiNWJvdkR4LVBfWS03SGR0RDZETE84QlFVb2dXTmdwSUdqUDFfR3QxNjlfUzc1enMxVngzakhtM25Hc0lreElkQnVOR3VzMG9OeVBaZXhJdWhfNUVZR1NSSk8xNks4bE0wZk5pQmlLSVdmSWNXei05aUEwZENhbTRWN1AtNkJiUHJFM1BPeXdKa21OdXJHdw?oc=5",
+   "source": "El Litoral"
   }
  ]
 }

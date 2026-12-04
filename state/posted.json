@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://www.cnbc.com/2026/11/17/nvidias-colette-kress-tells-cramer-customers-and-employees-are-not-going-anywhere.html",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUlPb1V1MVNTNVIyR3NlWmg5QV9qZ1FPbUY1OG9NeUFjcnBVbFpreml6M1VGM2c4OGd0ckkzR2JjSTFsbHM2cDFkRHpEMGx0RzM1dVdjMVZSak8tcXlaVDVCV0hIS1ZQY2xhdjdERnJSQ1lHSHRsc1FmM2VkbWtWNA?oc=5",
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYjhncHZEanhZT1N3aEtyem4xX0tDMzJOb3d2WUtQcW4wNjlYZUh0ZlRuanJQdDRnMGhTVExHUWtGQWNtZm1xZDhBbFN2SldqVGJULXlDLTJLbUxob1hobmcyZFhtNkJCeHNMbi1ZSllDaDFyVFRhTF81TjJRcDYzSmxOZ0o0VURTWmstc2lhNXBhdzROakZ4S2VVOHU2bGNSLU14U3doOXhBbjdHZGc4R09jOTdSYWt1NHc?oc=5",
-  "https://www.cnbc.com/2026/11/18/palo-alto-networks-panw-q1-2027-earnings-.html",
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYzJMRVRpMDh6UlVrLWNaa0JYTmZhMkUxWWdweFJuWDdJZWE2NmVsSFczcFMwT3FVYzRxVV93TXlrSVhfWDBnRTBsSTNRcjMxUF9KMnp5UVNYOTRKSlJPa0tRMC1Mc2FTN3I4RGpZRVJxZ3FCOUVkaEZkQTlDUzNpZ1V2VS1UOXZRdEkyODVCMTJuMC1pSWd2QnN1Skw1eTFWS0Z3dzd1enk?oc=5",
   "https://www.cnbc.com/2026/11/18/microsoft-put-the-ai-threat-to-software-behind-it-then-came-the-outage.html",
   "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit/",
@@ -999,7 +995,11 @@
   "https://openai.com/index/expanding-ai-access-california-government",
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
   "https://www.infobae.com/tecno/2026/12/04/openai-no-cumple-su-meta-de-ingresos-del-cuarto-trimestre-y-las-acciones-tecnologicas-caen/",
-  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONDdicVRyR0tqQUxCMTdMXzhNak9vUU4tUHRrYlkyMXlZcUdkWDJYbG1NMDBlOTBYbFd0TEozWWRkWkJ5Yi1WZEkyWHBEV0ppX2dKSVdtWnBmVVFzV1BsZ2J4b1h3QlY4bXRxUnAzN0hKWlcxTEYzdGZFUi1IRWlYdjcxVVBHVUR3LUVLSkVxbnBCUV9Ua2VLa3cxQUg3VkpfLVlsLTZ5Q2Rlak9JZkR5cUMzMzBHaEJPVW0wWDJoT2l2X2VvNi1RQkV4ZjRDbHBwRnhoNC1KTDjSAd4BQVVfeXFMTnQ4Q0tWRHlrcFQwQXNfR0tIc3Q3Zi1nQmxjN09HU241WWpHdzZJZFVEVS1adjVoQkp5LWlLeUlxaFNjMlVTbmgxalIwNGZKN3BNNTczbW9lMFBZMjBpZXQ1N0tHN2xabEN3aHZlWmVWcFVXaFVvclVRaVpSQjktT09NUWdVZDBRYmFiWVFrRDlmNW5oOUpMT3lVaFQ4V0dTczY0bUZ5SVVRcTlpSl9lMzJMaGwzem16b1QxVUp1R1NtcjFVVWFNUGdKVlB3ZmN2Z3RfN0c3Wi1QTGhDaEdn?oc=5"
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONDdicVRyR0tqQUxCMTdMXzhNak9vUU4tUHRrYlkyMXlZcUdkWDJYbG1NMDBlOTBYbFd0TEozWWRkWkJ5Yi1WZEkyWHBEV0ppX2dKSVdtWnBmVVFzV1BsZ2J4b1h3QlY4bXRxUnAzN0hKWlcxTEYzdGZFUi1IRWlYdjcxVVBHVUR3LUVLSkVxbnBCUV9Ua2VLa3cxQUg3VkpfLVlsLTZ5Q2Rlak9JZkR5cUMzMzBHaEJPVW0wWDJoT2l2X2VvNi1RQkV4ZjRDbHBwRnhoNC1KTDjSAd4BQVVfeXFMTnQ4Q0tWRHlrcFQwQXNfR0tIc3Q3Zi1nQmxjN09HU241WWpHdzZJZFVEVS1adjVoQkp5LWlLeUlxaFNjMlVTbmgxalIwNGZKN3BNNTczbW9lMFBZMjBpZXQ1N0tHN2xabEN3aHZlWmVWcFVXaFVvclVRaVpSQjktT09NUWdVZDBRYmFiWVFrRDlmNW5oOUpMT3lVaFQ4V0dTczY0bUZ5SVVRcTlpSl9lMzJMaGwzem16b1QxVUp1R1NtcjFVVWFNUGdKVlB3ZmN2Z3RfN0c3Wi1QTGhDaEdn?oc=5",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODNqR3AwWk9aT2hId1hpa0tUQmVmYk1FbzA2Z0JfY3IwNl9TSnVrZ190d29ScTNjUGx1RHdKelpSaEItXzEtRVh2MEZGY3JBSFVuR2hZSWNrVjBPa3hxVnF2QnFqSDBxQVgwaTlmTTNqeHlNbVB6RU9uaVFuZUNJXzk1UXQwSEVvWFdZWnd5WWNpUG55anZqanJzdw?oc=5",
+  "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+  "https://www.infobae.com/tecno/2026/12/04/muse-charm-para-que-sirve-el-dispositivo-de-meta-que-quiere-eliminar-celulares/",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGM0QlVCVTltTkROZ2ZwaUFHSGxPWF9NY3lTMENxSEROMzlmSjdTV0VzNkxiNWJvdkR4LVBfWS03SGR0RDZETE84QlFVb2dXTmdwSUdqUDFfR3QxNjlfUzc1enMxVngzakhtM25Hc0lreElkQnVOR3VzMG9OeVBaZXhJdWhfNUVZR1NSSk8xNks4bE0wZk5pQmlLSVdmSWNXei05aUEwZENhbTRWN1AtNkJiUHJFM1BPeXdKa21OdXJHdw?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1531,7 +1531,9 @@
   "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
   "Expanding AI access for California’s public servants",
   "Ash: a leading Physical AI model built for the edge",
-  "OpenAI no cumple su meta de ingresos del cuarto trimestre y las acciones tecnológicas caen"
+  "OpenAI no cumple su meta de ingresos del cuarto trimestre y las acciones tecnológicas caen",
+  "DoorDash uncovered cyberattack that employed automated AI tools",
+  "Muse Charm: para qué sirve el dispositivo de Meta que quiere eliminar celulares"
  ],
  "history": [
   {
@@ -4706,6 +4708,18 @@
   {
    "title": "OpenAI no cumple su meta de ingresos del cuarto trimestre y las acciones tecnológicas caen",
    "at": 1796402613,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "DoorDash uncovered cyberattack that employed automated AI tools",
+   "at": 1796407540,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Muse Charm: para qué sirve el dispositivo de Meta que quiere eliminar celulares",
+   "at": 1796408371,
    "permalink": null,
    "kind": "post"
   }
