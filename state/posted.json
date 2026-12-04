@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://www.nytimes.com/2026/11/18/technology/google-gemini-ai-search-schools-nyc-la-chicago.html",
-  "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
-  "https://www.nytimes.com/2026/11/18/technology/nvidia-jensen-huang-affair-colette-kress.html",
   "https://www.wired.com/story/guys-really-we-got-this/",
   "https://www.cnbc.com/2026/11/18/nvidia-interim-ceo-kress-addresses-staff-after-jensen-huang-exit-.html",
   "https://www.cnbc.com/2026/11/18/nvidia-kress-jensen-huang-return.html",
@@ -999,7 +996,10 @@
   "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
   "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
   "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
-  "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html"
+  "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+  "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+  "https://www.xataka.com/magnet/warren-buffett-ha-muerto-dejando-fortuna-tarjeta-dorada-insolita-que-unia-a-bill-gates-que-te-permite-comer-gratis-mcdonald-s",
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNamRteHpTS0d3QnRXeVBEQTA2Tm0ybjY4cmYtcWZJN3hmeDQxbkhxQkp5eGtFdHIxWWRheGJiaXJJR2FFemV3TnVneGFFS0xfczc2UkxoWk1YVEN2RXJuTGdyMTNHM1NjclJUMU9vWGtMMWFvVFpOdGRXOFdPODhodHBCSjN0ZUNDdlBOTnV1Yk1DT0kybjNobE4tTk80US1jZ0J2ZXpuRHJlRkJIV1NVZlE5c1Vtb0NLZnpJQ2JmaWQ3R1hrT084eXlBWE8tM1VtOXBNbVVB?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1527,7 +1527,8 @@
   "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws",
   "DoorDash confirms user data was lost in AI-enabled data breach",
   "Tiendanube invierte US$20M al año en IA para e-commerce",
-  "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
+  "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+  "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them"
  ],
  "history": [
   {
@@ -4678,6 +4679,12 @@
   {
    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
    "at": 1796391862,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+   "at": 1796399011,
    "permalink": null,
    "kind": "post"
   }

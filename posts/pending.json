@@ -1,64 +1,59 @@
 {
- "id": "20261204-1035",
+ "id": "20261204-1235",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "alta",
-  "headline": "*JENSEN HUANG* CREE QUE CHIPS DE NVIDIA LLEGAN DE *CONTRABANDO* A CHINA",
-  "badge": "NVIDIA",
+  "confidence": "media",
+  "headline": "BILL GATES ADVIERTE: *CIBERATAQUES CON IA* GOLPEARÁN BANCOS Y HOSPITALES",
+  "badge": "",
   "photos": [
-   "Jensen Huang",
-   "Nvidia GPU",
+   "Bill Gates",
+   "",
    "United States Capitol"
   ],
   "slides": [
-   "El director ejecutivo de Nvidia, Jensen Huang, dijo ante el Senado de Estados Unidos que *cree que sus chips de IA llegan de contrabando a China*. Aclaró que eso no viene de la empresa sino de clientes, porque *la cadena de suministro es muy compleja*.",
-   "En una audiencia de unas *tres horas*, senadores *de ambos partidos* lo acusaron, según la BBC, de poner en riesgo la seguridad nacional. Nvidia respondió que verifica la ubicación de sus chips con Fleet Intelligence, y el comité anticipó que citará a su directorio."
+   "En una entrevista con The Economist, *Bill Gates* dijo que los ataques exitosos de agentes de IA contra bancos, hospitales e infraestructura crítica son inevitables y serán noticia *todas las semanas*. Según él, la IA reemplazará el código humano inseguro en cinco o seis años.",
+   "Además, en una *carta abierta al Congreso* de Estados Unidos, Gates puso a la IA primera en su agenda de siete puntos. Pide una oficina federal que coordine la supervisión, herramientas de defensa más fuertes y un *sistema de alerta temprana* con IA."
   ],
-  "caption": "⚖️ Jensen Huang, director ejecutivo de Nvidia, reconoció ante el Senado de EE.UU. que cree que sus chips de IA llegan de contrabando a China.\n\nEn una audiencia de unas tres horas, Huang dijo que eso no viene de la empresa sino de clientes. Según la BBC, senadores republicanos y demócratas coincidieron en que puso en riesgo la seguridad nacional.\n\nNvidia asegura que controla la ubicación de sus chips con Fleet Intelligence, un sistema que sigue más de 100.000 GPU. El comité anticipó que citará a su directorio.\n\n¿Y esto a mí qué? Los chips de Nvidia mueven la IA que usas todos los días, y a dónde van ya es un tema de seguridad entre potencias.\n\n¿Crees que una empresa puede controlar dónde terminan sus chips?\n\n🎬 La audiencia completa está en el sitio del Comité Bancario del Senado.\n\nFuente: BBC, The New York Times, CNBC, Engadget\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🔐 Bill Gates avisa que los ciberataques hechos con IA contra bancos y hospitales van a ser noticia todas las semanas.\n\nEn una entrevista con The Economist, el fundador de Microsoft dijo que los ataques exitosos de agentes de IA son inevitables, en parte porque los atacantes cobran rescates en criptomonedas sin revelar quiénes son. Según él, la IA terminará reemplazando el código inseguro escrito por humanos, pero recién en cinco o seis años.\n\nAdemás, en una carta abierta al Congreso de Estados Unidos puso a la IA primera en su agenda: pide una oficina federal que la supervise, mejores defensas y alerta temprana.\n\n¿Y esto qué tiene que ver contigo? Tu cuenta bancaria y tus datos médicos están en esos sectores.\n\n¿Confiarías en que tu banco use IA para defenderse de ataques hechos con IA?\n\nFuente: The Economist (vía The Decoder), Gates Notes\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Nvidia",
-   "JensenHuang",
-   "ChipsIA"
+   "BillGates",
+   "Ciberseguridad",
+   "InteligenciaArtificial"
   ],
   "image_prompts": [
-   "A glossy blank computer chip on a dark wooden table under a single dramatic spotlight, surrounded by an empty formal hearing room with rows of leather chairs, 3D illustration, cinematic shadows, deep blue and amber tones",
-   "Stacks of plain cardboard shipping boxes on a dim cargo dock at night, one box slightly open revealing glowing green circuit boards inside, 3D illustration, moody lighting, wide angle, no labels or markings",
-   "A stylized world map made of glowing circuit lines with small blank microchips traveling along winding routes between continents, some paths fading into shadow, 3D illustration, dark navy background, neon green accents"
+   "A glowing digital shield cracking apart in front of a stylized bank building and a hospital, surrounded by swarms of small robotic drones made of red light, dramatic night lighting, 3D illustration, cinematic wide shot",
+   "Close-up of an abstract server rack with pulsing red warning lights, tangled cables and floating geometric padlocks breaking open, dark blue atmosphere, 3D render, soft volumetric light, shallow depth of field",
+   "A majestic neoclassical dome building rendered in 3D, with a translucent protective dome of blue light hovering above it and small radar beacons scanning the sky at dusk, symbolic illustration, wide angle view"
   ],
   "reel_script": [
-   "Jensen Huang cree que chips de Nvidia llegan de contrabando a China.",
-   "En una audiencia de unas tres horas, *Jensen Huang* dijo que cree que sus chips se contrabandean a China. Aclaró que eso viene de clientes, no de la empresa.",
-   "Senadores de *ambos partidos* lo acusaron de poner en riesgo la seguridad nacional. El comité anticipó que citará al *directorio* de Nvidia."
+   "Bill Gates dice que habrá ataques con IA exitosos contra bancos y hospitales.",
+   "Según *Bill Gates* en The Economist, los ataques exitosos de agentes de IA son inevitables. Los atacantes cobran rescates en criptomonedas sin revelar quiénes son.",
+   "Pidió al Congreso una *oficina federal* que coordine la supervisión y una *alerta temprana* contra agentes de ataque autónomos. En cinco o seis años, cree, la IA reemplazará el código inseguro."
   ]
  },
- "caption": "⚖️ Jensen Huang, director ejecutivo de Nvidia, reconoció ante el Senado de EE.UU. que cree que sus chips de IA llegan de contrabando a China.\n\nEn una audiencia de unas tres horas, Huang dijo que eso no viene de la empresa sino de clientes. Según la BBC, senadores republicanos y demócratas coincidieron en que puso en riesgo la seguridad nacional.\n\nNvidia asegura que controla la ubicación de sus chips con Fleet Intelligence, un sistema que sigue más de 100.000 GPU. El comité anticipó que citará a su directorio.\n\n¿Y esto a mí qué? Los chips de Nvidia mueven la IA que usas todos los días, y a dónde van ya es un tema de seguridad entre potencias.\n\n¿Crees que una empresa puede controlar dónde terminan sus chips?\n\n🎬 La audiencia completa está en el sitio del Comité Bancario del Senado.\n\nFuente: BBC, The New York Times, CNBC, Engadget\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Raydann / Wikimedia Commons (CC BY-SA 4.0)\n\n#Nvidia #JensenHuang #ChipsIA",
+ "caption": "🔐 Bill Gates avisa que los ciberataques hechos con IA contra bancos y hospitales van a ser noticia todas las semanas.\n\nEn una entrevista con The Economist, el fundador de Microsoft dijo que los ataques exitosos de agentes de IA son inevitables, en parte porque los atacantes cobran rescates en criptomonedas sin revelar quiénes son. Según él, la IA terminará reemplazando el código inseguro escrito por humanos, pero recién en cinco o seis años.\n\nAdemás, en una carta abierta al Congreso de Estados Unidos puso a la IA primera en su agenda: pide una oficina federal que la supervise, mejores defensas y alerta temprana.\n\n¿Y esto qué tiene que ver contigo? Tu cuenta bancaria y tus datos médicos están en esos sectores.\n\n¿Confiarías en que tu banco use IA para defenderse de ataques hechos con IA?\n\nFuente: The Economist (vía The Decoder), Gates Notes\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Moniruj / Wikimedia Commons (CC0)\n📸 Foto: Raydann / Wikimedia Commons (CC BY-SA 4.0)\n🎥 Video: ITU / Wikimedia Commons (CC BY 3.0)\n\n#BillGates #Ciberseguridad #InteligenciaArtificial",
  "slides": [
-  "posts/20261204-1035/slide_1.jpg",
-  "posts/20261204-1035/slide_2.jpg",
-  "posts/20261204-1035/slide_3.jpg",
-  "posts/20261204-1035/slide_4.jpg"
+  "posts/20261204-1235/slide_1.jpg",
+  "posts/20261204-1235/slide_2.jpg",
+  "posts/20261204-1235/slide_3.jpg",
+  "posts/20261204-1235/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC"
+   "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+   "link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+   "source": "The Decoder"
   },
   {
-   "title": "The Public Interrogation of Jensen Huang",
-   "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-   "source": "The New York Times"
+   "title": "Warren Buffett ha muerto dejando una fortuna y una tarjeta dorada insólita que lo unía a Bill Gates: la que te permite comer gratis en un McDonald’s",
+   "link": "https://www.xataka.com/magnet/warren-buffett-ha-muerto-dejando-fortuna-tarjeta-dorada-insolita-que-unia-a-bill-gates-que-te-permite-comer-gratis-mcdonald-s",
+   "source": "Xataka"
   },
   {
-   "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
-   "link": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
-   "source": "Engadget"
-  },
-  {
-   "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-   "source": "CNBC"
+   "title": "My open letter to Congress about AI | Bill Gates",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNamRteHpTS0d3QnRXeVBEQTA2Tm0ybjY4cmYtcWZJN3hmeDQxbkhxQkp5eGtFdHIxWWRheGJiaXJJR2FFemV3TnVneGFFS0xfczc2UkxoWk1YVEN2RXJuTGdyMTNHM1NjclJUMU9vWGtMMWFvVFpOdGRXOFdPODhodHBCSjN0ZUNDdlBOTnV1Yk1DT0kybjNobE4tTk80US1jZ0J2ZXpuRHJlRkJIV1NVZlE5c1Vtb0NLZnpJQ2JmaWQ3R1hrT084eXlBWE8tM1VtOXBNbVVB?oc=5",
+   "source": "Gates Notes"
   }
  ]
 }

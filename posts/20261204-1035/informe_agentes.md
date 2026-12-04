@@ -19,3 +19,13 @@
 ## Cazador de videos (sonnet)
 - Único clip: entrevista de Huang de 2024 (Wikimedia, CC BY 3.0, canal de Narendra Modi). El video de la audiencia en Commons (dominio público, ~2,2 GB) no se pudo bajar (descarga cortada y 429).
 - Decisión: clip SACADO (noclip) porque de fondo se lee un cartel con el nombre de Modi y lo asociaría con la noticia. Sin clip -> sin Reel. Se agregó al caption dónde ver la audiencia completa.
+
+## Productor (sonnet) — CARRUSEL
+- Sin clips válidos (el de Huang es de 2024 con Modi). Noticia de audiencia/declaraciones: se entiende mejor leída.
+
+## Director de arte (sonnet) — OK, 8/10
+- Textos legibles, sin cortes. Portada: solo Huang. Slide 2: rack de servidores (sugiere opcional "Nvidia H100"). Slide 3: Capitolio. Sin terceros reconocibles.
+
+## Decisión del jefe de redacción
+- Cambios aplicados: titular "CREE" (no "ADMITE"), acusación atribuida a la BBC, caption recortado y en "tú", gancho del reel ajustado, clip de Huang sacado, línea sobre la audiencia completa.
+- Formato: CARRUSEL (sin Reel). Etiqueta de IA: NO (fotos reales de Wikimedia; ninguna ilustración generada quedó en los slides).
