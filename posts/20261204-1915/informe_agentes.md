@@ -8,3 +8,6 @@
 - **verificador** — CAMBIOS, 7/10. Mismo punto sobre la cita; Dallas solo lo dice Infobae ("según Musk"); la cifra de 10 s sale solo de Infobae → confianza media.
 - **editor-estilo** — CAMBIOS, 8/10. Caption pasaba de 150 palabras y el texto 2 del guion de 32; recortados.
 - **cazador-videos** — 2 clips: Elon Musk en el Foro Económico Mundial 2026 (WEF, Commons, CC BY 4.0; no es de la asamblea) y un Cybercab real en Austin (Book Autowerks, YouTube CC BY). No se agregó la línea del video oficial porque el cazador no verificó dónde está.
+- **productor** — FORMATO: AMBOS (Reel primero, carrusel horas después). Pide sacar el clip de Musk en Davos y dejar solo el del Cybercab real.
+- **director-arte** — CAMBIOS, 7/10. Slide 2: foto de showroom con varias personas reconocibles → cambiar búsqueda. Slide 3: ilustración con el auto casi invisible → regenerar con el auto visible.
+- **editor-video** — CAMBIOS, 5/10. Las 3 escenas eran Musk en Davos y nunca se veía el Cybercab; fondo borroso raro.
