@@ -8,3 +8,5 @@ Noticia: Bitcoin cae bajo US$50.000 por miedo a que la IA rompa su cifrado (CNBC
 - **verificador**: CAMBIOS, 8/10, confianza alta, nada sin respaldo. Slide 1: "se desplomó el jueves" (no "empezó"); Reel 2: "desde el jueves" para el 14%.
 - **editor-estilo**: CAMBIOS menores, 8/10. Conteos OK. Sugirió pregunta "¿Moverías tus ahorros…?" (rechazada: suena a consejo de inversión) y sacar "según la BBC" repetido (aplicado).
 - **cazador-videos**: sin clips (14 candidatos descartados: comentaristas, material irrelevante o con logos; NSA sin video libre). Sale como carrusel.
+- **productor**: FORMATO CARRUSEL (noticia de cifras y contexto; sin clips no hay Reel).
+- **director-arte**: CAMBIOS, 6/10. Portada con barra negra y marca "Casascius" en la moneda; slides 2-4 OK.
