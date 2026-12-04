@@ -18,3 +18,12 @@
 
 ## Cazador de videos
 - 1 clip: Bill Gates, video del ITU (CC BY 3.0, Wikimedia Commons), ~2015, solo como imagen de la persona. Descartados canales de comentarios/conspirativos. Sin video original libre (entrevista de The Economist).
+
+## Director de arte — CAMBIOS, 5/10
+- Portada: la foto era un cartel con una cita de Gates, no él. Se cambia photos[0] a 'Bill Gates#2' y se rearma. Slides 2-4 OK (Capitolio sin personas, ilustración sin texto).
+
+## Productor — FORMATO: CARRUSEL
+- Noticia de declaraciones, el único clip es de archivo (ITU) y no acompaña la voz: noclip Bill Gates, sin Reel.
+
+## Editor de video — OK, 7/10
+- Reel técnicamente correcto (30,7 s, zonas seguras OK), pero un solo clip de archivo repetido. Prevalece el productor: va como carrusel.
