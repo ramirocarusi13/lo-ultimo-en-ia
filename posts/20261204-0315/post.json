@@ -1,0 +1,49 @@
+{
+ "id": "20261204-0315",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "ALIBABA LANZA *QWEN 4*: IA ABIERTA QUE PUEDE CORRER EN *TU COMPUTADORA*",
+  "badge": "Qwen",
+  "photos": [
+   "Alibaba Group headquarters",
+   "",
+   ""
+  ],
+  "slides": [
+   "El equipo Qwen de *Alibaba* publicó Qwen 4 en Hugging Face. El modelo, llamado Qwen4-35B-A3B, entiende *texto, imágenes y video*, puede leer hasta un millón de tokens de una vez y tiene licencia abierta Apache 2.0.",
+   "Aunque suma unos 56.000 millones de parámetros, *solo activa 3.800 millones por cada token*, lo que lo hace más liviano de ejecutar. Ya funciona con llama.cpp y vLLM y, según Hugging Face, *rinde como Qwen 3.8 Flash Next*, un modelo de Qwen mucho más grande."
+  ],
+  "caption": "🧠 Alibaba lanzó Qwen 4, un modelo de IA abierto que entiende texto, imágenes y video y que puede correr en tu propia computadora.\n\nEl equipo Qwen publicó Qwen4-35B-A3B en Hugging Face con licencia Apache 2.0, que permite usarlo y modificarlo libremente. Tiene unos 56.000 millones de parámetros, pero solo activa 3.800 millones por cada token que procesa, y puede leer hasta un millón de tokens de una vez.\n\n¿Y esto a mí qué? Desde el primer día funciona con herramientas como llama.cpp y vLLM, así que se puede correr en tu propio equipo sin depender de la nube. Según Hugging Face, rinde como Qwen 3.8 Flash Next, un modelo de Qwen mucho más grande.\n\n¿Usarías una IA que corre en tu computadora para no mandar tus datos a la nube?\n\nFuente: Hugging Face\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Qwen4",
+   "Alibaba",
+   "IAOpenSource"
+  ],
+  "image_prompts": [
+   "A sleek open laptop on a wooden desk with a floating translucent brain made of colorful light particles hovering above the keyboard, soft cinematic lighting, stylized 3D illustration, no text, no logos",
+   "Stylized 3D illustration of a tall server tower built from many small glass cubes where only a few cubes glow bright orange while the rest stay dim, dark blue background, isometric view, no text",
+   "Isometric 3D illustration of floating icons of a photo, a film strip and a blank paper sheet flowing into a glowing crystal sphere on a desk, warm purple and blue tones, clean minimal style, no text, no logos"
+  ],
+  "reel_script": [
+   "Una IA abierta de Alibaba ya puede correr en tu propia computadora.",
+   "Se llama *Qwen 4*. Entiende texto, imágenes y video, y tiene licencia abierta. Suma 56.000 millones de parámetros, pero *solo activa 3.800 millones* por cada token.",
+   "Ya funciona con herramientas que permiten usarla *sin depender de la nube*. Según Hugging Face, rinde como un modelo de Qwen mucho más grande."
+  ]
+ },
+ "caption": "🧠 Alibaba lanzó Qwen 4, un modelo de IA abierto que entiende texto, imágenes y video y que puede correr en tu propia computadora.\n\nEl equipo Qwen publicó Qwen4-35B-A3B en Hugging Face con licencia Apache 2.0, que permite usarlo y modificarlo libremente. Tiene unos 56.000 millones de parámetros, pero solo activa 3.800 millones por cada token que procesa, y puede leer hasta un millón de tokens de una vez.\n\n¿Y esto a mí qué? Desde el primer día funciona con herramientas como llama.cpp y vLLM, así que se puede correr en tu propio equipo sin depender de la nube. Según Hugging Face, rinde como Qwen 3.8 Flash Next, un modelo de Qwen mucho más grande.\n\n¿Usarías una IA que corre en tu computadora para no mandar tus datos a la nube?\n\nFuente: Hugging Face\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Thomas LOMBARD, designed by HASSELL (arc / Wikimedia Commons (CC BY-SA 3.0)\n\n#Qwen4 #Alibaba #IAOpenSource",
+ "slides": [
+  "posts/20261204-0315/slide_1.jpg",
+  "posts/20261204-0315/slide_2.jpg",
+  "posts/20261204-0315/slide_3.jpg",
+  "posts/20261204-0315/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "link": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face"
+  }
+ ]
+}

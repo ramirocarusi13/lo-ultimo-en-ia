@@ -1,0 +1,15 @@
+🧠 Alibaba lanzó Qwen 4, un modelo de IA abierto que entiende texto, imágenes y video y que puede correr en tu propia computadora.
+
+El equipo Qwen publicó Qwen4-35B-A3B en Hugging Face con licencia Apache 2.0, que permite usarlo y modificarlo libremente. Tiene unos 56.000 millones de parámetros, pero solo activa 3.800 millones por cada token que procesa, y puede leer hasta un millón de tokens de una vez.
+
+¿Y esto a mí qué? Desde el primer día funciona con herramientas como llama.cpp y vLLM, así que se puede correr en tu propio equipo sin depender de la nube. Según Hugging Face, rinde como Qwen 3.8 Flash Next, un modelo de Qwen mucho más grande.
+
+¿Usarías una IA que corre en tu computadora para no mandar tus datos a la nube?
+
+Fuente: Hugging Face
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Thomas LOMBARD, designed by HASSELL (arc / Wikimedia Commons (CC BY-SA 3.0)
+
+#Qwen4 #Alibaba #IAOpenSource
