@@ -1,54 +1,54 @@
 {
- "id": "20261204-1735",
+ "id": "20261204-1915",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "alta",
-  "headline": "GRANDES TECNOLÓGICAS ACUERDAN *10 REGLAS* PARA LA IA CON EL *REY CARLOS*",
-  "badge": "",
+  "confidence": "media",
+  "headline": "ELON MUSK QUIERE QUE TESLA FABRIQUE UN *CYBERCAB CADA 10 SEGUNDOS*",
+  "badge": "Tesla",
   "photos": [
-   "Charles III",
-   "Stuart J. Russell",
-   "Buckingham Palace"
+   "Elon Musk",
+   "Tesla Cybercab",
+   "Tesla Robotaxi Austin"
   ],
   "slides": [
-   "Nvidia, Google y Microsoft, entre otras grandes tecnológicas, acordaron los *Principios de Dumfries House*: 10 reglas para guiar el desarrollo de la IA. El rey Carlos III los celebró en el Palacio de Buckingham y advirtió que el mundo tiene *poco tiempo que perder*.",
-   "Las reglas piden que la IA *sirva a las personas*, proteja el ambiente y respete la dignidad humana. Una dice: “El poder conlleva responsabilidad”. Para Stuart Russell, experto en IA segura, *ya es hora de que los gobiernos escuchen*."
+   "En la asamblea anual de accionistas de Tesla en Austin, Elon Musk dijo que la empresa creó un nuevo método para fabricar el Cybercab, su taxi sin conductor de dos plazas. La meta a largo plazo: *uno cada 10 segundos*.",
+   "Pero Musk admitió que *“la vida de taxi es dura”*: hay pasajeros que ensucian los autos. Y como el Cybercab no tiene volante ni pedales, si queda varado un equipo de Tesla lo maneja *a distancia*. Ya circula en Austin y, según Musk, en Dallas."
   ],
-  "caption": "🤖 Nvidia, Google y Microsoft acordaron 10 reglas para la IA después de reunirse con el rey Carlos III.\n\nSe llaman Principios de Dumfries House, por la cumbre que el rey organizó en septiembre, y los redactó la Ditchley Foundation con empresas, gobiernos y académicos. Piden que la IA sirva a las personas, proteja el ambiente y respete la dignidad humana. Una de las reglas dice: “El poder conlleva responsabilidad y no debería quedar sin rendir cuentas”.\n\n¿Y esto a mí qué? No es una ley, sino un marco de principios. Stuart Russell, presidente de la Asociación Internacional para una IA Segura y Ética, dijo que las empresas ya no pueden actuar como si decidieran solas.\n\n¿Crees que las empresas de IA deberían cumplir reglas obligatorias y no solo promesas?\n\nFuente: BBC, Reuters\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 Elon Musk quiere que Tesla fabrique un Cybercab, su taxi sin conductor, cada 10 segundos.\n\nLo dijo el 3 de diciembre en la asamblea anual de accionistas de Tesla en Austin, Texas. Es una meta a largo plazo, con un nuevo método de fabricación. El Cybercab no tiene volante ni pedales y ya circula en Austin y, según Musk, en Dallas; después vendrían Miami, Las Vegas y Arizona.\n\n¿Y esto a mí qué? Musk admitió que “la vida de taxi es dura”, porque a veces los pasajeros ensucian los autos. Además, si un Cybercab queda varado, un equipo de Tesla lo maneja a distancia. Según CNBC, en Estados Unidos Tesla todavía está muy detrás de Waymo, que ya opera robotaxis en ocho estados.\n\n¿Te subirías a un taxi sin volante ni pedales?\n\nFuente: Infobae, CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "InteligenciaArtificial",
-   "ReyCarlos",
-   "EticaIA"
+   "Tesla",
+   "Cybercab",
+   "AutosAutonomos"
   ],
   "image_prompts": [
-   "A glowing golden crown resting on a polished round table surrounded by floating holographic AI chip icons and soft light beams, in a grand palace hall, 3D illustration, warm cinematic lighting, no text",
-   "Ten glowing stone tablets arranged in a semicircle around a luminous neural network sphere, symbolizing rules for artificial intelligence, 3D illustration, soft blue and gold tones, clean minimal background, no letters",
-   "Close-up of a balanced brass scale holding a small green planet on one side and a glowing circuit brain on the other, symbolizing responsible technology, 3D illustration, soft studio lighting, no text"
+   "A sleek futuristic two-seat autonomous taxi pod with no steering wheel rolling off a glowing high-speed assembly line, robotic arms working in rhythm, motion blur, 3D illustration, cool blue and silver tones, no text, no logos",
+   "A giant stopwatch floating above a factory floor where identical small driverless cars emerge one after another in a perfect row, symbolizing extreme production speed, 3D illustration, dramatic lighting, no numbers, no text",
+   "A small driverless taxi pod stopped at a city intersection at dusk while a glowing wireless signal beam connects it to a distant remote control station, 3D illustration, warm and teal lighting, no text, no logos"
   ],
   "reel_script": [
-   "Nvidia, Google y Microsoft acaban de aceptar 10 reglas para la inteligencia artificial.",
-   "Se llaman *Principios de Dumfries House*, por una cumbre que organizó el rey Carlos tercero. Piden que la IA sirva a las personas, proteja el ambiente y respete la dignidad humana.",
-   "No es una ley, sino un *compromiso*. Un experto en IA segura dice que las empresas ya no pueden decidir solas. Ahora falta ver si los *gobiernos* escuchan."
+   "Tesla quiere fabricar un taxi sin conductor cada diez segundos.",
+   "Elon Musk dijo que Tesla creó un nuevo método para fabricar el *Cybercab*. No tiene volante ni pedales. La meta a largo plazo es un auto cada diez segundos.",
+   "Pero Musk admitió que *la vida de taxi es dura*. Y como no tiene volante, si un auto queda varado, Tesla lo maneja a distancia. La próxima parada es *Miami*."
   ]
  },
- "caption": "🤖 Nvidia, Google y Microsoft acordaron 10 reglas para la IA después de reunirse con el rey Carlos III.\n\nSe llaman Principios de Dumfries House, por la cumbre que el rey organizó en septiembre, y los redactó la Ditchley Foundation con empresas, gobiernos y académicos. Piden que la IA sirva a las personas, proteja el ambiente y respete la dignidad humana. Una de las reglas dice: “El poder conlleva responsabilidad y no debería quedar sin rendir cuentas”.\n\n¿Y esto a mí qué? No es una ley, sino un marco de principios. Stuart Russell, presidente de la Asociación Internacional para una IA Segura y Ética, dijo que las empresas ya no pueden actuar como si decidieran solas.\n\n¿Crees que las empresas de IA deberían cumplir reglas obligatorias y no solo promesas?\n\nFuente: BBC, Reuters\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: White House / Wikimedia Commons (Public domain)\n📸 Foto: Bengt Oberger / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Julian Herzog (Website) / Wikimedia Commons (CC BY 4.0)\n🎥 Video: Prime Minister of Canada / Wikimedia Commons (CC BY 3.0)\n\n#InteligenciaArtificial #ReyCarlos #EticaIA",
+ "caption": "🤖 Elon Musk quiere que Tesla fabrique un Cybercab, su taxi sin conductor, cada 10 segundos.\n\nLo dijo el 3 de diciembre en la asamblea anual de accionistas de Tesla en Austin, Texas. Es una meta a largo plazo, con un nuevo método de fabricación. El Cybercab no tiene volante ni pedales y ya circula en Austin y, según Musk, en Dallas; después vendrían Miami, Las Vegas y Arizona.\n\n¿Y esto a mí qué? Musk admitió que “la vida de taxi es dura”, porque a veces los pasajeros ensucian los autos. Además, si un Cybercab queda varado, un equipo de Tesla lo maneja a distancia. Según CNBC, en Estados Unidos Tesla todavía está muy detrás de Waymo, que ya opera robotaxis en ocho estados.\n\n¿Te subirías a un taxi sin volante ni pedales?\n\nFuente: Infobae, CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Wcamp9 / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Dllu / Wikimedia Commons (CC BY-SA 4.0)\n🎥 Video: World Economic Forum / Wikimedia Commons (CC BY 4.0)\n🎥 Video: Book Autowerks / YouTube (CC BY)\n\n#Tesla #Cybercab #AutosAutonomos",
  "slides": [
-  "posts/20261204-1735/slide_1.jpg",
-  "posts/20261204-1735/slide_2.jpg",
-  "posts/20261204-1735/slide_3.jpg",
-  "posts/20261204-1735/slide_4.jpg"
+  "posts/20261204-1915/slide_1.jpg",
+  "posts/20261204-1915/slide_2.jpg",
+  "posts/20261204-1915/slide_3.jpg",
+  "posts/20261204-1915/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC"
+   "title": "Elon Musk quiere que Tesla fabrique un Cybercab cada 10 segundos",
+   "link": "https://www.infobae.com/tecno/2026/12/04/elon-musk-quiere-que-tesla-fabrique-un-cybercab-cada-10-segundos/",
+   "source": "Infobae"
   },
   {
-   "title": "King Charles and tech giants set out principles for human-centred AI",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw?oc=5",
-   "source": "Reuters"
+   "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+   "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+   "source": "CNBC"
   }
  ]
 }
