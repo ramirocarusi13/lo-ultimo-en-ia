@@ -1,0 +1,54 @@
+{
+ "id": "20261205-1355",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "EL CEO DE *NVIDIA* DIJO *NO RECUERDO* 138 VECES ANTE EL CONGRESO",
+  "badge": "NVIDIA",
+  "photos": [
+   "Jensen Huang",
+   "Nvidia headquarters",
+   "United States Capitol"
+  ],
+  "slides": [
+   "Se publicó la transcripción de 253 páginas del testimonio a puertas cerradas de Jensen Huang ante comités de la Cámara de Representantes de EE.UU. Según el comité, dijo *“no recuerdo” 138 veces* y “no sé” 122 veces. Lo interrogaron sobre *Megaspeed*, un cliente de Singapur.",
+   "Los legisladores indagan si *chips de IA de Nvidia* fueron desviados a China pese a las restricciones de exportación. Huang reconoció que hubo contrabando de chips, pero defendió que Nvidia cumplió la ley. Los jefes de los comités piden *nuevas leyes de control* antes de fin de año."
+  ],
+  "caption": "🧠 El CEO de Nvidia, Jensen Huang, respondió “no recuerdo” 138 veces ante el Congreso de EE.UU., según el comité.\n\nSe publicó la transcripción de 253 páginas de su testimonio a puertas cerradas. Los legisladores le preguntaron por Megaspeed, un cliente de Singapur que Nvidia puso en su lista de “no vender”. Según la transcripción, Huang dijo no saber cuántos chips le compró.\n\nTambién reconoció que hubo desvío y contrabando de chips hacia China, aunque insistió en que Nvidia cumplió los controles de exportación.\n\n¿Y esto a mí qué? Quién puede comprar chips de IA define dónde se desarrolla esta tecnología, y los jefes de los comités piden que el Congreso apruebe nuevas leyes de control antes de fin de año.\n\n¿Debería el CEO de una empresa tan clave conocer cada venta de sus chips?\n\nFuente: TechCrunch, CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Nvidia",
+   "JensenHuang",
+   "ChipsIA"
+  ],
+  "image_prompts": [
+   "A glowing green AI microchip without any markings resting on a polished wooden table in an empty formal hearing room, warm spotlight from above, dramatic shadows, 3D illustration style, cinematic composition",
+   "Stacks of blank paper documents bound together forming a tall pile next to a closed vault door, soft blue light, floating question mark shapes made of light, 3D illustration, isometric view",
+   "A cargo shipping container slightly open revealing glowing unmarked computer chips inside, at a night harbor with cranes in the distance, moody teal and orange lighting, 3D illustration, wide angle"
+  ],
+  "reel_script": [
+   "Según el comité, el jefe de Nvidia dijo no recuerdo 138 veces ante el Congreso.",
+   "Jensen Huang también dijo no sé 122 veces en todo el testimonio. Le preguntaron por *Megaspeed*, un cliente de Singapur, y no supo cuántos chips le compró.",
+   "Huang reconoció que hubo *contrabando* de chips hacia China, aunque asegura que Nvidia cumplió la ley. Ahora los jefes de los comités piden nuevas leyes de control antes de fin de año."
+  ]
+ },
+ "caption": "🧠 El CEO de Nvidia, Jensen Huang, respondió “no recuerdo” 138 veces ante el Congreso de EE.UU., según el comité.\n\nSe publicó la transcripción de 253 páginas de su testimonio a puertas cerradas. Los legisladores le preguntaron por Megaspeed, un cliente de Singapur que Nvidia puso en su lista de “no vender”. Según la transcripción, Huang dijo no saber cuántos chips le compró.\n\nTambién reconoció que hubo desvío y contrabando de chips hacia China, aunque insistió en que Nvidia cumplió los controles de exportación.\n\n¿Y esto a mí qué? Quién puede comprar chips de IA define dónde se desarrolla esta tecnología, y los jefes de los comités piden que el Congreso apruebe nuevas leyes de control antes de fin de año.\n\n¿Debería el CEO de una empresa tan clave conocer cada venta de sus chips?\n\nFuente: TechCrunch, CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Raydann / Wikimedia Commons (CC BY-SA 4.0)\n🎥 Video: Narendra Modi / Wikimedia Commons (CC BY 3.0)\n\n#Nvidia #JensenHuang #ChipsIA",
+ "slides": [
+  "posts/20261205-1355/slide_1.jpg",
+  "posts/20261205-1355/slide_2.jpg",
+  "posts/20261205-1355/slide_3.jpg",
+  "posts/20261205-1355/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Jensen Huang does not recall",
+   "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "source": "TechCrunch"
+  },
+  {
+   "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+   "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+   "source": "CNBC"
+  }
+ ]
+}

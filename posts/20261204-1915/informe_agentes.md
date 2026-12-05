@@ -11,3 +11,10 @@
 - **productor** — FORMATO: AMBOS (Reel primero, carrusel horas después). Pide sacar el clip de Musk en Davos y dejar solo el del Cybercab real.
 - **director-arte** — CAMBIOS, 7/10. Slide 2: foto de showroom con varias personas reconocibles → cambiar búsqueda. Slide 3: ilustración con el auto casi invisible → regenerar con el auto visible.
 - **editor-video** — CAMBIOS, 5/10. Las 3 escenas eran Musk en Davos y nunca se veía el Cybercab; fondo borroso raro.
+
+## Decisiones del jefe de redacción
+- Aplicados: separar la cita de los autos varados (legal + verificador), "según Musk" para Dallas, confianza media, recortes de largo (estilo), gancho y ritmo del guion (guionista).
+- Clip de Musk en Davos quitado (`noclip`); el Reel (30,3 s) usa solo el Cybercab real en Austin.
+- Slide 2: la foto del showroom con gente se reemplazó; no apareció otra foto libre y quedó una ilustración (cronómetro). Slide 3: la ilustración no cambió al rearmar (detalle menor, sin otro rearmado).
+- Formato: AMBOS (Reel primero, carrusel después).
+- Etiqueta de IA: no (ilustraciones 3D evidentes, sin fotos realistas generadas).
