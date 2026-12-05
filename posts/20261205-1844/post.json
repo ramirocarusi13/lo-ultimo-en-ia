@@ -1,0 +1,59 @@
+{
+ "id": "20261205-1844",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "*YOUTUBE* YA DETECTA CANCIONES HECHAS CON IA QUE *COPIAN VOCES* DE ARTISTAS",
+  "badge": "YouTube",
+  "photos": [
+   "YouTube headquarters",
+   "Daddy Yankee",
+   ""
+  ],
+  "slides": [
+   "YouTube empezó a desplegar una herramienta que *rastrea canciones y videos hechos con IA* que imitan la voz cantada de un artista. Los músicos inscritos reciben las coincidencias y deciden si piden borrarlas o las dejan publicadas.",
+   "Funciona como *Content ID*, el sistema con el que los dueños de derechos controlan su música en YouTube hace casi 20 años. Daddy Yankee ya usa la herramienta. Por ahora es solo para artistas, y *todavía no pueden ganar dinero* con lo detectado."
+  ],
+  "caption": "🎤 YouTube lanzó una herramienta que detecta canciones hechas con IA que imitan la voz de un artista, y le deja a él decidir si se borran.\n\nSegún anunció la empresa el 4 de diciembre, el sistema escanea la plataforma y avisa al músico inscrito cuando encuentra una imitación de su voz cantada. Funciona como Content ID y Daddy Yankee es uno de los artistas que ya la usan.\n\n¿Y esto a mí qué? Temas virales con voces falsas, como \"NostalgIA\", que imitaba a Bad Bunny, Daddy Yankee y Justin Bieber, podrían ser detectados y retirados si el artista está inscrito y lo pide.\n\n¿Te parece bien que un artista pueda borrar una canción con IA que imita su voz, aunque la haya hecho un fan?\n\nFuente: Infobae, Rosario3, Radiofonica 100.7\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "YouTube",
+   "MusicaIA",
+   "ContentID"
+  ],
+  "image_prompts": [
+   "A glowing 3D studio microphone in the center of a dark stage, surrounded by floating translucent sound waves, one of them highlighted in neon pink as if detected by a scanner, cinematic purple and blue lighting",
+   "Isometric 3D illustration of a large magnifying glass hovering over a stream of colorful audio waveforms and musical notes, comparing two identical voice waves side by side, soft neon glow, clean dark background",
+   "3D render of a vintage golden vinyl record protected by a transparent shield dome, with digital particles and soundwaves bouncing off the shield, moody violet and cyan lighting, wide angle composition"
+  ],
+  "reel_script": [
+   "YouTube ya puede detectar canciones de IA que copian la voz de artistas inscritos.",
+   "YouTube lanzó una herramienta que *rastrea canciones hechas con IA* que imitan la voz de un artista. Daddy Yankee ya la usa, y cada artista inscrito decide si pide borrarlas.",
+   "Por ahora es solo para artistas, y no pueden ganar dinero con lo detectado. Además, las canciones con *mucha IA* llevarán una etiqueta. YouTube no busca prohibirlas, sino dar *control*."
+  ]
+ },
+ "caption": "🎤 YouTube lanzó una herramienta que detecta canciones hechas con IA que imitan la voz de un artista, y le deja a él decidir si se borran.\n\nSegún anunció la empresa el 4 de diciembre, el sistema escanea la plataforma y avisa al músico inscrito cuando encuentra una imitación de su voz cantada. Funciona como Content ID y Daddy Yankee es uno de los artistas que ya la usan.\n\n¿Y esto a mí qué? Temas virales con voces falsas, como \"NostalgIA\", que imitaba a Bad Bunny, Daddy Yankee y Justin Bieber, podrían ser detectados y retirados si el artista está inscrito y lo pide.\n\n¿Te parece bien que un artista pueda borrar una canción con IA que imita su voz, aunque la haya hecho un fan?\n\nFuente: Infobae, Rosario3, Radiofonica 100.7\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Coolcaesar at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0)\n📸 Foto: Jorge Jaramillo / Wikimedia Commons (CC BY-SA 4.0)\n\n#YouTube #MusicaIA #ContentID",
+ "slides": [
+  "posts/20261205-1844/slide_1.jpg",
+  "posts/20261205-1844/slide_2.jpg",
+  "posts/20261205-1844/slide_3.jpg",
+  "posts/20261205-1844/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "YouTube lanzó una herramienta para que los cantantes detecten imitaciones de su voz hechas con IA",
+   "link": "https://www.infobae.com/tecno/2026/12/05/youtube-lanzo-una-herramienta-para-que-los-cantantes-detecten-imitaciones-de-su-voz-hechas-con-ia/",
+   "source": "Infobae"
+  },
+  {
+   "title": "YouTube lanzó una herramienta para detectar canciones creadas con IA que imitan la voz de artistas",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTG5BZ3I4STVVWDRrdWtvUUlSMGxQUGI5bk0tcFpWUWRUTW5lUG1NR0NLQXhuc21NRENySHZwQVJneDBYYk0zT1Q0ZDBLWm9HTHVCejZLU0dTejFyY2VyeWFrYmdZVUd5a2gzRHI2UHNWclRMejY3NUJ6MVh0MlNPNl9WUDJxY1JEeFlyWE5EbkxFLUY0WnJDckE3Q2RDX0hXdHdHeFR5LUxOV1dWV1FhbEIyNThuc2xYRDV2YlpLUXY?oc=5",
+   "source": "Radiofonica 100.7"
+  },
+  {
+   "title": "YouTube lanzó una herramienta con inteligencia artificial para detectar y eliminar canciones que imitan la ...",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPX2k5U2o2Q2kxLWVLMERtOThHT3Nlb1l1aWJEeU0wV2V6QmRlaUVjb1E4LWlGRHB5SGdWLW5rTEs2MXhRWXNSdVFZR204bjlXM2FZYW9LN2luZVdoMVF1VzZ2RVVCcG40aV9ydHU2Z0lNMlNwQjhRN0ZtMTZVUkt2VHF0ZzIweXdzLVlmYjU5VmFHV1pBWnBiUkl4UFFCa1hxRnoyczBVUjdPMXdSbW9MSHdUSDB3OGFvQXJhUWFOT254em9oQ3I3VjQ4NkVicFJMUnd6TkxZcEpLU3lmMXNwN0p1X2F4b3cteVM4dGFDNnhaeVhwVVJreHYxYUdnSThaVTBYWjM4SXQ2R21iaFHSAY4CQVVfeXFMT19pOVNqNkNpMS1lSzBEbTk4R09zZW9ZdWliRHlNMFdlekJkZWlFY29ROC1pRkRweUhnVi1ua0xLNjF4UVlzUnVRWUdtOG45VzNhWWFvSzdpbmVXaDFRdVc2dkVVQnBuNGlfcnR1NmdJTTJTcEI4UTdGbTE2VVJLdlRxdGcyMHl3cy1ZZmI1OVZhR1daQVpwYlJJeFBRQmtYcUZ6MnMwVVI3TzF3Um1vTEh3VEgwdzhhb0FyYVFhTk9ueHpvaENyN1Y0ODZFYnBSTFJ3ek5MWXBKS1N5ZjFzcDdKdV9heG93LXlTOHRhQzZ4WnlYcFVSa3h2MWFHZ0k4WlUwWFozOEl0NkdtYmhR?oc=5",
+   "source": "Rosario3"
+  }
+ ]
+}

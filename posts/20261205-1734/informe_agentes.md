@@ -6,3 +6,13 @@
 - **Revisor legal**: OK, riesgo bajo. Es borrador en consulta, todo en condicional. Etiqueta IA: no.
 - **Guionista de Reels**: CAMBIOS, gancho 8/10. Gancho nuevo con el "apagar sus emociones con un toque" y cierre con la fecha de la consulta. Aplicado (adaptado para no repetir).
 - **Cazador de videos**: 1 clip CC BY de Robohub (feria IROS 2026, robots humanoides; no es material de China). Sin video oficial con derechos.
+- **Productor**: CARRUSEL. Noticia de regulación; el único clip (feria IROS) era de relleno.
+- **Director de arte**: CAMBIOS, 7/10. Escudo del slide 3 con un emblema deforme tipo logo, y la fecha "9 / de diciembre" partida. Slides 1, 2 y 4 bien.
+- **Editor de video**: CAMBIOS, 6/10. Un solo plano estático que no acompaña la voz; sugirió clips que el cazador había descartado por derechos dudosos.
+
+## Decisiones del jefe de redacción
+- Formato: **CARRUSEL** (sin Reel). Clip quitado con `noclip`; el caption ya no lleva crédito de video.
+- Slide 3: imagen regenerada con escudo liso sin símbolos y espacio fijo en "9 de diciembre". Rearmado una vez; revisado, OK.
+- Las 3 imágenes son ilustraciones 3D generadas (no se encontraron fotos reales útiles en Wikimedia).
+- Etiqueta de IA: **no** obligatoria según el revisor legal (ilustraciones claramente no fotorrealistas, sin personas). Si preferís, podés marcar "Hecho con IA" al subirlo.
+- Puntaje del equipo: verificador 9, estilo 8, guion 8, arte 7, video 6 (sin Reel), legal OK, tendencias 41/50.

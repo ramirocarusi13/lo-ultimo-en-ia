@@ -1,13 +1,5 @@
 {
  "links": [
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLVlFQmVlVS1oN1pIUjdXNU0zYldFMjAyZmJkUXhVdDJWUDA0LUNXSV9rWlh1azRsZ19EbVFGUE5Pa0xGZkJ2RzZwenMxcTg3cGJiSkZiSHNYNy1MMDJ1U2dwUnA2NGRlLUdRcXRCZnUzUk9WbS1JZEtyYkhsbVNYMUo2bW1STDlMdzhlRk5id2FJZGJhTFdaMFl0S3p5V1g0Rnc5N0dzUUtid01OWU5KXy1SazN3eU1PdGwzMUxqMDExTTNzWXQtNU5R?oc=5",
-  "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZk5RSFdLTW5QQU9oXy1oOWppbkppM2UxdWM0Q1RkU0syb1dGYXhsRHFsZXZadUtTS2NiMHFHVTdrekRFUDNHU0o1U1pXcVMxa1BHMnZ0a19Eby00aUlBWHhZc0ZrZHBDMDRkSEZBZ2w0NHhaM3RsdS05cWlUWkxtQkVsVDEzWjFJV29Rd2lhTGdhbVYzMmlGQTUwc2NwZU9reXp3TWotdF9PTTExYXdwMGN3blV2aUZUdDY0NnV0TE1ndHYzVERHM0NqVjUyU05OZE5DSERvNGJ2SlR2UzY2ZmxlRnA0d01mNkhFU0dFamlZZ29JUlpCUmlzYmJMZVowaHpwd0lEQnpvQQ?oc=5",
-  "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMDRlQmxjQnl1bDAtRDZxWGItMXZXVmY1Q0RTNHVPRHBtSlJPTXFGOTRwZjZNbkNGS012UjhqSzZHRU9HYzJiYTNLOVVVRndFai1GZHdwUVdnX3I2QjJSbkhOOFZWOUdVd1Zia0FxZGJSR3RCZUFoblZ3U1V0ZjVMNENDOVBkWl9CR1NDUVFpNzhtOUdiaTQxNklCS1pvWUFOMTFfVkJLWGVMTDZUcks2NXVyY2xpbzJ1aDlnNkNSVXRIY0JBaEtBcGJ4RWs?oc=5",
-  "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
-  "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-  "https://www.nytimes.com/2026/11/19/technology/anthropic-2-trillion.html",
-  "https://www.engadget.com/2322144/anthropic-is-now-a-public-company-worth-more-than-1-trillion/",
   "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNlA1eWxqbHpCckhVTDdSZWFwUzlpVXg0UWJNdGZQd2h5VFo2Qi1HMk9pR1lMbW5yeklrWlVrZWFVZEdxU2wyQWNPVGdMT3l0OC1RM3pITmlDdEJzMTVIS0RjUEhpUDhNa1A5aE93YUF6ZzF6MUZSRGhOSHZSSlhJaTkwZXoySzhlZHlZamVsRWU5enlFVjZ5WmlYOElmVDQzd1lpMFFaQ01xbnFKWGxCcEE0UG8tVFhpaHJrQVUxMEl6QzVhMExKQjFmd2d3RWdhS2FLdUgwYUhzM2hUckRz0gH6AUFVX3lxTE1OeXR5d0FTczZSWTBUX09nQllNMVppbjFhMWJTbEtid1puT0xTOF9QWVdEeHR1Z0tfUy1CT1E4ZzBiS0ZRRFlVYW8wcW03R2pfRE1VQ2E2Y1h3SzYzV192QTVYczRJV3FGNHZ1T01vNWV6SEZvMHlUUUFLdmM1VkFzb3BsVlFxOWpmQ0JpTXl5YnU2UGpjNl9OQjBxRWx1Y3JqQ1N5OXpyQWYxc1UwVXMzLVc3ZVF3T2RIczFIMV9Oa3M1T0FaaXZ1MW5mRzNsTklhSWI3b1pxcmFmUjBNVUZqUEZCTTQxeDhQS2RvOGhfeFJWWmk1LWtza2c?oc=5",
   "https://www.engadget.com/2322221/apple-tv-expands-its-racing-coverage-with-the-all-female-f1-academy/",
@@ -999,7 +991,15 @@
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWEhFRmtzTkFLdjBRMjFReHRzd1Q1YUkzS1REeW41czhyRFlEWFFGTlVSRENxalVsSk41bU41UE44RzBsVzJ4Vi1YbmVQTzJhR2VCc0tpSTJDc05QUU9NWmQ5ZEM5dTVPcFNLUW5sYldEczNTZ1Z1NVFfZVdya2hVdy1sX1RMeGUzNnFYRmRLVkI1S29PalFnOTd5RmxCVzkxVmNsQzRmN0kxcE9oWkpHOG1nc3Z6dmJrM2lYbHVNZWt4NFY5MEE?oc=5",
   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZFd0MVFLcWs2Qkg0Qjd4TnNGMllZSnA5bXNXcmNxT0NZNEhIVEZDSGRaMXBKd01sNVlDeWtfT05INENqOUFidk1UMnZCM2dwX2JlN0RmSGxLYzhyM1R3anpZZUlNZF9BQ3dKWk0xdVBCQkNzOE5XX0VHcldpeGZGQnFzVEtPVF9VbHlVcHFMdURGQ2RtMmtETkVDbEhTaDVNMEZibU9WYmZhMmd0djFPTlhyT21pVmF1ZEtnei1TZTg?oc=5",
   "https://www.infobae.com/tecno/2026/12/05/nuevo-manual-para-robots-para-evitar-que-los-humanos-se-enamoren/",
-  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOVV1TTRPVzNacEhjeHhoTHdwZ1E3aDhTWWdSdllMUTgzYUFXV05TUEd2R1M2VkZOYldsbXR6RWE2N0FXWXlWTVB4ZGt5NURtQUc1MEZFa2o1VmwyZEFqeEpncjNIY2lWQklhMWZuRy05NVNFT1RJR1JSNlZMT01QVjlyLXlJdkNZMERCdl95X3doRGZqUkN4eDFiNnhNVEtMY3hfZmxKZU1kODhXZmt1T2xydmo4RHpPMU9EZEhENC1hMUNhRktBaVlYUUhtZjRIaTFLcExPWlBKMEZJX0VPS0d6ejg?oc=5"
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOVV1TTRPVzNacEhjeHhoTHdwZ1E3aDhTWWdSdllMUTgzYUFXV05TUEd2R1M2VkZOYldsbXR6RWE2N0FXWXlWTVB4ZGt5NURtQUc1MEZFa2o1VmwyZEFqeEpncjNIY2lWQklhMWZuRy05NVNFT1RJR1JSNlZMT01QVjlyLXlJdkNZMERCdl95X3doRGZqUkN4eDFiNnhNVEtMY3hfZmxKZU1kODhXZmt1T2xydmo4RHpPMU9EZEhENC1hMUNhRktBaVlYUUhtZjRIaTFLcExPWlBKMEZJX0VPS0d6ejg?oc=5",
+  "https://news.google.com/rss/articles/CBMijwJBVV95cUxQU0o0R0pTRHBzRzZORWJ6dHE3UDVWNWdKaEgtbFlLS1JsLWxPd1Bsc3Y1dzZWSDdSQ0N6ZHBkckNOV1NxQm1KYnhSbjlyQUZ4WkpTZHJBWm9FTGRBZmIxbTNZYzZ6by1pdW56Y3dOS0VYUzZqUkxGVHpMejg0R2txd2pPTWFNWUd1OWhkd213bUZfVWltUkcweks5TDQwOGVzV3lraFUyV21WZndfRndsejdtYUt6ZkNmNEsxSXItSXNPZzAxNS1JYUtUOHVyYXFqWlo5QUdfcVRlUnlaNndOQzdSTVA4Uy11VjJWUm05eGR5aEVYRFpVanR3Z01YaFpjNGRxZFAwNFlaREZaWUFv?oc=5",
+  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOXI3ZzhiRFBkN3FheGxhU2Rqb0RGblZuNS1zZzI1dXB4T3A3MlVkZy1iR0NvS1VFdV9kSjVEczV4MDk5bHdNN3lGVzdWZG9rb05RbGZROVNkS2x5aFVQbXlJTl9pLTIzeVRXTTJFUUJmdlNXX1FNRUxsSmZtYVJ6YkZqM3h2RHhwSDQ1b2xmVU9GZU15WjNLdUEyaUhvcmFreXFIUFhxN2RwMndrZVJXQTBrdzJXd3lZV25YQVRQV1ZoY1hlMFRpSDIxYlhFOXJpaGFTVEgwZ0xfNjFmSF9IWDMyakZsdkc5SFpVUURleXNSVnVxbkxldEd2U0N2SFRYcVVnVmoxcFAyZXM?oc=5",
+  "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTHBqVzJuVklhOXFTaXJhYlRzNm1ZNTVLNEhQN0lTLTlneExjQlljdklUZ2tRZmZsV2JNTEtLRFhmWDJLOWMtS1JrREVnbGg4c2I3TW5TSVd6c2FkRldyRGJCNGNGbUJDZllPX3lhYkxEOXpvd1c3YUFYY1J0VWlScjZYcVlyX0NTSk9LbERyMGRyYzlQeWdlTWhIWVFnb0dSVUNONlBMY3VBejRDSEJkTkxZTk5hVFM0dXpmSGxwM0RoMzdXQ1BYR0F5MDRBWDRqdEhIRVhaUkxTUTlrRHl5dTJ1UWVPYWczN1FnT0VvTQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ0luUmJ1ZlhUOFh3QkJ1V2l6a2wtaGpHb1dxME4zRmIzZXQxeW5vX2VlalZrN05CLW5ldnlidXVDMFA4WnpxUXlfamJPY0N4OWtfaERrUXNaUDE5Y211QmJBbTlaODJwcGw1WnRKTGVRbktjdzlTenAtaFYzSUtBazlFTVVJeXBJanVaeVprUEVjNF90aGpLbkpqdnY2U0ZpODZBUHE4S1pzR3lPTTdiTlROMm12V2dldmk3dmRuelhfOWVuXzBnS21QTzc2eVZrQzhnajE0UTB6ZjZGdnJfdXQ5bHZKaG5wZGFaNWJ4T1NPRURhX2ZvRDJR0gH_AUFVX3lxTE9TSHcwOXJ0emZLNVpWV2tmNXdyQkcyY2FxZThHbHpHUGZOV240SWFObTRFQlVvMGxXZHFqbFRxZXQwZzMzY0czR1M2bm9ieUNUS25FZVZzN1lnNlcycGxjenpGVk5RNFNNaWdJME5xY09zVnYxYWljSDdkQVFac0dwQlJkcm5KTHRxaEtHUUhOQTBXNGJ4ME80eXBhNGN0bDN3Y1dOOENHVDZLRmJqZ2JOM3lKb2J2SW9lanM2RTljRWJ1clBXZDI3UHlMNjFmc1ZqdmtSMEY5NkJzNWJYRmp4RmVLTm56VjE4Mjc1bkZ0a0I0RmtUZW43QXdZVHotYw?oc=5",
+  "https://www.infobae.com/tecno/2026/12/05/youtube-lanzo-una-herramienta-para-que-los-cantantes-detecten-imitaciones-de-su-voz-hechas-con-ia/",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTG5BZ3I4STVVWDRrdWtvUUlSMGxQUGI5bk0tcFpWUWRUTW5lUG1NR0NLQXhuc21NRENySHZwQVJneDBYYk0zT1Q0ZDBLWm9HTHVCejZLU0dTejFyY2VyeWFrYmdZVUd5a2gzRHI2UHNWclRMejY3NUJ6MVh0MlNPNl9WUDJxY1JEeFlyWE5EbkxFLUY0WnJDckE3Q2RDX0hXdHdHeFR5LUxOV1dWV1FhbEIyNThuc2xYRDV2YlpLUXY?oc=5",
+  "https://news.google.com/rss/articles/CBMijgJBVV95cUxPX2k5U2o2Q2kxLWVLMERtOThHT3Nlb1l1aWJEeU0wV2V6QmRlaUVjb1E4LWlGRHB5SGdWLW5rTEs2MXhRWXNSdVFZR204bjlXM2FZYW9LN2luZVdoMVF1VzZ2RVVCcG40aV9ydHU2Z0lNMlNwQjhRN0ZtMTZVUkt2VHF0ZzIweXdzLVlmYjU5VmFHV1pBWnBiUkl4UFFCa1hxRnoyczBVUjdPMXdSbW9MSHdUSDB3OGFvQXJhUWFOT254em9oQ3I3VjQ4NkVicFJMUnd6TkxZcEpLU3lmMXNwN0p1X2F4b3cteVM4dGFDNnhaeVhwVVJreHYxYUdnSThaVTBYWjM4SXQ2R21iaFHSAY4CQVVfeXFMT19pOVNqNkNpMS1lSzBEbTk4R09zZW9ZdWliRHlNMFdlekJkZWlFY29ROC1pRkRweUhnVi1ua0xLNjF4UVlzUnVRWUdtOG45VzNhWWFvSzdpbmVXaDFRdVc2dkVVQnBuNGlfcnR1NmdJTTJTcEI4UTdGbTE2VVJLdlRxdGcyMHl3cy1ZZmI1OVZhR1daQVpwYlJJeFBRQmtYcUZ6MnMwVVI3TzF3Um1vTEh3VEgwdzhhb0FyYVFhTk9ueHpvaENyN1Y0ODZFYnBSTFJ3ek5MWXBKS1N5ZjFzcDdKdV9heG93LXlTOHRhQzZ4WnlYcFVSa3h2MWFHZ0k4WlUwWFozOEl0NkdtYmhR?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1564,7 +1564,10 @@
   "Bitcoin llegó a desplomarse un 20% en 24 horas por el temor a que la inteligencia artificial y la computación cuántica rompan su cifrado",
   "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
   "\"Activá tu Futuro\": Chubut brinda capacitaciones de formación y empleo",
-  "Nuevo manual para robots para evitar que los humanos se “enamoren”"
+  "Nuevo manual para robots para evitar que los humanos se “enamoren”",
+  "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+  "OpenAI y Anthropic descubrieron debilidades en la criptografía que protege internet mediante pruebas con IA",
+  "YouTube lanzó una herramienta para que los cantantes detecten imitaciones de su voz hechas con IA"
  ],
  "history": [
   {
@@ -4937,6 +4940,24 @@
   {
    "title": "Nuevo manual para robots para evitar que los humanos se “enamoren”",
    "at": 1796503950,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+   "at": 1796507098,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "OpenAI y Anthropic descubrieron debilidades en la criptografía que protege internet mediante pruebas con IA",
+   "at": 1796507098,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "YouTube lanzó una herramienta para que los cantantes detecten imitaciones de su voz hechas con IA",
+   "at": 1796507647,
    "permalink": null,
    "kind": "post"
   }
