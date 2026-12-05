@@ -7,8 +7,8 @@
   "headline": "HACKERS USARON *IA* PARA ACCEDER A DATOS DE *DOORDASH* EN *4 PAÍSES*",
   "badge": "DoorDash",
   "photos": [
-   "DoorDash",
-   "DoorDash headquarters",
+   "",
+   "",
    ""
   ],
   "slides": [
@@ -23,8 +23,8 @@
   ],
   "image_prompts": [
    "3D illustration of a glowing digital padlock cracked open on a dark blue background, streams of abstract data particles escaping from it, a small delivery bag icon floating nearby, cinematic neon lighting, no text",
-   "3D isometric illustration of a smartphone lying on a table showing abstract colorful app tiles, a shadowy robotic hand made of circuits reaching out of the screen toward small location pins and envelope icons, moody purple lighting, no text",
-   "3D illustration of a world globe with four highlighted glowing regions connected by red warning lines, surrounded by floating shield icons and broken chain links, dark futuristic atmosphere, wide angle, no letters or text"
+   "3D isometric illustration of a smartphone lying on a dark table with blank colorful app icons without any symbols, a shadowy robotic hand made of glowing circuits reaching toward small location pins and envelope icons, moody purple lighting, no text, no logos",
+   "3D illustration of a dark glowing globe with four small bright location pins over North America, Australia and New Zealand, one subtle blue shield floating beside it, plain icons with no symbols inside, no X marks, no text, wide angle"
   ],
   "reel_script": [
    "Hackers usaron inteligencia artificial para entrar a datos de clientes de DoorDash en cuatro países.",
@@ -32,7 +32,7 @@
    "Según la empresa, no se filtraron contraseñas ni datos bancarios completos. Pero esos datos sirven para *estafas creíbles*. Desconfía de mensajes raros y nunca compartas tu contraseña."
   ]
  },
- "caption": "🔐 DoorDash confirmó que hackers usaron herramientas de inteligencia artificial para acceder a datos de sus clientes en cuatro países.\n\nSegún la empresa, detectó el ataque en noviembre, bloqueó el acceso y corrigió la falla. Los atacantes probaron sus sistemas entre el 22 de octubre y el 25 de noviembre.\n\nQuedaron expuestos nombres, correos, teléfonos y direcciones de entrega, pero no contraseñas ni datos bancarios completos. Según Bloomberg, avisó a usuarios de Estados Unidos, Canadá, Australia y Nueva Zelanda. No dijo cuántos fueron afectados.\n\n¿Y esto a mí qué? Con tu nombre, correo y dirección, un estafador puede armar un mensaje muy creíble. DoorDash recomienda estar atento al phishing y no compartir nunca tu contraseña.\n\n¿Revisarías dos veces un correo de tu app de delivery antes de tocar un enlace?\n\nFuente: The Decoder (con datos de Bloomberg)\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Missvain / Wikimedia Commons (CC BY 4.0)\n\n#DoorDash #ciberseguridad #inteligenciaartificial",
+ "caption": "🔐 DoorDash confirmó que hackers usaron herramientas de inteligencia artificial para acceder a datos de sus clientes en cuatro países.\n\nSegún la empresa, detectó el ataque en noviembre, bloqueó el acceso y corrigió la falla. Los atacantes probaron sus sistemas entre el 22 de octubre y el 25 de noviembre.\n\nQuedaron expuestos nombres, correos, teléfonos y direcciones de entrega, pero no contraseñas ni datos bancarios completos. Según Bloomberg, avisó a usuarios de Estados Unidos, Canadá, Australia y Nueva Zelanda. No dijo cuántos fueron afectados.\n\n¿Y esto a mí qué? Con tu nombre, correo y dirección, un estafador puede armar un mensaje muy creíble. DoorDash recomienda estar atento al phishing y no compartir nunca tu contraseña.\n\n¿Revisarías dos veces un correo de tu app de delivery antes de tocar un enlace?\n\nFuente: The Decoder (con datos de Bloomberg)\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#DoorDash #ciberseguridad #inteligenciaartificial",
  "slides": [
   "posts/20261205-1515/slide_1.jpg",
   "posts/20261205-1515/slide_2.jpg",

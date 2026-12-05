@@ -1,54 +1,54 @@
 {
- "id": "20261205-1522",
+ "id": "20261205-1515",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "alta",
-  "headline": "EL *FBI* ADVIERTE QUE HACKERS YA ATACAN CON *IA AUTÓNOMA*",
-  "badge": "FBI",
+  "confidence": "media",
+  "headline": "HACKERS USARON *IA* PARA ACCEDER A DATOS DE *DOORDASH* EN *4 PAÍSES*",
+  "badge": "DoorDash",
   "photos": [
-   "J. Edgar Hoover Building",
+   "",
    "",
    ""
   ],
   "slides": [
-   "El *FBI* emitió una advertencia: hackers están usando *inteligencia artificial autónoma* para atacar al gobierno y a la infraestructura crítica de Estados Unidos. Según Bloomberg, la IA les ayuda a automatizar ataques contra objetivos en ese país.",
-   "Que el FBI lo advierta en público muestra que el uso de IA en ciberataques *ya no es una hipótesis*. Automatizar puede permitir atacar más rápido y a más objetivos, y eso pone en riesgo *servicios de los que depende todo un país*."
+   "DoorDash, la app de delivery, confirmó que hackers usaron *herramientas de IA* para acceder a datos de usuarios. Quedaron expuestos nombres, correos, teléfonos y direcciones de entrega, pero *no contraseñas ni datos bancarios completos*, según la empresa.",
+   "Según la empresa, los atacantes probaron sus sistemas entre el 22 de octubre y el 25 de noviembre. Según Bloomberg, avisó a usuarios de *Estados Unidos, Canadá, Australia y Nueva Zelanda*. No dijo cuántos clientes fueron afectados y recomienda *cuidarse del phishing*."
   ],
-  "caption": "🔐 El FBI advierte que hackers ya están usando inteligencia artificial autónoma para atacar al gobierno y a la infraestructura crítica de Estados Unidos.\n\nSegún Bloomberg, la IA les está ayudando a automatizar ataques contra objetivos en ese país. Es decir, parte del trabajo que antes hacía una persona frente a la computadora ahora lo puede hacer un sistema de IA.\n\n¿Y esto a mí qué? La infraestructura crítica son los servicios de los que depende todo un país. Si los ataques se automatizan, podrían ser más rápidos y llegar a más objetivos. Por eso la seguridad digital ya es un tema de todos.\n\n¿Crees que los gobiernos también deberían usar IA para defenderse de estos ataques?\n\nFuente: The Hacker News, Bloomberg\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🔐 DoorDash confirmó que hackers usaron herramientas de inteligencia artificial para acceder a datos de sus clientes en cuatro países.\n\nSegún la empresa, detectó el ataque en noviembre, bloqueó el acceso y corrigió la falla. Los atacantes probaron sus sistemas entre el 22 de octubre y el 25 de noviembre.\n\nQuedaron expuestos nombres, correos, teléfonos y direcciones de entrega, pero no contraseñas ni datos bancarios completos. Según Bloomberg, avisó a usuarios de Estados Unidos, Canadá, Australia y Nueva Zelanda. No dijo cuántos fueron afectados.\n\n¿Y esto a mí qué? Con tu nombre, correo y dirección, un estafador puede armar un mensaje muy creíble. DoorDash recomienda estar atento al phishing y no compartir nunca tu contraseña.\n\n¿Revisarías dos veces un correo de tu app de delivery antes de tocar un enlace?\n\nFuente: The Decoder (con datos de Bloomberg)\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "FBI",
-   "Ciberseguridad",
-   "Hackers"
+   "DoorDash",
+   "ciberseguridad",
+   "inteligenciaartificial"
   ],
   "image_prompts": [
-   "A dark control room with rows of glowing server racks and a pulsing red warning light, an unmanned robotic arm reaching toward a glowing blank console, a digital shield cracking in the air, 3D illustration, cinematic dramatic lighting",
-   "An isometric miniature city power grid with transmission towers, a water treatment plant and glowing cables, swarms of red digital particles racing along the cables, night scene, 3D illustration, teal and red palette",
-   "A large translucent shield made of blue light protecting a cluster of classical government buildings with columns, small red glowing drones bouncing off it, wide angle view, 3D illustration, soft volumetric light"
+   "3D illustration of a glowing digital padlock cracked open on a dark blue background, streams of abstract data particles escaping from it, a small delivery bag icon floating nearby, cinematic neon lighting, no text",
+   "3D isometric illustration of a smartphone lying on a dark table with blank colorful app icons without any symbols, a shadowy robotic hand made of glowing circuits reaching toward small location pins and envelope icons, moody purple lighting, no text, no logos",
+   "3D illustration of a dark glowing globe with four small bright location pins over North America, Australia and New Zealand, one subtle blue shield floating beside it, plain icons with no symbols inside, no X marks, no text, wide angle"
   ],
   "reel_script": [
-   "La policía federal de Estados Unidos advierte que hackers ya atacan con IA autónoma.",
-   "La advertencia apunta al gobierno y a la *infraestructura crítica* del país. Según Bloomberg, la inteligencia artificial ayuda a los hackers a automatizar sus ataques.",
-   "Ya no es solo una posibilidad: la IA *automatiza* ataques reales. Y lo que está en juego son servicios de los que depende *todo un país*."
+   "Hackers usaron inteligencia artificial para entrar a datos de clientes de DoorDash en cuatro países.",
+   "*DoorDash* confirmó el ataque. Según la empresa, los atacantes accedieron a nombres, correos, teléfonos y direcciones de entrega de sus clientes.",
+   "Según la empresa, no se filtraron contraseñas ni datos bancarios completos. Pero esos datos sirven para *estafas creíbles*. Desconfía de mensajes raros y nunca compartas tu contraseña."
   ]
  },
- "caption": "🔐 El FBI advierte que hackers ya están usando inteligencia artificial autónoma para atacar al gobierno y a la infraestructura crítica de Estados Unidos.\n\nSegún Bloomberg, la IA les está ayudando a automatizar ataques contra objetivos en ese país. Es decir, parte del trabajo que antes hacía una persona frente a la computadora ahora lo puede hacer un sistema de IA.\n\n¿Y esto a mí qué? La infraestructura crítica son los servicios de los que depende todo un país. Si los ataques se automatizan, podrían ser más rápidos y llegar a más objetivos. Por eso la seguridad digital ya es un tema de todos.\n\n¿Crees que los gobiernos también deberían usar IA para defenderse de estos ataques?\n\nFuente: The Hacker News, Bloomberg\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: WalterFish / Wikimedia Commons (CC BY-SA 4.0)\n\n#FBI #Ciberseguridad #Hackers",
+ "caption": "🔐 DoorDash confirmó que hackers usaron herramientas de inteligencia artificial para acceder a datos de sus clientes en cuatro países.\n\nSegún la empresa, detectó el ataque en noviembre, bloqueó el acceso y corrigió la falla. Los atacantes probaron sus sistemas entre el 22 de octubre y el 25 de noviembre.\n\nQuedaron expuestos nombres, correos, teléfonos y direcciones de entrega, pero no contraseñas ni datos bancarios completos. Según Bloomberg, avisó a usuarios de Estados Unidos, Canadá, Australia y Nueva Zelanda. No dijo cuántos fueron afectados.\n\n¿Y esto a mí qué? Con tu nombre, correo y dirección, un estafador puede armar un mensaje muy creíble. DoorDash recomienda estar atento al phishing y no compartir nunca tu contraseña.\n\n¿Revisarías dos veces un correo de tu app de delivery antes de tocar un enlace?\n\nFuente: The Decoder (con datos de Bloomberg)\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#DoorDash #ciberseguridad #inteligenciaartificial",
  "slides": [
-  "posts/20261205-1522/slide_1.jpg",
-  "posts/20261205-1522/slide_2.jpg",
-  "posts/20261205-1522/slide_3.jpg",
-  "posts/20261205-1522/slide_4.jpg"
+  "posts/20261205-1515/slide_1.jpg",
+  "posts/20261205-1515/slide_2.jpg",
+  "posts/20261205-1515/slide_3.jpg",
+  "posts/20261205-1515/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUMxR1FiemVYRzl6UXZhcy0zT3JzaGtWUUowN19SX25xRjhrVzh4TWJOT0hRYk1FTzdxN1JFZGROdmlPZ2REQk5mNWFYZ1pRempycXM4TTFDOVpRdUJDWUdoWU9INHJGRk9CZUE1TlJGUXloeWhjaTM3cFJ4SG9sX3d2NA?oc=5",
-   "source": "The Hacker News"
+   "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+   "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+   "source": "The Decoder"
   },
   {
-   "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjk5NVgyMEtnWkJnSVhvOUJOYjVfV3ViMDZ2bnZYR1NVQmpjdThhVmtSX3BRb2xPRkM5N1FseGZzeTBzYVFjSWRtRTFwUFVoOVRBMm5SVXhsd25HdGg0VUZFUXllS2ZTVE1nbVdtOF9GXzlPNUdqUmFiRFg5a3BScE9VVjE5SExnNWowdUV6UUxzTFR5Y2M4SWZ0Rmd3MWxxQm9xOGN2VENDMndIckdaTjJfcw?oc=5",
-   "source": "Bloomberg.com"
+   "title": "Hackers Use AI Tools for Cyberattacks on Agencies",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFg4SWdzWWVHM0ZRUl9sZnZ1QzI3eGRHRnkyODZJQ0pVYlM3TXVMcm02SC1WMF9kLURLVXRTanF5NnhfSGw1LWxubXRMblU4Y3NhY0E2LS1MY2hkN1lJLXJOdUZ2bUo0ZkZhT2xIejJJX2lIUkhwYTl6M0V4SmFiZkZ4YjBHUnFFbkQya3pkc3VfX05uQmdRRUMtLWk2UFhGRWgyMVpCbDg?oc=5",
+   "source": "GV Wire"
   }
  ]
 }
