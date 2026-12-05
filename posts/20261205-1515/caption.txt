@@ -1,0 +1,17 @@
+🔐 DoorDash confirmó que hackers usaron herramientas de inteligencia artificial para acceder a datos de sus clientes en cuatro países.
+
+Según la empresa, detectó el ataque en noviembre, bloqueó el acceso y corrigió la falla. Los atacantes probaron sus sistemas entre el 22 de octubre y el 25 de noviembre.
+
+Quedaron expuestos nombres, correos, teléfonos y direcciones de entrega, pero no contraseñas ni datos bancarios completos. Según Bloomberg, avisó a usuarios de Estados Unidos, Canadá, Australia y Nueva Zelanda. No dijo cuántos fueron afectados.
+
+¿Y esto a mí qué? Con tu nombre, correo y dirección, un estafador puede armar un mensaje muy creíble. DoorDash recomienda estar atento al phishing y no compartir nunca tu contraseña.
+
+¿Revisarías dos veces un correo de tu app de delivery antes de tocar un enlace?
+
+Fuente: The Decoder (con datos de Bloomberg)
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Missvain / Wikimedia Commons (CC BY 4.0)
+
+#DoorDash #ciberseguridad #inteligenciaartificial
