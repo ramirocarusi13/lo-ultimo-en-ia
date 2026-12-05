@@ -1,16 +1,5 @@
 {
  "links": [
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTnZ0WTVLTnNETEJvVjdTeWU1YlZXQmpMV3lqdnRyaGEyLVUwaFlGNlRNWWpDMElsWm5ydXBabm5CU2xWWkZkZ1NiZmlPMEZYX2dCVmZhRzZJZk82WGhWU3ZUNGFvdFo1enV2UWsxR25QbUh3aG1qelYwU3R2bUZCX3ZfdVpDbFJFbnfSAYoBQVVfeXFMT09NLUVzMlBNR2V5NEpic1c1X2tmeWJBMUhyUlhzbEtwaWVWeDR0UmU0a3U4ZzhqVEw0NTFoYzQxWTBRTUdvbHNzd2hLYmM5YTJIdjlqbzdwV183clNPcnFwUWprZWtQZTBvOFNxc3FVUlViallaS0syS0Fxb0lBanJRdUI2c25MX3pB?oc=5",
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT2xIQVpncExJbkFvc1pOTjhyQ3k3Z1B5WW9hbzFIS1hyc1FyNHQzSEVnY0M4OXJnMlNhbjNlRFI5czBJM0habUxBSUJQcDNPT2tFVUI3b0hNckV0OHM3RWxBb1VkQ2JXN3FXRUo3Q21vaWR6d0dzaG5yQU9TZklKbm5KZEdzdlVFVDA1bGwzQTQtLV9pUGhhUTFNYXRvaWlWMkxvVjhMc0c5VW1xMFJWZFZqNGM3dU9UdzdkSkhubkd6bmhXaUV5cUpKTWtPMFk?oc=5",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUcwbXhYblV4OGp0Z0dfV0NFLTgwbVJrM2RIUWsxdHA2Qk84aUtvbHpCazlEQllQTmdULTRfRmRkVEpGdl9NbXBvMmRyaE80RTc4dXRKa21MLWhZMXo1amJaMWNld2Q2dHhxenlYWE5QdldFR29xS19DVjJJcDJ6QU90V0dNeGRZX0E?oc=5",
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQlRFLVpVV0l1RXpPXzhUdXlUT1ZHQ0NNeUplSXhERGJybFNNRDBVU1RDRktVeTBFYlhOV1dUbE1ldV92NS1zZDJCYkM1U24tMVI0clN1eFplWHdXQlZmX19zS2V2ZWE1Y0RGT3lLQ1dzUzJVS210N19zZXVZSHlVRUt6c3JhLVJ1bzk3cl9LZ0FPeVhmV3ZSYmdRSHpoc0p6VXB6cHhwX2FfQQ?oc=5",
-  "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-  "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWxDOE9YTVBGWGsycDRiVjJkbGlkOGxRcFluTm5oMGN0UnZETjFPU3NpSWFLUVcwZ0pxMEhmNGlzZ3B5cFIzU3VBcGY2MnluSnpEWEpfb0poeWVOMkV4QzlpQXhNWjVFY1pjd2ZGdk1WSFBiVFIybjkyeWJDX1pDeC1fVzlmSGd5T01lYUlMRzVFbGRtc0hUQTRoMkthRC1KQzAtLTNCMzhPSGtDWkNJUDdLNm9ndXpzOFp6eHRpMDJaWkY5cGNsedIBzgFBVV95cUxOd2FlTTRWa3BabVZHUDdkS0w3WHE0TWgxUUVtdkFkUXJJSGszT01rUVFHWTU1LXpSaHlBTGFvczNnM3BkY0dOUGJEYWxCZTJkdXl1UlIwSWF0blo2bFdoV2dmc2hPSXFmQ1FpbDdJb0hPSDI2RG1CbUEtSXZrUHVhMHZYTDkxak81N2M1bDI2R1o3OTRlNHkxYlMzTTQ1VEVuRGUwS29mdUlENnVrX0RCSXVva21VUmFHRFE3emt4Z1c4M2RCbW1qUGVCM0tMdw?oc=5",
-  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObTh1M3ZRd2tlQVRmNmJSNVRsVndGOXhSM0xoSlJnOVFqeEo5OFlwWFpJQnpvTk9ZXzZ2bW1PNzdEcWFfb0FLd0owY0N2X2FXMVM0T0ZkSDltM0w0TUV1eWpPTk1kX2hIWTRFX1VtU0FSOTBESlZoTHpISWVlMl9MMWJ5c0l0di13ekdIWDdzNjdGUGRPZzhiSHljSUQtLTZNSUYteEpZUHJCWEhNb0ZuMXVuNWRBUHBBMnZlaF9rMGRMWS14aHBIclNnTVVnYWYxbk9HdkJwclJpWWYw0gHwAUFVX3lxTE9lSWhOUFI4ZVNjR00wMGxWSU11OU9ad1lmeUJsdUdZYndSREJmZ3NOLUZvNlBDdV80TEFrR1VYYThCQjZYWFpyMTZFNjVpOU9WcV92bTJnbkxtV0NzbkF4QUxRZFdEVnBIWThidXBrVGxQcEhpai1zSzBJcmlOR3FyVUlIRGVNWTM4V1JtM2VkUENjZExGa3VCQm1VcVBPWVJvXzJtaTg2MmR1YktjTW5mM1pvYl9CbXROM21XajZJSVY2Uk9uRXRwdi0yM2tITnFTUWd0bURCZWRrUWI1YlBkTFhuaEY4TTdpY3NuVmU5NQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSDRBUW9zcXRBRFZxWW5LcExpZjZXUU1kZGVBWE1uNVhkZ241Z2ZkVS1wLTB1OEFiYzljTWd1emh4ODc4UjVya1RfSW0wNVJqZVJoREEtcW1IZk1tNUtlYzRFaWNYZWFVenRfSzVZN2pBWnR3NjE3REl6dVZuLUpvSm9qTnQ4WndNWFVNbGxtbVZyUDl6dTVOV3dxQWVtMTlWdkduY0lFa1pxVUNJV2JNa3JxONIBsAFBVV95cUxQVWtmWnptUktjVEtqaEhmS1JIaFVXNkpyYmQ4bUI3QWlKNEQwNjRkNS11ZklETXBhREVoQnJXVk9hcmNnZ0l0bVFfanppN3pLVDNLZEc1c1Zhejg0QXBtZDlTcjVndnpFVmFEdlc2R0RpUlJ5dm1yLTJJYUJzU0lWYXJRYkpBM3JEQVV6aW5iSmdySFltYnJnNzYxV1dEYkgzRDZUYzUzWll5a3FHNWJWaw?oc=5",
-  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMmVqS05JWUpPcHJSaFNuSW5ub29ITjRBYUtfb0cwTmpSSFRwRkgtWUVFdmlDWlZ2aWwzLUdFLUN6bjBINVlTRW9YR2hKZ1VmMGdIRFdtRERDS0ppbDRDay02c2JhSDl3RGpSN1hORGxJN2swRVgwWWFhQUJzRG5LbEhmanQxY0ptNnFFVzRPbDZIaS02WVZibTR3TDIxRjJETDBZSmc5cFRrOTd1TVRCTldxbTRMU2JIcWRXb3VGQnNNcWJOVWU3YUxzeUJHM1M0WWJzOGZXSmNqVmla?oc=5",
-  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSzBMcVJLSE4wRzFxdXJRTnVTd0NkWEhvQkpFWFVlZktrU054SnVSajRPMk5nQ2hHc05lV0JzWkdMTUpBOEo5czFuQk1oT2F0YnBXR0hHRmZjeDY3eUlLbVJCU29GRmRxUXNzTVVRcmJhSjRTcDhuUldScTNvYXNXcngta2tRZ0dmX0dSdTNZMHNuR0ZEd1dPZ2hHRS15NVJKcG9WOHBHYjJzVlFLUC00a3MwbXRaR1hEMkM0UDFQdVFRMndhRFd5MTBIb2Ztb3VI0gHYAUFVX3lxTE5GYlhlT29fY3VDWjFmM01hNzFjT3F4ZGw4YkN1Rl9zQTZOSHI1a19OaTFxQnUxRURIMW8yQ05NM2JlUnFrT19vWmNwRm56a3J3VDNKcExuUEltRUVSQ0JqOEJBZ3M0MW1NRllSajNzdjd3VmNrV21aNVNlSVNUR3JQT3haSlhnTW5NSWY3cEFUcDl4MFdXX2czUkU2MzA5d3R4VnJ6R1J5LWp2anZVUW9VNWVQLVV1TTltbVU5VXJEUDZmdE1DN01rcW1zMUo1OWktT0lEMTltbw?oc=5",
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLVlFQmVlVS1oN1pIUjdXNU0zYldFMjAyZmJkUXhVdDJWUDA0LUNXSV9rWlh1azRsZ19EbVFGUE5Pa0xGZkJ2RzZwenMxcTg3cGJiSkZiSHNYNy1MMDJ1U2dwUnA2NGRlLUdRcXRCZnUzUk9WbS1JZEtyYkhsbVNYMUo2bW1STDlMdzhlRk5id2FJZGJhTFdaMFl0S3p5V1g0Rnc5N0dzUUtid01OWU5KXy1SazN3eU1PdGwzMUxqMDExTTNzWXQtNU5R?oc=5",
   "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZk5RSFdLTW5QQU9oXy1oOWppbkppM2UxdWM0Q1RkU0syb1dGYXhsRHFsZXZadUtTS2NiMHFHVTdrekRFUDNHU0o1U1pXcVMxa1BHMnZ0a19Eby00aUlBWHhZc0ZrZHBDMDRkSEZBZ2w0NHhaM3RsdS05cWlUWkxtQkVsVDEzWjFJV29Rd2lhTGdhbVYzMmlGQTUwc2NwZU9reXp3TWotdF9PTTExYXdwMGN3blV2aUZUdDY0NnV0TE1ndHYzVERHM0NqVjUyU05OZE5DSERvNGJ2SlR2UzY2ZmxlRnA0d01mNkhFU0dFamlZZ29JUlpCUmlzYmJMZVowaHpwd0lEQnpvQQ?oc=5",
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMDRlQmxjQnl1bDAtRDZxWGItMXZXVmY1Q0RTNHVPRHBtSlJPTXFGOTRwZjZNbkNGS012UjhqSzZHRU9HYzJiYTNLOVVVRndFai1GZHdwUVdnX3I2QjJSbkhOOFZWOUdVd1Zia0FxZGJSR3RCZUFoblZ3U1V0ZjVMNENDOVBkWl9CR1NDUVFpNzhtOUdiaTQxNklCS1pvWUFOMTFfVkJLWGVMTDZUcks2NXVyY2xpbzJ1aDlnNkNSVXRIY0JBaEtBcGJ4RWs?oc=5",
@@ -999,7 +988,18 @@
   "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFg4SWdzWWVHM0ZRUl9sZnZ1QzI3eGRHRnkyODZJQ0pVYlM3TXVMcm02SC1WMF9kLURLVXRTanF5NnhfSGw1LWxubXRMblU4Y3NhY0E2LS1MY2hkN1lJLXJOdUZ2bUo0ZkZhT2xIejJJX2lIUkhwYTl6M0V4SmFiZkZ4YjBHUnFFbkQya3pkc3VfX05uQmdRRUMtLWk2UFhGRWgyMVpCbDg?oc=5",
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUMxR1FiemVYRzl6UXZhcy0zT3JzaGtWUUowN19SX25xRjhrVzh4TWJOT0hRYk1FTzdxN1JFZGROdmlPZ2REQk5mNWFYZ1pRempycXM4TTFDOVpRdUJDWUdoWU9INHJGRk9CZUE1TlJGUXloeWhjaTM3cFJ4SG9sX3d2NA?oc=5",
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjk5NVgyMEtnWkJnSVhvOUJOYjVfV3ViMDZ2bnZYR1NVQmpjdThhVmtSX3BRb2xPRkM5N1FseGZzeTBzYVFjSWRtRTFwUFVoOVRBMm5SVXhsd25HdGg0VUZFUXllS2ZTVE1nbVdtOF9GXzlPNUdqUmFiRFg5a3BScE9VVjE5SExnNWowdUV6UUxzTFR5Y2M4SWZ0Rmd3MWxxQm9xOGN2VENDMndIckdaTjJfcw?oc=5"
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjk5NVgyMEtnWkJnSVhvOUJOYjVfV3ViMDZ2bnZYR1NVQmpjdThhVmtSX3BRb2xPRkM5N1FseGZzeTBzYVFjSWRtRTFwUFVoOVRBMm5SVXhsd25HdGg0VUZFUXllS2ZTVE1nbVdtOF9GXzlPNUdqUmFiRFg5a3BScE9VVjE5SExnNWowdUV6UUxzTFR5Y2M4SWZ0Rmd3MWxxQm9xOGN2VENDMndIckdaTjJfcw?oc=5",
+  "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
+  "https://www.engadget.com/2334441/how-to-get-apple-music-replay-2026/",
+  "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaGlFNVdqVzJsOWs1cko3dFhRbFlHQXZFLXJwMFVJMUZBaEI2Rjd0Z2dpbEhHbjVnV3lqVU9wSl9lLW5wTDd2cUNlaUVIaUhLS093QXhPNmZjLXI1ODlCQkZyZXRUUWlCcjNvR2J1SWFTT3AtUTRaektma3REQ1ZfSVpUSDM2MDd0VFBtLVhaN1BwajU1emdiSUtpelo2RlJ1bFlKOHZWbmVlZklFdmJNZGdMM0x6WWdndUFNMXFEazhtSVhUVUR2dkZ3UXY4RTFtTjVDSUpMblMtSkNmeFRaNVZ5bGFGT1IwRGdDbHlJcFR3d1hyekpiOUZJa1NmOGU0?oc=5",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcndCazk0QU9ZcEhZYnB1aFN6SHZQZDFCVE1UaW5WX2NVbF9WR0RCWFdJdXRkbEk4VHVuTm9JdkJKeDVHaFp1bDBlNTVxLU1sNG8xQWd3aXpCRDhfWnJGR29hbTh0RXNKTmRVMlFycG5EQlFiSDRJSWtCa2Y0cm5LV0lNNTBqb3FhMTM5RW1PUjM1c184MHVSTXVrU1QtRWVVaEVyZ0M0bXh2elI1UHlyRHpZRTZSd9IBrwFBVV95cUxNbW80RG5ZRVJPTDlBNzdFdUN2SE9iWGJkRnRVcXowOFhqcy0wMzZrV28zX05tZzV2SVNtR0ZTekRkV3VJMVJHSXozdEM4QXpDRU55N3NYX2tQZDloY3lDQVdYX3BnUzdXLWZJX2VlZTVMaUJhaUZVZ2dhQzhZSjV6LTMxck9JQzI0RTFBckNoT0pqck1fcEQ4WHRpdGN5NXNrdEVNWldyYWJJNjdVZTgw?oc=5",
+  "https://news.google.com/rss/articles/CBMijAJBVV95cUxNLUNIU293N0IzazFxRm1kYjgySkRfZ0VhOG5ocnhOS1ZNSEtiNkJ0U01STGU0cFk3SlhwczRDQ3VHSzMxSDB2bm8wT05JYlAtczlJRW0yd0syeWl3bXdhRXhUZTdkcXcwZ0JsNjlDdWFTZ05XdHlrWkI3b2hoSjd1ZmY5aHRHRkdpVjlueDYyN2JScnVyekZnbE5meUFzTkxvN0lmS0ljTTBVMzk2cUducFJoc0tXaXpUUDU2LVVnNUdOeWNLbnZWenRva3pJNGhrQ2wyUGlnMktGbUVKd0FGWldxZ3lEUzJwNWpPNW1nYjZ2QmFSdjZkSDZqUWc3aUlpSmlPc2I2dW9ScHFz?oc=5",
+  "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5",
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWEhFRmtzTkFLdjBRMjFReHRzd1Q1YUkzS1REeW41czhyRFlEWFFGTlVSRENxalVsSk41bU41UE44RzBsVzJ4Vi1YbmVQTzJhR2VCc0tpSTJDc05QUU9NWmQ5ZEM5dTVPcFNLUW5sYldEczNTZ1Z1NVFfZVdya2hVdy1sX1RMeGUzNnFYRmRLVkI1S29PalFnOTd5RmxCVzkxVmNsQzRmN0kxcE9oWkpHOG1nc3Z6dmJrM2lYbHVNZWt4NFY5MEE?oc=5",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZFd0MVFLcWs2Qkg0Qjd4TnNGMllZSnA5bXNXcmNxT0NZNEhIVEZDSGRaMXBKd01sNVlDeWtfT05INENqOUFidk1UMnZCM2dwX2JlN0RmSGxLYzhyM1R3anpZZUlNZF9BQ3dKWk0xdVBCQkNzOE5XX0VHcldpeGZGQnFzVEtPVF9VbHlVcHFMdURGQ2RtMmtETkVDbEhTaDVNMEZibU9WYmZhMmd0djFPTlhyT21pVmF1ZEtnei1TZTg?oc=5",
+  "https://www.infobae.com/tecno/2026/12/05/nuevo-manual-para-robots-para-evitar-que-los-humanos-se-enamoren/",
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOVV1TTRPVzNacEhjeHhoTHdwZ1E3aDhTWWdSdllMUTgzYUFXV05TUEd2R1M2VkZOYldsbXR6RWE2N0FXWXlWTVB4ZGt5NURtQUc1MEZFa2o1VmwyZEFqeEpncjNIY2lWQklhMWZuRy05NVNFT1RJR1JSNlZMT01QVjlyLXlJdkNZMERCdl95X3doRGZqUkN4eDFiNnhNVEtMY3hfZmxKZU1kODhXZmt1T2xydmo4RHpPMU9EZEhENC1hMUNhRktBaVlYUUhtZjRIaTFLcExPWlBKMEZJX0VPS0d6ejg?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1559,7 +1559,12 @@
   "Jensen Huang does not recall",
   "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
   "Doordash confirms hackers used AI tools to breach customer data across four countries",
-  "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+  "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+  "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
+  "Bitcoin llegó a desplomarse un 20% en 24 horas por el temor a que la inteligencia artificial y la computación cuántica rompan su cifrado",
+  "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "\"Activá tu Futuro\": Chubut brinda capacitaciones de formación y empleo",
+  "Nuevo manual para robots para evitar que los humanos se “enamoren”"
  ],
  "history": [
   {
@@ -4902,6 +4907,36 @@
   {
    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
    "at": 1796495467,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
+   "at": 1796498756,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Bitcoin llegó a desplomarse un 20% en 24 horas por el temor a que la inteligencia artificial y la computación cuántica rompan su cifrado",
+   "at": 1796499964,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "at": 1796502894,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "\"Activá tu Futuro\": Chubut brinda capacitaciones de formación y empleo",
+   "at": 1796503502,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Nuevo manual para robots para evitar que los humanos se “enamoren”",
+   "at": 1796503950,
    "permalink": null,
    "kind": "post"
   }
