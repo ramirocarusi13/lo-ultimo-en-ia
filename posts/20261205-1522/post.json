@@ -1,0 +1,54 @@
+{
+ "id": "20261205-1522",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "EL *FBI* ADVIERTE QUE HACKERS YA ATACAN CON *IA AUTÓNOMA*",
+  "badge": "FBI",
+  "photos": [
+   "J. Edgar Hoover Building",
+   "",
+   ""
+  ],
+  "slides": [
+   "El *FBI* emitió una advertencia: hackers están usando *inteligencia artificial autónoma* para atacar al gobierno y a la infraestructura crítica de Estados Unidos. Según Bloomberg, la IA les ayuda a automatizar ataques contra objetivos en ese país.",
+   "Que el FBI lo advierta en público muestra que el uso de IA en ciberataques *ya no es una hipótesis*. Automatizar puede permitir atacar más rápido y a más objetivos, y eso pone en riesgo *servicios de los que depende todo un país*."
+  ],
+  "caption": "🔐 El FBI advierte que hackers ya están usando inteligencia artificial autónoma para atacar al gobierno y a la infraestructura crítica de Estados Unidos.\n\nSegún Bloomberg, la IA les está ayudando a automatizar ataques contra objetivos en ese país. Es decir, parte del trabajo que antes hacía una persona frente a la computadora ahora lo puede hacer un sistema de IA.\n\n¿Y esto a mí qué? La infraestructura crítica son los servicios de los que depende todo un país. Si los ataques se automatizan, podrían ser más rápidos y llegar a más objetivos. Por eso la seguridad digital ya es un tema de todos.\n\n¿Crees que los gobiernos también deberían usar IA para defenderse de estos ataques?\n\nFuente: The Hacker News, Bloomberg\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "FBI",
+   "Ciberseguridad",
+   "Hackers"
+  ],
+  "image_prompts": [
+   "A dark control room with rows of glowing server racks and a pulsing red warning light, an unmanned robotic arm reaching toward a glowing blank console, a digital shield cracking in the air, 3D illustration, cinematic dramatic lighting",
+   "An isometric miniature city power grid with transmission towers, a water treatment plant and glowing cables, swarms of red digital particles racing along the cables, night scene, 3D illustration, teal and red palette",
+   "A large translucent shield made of blue light protecting a cluster of classical government buildings with columns, small red glowing drones bouncing off it, wide angle view, 3D illustration, soft volumetric light"
+  ],
+  "reel_script": [
+   "La policía federal de Estados Unidos advierte que hackers ya atacan con IA autónoma.",
+   "La advertencia apunta al gobierno y a la *infraestructura crítica* del país. Según Bloomberg, la inteligencia artificial ayuda a los hackers a automatizar sus ataques.",
+   "Ya no es solo una posibilidad: la IA *automatiza* ataques reales. Y lo que está en juego son servicios de los que depende *todo un país*."
+  ]
+ },
+ "caption": "🔐 El FBI advierte que hackers ya están usando inteligencia artificial autónoma para atacar al gobierno y a la infraestructura crítica de Estados Unidos.\n\nSegún Bloomberg, la IA les está ayudando a automatizar ataques contra objetivos en ese país. Es decir, parte del trabajo que antes hacía una persona frente a la computadora ahora lo puede hacer un sistema de IA.\n\n¿Y esto a mí qué? La infraestructura crítica son los servicios de los que depende todo un país. Si los ataques se automatizan, podrían ser más rápidos y llegar a más objetivos. Por eso la seguridad digital ya es un tema de todos.\n\n¿Crees que los gobiernos también deberían usar IA para defenderse de estos ataques?\n\nFuente: The Hacker News, Bloomberg\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: WalterFish / Wikimedia Commons (CC BY-SA 4.0)\n\n#FBI #Ciberseguridad #Hackers",
+ "slides": [
+  "posts/20261205-1522/slide_1.jpg",
+  "posts/20261205-1522/slide_2.jpg",
+  "posts/20261205-1522/slide_3.jpg",
+  "posts/20261205-1522/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUMxR1FiemVYRzl6UXZhcy0zT3JzaGtWUUowN19SX25xRjhrVzh4TWJOT0hRYk1FTzdxN1JFZGROdmlPZ2REQk5mNWFYZ1pRempycXM4TTFDOVpRdUJDWUdoWU9INHJGRk9CZUE1TlJGUXloeWhjaTM3cFJ4SG9sX3d2NA?oc=5",
+   "source": "The Hacker News"
+  },
+  {
+   "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjk5NVgyMEtnWkJnSVhvOUJOYjVfV3ViMDZ2bnZYR1NVQmpjdThhVmtSX3BRb2xPRkM5N1FseGZzeTBzYVFjSWRtRTFwUFVoOVRBMm5SVXhsd25HdGg0VUZFUXllS2ZTVE1nbVdtOF9GXzlPNUdqUmFiRFg5a3BScE9VVjE5SExnNWowdUV6UUxzTFR5Y2M4SWZ0Rmd3MWxxQm9xOGN2VENDMndIckdaTjJfcw?oc=5",
+   "source": "Bloomberg.com"
+  }
+ ]
+}
