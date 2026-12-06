@@ -7,3 +7,4 @@
 - **revisor-legal** — CAMBIOS, riesgo bajo. Reformular una frase del caption copiada de Infobae (13 palabras). Aplicado. Etiqueta IA: no.
 - **guionista-reels** — CAMBIOS, gancho 6/10. Gancho más directo y remate con lo que viene (más equipos + revisión humana). Aplicado.
 - **editor-estilo** — CAMBIOS, 8/10. Aplicado: voseo -> tú en la pregunta, punto en vez de coma/dos puntos en el reel, foto 3 'Camerimage festival' -> '' (riesgo de terceros). No aplicado: '4K' -> 'cuatro K' (opcional).
+- **cazador-videos** — sin clips con licencia libre (3 búsquedas). Sin video oficial identificado. Va como carrusel.
