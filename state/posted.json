@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-  "https://9to5mac.com/2026/11/19/roborocks-black-friday-deals-make-smarter-cleaning-more-affordable-than-ever/",
-  "https://9to5google.com/2026/11/19/roborocks-black-friday-deals-save-over-1650-on-select-robot-vacuums/",
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnhZWTVjTXZnbGNlMVU4Q1BjQUZTbUtTXzJVMTBRU2lHWENEa183UEYwUlVwRFZwdkV5UW1BOTNtNWEyd1N6aEhMMUJ5bGVvVjEtX0RkakhCbVpjRTBhc1Q1Uk5ubjcxSTNSUXdfN0JzSmFLZHFPNGVkTG9fb0FGbXM2MGx0cDNENWFNYVNKWUhhNzVzWDJ2TFJGVU1nc2huLVZzVQ?oc=5",
-  "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONXZESks1d0FfdVlWdDhaZkRSVEpYMk5XX2ZBbUQ5am8tbS1QRW43WWNfWWpiTG1CbG1Cd2Z3ODNlbnNLaXZOWllnaUEydll3Vk5xYWJVZGtTNFlkamZwbkloVmY2dzI3MkNCZHgwT3NRcDNxTzNDU2FsUDhIMnZqR2hyVGVfZURQVHQzVjhLRGYtdEtETDlmT24tdFd1ZDByclZrMU05azNrUW9iV1NqeFQ3RG9Nb0w0NEZzTlNLMElTWFVHcldYNWhpeUZUbWVMNFYwOXhHbExNNFJydGl2SlU4VlE1UDRSc0gtam00WktfcGJsZWYwWkxyQkU?oc=5",
-  "https://www.wired.com/story/uncanny-valley-podcast-whats-with-all-these-outages/",
   "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
   "https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322",
   "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
@@ -999,7 +993,13 @@
   "https://www.infobae.com/tecno/2026/12/05/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios/",
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd0l5b1l5WmVZNEZ3QkVMZGRkNld2ZXJCZXp6ajlpUEdCeVlaM1dYb2hVOVI5M3Z4RjZRMFV2cGhQeDZkdHFkWTFXeHpWN0FHNFlOMnJYeWJLWXkzMUVraS15dnZ5d3A2N1VxNWdQZ1JnWjgzYVhyYjIwT1pMcWt4V05lcjEzV25Mejk0QndiZFBsLXBKeWRjaDJqWHJlOFNaSWN4MS1DM3dLVmJJNGVSTmZGSm83S25rNmVRdXRCcnExRkVRcEdpWXBnRWJyRmM?oc=5",
   "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxORi1CVm5iWmlyekN1dGpKQ2VfQ1o0UUpMQWUxeHVqNDBVREpKMTJmcUJDRkZnZVdDaWFYVEpDNnJyd1dRb1l4SjNtVFFiLVgxdnkyS1JPMlliVlpuT0NjbWxUYnpwRlYwYXBBUzdJTGloZ2JIWXZ0U1M1Z252TmdiRF83V0ZUaFJNd2RPNjNMb1lwUTVEcEM4OVg5Qlo0YUU?oc=5"
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxORi1CVm5iWmlyekN1dGpKQ2VfQ1o0UUpMQWUxeHVqNDBVREpKMTJmcUJDRkZnZVdDaWFYVEpDNnJyd1dRb1l4SjNtVFFiLVgxdnkyS1JPMlliVlpuT0NjbWxUYnpwRlYwYXBBUzdJTGloZ2JIWXZ0U1M1Z252TmdiRF83V0ZUaFJNd2RPNjNMb1lwUTVEcEM4OVg5Qlo0YUU?oc=5",
+  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQzJBNzBWTGx1VVptMWZrRldNLTctZjJjN0tXZG9kSlNybmtpeEVPT09IQVczWEE2UFc3cWZsLWttZ0VZbUhtMUNxeHVnTDBvZzJueDJPMTh2eE1rcm1Iam5MNEJ0TFNOaE4tbmJSd0U1ZklTcWJHV3dBQ1Axd0Zka2JtNG9ySU1BX2g3aHBNVl81b1BialNZWnV3MWxsa2E4UlQ2aU1UR1ZYRTRCQVRveEdVMGpKa1Q1NzNHMzNjRmNHNjZLaXlvQjBfdjVrdnJTX1Y1eTY0elBlZzRTTmNkWmUxNA?oc=5",
+  "https://www.infobae.com/tecno/2026/12/05/openai-y-anthropic-detectan-vulnerabilidades-en-criptografia-de-internet-y-alertan/",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNFBvNmFWNWhwRG43VGtsTFFmSUp2VzIzaHliNHNPOG14VkU3Z2RRUUY4WWpRcUY4NXJPVVJPQ1B3ZkpfcktUcDhoZW1XOFpGdWFkUXFYaHFQLU52T0pHaUJNOEdGY1BZUkgwaDc1MnlycWJYQXdhVlJ0NW9KaG9QRG4yT0hrY09uOHNpT3hQT3A3TzRpRVM0X25B?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWphY0JVdVNfWDNTZDJXdnMtRTVWdkM0U3JxTGh3SnUtVXdwRlVua25hNENkR2c0aW1USjFfbzJPREFudGE0XzVQVWNHWTZIMHNLSGpzUGMxQUlkRHVTUEo0b1l6SEpQVjlnbExxWmpIVGZZenRDRllzU1NqZmdmNkl4WWFvUUxpT1EtS1hCOFNKTVJHclBRQ1hTQVJEUlNDbWU0SkpIQUFtRFNHUW5tZmRPYw?oc=5",
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeFdLOS1XOUZObWpWeThMUjhmUHhaN29EaGZLT0NNWTB4VzRpZXNrUUlmZTlXX1FLLUltLUhCMU1RVU14YnlsanowNXphajlvalhQRy1haDM5Q2gwd3lZZnpaeHI5SGtZSU5PdU1wSHpXQjZRbHVRNnBvUW1MSTRQdlNtbFBid19uTHk3WnFHOFlMRTQyN1lWUm13RnZONjZGTnVEM3VxYms3U0FtQ01GMEswMlpPYlB0LUU3U1hNV3d1VlJfRVVBdmJfVFNTeHhPcW43UXNmbU90eURPNS15MG1pY3BQV1E4SFA1Qg?oc=5",
+  "https://www.infobae.com/tecno/2026/12/06/juguetes-de-ia-que-simulan-afecto-humano-podrian-tener-efectos-graves-en-ninos-advierte-profesora-del-mit/"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1571,7 +1571,10 @@
   "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
   "¿Habrá Superclásico? La contundente predicción de la inteligencia artificial para las semifinales del Clausura - La Señal FM",
   "Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comprar por los usuarios",
-  "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
+  "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+  "Líderes de la IA Anthropic y OpenAI hallan \"debilidades\" de criptografía pero descartan amenaza",
+  "Chinese police find AI data problems at over 60% of inspected firms",
+  "Los juguetes con inteligencia artificial podrían afectar el desarrollo emocional de los niños, advierte una experta del MIT"
  ],
  "history": [
   {
@@ -4988,6 +4991,24 @@
    "at": 1796524689,
    "permalink": null,
    "kind": "post"
+  },
+  {
+   "title": "Líderes de la IA Anthropic y OpenAI hallan \"debilidades\" de criptografía pero descartan amenaza",
+   "at": 1796534101,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Chinese police find AI data problems at over 60% of inspected firms",
+   "at": 1796544301,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Los juguetes con inteligencia artificial podrían afectar el desarrollo emocional de los niños, advierte una experta del MIT",
+   "at": 1796554933,
+   "permalink": null,
+   "kind": "skip"
   }
  ]
 }
