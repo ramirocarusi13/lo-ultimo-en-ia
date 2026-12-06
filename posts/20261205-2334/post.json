@@ -1,0 +1,54 @@
+{
+ "id": "20261205-2334",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "media",
+  "headline": "*BITCOIN* PIERDE CASI LA MITAD: TEMEN QUE LA *IA ROMPA SU CIFRADO*",
+  "badge": "Bitcoin",
+  "photos": [
+   "Bitcoin",
+   "National Security Agency headquarters",
+   ""
+  ],
+  "slides": [
+   "El Bitcoin tocó el sábado un mínimo de 40.906 dólares, *cerca de un 50% menos que hace un mes*. La venta se aceleró cuando la Agencia de Seguridad Nacional de Estados Unidos pidió a las empresas *actualizar su encriptación* por los avances de la IA.",
+   "Según la NSA, los modelos de IA más avanzados ya resolvieron algunos problemas matemáticos que seguían sin solución, con consecuencias reales para *los sistemas de cifrado*. Para Bitcoin es un desafío: *su última actualización tardó tres años*."
+  ],
+  "caption": "💰 Según CNBC, el Bitcoin cayó cerca de la mitad en un mes por el temor a que la inteligencia artificial rompa su cifrado.\n\nEl sábado llegó a tocar los 40.906 dólares, su nivel más bajo desde enero de 2024. La caída se aceleró después de que la NSA, la agencia de seguridad de Estados Unidos, advirtiera que los modelos de IA más avanzados ya resuelven problemas matemáticos complejos y pidiera a las empresas actualizar su encriptación. El director ejecutivo de Cloudflare, Matthew Prince, dijo que es urgente pasar a sistemas post-cuánticos.\n\n¿Y esto a mí qué? La seguridad de tus comunicaciones, de la infraestructura digital y de tus criptomonedas depende de esos cifrados. Bitcoin tiene que actualizarse, y la última vez tardó tres años.\n\n¿Crees que Bitcoin logrará actualizar su seguridad más rápido que la última vez?\n\nFuente: CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Bitcoin",
+   "Ciberseguridad",
+   "InteligenciaArtificial"
+  ],
+  "image_prompts": [
+   "A golden cryptocurrency coin cracking in half on a dark background, glowing blue digital lines escaping from the crack, a falling red trend arrow behind it, dramatic lighting, 3D illustration, no text or letters",
+   "A giant glowing padlock made of circuit patterns being slowly unlocked by an abstract luminous neural network shape, dark blue server room atmosphere, symbolic 3D illustration, no letters or symbols",
+   "A blockchain made of connected translucent cubes, some cubes being rebuilt with new shiny armor plates by small robotic arms, a sand hourglass beside them, wide angle, soft purple light, 3D illustration, no text"
+  ],
+  "reel_script": [
+   "Bitcoin perdió casi la mitad en un mes por miedo a la IA.",
+   "El sábado llegó a tocar los 40.906 dólares, su nivel más bajo desde enero de 2024. La agencia de seguridad de Estados Unidos advirtió que la IA puede afectar el *cifrado*.",
+   "Bitcoin necesita actualizar su seguridad cuanto antes. Pero su última actualización tardó *tres años*. Y según CNBC, algunos de sus mayores inversores ya están repensando sus posiciones."
+  ]
+ },
+ "caption": "💰 Según CNBC, el Bitcoin cayó cerca de la mitad en un mes por el temor a que la inteligencia artificial rompa su cifrado.\n\nEl sábado llegó a tocar los 40.906 dólares, su nivel más bajo desde enero de 2024. La caída se aceleró después de que la NSA, la agencia de seguridad de Estados Unidos, advirtiera que los modelos de IA más avanzados ya resuelven problemas matemáticos complejos y pidiera a las empresas actualizar su encriptación. El director ejecutivo de Cloudflare, Matthew Prince, dijo que es urgente pasar a sistemas post-cuánticos.\n\n¿Y esto a mí qué? La seguridad de tus comunicaciones, de la infraestructura digital y de tus criptomonedas depende de esos cifrados. Bitcoin tiene que actualizarse, y la última vez tardó tres años.\n\n¿Crees que Bitcoin logrará actualizar su seguridad más rápido que la última vez?\n\nFuente: CNBC\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: BitCoin / Wikimedia Commons (Public domain)\n📸 Foto: National Security Agency / Wikimedia Commons (Public domain)\n🎥 Video: Targje / Wikimedia Commons (CC BY-SA 4.0)\n\n#Bitcoin #Ciberseguridad #InteligenciaArtificial",
+ "slides": [
+  "posts/20261205-2334/slide_1.jpg",
+  "posts/20261205-2334/slide_2.jpg",
+  "posts/20261205-2334/slide_3.jpg",
+  "posts/20261205-2334/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+   "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+   "source": "CNBC"
+  },
+  {
+   "title": "AI Encryption Threat: Bitcoin Down 14%, Cyber Up 17%",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORi1CVm5iWmlyekN1dGpKQ2VfQ1o0UUpMQWUxeHVqNDBVREpKMTJmcUJDRkZnZVdDaWFYVEpDNnJyd1dRb1l4SjNtVFFiLVgxdnkyS1JPMlliVlpuT0NjbWxUYnpwRlYwYXBBUzdJTGloZ2JIWXZ0U1M1Z252TmdiRF83V0ZUaFJNd2RPNjNMb1lwUTVEcEM4OVg5Qlo0YUU?oc=5",
+   "source": "shattered.io"
+  }
+ ]
+}
