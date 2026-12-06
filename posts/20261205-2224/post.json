@@ -1,0 +1,54 @@
+{
+ "id": "20261205-2224",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "media",
+  "headline": "*MERCADO LIBRE* PROHÍBE QUE CHATGPT, CLAUDE Y PERPLEXITY *COMPREN POR TI*",
+  "badge": "MeLi",
+  "photos": [
+   "Mercado Libre headquarters",
+   "Ariel Szarfsztejn",
+   "Mercado Libre warehouse"
+  ],
+  "slides": [
+   "Mercado Libre bloqueó en su sitio a los asistentes de IA de *OpenAI, Anthropic, Perplexity y Amazon*. Su archivo público robots.txt les prohíbe entrar a todas sus páginas para que no *busquen, comparen ni compren* por cuenta de las personas.",
+   "Según especialistas citados por Letra P e Infobae, estos agentes pueden ordenar las opciones a favor del comprador y dejan *menos datos* a la plataforma. Su director ejecutivo, Ariel Szarfsztejn, dijo que la prioridad es la mejor experiencia de agentes *dentro de Mercado Libre*."
+  ],
+  "caption": "🛒 Mercado Libre le cerró la puerta a ChatGPT, Claude y Perplexity: las reglas del sitio les prohíben entrar a buscar y comprar por ti.\n\nSegún Infobae, el archivo robots.txt de Mercado Libre bloquea en todas sus páginas a los bots de OpenAI, Anthropic, Perplexity y Amazon, incluidos ChatGPT-User y Claude-User, que actúan en nombre de una persona. El bloqueo no alcanza a los asistentes que navegan como lo haría una persona.\n\n¿Y esto a ti qué? En principio, tu asistente no debería recorrer Mercado Libre para buscarte el mejor precio. La empresa apuesta por sus propios agentes de compra. Amazon tomó un camino parecido; Tiendanube, el contrario.\n\n¿Dejarías que un asistente de IA haga tus compras online o prefieres elegir tú cada producto?\n\nFuente: Infobae (con datos de Letra P), Identidad Correntina\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "MercadoLibre",
+   "AgentesDeIA",
+   "ComercioElectronico"
+  ],
+  "image_prompts": [
+   "3D illustration of a glowing online shopping cart stopped in front of a closed futuristic digital gate, small friendly robot assistants waiting outside, soft yellow and blue lighting, clean minimal background, no text",
+   "3D illustration of several small robot assistants holding empty shopping bags behind a transparent barrier, floating product boxes on the other side, isometric view, bright pastel colors, no text, no logos",
+   "3D illustration of a marketplace building with its own robot shopping assistant inside, while external robots look in through a large window, warm evening light, wide angle composition, no text, no logos"
+  ],
+  "reel_script": [
+   "ChatGPT, Claude y Perplexity no tienen permiso para comprar por ti en Mercado Libre.",
+   "Según Infobae, Mercado Libre *bloqueó* en su sitio a los asistentes de OpenAI, Anthropic, Perplexity y Amazon. Sus reglas les impiden buscar o comprar por los usuarios.",
+   "Según su director ejecutivo, la empresa apuesta por sus *propios agentes* de compra. Tiendanube hizo lo contrario y se abre a los asistentes de inteligencia artificial."
+  ]
+ },
+ "caption": "🛒 Mercado Libre le cerró la puerta a ChatGPT, Claude y Perplexity: las reglas del sitio les prohíben entrar a buscar y comprar por ti.\n\nSegún Infobae, el archivo robots.txt de Mercado Libre bloquea en todas sus páginas a los bots de OpenAI, Anthropic, Perplexity y Amazon, incluidos ChatGPT-User y Claude-User, que actúan en nombre de una persona. El bloqueo no alcanza a los asistentes que navegan como lo haría una persona.\n\n¿Y esto a ti qué? En principio, tu asistente no debería recorrer Mercado Libre para buscarte el mejor precio. La empresa apuesta por sus propios agentes de compra. Amazon tomó un camino parecido; Tiendanube, el contrario.\n\n¿Dejarías que un asistente de IA haga tus compras online o prefieres elegir tú cada producto?\n\nFuente: Infobae (con datos de Letra P), Identidad Correntina\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#MercadoLibre #AgentesDeIA #ComercioElectronico",
+ "slides": [
+  "posts/20261205-2224/slide_1.jpg",
+  "posts/20261205-2224/slide_2.jpg",
+  "posts/20261205-2224/slide_3.jpg",
+  "posts/20261205-2224/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comprar por los usuarios",
+   "link": "https://www.infobae.com/tecno/2026/12/05/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios/",
+   "source": "Infobae"
+  },
+  {
+   "title": "Mercado Libre restringe el acceso automatizado de ChatGPT, Claude y Perplexity",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd0l5b1l5WmVZNEZ3QkVMZGRkNld2ZXJCZXp6ajlpUEdCeVlaM1dYb2hVOVI5M3Z4RjZRMFV2cGhQeDZkdHFkWTFXeHpWN0FHNFlOMnJYeWJLWXkzMUVraS15dnZ5d3A2N1VxNWdQZ1JnWjgzYVhyYjIwT1pMcWt4V05lcjEzV25Mejk0QndiZFBsLXBKeWRjaDJqWHJlOFNaSWN4MS1DM3dLVmJJNGVSTmZGSm83S25rNmVRdXRCcnExRkVRcEdpWXBnRWJyRmM?oc=5",
+   "source": "Identidad Correntina"
+  }
+ ]
+}
