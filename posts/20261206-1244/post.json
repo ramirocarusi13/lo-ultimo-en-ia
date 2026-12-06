@@ -1,0 +1,54 @@
+{
+ "id": "20261206-1244",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "NETFLIX CREA *GLOWNET*: SU IA CONVIERTE VIDEO DE BAJA CALIDAD EN *4K*",
+  "badge": "Netflix",
+  "photos": [
+   "Netflix headquarters",
+   "",
+   ""
+  ],
+  "slides": [
+   "Netflix presentó *GlowNet*, un modelo de IA que toma video comprimido de 8 bits y lo convierte en imágenes 4K de 16 bits, con *más rango de brillo y color*. Lo describió en su blog técnico y lo prueba en un grupo reducido de producciones.",
+   "No es para suscriptores: es una herramienta para *quienes hacen cine y series*. Sirve para material de archivo, cámaras comunes y videos hechos con IA. En una prueba a ciegas con coloristas, tuvo *la menor tasa de rechazo*, según Netflix."
+  ],
+  "caption": "🎬 Netflix creó GlowNet, una IA que convierte video comprimido y de baja calidad en imágenes 4K con más brillo y color.\n\nEl modelo toma video de 8 bits y entrega material de 16 bits, el nivel de calidad con el que trabajan los editores y los equipos de efectos visuales al corregir el color. En un solo proceso limpia los defectos de compresión, amplía el rango de brillo y color y sube la resolución a 4K.\n\n¿Y esto a mí qué? Por ahora no cambia lo que ves en tu tele: es una herramienta para quienes hacen cine y series, y se prueba en pocas producciones. Según Netflix, sirve para material de archivo y para videos hechos con IA.\n\n¿Prefieres ver material de archivo mejorado con IA o tal cual se filmó?\n\nFuente: Infobae, Identidad Correntina\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Netflix",
+   "GlowNet",
+   "InteligenciaArtificial"
+  ],
+  "image_prompts": [
+   "A glowing 3D illustration of a blurry, pixelated film frame transforming into a crisp, vibrant high-resolution frame, light rays and a color spectrum flowing between them, dark cinematic background with soft red and teal tones, no text.",
+   "Isometric 3D illustration of a professional color grading desk with abstract control wheels, sliders and a large blank monitor showing a smooth colorful gradient, film reels nearby, moody studio lighting, no people, no text or logos.",
+   "Stylized 3D illustration of three floating translucent glass modules connected by light beams, one shaping a wireframe structure, one holding a tiny landscape scene, one radiating a rainbow color wheel, cinematic dark background, no text."
+  ],
+  "reel_script": [
+   "Netflix creó una IA que convierte un video de mala calidad en imágenes 4K.",
+   "Se llama *GlowNet*. Toma video comprimido de 8 bits y entrega imágenes de 16 bits, con más brillo, más color y *resolución 4K*, todo en un solo proceso.",
+   "No es para suscriptores. Es para *quienes hacen cine y series*. Netflix ahora quiere llevarla a más equipos, pero dice que la revisión humana seguirá siendo necesaria."
+  ]
+ },
+ "caption": "🎬 Netflix creó GlowNet, una IA que convierte video comprimido y de baja calidad en imágenes 4K con más brillo y color.\n\nEl modelo toma video de 8 bits y entrega material de 16 bits, el nivel de calidad con el que trabajan los editores y los equipos de efectos visuales al corregir el color. En un solo proceso limpia los defectos de compresión, amplía el rango de brillo y color y sube la resolución a 4K.\n\n¿Y esto a mí qué? Por ahora no cambia lo que ves en tu tele: es una herramienta para quienes hacen cine y series, y se prueba en pocas producciones. Según Netflix, sirve para material de archivo y para videos hechos con IA.\n\n¿Prefieres ver material de archivo mejorado con IA o tal cual se filmó?\n\nFuente: Infobae, Identidad Correntina\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Coolcaesar at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0)\n\n#Netflix #GlowNet #InteligenciaArtificial",
+ "slides": [
+  "posts/20261206-1244/slide_1.jpg",
+  "posts/20261206-1244/slide_2.jpg",
+  "posts/20261206-1244/slide_3.jpg",
+  "posts/20261206-1244/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Netflix creó GlowNet, una IA que convierte videos de baja calidad en imágenes 4K con más brillo y color",
+   "link": "https://www.infobae.com/tecno/2026/12/06/netflix-creo-glownet-una-ia-que-convierte-videos-de-baja-calidad-en-imagenes-4k-con-mas-brillo-y-color/",
+   "source": "Infobae"
+  },
+  {
+   "title": "Netflix lanzó GlowNet, su IA para convertir video en 4K",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFl0S25nMTdmc080bjF6Yy1ndi1iUlgtUExvRW9yVktfbnU3cGhUTlE4Tm1pcWZMZlNnVmgwMEZBSWJQOGMweVpkZHhnR3plUXpjb0N5WXFXSFc3clEwSHkxRFFpNS1NWUR1dV9sakxaOVd4NFdZTUhlS1BIR1ZnTTExLUY5LTI2VnYtdFFzWG45aDBFWXlkaENaUmxjNnl4alZxcVBZQnREck50TGx3?oc=5",
+   "source": "Identidad Correntina"
+  }
+ ]
+}
