@@ -7,3 +7,5 @@
 - **revisor-legal** — OK, riesgo bajo, sin etiqueta IA. Opcional "esos bots" en vez de "sus asistentes": aplicado.
 - **guionista-reels** — CAMBIOS, gancho 7/10. Remate nuevo con pregunta y "todo su sitio": aplicado (manteniendo "no tienen permiso" para no sonar a bloqueo total).
 - **cazador-videos** — sin clips con licencia libre relacionados (descartó reseñas, videos de terceros y uno de Galperín fuera de tema). Va como carrusel, sin Reel.
+- **productor** — CARRUSEL (decisión empresarial, nada que se vea; sin clips no hay Reel).
+- **director-arte** — CAMBIOS, 6/10. La foto real de portada (Commons) estaba sacada a través de una ventanilla con un vinilo marrón encima. Cambié la portada a la ilustración 3D y rearmé. Slides 2-4 OK.
