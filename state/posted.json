@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2VEdIVWJNXzFmelBNSEllVjQyOFlYX2FkSXZRaTh4YkFMUXFYbXlBaGdOSUR3eHpHSVp3STNnSHNRa3dHa1BWZkl3anNyUUJCQlRlbmJfeHZ3ZGFCX2xnbHlLNnFzX0Jac2tVYVhDb0lpMmpXSGtmQg?oc=5",
-  "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html",
   "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
   "https://9to5mac.com/2026/11/19/roborocks-black-friday-deals-make-smarter-cleaning-more-affordable-than-ever/",
   "https://9to5google.com/2026/11/19/roborocks-black-friday-deals-save-over-1650-on-select-robot-vacuums/",
@@ -999,7 +997,9 @@
   "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSnNMY1pUOVYyaHlKaHVkZUM2N3czb1hDeTVDcEVPMm9sRjJlSnNTdEpIdnEzVUxYMU4tT0ZKeTRwQjhRZlg2QmhQMkJaQWI2ZUVDaWtQOTU2ZXFnTzBubUxNTVhObHZ6RHQ0dndidWl4bXNiX0ZhWEZaWnoyMFdBQ2c5WHhnT1VLeEh2b1JSYzdwVi1YSHFQbFNRUHVGbjZsazBEay1IdDUxajNXWDFiQzFBX3k3QzYzcXFPc0FiUXI3SkpiTkVTNDhuZXYxYnJ6WXAyMjB4SjRyeTJya2dZVXJJZGc?oc=5",
   "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONTJuUlQ5RTBfLTJYSGcwb3N3RHQzLW9lR1RxOW5mYlh6YXRvcUpDampmV2lBa2gybTRYVFJleXFjek5TTzJDdlNvUkcycGRtNUJDU2tVUTJnT0hRNFhNVFpDT1hiZVpFOXh6RzBvVXVnd3Y2b0E2TF9RLXVEQ3ZNSk55eEhTY21hcThadFdxM1RTMWh3MjUtdW9ZZ3Fnb1hyUXdCLUtVMzlKQ2RuTEFPNS1DTmphR1RHLVhzZFpzLWV6VWpzTS1mTVFISkFNblk2SE9mYjBMUE1xSXJOZmpWaHBCS1E3OHNUTHEwX1Y0Q1pUZ9IB9wFBVV95cUxPY2lSQkFQRFZLc3IxbXVpRFRCZVdzejVVTzB4WG9rWjdNMEplUjNCbk1TalBVX09GQklnbVJGQXBlbnNZQzc3VVhSSElTWW9vZm53cndaQjVkWmc0OHA3cUNHZHFxUzQzc2Nqa3hpcDV4Q1d5RTlwbnlNdlBZbnFPdmhha2xCMHlFYUJoLXRxNFhUMUpEeENQaG9QY0NxMVBVeDF4VGx0VlJmYl9GczZOUGlZS0pvRTNteUk1NEJSMy1zcU8tUW5iQzNuT0hOS25vWkt5bE1CLVZyV29vYmNRYVB1WlN2MTZrR1dudFdHNGUtWjVPb21j?oc=5",
   "https://www.infobae.com/tecno/2026/12/05/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios/",
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd0l5b1l5WmVZNEZ3QkVMZGRkNld2ZXJCZXp6ajlpUEdCeVlaM1dYb2hVOVI5M3Z4RjZRMFV2cGhQeDZkdHFkWTFXeHpWN0FHNFlOMnJYeWJLWXkzMUVraS15dnZ5d3A2N1VxNWdQZ1JnWjgzYVhyYjIwT1pMcWt4V05lcjEzV25Mejk0QndiZFBsLXBKeWRjaDJqWHJlOFNaSWN4MS1DM3dLVmJJNGVSTmZGSm83S25rNmVRdXRCcnExRkVRcEdpWXBnRWJyRmM?oc=5"
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd0l5b1l5WmVZNEZ3QkVMZGRkNld2ZXJCZXp6ajlpUEdCeVlaM1dYb2hVOVI5M3Z4RjZRMFV2cGhQeDZkdHFkWTFXeHpWN0FHNFlOMnJYeWJLWXkzMUVraS15dnZ5d3A2N1VxNWdQZ1JnWjgzYVhyYjIwT1pMcWt4V05lcjEzV25Mejk0QndiZFBsLXBKeWRjaDJqWHJlOFNaSWN4MS1DM3dLVmJJNGVSTmZGSm83S25rNmVRdXRCcnExRkVRcEdpWXBnRWJyRmM?oc=5",
+  "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxORi1CVm5iWmlyekN1dGpKQ2VfQ1o0UUpMQWUxeHVqNDBVREpKMTJmcUJDRkZnZVdDaWFYVEpDNnJyd1dRb1l4SjNtVFFiLVgxdnkyS1JPMlliVlpuT0NjbWxUYnpwRlYwYXBBUzdJTGloZ2JIWXZ0U1M1Z252TmdiRF83V0ZUaFJNd2RPNjNMb1lwUTVEcEM4OVg5Qlo0YUU?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1570,7 +1570,8 @@
   "YouTube lanzó una herramienta para que los cantantes detecten imitaciones de su voz hechas con IA",
   "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
   "¿Habrá Superclásico? La contundente predicción de la inteligencia artificial para las semifinales del Clausura - La Señal FM",
-  "Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comprar por los usuarios"
+  "Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comprar por los usuarios",
+  "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
  ],
  "history": [
   {
@@ -4979,6 +4980,12 @@
   {
    "title": "Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comprar por los usuarios",
    "at": 1796520475,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+   "at": 1796524689,
    "permalink": null,
    "kind": "post"
   }
