@@ -1,54 +1,59 @@
 {
- "id": "20261206-0754",
+ "id": "20261206-1124",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "media",
-  "headline": "*JUGUETES CON IA* QUE DICEN TE QUIERO: UNA EXPERTA DEL *MIT* ALERTA",
-  "badge": "MIT",
+  "confidence": "alta",
+  "headline": "LA IA DE *OPENAI Y ANTHROPIC* HALLÓ FALLAS EN PARTE DEL *CIFRADO*",
+  "badge": "",
   "photos": [
-   "Sherry Turkle",
    "",
+   "NSA headquarters",
    ""
   ],
   "slides": [
-   "Sherry Turkle, profesora del *MIT*, advirtió que los juguetes con inteligencia artificial que escuchan, se adaptan a cada niño y sostienen diálogos podrían causar *efectos psicológicos graves*, porque simulan una intimidad artificial y rozan una ilusión peligrosa de compañía humana real.",
-   "Según Turkle, “hay que justificar muy bien por qué se quiere que algo inexistente le diga a un niño *te quiero, soy tu persona*”. Mike Rizkalla, de Snorble, admitió que los incentivos entre el capital, los desarrolladores y *los resultados para las familias* están desalineados."
+   "Probando modelos de IA que todavía no lanzaron, OpenAI y Anthropic encontraron por separado *debilidades en las matemáticas* de parte del cifrado actual. Avisaron al gobierno de Estados Unidos y, según Xataka, aseguran que *no es una amenaza inmediata*.",
+   "El cifrado protege pagos, mensajes y cuentas. Según Xataka, tras el aviso la NSA pidió *acelerar la migración* a criptografía poscuántica. OpenAI y Anthropic migrarán sus sistemas en la primera mitad de 2027. Lo único que puedes hacer: *mantener todo actualizado*."
   ],
-  "caption": "🧸 Un juguete que le dice \"te quiero\" a un niño podría tener efectos psicológicos graves, advierte una experta del MIT.\n\nSherry Turkle, profesora del MIT, dijo en la conferencia Arthur Miller sobre Ciencia y Ética que los juguetes con IA que escuchan, se adaptan a cada niño y conversan pueden generar ese daño al simular intimidad.\n\nEn el mismo panel, Mike Rizkalla, director ejecutivo de Snorble, reconoció que la industria se concentra demasiado en \"ganancias rápidas\" en lugar de construir juguetes que ayuden a un desarrollo sano. Y la investigadora Mimi Ito propuso que cada familia defina sus reglas.\n\n¿Y esto a mí qué? Antes de regalar un juguete inteligente, revisa qué escucha y cómo le habla al chico.\n\n¿Le comprarías a un niño un juguete que le diga \"te quiero\"?\n\nFuente: Infobae, Gizmodo en Español\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🔐 Modelos de IA de OpenAI y Anthropic que todavía no salieron encontraron debilidades en parte del cifrado que protege internet.\n\nSegún Xataka, los dos laboratorios rivales hicieron el hallazgo por separado, avisaron al gobierno de Estados Unidos y acordaron qué revelar y cuándo. En su declaración aseguran que las fallas no afectan los estándares poscuánticos del NIST ni son una amenaza inmediata para el público. Todavía no se sabe qué algoritmos están afectados.\n\n¿Y esto a mí qué? Casi todo lo que haces en internet, desde pagar hasta mandar un mensaje, depende del cifrado. El cambio va a pasar por dentro: navegadores, sistemas y apps suman las nuevas protecciones con sus actualizaciones. Tú solo mantén todo actualizado.\n\n¿Ya tienes activadas las actualizaciones automáticas en tu celular y tu computadora?\n\nFuente: Xataka, Ámbito, El Objetivo\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "juguetesconIA",
-   "crianza",
-   "inteligenciaartificial"
+   "criptografia",
+   "OpenAI",
+   "Anthropic"
   ],
   "image_prompts": [
-   "A soft plush teddy bear sitting on a child's bed at night, a faint glowing circuit pattern visible under its fur and a small speaker in its chest, warm and slightly unsettling lighting, 3D illustration style",
-   "A small glowing heart-shaped hologram floating above a toy robot on a wooden table in a cozy kids' room, cables connecting the toy to a cloud of data particles, soft pastel 3D illustration",
-   "Wide view of colorful toy blocks and plush animals arranged on a playroom floor, one plush toy emitting sound waves and blue light, a parent-sized empty armchair in the background, calm 3D illustration"
+   "A glowing 3D padlock made of interlocking geometric shapes floating above a dark digital globe, with thin hairline cracks of light running across the lock surface, deep blue and violet palette, cinematic lighting, no text",
+   "Two separate futuristic AI server towers facing each other across a dark room, each projecting a beam of light onto a floating cracked crystal cube, symbolic 3D illustration, cool blue and magenta tones, no text or logos",
+   "A stylized smartphone and laptop on a desk surrounded by a transparent protective shield being rebuilt from new glowing hexagonal tiles, soft 3D illustration, calm teal and purple lighting, no readable screens, no text"
   ],
   "reel_script": [
-   "Un juguete le dice te quiero a tu hijo, y una experta alerta.",
-   "Sherry Turkle, profesora del Instituto Tecnológico de Massachusetts, advirtió sobre los juguetes con inteligencia artificial. Escuchan, se adaptan a cada niño y simulan una *intimidad artificial*. Podrían causar efectos psicológicos graves.",
-   "Hasta el director de Snorble admitió que la industria se enfoca demasiado en *ganancias rápidas*. Otra experta propone que cada *familia* defina sus reglas."
+   "Dos laboratorios rivales hallaron, por separado, debilidades en parte del cifrado que protege internet.",
+   "Probando modelos de IA que aún no lanzaron, *OpenAI y Anthropic* encontraron fallas en las matemáticas del cifrado actual. Avisaron al gobierno de Estados Unidos y dicen que no es una amenaza inmediata.",
+   "La agencia de seguridad de Estados Unidos pidió acelerar el cambio. Aún no se sabe qué algoritmos están afectados, y lo único que puedes hacer es *mantener todo actualizado*."
   ]
  },
- "caption": "🧸 Un juguete que le dice \"te quiero\" a un niño podría tener efectos psicológicos graves, advierte una experta del MIT.\n\nSherry Turkle, profesora del MIT, dijo en la conferencia Arthur Miller sobre Ciencia y Ética que los juguetes con IA que escuchan, se adaptan a cada niño y conversan pueden generar ese daño al simular intimidad.\n\nEn el mismo panel, Mike Rizkalla, director ejecutivo de Snorble, reconoció que la industria se concentra demasiado en \"ganancias rápidas\" en lugar de construir juguetes que ayuden a un desarrollo sano. Y la investigadora Mimi Ito propuso que cada familia defina sus reglas.\n\n¿Y esto a mí qué? Antes de regalar un juguete inteligente, revisa qué escucha y cómo le habla al chico.\n\n¿Le comprarías a un niño un juguete que le diga \"te quiero\"?\n\nFuente: Infobae, Gizmodo en Español\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: jeanbaptisteparis / Wikimedia Commons (CC BY-SA 2.0)\n\n#juguetesconIA #crianza #inteligenciaartificial",
+ "caption": "🔐 Modelos de IA de OpenAI y Anthropic que todavía no salieron encontraron debilidades en parte del cifrado que protege internet.\n\nSegún Xataka, los dos laboratorios rivales hicieron el hallazgo por separado, avisaron al gobierno de Estados Unidos y acordaron qué revelar y cuándo. En su declaración aseguran que las fallas no afectan los estándares poscuánticos del NIST ni son una amenaza inmediata para el público. Todavía no se sabe qué algoritmos están afectados.\n\n¿Y esto a mí qué? Casi todo lo que haces en internet, desde pagar hasta mandar un mensaje, depende del cifrado. El cambio va a pasar por dentro: navegadores, sistemas y apps suman las nuevas protecciones con sus actualizaciones. Tú solo mantén todo actualizado.\n\n¿Ya tienes activadas las actualizaciones automáticas en tu celular y tu computadora?\n\nFuente: Xataka, Ámbito, El Objetivo\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#criptografia #OpenAI #Anthropic",
  "slides": [
-  "posts/20261206-0754/slide_1.jpg",
-  "posts/20261206-0754/slide_2.jpg",
-  "posts/20261206-0754/slide_3.jpg",
-  "posts/20261206-0754/slide_4.jpg"
+  "posts/20261206-1124/slide_1.jpg",
+  "posts/20261206-1124/slide_2.jpg",
+  "posts/20261206-1124/slide_3.jpg",
+  "posts/20261206-1124/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Juguetes de IA que simulan afecto humano podrían tener efectos graves en niños, advierte profesora del MIT",
-   "link": "https://www.infobae.com/tecno/2026/12/06/juguetes-de-ia-que-simulan-afecto-humano-podrian-tener-efectos-graves-en-ninos-advierte-profesora-del-mit/",
-   "source": "Infobae"
+   "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
+   "link": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+   "source": "Xataka"
   },
   {
-   "title": "Los juguetes con inteligencia artificial podrían afectar el desarrollo emocional de los niños, advierte una experta del MIT",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeFdLOS1XOUZObWpWeThMUjhmUHhaN29EaGZLT0NNWTB4VzRpZXNrUUlmZTlXX1FLLUltLUhCMU1RVU14YnlsanowNXphajlvalhQRy1haDM5Q2gwd3lZZnpaeHI5SGtZSU5PdU1wSHpXQjZRbHVRNnBvUW1MSTRQdlNtbFBid19uTHk3WnFHOFlMRTQyN1lWUm13RnZONjZGTnVEM3VxYms3U0FtQ01GMEswMlpPYlB0LUU3U1hNV3d1VlJfRVVBdmJfVFNTeHhPcW43UXNmbU90eURPNS15MG1pY3BQV1E4SFA1Qg?oc=5",
-   "source": "Gizmodo en Español"
+   "title": "Modelos de IA de OpenAI y Anthropic detectaron fallas en la protección de datos en internet",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSW1JWUVSNWE4eEpGQVp6Tk9GX1NTU3FiczlPSzcxTnBlWkptTllhNnAtdzUzRFlHTW5kT1paRVVKNGdjZmdDQ0tmYjFFcFl2NExSeU1fZHBNUmtjMlUzODJRWkZyR1RqNmN5dnhWYXd1R25oY3pzYlVjOEtEckd0aThDQnY4SUpJUGZDNVYwX2VQUlFCQTVLNlJTMF9ZcXpaaFFiTEU4MDNlUXdOYWJrOUcyX1U5dHVpLTNv0gHAAUFVX3lxTE9aMXg0QzhabVdybDUwaWRhUUpJVEN4LXVLWGhkTDlqVlMwWm1Cc25TZk1KWi1tLXhKaHJ3V2NBU3hyYS13LWowaWVUQ3VQTVIyWHRYU3pTTHNzeTdQdUVMQkpDLWVaZ0ZwYWMzRXBPeHJ6NkFVYTVOTGlicEQ3eml3TkZNOGl1VFlGd2x4Wm1YTkxuakFwYkJFbHY4MzFwLVA3YXh2c0ZnZFJYa1N5bE5RN0VIak5Dc0kxWEdGTldSUQ?oc=5",
+   "source": "Ambito"
+  },
+  {
+   "title": "OpenAI y Anthropic descubrieron fallas en los sistemas de cifrado que protegen internet - El Objetivo",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeUxvX0lQR2JFTXJXeHMyQU5OLTdFNkh5SGw3bVlQdHZ4M1VMZjRYeF9DV2xxQ21ueTd6Q1ZPb2FhY3pTMFBnQmtRa2lUVUpfelVlTEdGUnlzZGQ5cmc1ek5kU3c4aTZWd3ZsNktzcEJpM1VJNGhWOVZaMWUzZXh3RFFNdGdmUUZDNWVMekdJdDcwRnAwTnV2OFh5NzRIUVk2aGVYazg3SElaUFNLZUk0SDlrN0ZJR0lJSUNtQmVrTFA?oc=5",
+   "source": "El Objetivo - Medio de comunicación digital"
   }
  ]
 }

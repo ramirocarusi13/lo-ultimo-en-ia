@@ -1,0 +1,12 @@
+🔐 Modelos de IA de OpenAI y Anthropic que todavía no salieron encontraron debilidades en parte del cifrado que protege internet.
+
+Según Xataka, los dos laboratorios rivales hicieron el hallazgo por separado, avisaron al gobierno de Estados Unidos y acordaron qué revelar y cuándo. En su declaración aseguran que las fallas no afectan los estándares poscuánticos del NIST ni son una amenaza inmediata para el público. Todavía no se sabe qué algoritmos están afectados.
+
+¿Y esto a mí qué? Casi todo lo que haces en internet, desde pagar hasta mandar un mensaje, depende del cifrado. El cambio va a pasar por dentro: navegadores, sistemas y apps suman las nuevas protecciones con sus actualizaciones. Tú solo mantén todo actualizado.
+
+¿Ya tienes activadas las actualizaciones automáticas en tu celular y tu computadora?
+
+Fuente: Xataka, Ámbito, El Objetivo
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+#criptografia #OpenAI #Anthropic
