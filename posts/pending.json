@@ -1,59 +1,54 @@
 {
- "id": "20261206-1124",
+ "id": "20261206-1234",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "LA IA DE *OPENAI Y ANTHROPIC* HALLÓ FALLAS EN PARTE DEL *CIFRADO*",
-  "badge": "",
+  "headline": "LA IA DE *NETFLIX* QUE CONVIERTE VIDEO DE BAJA CALIDAD EN *4K*",
+  "badge": "Netflix",
   "photos": [
+   "Netflix headquarters",
    "",
-   "NSA headquarters",
    ""
   ],
   "slides": [
-   "Probando modelos de IA que todavía no lanzaron, OpenAI y Anthropic encontraron por separado *debilidades en las matemáticas* de parte del cifrado actual. Avisaron al gobierno de Estados Unidos y, según Xataka, aseguran que *no es una amenaza inmediata*.",
-   "El cifrado protege pagos, mensajes y cuentas. Según Xataka, tras el aviso la NSA pidió *acelerar la migración* a criptografía poscuántica. OpenAI y Anthropic migrarán sus sistemas en la primera mitad de 2027. Lo único que puedes hacer: *mantener todo actualizado*."
+   "Netflix presentó *GlowNet*, un modelo de inteligencia artificial que toma video comprimido de 8 bits y lo convierte en 4K con más rango de brillo y color. En un solo proceso limpia defectos, *entrega material de 16 bits* y sube la resolución.",
+   "No es para suscriptores: está pensada para *quienes hacen cine y series*. Sirve para material de archivo, cámaras comunes y videos hechos con IA. Según Netflix, en una prueba a ciegas con coloristas profesionales tuvo *la menor tasa de rechazo*."
   ],
-  "caption": "🔐 Modelos de IA de OpenAI y Anthropic que todavía no salieron encontraron debilidades en parte del cifrado que protege internet.\n\nSegún Xataka, los dos laboratorios rivales hicieron el hallazgo por separado, avisaron al gobierno de Estados Unidos y acordaron qué revelar y cuándo. En su declaración aseguran que las fallas no afectan los estándares poscuánticos del NIST ni son una amenaza inmediata para el público. Todavía no se sabe qué algoritmos están afectados.\n\n¿Y esto a mí qué? Casi todo lo que haces en internet, desde pagar hasta mandar un mensaje, depende del cifrado. El cambio va a pasar por dentro: navegadores, sistemas y apps suman las nuevas protecciones con sus actualizaciones. Tú solo mantén todo actualizado.\n\n¿Ya tienes activadas las actualizaciones automáticas en tu celular y tu computadora?\n\nFuente: Xataka, Ámbito, El Objetivo\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🎬 Netflix presentó GlowNet, una IA que toma video comprimido y lo lleva a 4K, con colores y brillos más ricos.\n\nLa compañía lo contó en su blog técnico: el modelo parte de video de 8 bits y entrega material de 16 bits, el formato con el que trabajan los editores y los estudios de efectos visuales. Por ahora lo prueba en un grupo reducido de producciones.\n\n¿Y esto a mí qué? No cambia lo que ves hoy en la app: es una herramienta para quienes hacen cine y series. Pero puede rescatar material de archivo, grabaciones de cámaras comunes y videos hechos con IA. Netflix aclara que la revisión humana sigue siendo necesaria.\n\n¿Te gustaría ver películas viejas restauradas con IA o prefieres el original tal cual se filmó?\n\nFuente: Infobae, Identidad Correntina\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "criptografia",
-   "OpenAI",
-   "Anthropic"
+   "Netflix",
+   "GlowNet",
+   "InteligenciaArtificial"
   ],
   "image_prompts": [
-   "A glowing 3D padlock made of interlocking geometric shapes floating above a dark digital globe, with thin hairline cracks of light running across the lock surface, deep blue and violet palette, cinematic lighting, no text",
-   "Two separate futuristic AI server towers facing each other across a dark room, each projecting a beam of light onto a floating cracked crystal cube, symbolic 3D illustration, cool blue and magenta tones, no text or logos",
-   "A stylized smartphone and laptop on a desk surrounded by a transparent protective shield being rebuilt from new glowing hexagonal tiles, soft 3D illustration, calm teal and purple lighting, no readable screens, no text"
+   "A glowing 3D illustration of a vintage film reel transforming into a crisp vibrant ultra high definition screen, blurry pixelated fragments on the left turning into sharp colorful light on the right, cinematic purple and red lighting",
+   "3D illustration of three floating glass modules connected by beams of light, one shaping a geometric wireframe structure, one holding a miniature landscape scene, one radiating a rainbow color spectrum, dark studio background, soft cinematic glow",
+   "3D illustration of a professional color grading desk with trackball wheels and sliders, a large blank monitor glowing with rich sunset gradients, unmarked film strips nearby, moody cinema lighting, shallow depth of field, wide angle view"
   ],
   "reel_script": [
-   "Dos laboratorios rivales hallaron, por separado, debilidades en parte del cifrado que protege internet.",
-   "Probando modelos de IA que aún no lanzaron, *OpenAI y Anthropic* encontraron fallas en las matemáticas del cifrado actual. Avisaron al gobierno de Estados Unidos y dicen que no es una amenaza inmediata.",
-   "La agencia de seguridad de Estados Unidos pidió acelerar el cambio. Aún no se sabe qué algoritmos están afectados, y lo único que puedes hacer es *mantener todo actualizado*."
+   "Netflix acaba de crear una IA que lleva video de baja calidad a 4K.",
+   "Se llama *GlowNet*. Toma video comprimido de 8 bits y lo entrega en 16 bits. Tiene más brillo, más color y resolución 4K, todo en un solo proceso.",
+   "No es para la app. Es para *quienes hacen cine y series*. Por ahora se prueba en pocas producciones y Netflix aclara que sigue haciendo falta *revisión humana*."
   ]
  },
- "caption": "🔐 Modelos de IA de OpenAI y Anthropic que todavía no salieron encontraron debilidades en parte del cifrado que protege internet.\n\nSegún Xataka, los dos laboratorios rivales hicieron el hallazgo por separado, avisaron al gobierno de Estados Unidos y acordaron qué revelar y cuándo. En su declaración aseguran que las fallas no afectan los estándares poscuánticos del NIST ni son una amenaza inmediata para el público. Todavía no se sabe qué algoritmos están afectados.\n\n¿Y esto a mí qué? Casi todo lo que haces en internet, desde pagar hasta mandar un mensaje, depende del cifrado. El cambio va a pasar por dentro: navegadores, sistemas y apps suman las nuevas protecciones con sus actualizaciones. Tú solo mantén todo actualizado.\n\n¿Ya tienes activadas las actualizaciones automáticas en tu celular y tu computadora?\n\nFuente: Xataka, Ámbito, El Objetivo\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#criptografia #OpenAI #Anthropic",
+ "caption": "🎬 Netflix presentó GlowNet, una IA que toma video comprimido y lo lleva a 4K, con colores y brillos más ricos.\n\nLa compañía lo contó en su blog técnico: el modelo parte de video de 8 bits y entrega material de 16 bits, el formato con el que trabajan los editores y los estudios de efectos visuales. Por ahora lo prueba en un grupo reducido de producciones.\n\n¿Y esto a mí qué? No cambia lo que ves hoy en la app: es una herramienta para quienes hacen cine y series. Pero puede rescatar material de archivo, grabaciones de cámaras comunes y videos hechos con IA. Netflix aclara que la revisión humana sigue siendo necesaria.\n\n¿Te gustaría ver películas viejas restauradas con IA o prefieres el original tal cual se filmó?\n\nFuente: Infobae, Identidad Correntina\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Coolcaesar at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0)\n\n#Netflix #GlowNet #InteligenciaArtificial",
  "slides": [
-  "posts/20261206-1124/slide_1.jpg",
-  "posts/20261206-1124/slide_2.jpg",
-  "posts/20261206-1124/slide_3.jpg",
-  "posts/20261206-1124/slide_4.jpg"
+  "posts/20261206-1234/slide_1.jpg",
+  "posts/20261206-1234/slide_2.jpg",
+  "posts/20261206-1234/slide_3.jpg",
+  "posts/20261206-1234/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
-   "link": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
-   "source": "Xataka"
+   "title": "Netflix creó GlowNet, una IA que convierte videos de baja calidad en imágenes 4K con más brillo y color",
+   "link": "https://www.infobae.com/tecno/2026/12/06/netflix-creo-glownet-una-ia-que-convierte-videos-de-baja-calidad-en-imagenes-4k-con-mas-brillo-y-color/",
+   "source": "Infobae"
   },
   {
-   "title": "Modelos de IA de OpenAI y Anthropic detectaron fallas en la protección de datos en internet",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSW1JWUVSNWE4eEpGQVp6Tk9GX1NTU3FiczlPSzcxTnBlWkptTllhNnAtdzUzRFlHTW5kT1paRVVKNGdjZmdDQ0tmYjFFcFl2NExSeU1fZHBNUmtjMlUzODJRWkZyR1RqNmN5dnhWYXd1R25oY3pzYlVjOEtEckd0aThDQnY4SUpJUGZDNVYwX2VQUlFCQTVLNlJTMF9ZcXpaaFFiTEU4MDNlUXdOYWJrOUcyX1U5dHVpLTNv0gHAAUFVX3lxTE9aMXg0QzhabVdybDUwaWRhUUpJVEN4LXVLWGhkTDlqVlMwWm1Cc25TZk1KWi1tLXhKaHJ3V2NBU3hyYS13LWowaWVUQ3VQTVIyWHRYU3pTTHNzeTdQdUVMQkpDLWVaZ0ZwYWMzRXBPeHJ6NkFVYTVOTGlicEQ3eml3TkZNOGl1VFlGd2x4Wm1YTkxuakFwYkJFbHY4MzFwLVA3YXh2c0ZnZFJYa1N5bE5RN0VIak5Dc0kxWEdGTldSUQ?oc=5",
-   "source": "Ambito"
-  },
-  {
-   "title": "OpenAI y Anthropic descubrieron fallas en los sistemas de cifrado que protegen internet - El Objetivo",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeUxvX0lQR2JFTXJXeHMyQU5OLTdFNkh5SGw3bVlQdHZ4M1VMZjRYeF9DV2xxQ21ueTd6Q1ZPb2FhY3pTMFBnQmtRa2lUVUpfelVlTEdGUnlzZGQ5cmc1ek5kU3c4aTZWd3ZsNktzcEJpM1VJNGhWOVZaMWUzZXh3RFFNdGdmUUZDNWVMekdJdDcwRnAwTnV2OFh5NzRIUVk2aGVYazg3SElaUFNLZUk0SDlrN0ZJR0lJSUNtQmVrTFA?oc=5",
-   "source": "El Objetivo - Medio de comunicación digital"
+   "title": "Netflix lanzó GlowNet, su IA para convertir video en 4K",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFl0S25nMTdmc080bjF6Yy1ndi1iUlgtUExvRW9yVktfbnU3cGhUTlE4Tm1pcWZMZlNnVmgwMEZBSWJQOGMweVpkZHhnR3plUXpjb0N5WXFXSFc3clEwSHkxRFFpNS1NWUR1dV9sakxaOVd4NFdZTUhlS1BIR1ZnTTExLUY5LTI2VnYtdFFzWG45aDBFWXlkaENaUmxjNnl4alZxcVBZQnREck50TGx3?oc=5",
+   "source": "Identidad Correntina"
   }
  ]
 }

@@ -8,3 +8,9 @@
 - **Revisor legal** — OK, riesgo bajo. Sin acusaciones ni rumores. Etiqueta IA: no (ilustraciones 3D, sin personas).
 - **Guionista de reels** — CAMBIOS, gancho 6 → 8. Nuevo gancho "dos laboratorios rivales, por separado"; "NSA" → "agencia de seguridad de Estados Unidos" para la voz.
 - **Cazador de videos** — sin clips: no hay video libre del hallazgo. Va como carrusel.
+- **Productor** — FORMATO: CARRUSEL. No hay nada visual que mostrar y no hay clips, así que no se arma Reel.
+- **Director de arte** — OK, 8/10. Texto legible y sin personas ni logos. Detalles menores: el cubo del slide 2 queda algo tapado por el fundido; la foto de la NSA no se encontró y se usó una ilustración.
+
+**Decisión del jefe de redacción:** se aplicaron todos los cambios del verificador y del editor de estilo, más el guion nuevo del guionista con el alcance corregido ("en parte del"). No se rearmó: lo del director de arte es cosmético. Confianza: alta.
+**Etiqueta IA:** sí, conviene "Creado con IA": las 3 imágenes son ilustraciones generadas, aunque no hay personas ni fotos realistas (el revisor legal la consideró opcional).
+**Puntaje del equipo:** ~8/10.

@@ -1,0 +1,14 @@
+🎬 Netflix presentó GlowNet, una IA que toma video comprimido y lo lleva a 4K, con colores y brillos más ricos.
+
+La compañía lo contó en su blog técnico: el modelo parte de video de 8 bits y entrega material de 16 bits, el formato con el que trabajan los editores y los estudios de efectos visuales. Por ahora lo prueba en un grupo reducido de producciones.
+
+¿Y esto a mí qué? No cambia lo que ves hoy en la app: es una herramienta para quienes hacen cine y series. Pero puede rescatar material de archivo, grabaciones de cámaras comunes y videos hechos con IA. Netflix aclara que la revisión humana sigue siendo necesaria.
+
+¿Te gustaría ver películas viejas restauradas con IA o prefieres el original tal cual se filmó?
+
+Fuente: Infobae, Identidad Correntina
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Coolcaesar at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0)
+
+#Netflix #GlowNet #InteligenciaArtificial
