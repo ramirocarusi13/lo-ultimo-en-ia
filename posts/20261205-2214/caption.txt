@@ -1,0 +1,15 @@
+🛒 Mercado Libre les cerró la puerta a ChatGPT, Claude y Perplexity: esos bots ya no pueden recorrer el sitio para comprar por ti.
+
+La empresa sumó a su archivo robots.txt un bloqueo de todo el sitio para los bots de OpenAI, Anthropic, Perplexity y Amazon. Según especialistas consultados por Letra P, los agentes de IA pueden ordenar los productos por lo que le conviene al comprador, sin seguir necesariamente la prioridad de los anuncios, y le dejan menos datos a la plataforma.
+
+¿Y esto a mí qué? Si le pides a un chatbot el mejor precio, Mercado Libre podría quedar afuera. La empresa prefiere desarrollar sus propios agentes, y Amazon también bloqueó a varios asistentes de compra.
+
+¿Dejarías que una IA compre por ti, o prefieres elegir tú cada producto?
+
+Fuente: Infobae, Letra P, Identidad Correntina.
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Koffermejia / Wikimedia Commons (CC0)
+
+#MercadoLibre #ChatGPT #AgentesIA

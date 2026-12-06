@@ -8,3 +8,9 @@
 - **revisor-legal** — CAMBIOS, riesgo bajo. "podrían ser detectados… si el artista está inscrito"; atribuir el anuncio a la empresa. Etiqueta IA: no.
 - **guionista-reels** — CAMBIOS, gancho 6 -> 8. Nuevo gancho y texto 3 con sin monetización, etiquetado y "no prohibir, dar control".
 - **cazador-videos** — sin clips (6 búsquedas, nada de YouTube ni Daddy Yankee con licencia libre). Va como carrusel, sin Reel. No se agregó línea de video oficial (no confirmó que exista).
+- **productor** — FORMATO: CARRUSEL (sin clips de video real, no hay Reel).
+- **director-arte** — OK, 8/10. Slides legibles; Daddy Yankee solo, sin terceros. Portada: edificio sin logo visible (opcional cambiarla, se mantuvo).
+
+**Cambios aplicados:** gancho y texto 3 del guion del Reel (no se usa, no hay video); caption aclara "si el artista está inscrito" y atribuye el anuncio a la empresa; slide 2 "ya usa la herramienta".
+**Etiqueta de IA:** no (ilustración 3D en el slide 3, sin personas ni fotos realistas).
+**Veredicto del equipo:** apto para publicar, ~8/10.

@@ -1,59 +1,54 @@
 {
- "id": "20261205-1844",
+ "id": "20261205-2214",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "*YOUTUBE* YA DETECTA CANCIONES HECHAS CON IA QUE *COPIAN VOCES* DE ARTISTAS",
-  "badge": "YouTube",
+  "headline": "*MERCADO LIBRE* BLOQUEA A CHATGPT, CLAUDE Y PERPLEXITY EN *SU TIENDA*",
+  "badge": "MELI",
   "photos": [
-   "YouTube headquarters",
-   "Daddy Yankee",
-   ""
+   "Mercado Libre",
+   "Ariel Szarfsztejn",
+   "Mercado Libre warehouse"
   ],
   "slides": [
-   "YouTube empezó a desplegar una herramienta que *rastrea canciones y videos hechos con IA* que imitan la voz cantada de un artista. Los músicos inscritos reciben las coincidencias y deciden si piden borrarlas o las dejan publicadas.",
-   "Funciona como *Content ID*, el sistema con el que los dueños de derechos controlan su música en YouTube hace casi 20 años. Daddy Yankee ya usa la herramienta. Por ahora es solo para artistas, y *todavía no pueden ganar dinero* con lo detectado."
+   "Mercado Libre bloqueó en su archivo *robots.txt* a los bots de OpenAI, Anthropic, Perplexity y Amazon, entre ellos ChatGPT-User, Claude-User y GPTBot. La medida impide que esos asistentes recorran el sitio para *buscar, comparar o comprar* productos por los usuarios.",
+   "Su director ejecutivo, Ariel Szarfsztejn, ya había dicho que la prioridad es crear *la mejor experiencia de agentes* dentro de Mercado Libre. Amazon también bloqueó a varios asistentes de compra. Por ahora, las compras con IA son *una parte pequeña* del comercio en línea."
   ],
-  "caption": "🎤 YouTube lanzó una herramienta que detecta canciones hechas con IA que imitan la voz de un artista, y le deja a él decidir si se borran.\n\nSegún anunció la empresa el 4 de diciembre, el sistema escanea la plataforma y avisa al músico inscrito cuando encuentra una imitación de su voz cantada. Funciona como Content ID y Daddy Yankee es uno de los artistas que ya la usan.\n\n¿Y esto a mí qué? Temas virales con voces falsas, como \"NostalgIA\", que imitaba a Bad Bunny, Daddy Yankee y Justin Bieber, podrían ser detectados y retirados si el artista está inscrito y lo pide.\n\n¿Te parece bien que un artista pueda borrar una canción con IA que imita su voz, aunque la haya hecho un fan?\n\nFuente: Infobae, Rosario3, Radiofonica 100.7\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🛒 Mercado Libre les cerró la puerta a ChatGPT, Claude y Perplexity: esos bots ya no pueden recorrer el sitio para comprar por ti.\n\nLa empresa sumó a su archivo robots.txt un bloqueo de todo el sitio para los bots de OpenAI, Anthropic, Perplexity y Amazon. Según especialistas consultados por Letra P, los agentes de IA pueden ordenar los productos por lo que le conviene al comprador, sin seguir necesariamente la prioridad de los anuncios, y le dejan menos datos a la plataforma.\n\n¿Y esto a mí qué? Si le pides a un chatbot el mejor precio, Mercado Libre podría quedar afuera. La empresa prefiere desarrollar sus propios agentes, y Amazon también bloqueó a varios asistentes de compra.\n\n¿Dejarías que una IA compre por ti, o prefieres elegir tú cada producto?\n\nFuente: Infobae, Letra P, Identidad Correntina.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "YouTube",
-   "MusicaIA",
-   "ContentID"
+   "MercadoLibre",
+   "ChatGPT",
+   "AgentesIA"
   ],
   "image_prompts": [
-   "A glowing 3D studio microphone in the center of a dark stage, surrounded by floating translucent sound waves, one of them highlighted in neon pink as if detected by a scanner, cinematic purple and blue lighting",
-   "Isometric 3D illustration of a large magnifying glass hovering over a stream of colorful audio waveforms and musical notes, comparing two identical voice waves side by side, soft neon glow, clean dark background",
-   "3D render of a vintage golden vinyl record protected by a transparent shield dome, with digital particles and soundwaves bouncing off the shield, moody violet and cyan lighting, wide angle composition"
+   "3D illustration of a bright yellow online storefront with its metal gate closed, small friendly robot assistants pushing empty shopping carts waiting outside, soft blue background, clean modern style, no text, no logos",
+   "3D isometric illustration of an open laptop with a shopping cart icon protected by a glowing translucent shield, tiny robot hands reaching toward it and stopping, warm studio lighting, no letters, no logos",
+   "3D illustration of a huge warehouse full of cardboard packages and conveyor belts, an internal robot arm sorting boxes inside while delivery drones from outside are stopped by a barrier at the entrance, no text"
   ],
   "reel_script": [
-   "YouTube ya puede detectar canciones de IA que copian la voz de artistas inscritos.",
-   "YouTube lanzó una herramienta que *rastrea canciones hechas con IA* que imitan la voz de un artista. Daddy Yankee ya la usa, y cada artista inscrito decide si pide borrarlas.",
-   "Por ahora es solo para artistas, y no pueden ganar dinero con lo detectado. Además, las canciones con *mucha IA* llevarán una etiqueta. YouTube no busca prohibirlas, sino dar *control*."
+   "Mercado Libre acaba de cerrarle la puerta a ChatGPT, Claude y Perplexity.",
+   "La empresa bloqueó en todo su sitio a los bots de OpenAI, Anthropic, Perplexity y Amazon. Ya no tienen permiso para *buscar ni comprar* productos por los usuarios.",
+   "Mercado Libre prefiere crear sus *propios agentes* de inteligencia artificial, y Amazon ya hizo algo parecido. La pregunta es quién manejará tus compras con IA."
   ]
  },
- "caption": "🎤 YouTube lanzó una herramienta que detecta canciones hechas con IA que imitan la voz de un artista, y le deja a él decidir si se borran.\n\nSegún anunció la empresa el 4 de diciembre, el sistema escanea la plataforma y avisa al músico inscrito cuando encuentra una imitación de su voz cantada. Funciona como Content ID y Daddy Yankee es uno de los artistas que ya la usan.\n\n¿Y esto a mí qué? Temas virales con voces falsas, como \"NostalgIA\", que imitaba a Bad Bunny, Daddy Yankee y Justin Bieber, podrían ser detectados y retirados si el artista está inscrito y lo pide.\n\n¿Te parece bien que un artista pueda borrar una canción con IA que imita su voz, aunque la haya hecho un fan?\n\nFuente: Infobae, Rosario3, Radiofonica 100.7\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Coolcaesar at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0)\n📸 Foto: Jorge Jaramillo / Wikimedia Commons (CC BY-SA 4.0)\n\n#YouTube #MusicaIA #ContentID",
+ "caption": "🛒 Mercado Libre les cerró la puerta a ChatGPT, Claude y Perplexity: esos bots ya no pueden recorrer el sitio para comprar por ti.\n\nLa empresa sumó a su archivo robots.txt un bloqueo de todo el sitio para los bots de OpenAI, Anthropic, Perplexity y Amazon. Según especialistas consultados por Letra P, los agentes de IA pueden ordenar los productos por lo que le conviene al comprador, sin seguir necesariamente la prioridad de los anuncios, y le dejan menos datos a la plataforma.\n\n¿Y esto a mí qué? Si le pides a un chatbot el mejor precio, Mercado Libre podría quedar afuera. La empresa prefiere desarrollar sus propios agentes, y Amazon también bloqueó a varios asistentes de compra.\n\n¿Dejarías que una IA compre por ti, o prefieres elegir tú cada producto?\n\nFuente: Infobae, Letra P, Identidad Correntina.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Koffermejia / Wikimedia Commons (CC0)\n\n#MercadoLibre #ChatGPT #AgentesIA",
  "slides": [
-  "posts/20261205-1844/slide_1.jpg",
-  "posts/20261205-1844/slide_2.jpg",
-  "posts/20261205-1844/slide_3.jpg",
-  "posts/20261205-1844/slide_4.jpg"
+  "posts/20261205-2214/slide_1.jpg",
+  "posts/20261205-2214/slide_2.jpg",
+  "posts/20261205-2214/slide_3.jpg",
+  "posts/20261205-2214/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "YouTube lanzó una herramienta para que los cantantes detecten imitaciones de su voz hechas con IA",
-   "link": "https://www.infobae.com/tecno/2026/12/05/youtube-lanzo-una-herramienta-para-que-los-cantantes-detecten-imitaciones-de-su-voz-hechas-con-ia/",
+   "title": "Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comprar por los usuarios",
+   "link": "https://www.infobae.com/tecno/2026/12/05/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios/",
    "source": "Infobae"
   },
   {
-   "title": "YouTube lanzó una herramienta para detectar canciones creadas con IA que imitan la voz de artistas",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTG5BZ3I4STVVWDRrdWtvUUlSMGxQUGI5bk0tcFpWUWRUTW5lUG1NR0NLQXhuc21NRENySHZwQVJneDBYYk0zT1Q0ZDBLWm9HTHVCejZLU0dTejFyY2VyeWFrYmdZVUd5a2gzRHI2UHNWclRMejY3NUJ6MVh0MlNPNl9WUDJxY1JEeFlyWE5EbkxFLUY0WnJDckE3Q2RDX0hXdHdHeFR5LUxOV1dWV1FhbEIyNThuc2xYRDV2YlpLUXY?oc=5",
-   "source": "Radiofonica 100.7"
-  },
-  {
-   "title": "YouTube lanzó una herramienta con inteligencia artificial para detectar y eliminar canciones que imitan la ...",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPX2k5U2o2Q2kxLWVLMERtOThHT3Nlb1l1aWJEeU0wV2V6QmRlaUVjb1E4LWlGRHB5SGdWLW5rTEs2MXhRWXNSdVFZR204bjlXM2FZYW9LN2luZVdoMVF1VzZ2RVVCcG40aV9ydHU2Z0lNMlNwQjhRN0ZtMTZVUkt2VHF0ZzIweXdzLVlmYjU5VmFHV1pBWnBiUkl4UFFCa1hxRnoyczBVUjdPMXdSbW9MSHdUSDB3OGFvQXJhUWFOT254em9oQ3I3VjQ4NkVicFJMUnd6TkxZcEpLU3lmMXNwN0p1X2F4b3cteVM4dGFDNnhaeVhwVVJreHYxYUdnSThaVTBYWjM4SXQ2R21iaFHSAY4CQVVfeXFMT19pOVNqNkNpMS1lSzBEbTk4R09zZW9ZdWliRHlNMFdlekJkZWlFY29ROC1pRkRweUhnVi1ua0xLNjF4UVlzUnVRWUdtOG45VzNhWWFvSzdpbmVXaDFRdVc2dkVVQnBuNGlfcnR1NmdJTTJTcEI4UTdGbTE2VVJLdlRxdGcyMHl3cy1ZZmI1OVZhR1daQVpwYlJJeFBRQmtYcUZ6MnMwVVI3TzF3Um1vTEh3VEgwdzhhb0FyYVFhTk9ueHpvaENyN1Y0ODZFYnBSTFJ3ek5MWXBKS1N5ZjFzcDdKdV9heG93LXlTOHRhQzZ4WnlYcFVSa3h2MWFHZ0k4WlUwWFozOEl0NkdtYmhR?oc=5",
-   "source": "Rosario3"
+   "title": "Mercado Libre restringe el acceso automatizado de ChatGPT, Claude y Perplexity",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd0l5b1l5WmVZNEZ3QkVMZGRkNld2ZXJCZXp6ajlpUEdCeVlaM1dYb2hVOVI5M3Z4RjZRMFV2cGhQeDZkdHFkWTFXeHpWN0FHNFlOMnJYeWJLWXkzMUVraS15dnZ5d3A2N1VxNWdQZ1JnWjgzYVhyYjIwT1pMcWt4V05lcjEzV25Mejk0QndiZFBsLXBKeWRjaDJqWHJlOFNaSWN4MS1DM3dLVmJJNGVSTmZGSm83S25rNmVRdXRCcnExRkVRcEdpWXBnRWJyRmM?oc=5",
+   "source": "Identidad Correntina"
   }
  ]
 }
