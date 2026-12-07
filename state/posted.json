@@ -1,29 +1,5 @@
 {
  "links": [
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3pGbFNOMTAzRng1RzhBZkR6LXVUQXNlQWJuRDg0RnB3Vm1SSmNhYlo5ZlRvNml1UndGLXQtSW5iRnVHazZKUmF5RTVDYVJ2QVBIc2ZVTW9zR0V0bjNYQkJyemJlZmxqV3pnTnFFcm5EV1pyUHJKeXd1Mk03S2VtYjJKdkJ6UFRyYWhKWnlJbWFVdkpkNWhsNldFdzNiUk1OUHpEcWZaamM4NFU0amZNRFFGaw?oc=5",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNelYzNjZRLWFsb3FXbmVfbEZpbjhvanJGTldHMG4zeE1LXzZja3ZNdmFJdVhTcEQwX25wbFpoQXR3TkJtVTRHZW5hR09wVC1jdzRiNjJrbXBKOXhhcUxVUzZwNllCRTRtNHM0UDY3ZWUzQzdsLUFwc0hOS2R1UE1vcE9kY2dLcWZGVHQ2enNCY0ltMU0?oc=5",
-  "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3BDN2l0TEF0R2NnTGd1Ym9nek9tdWgxY0I4bmJ4OFhoYnlNVjZUdGRUakxMbndHNE5Pd2d3RXVUeW9RYl9QYThoN1pIWGhkd0s4MmQ5NE1aWDR2OHpNZTRuX2FtYW80cC0tNkdqNDE2OGdhQmxmRE5jaHh5Y3F1cHBkYlQycnNiLVlFUFBocHhucVd4R21RcHJXdWNONjg?oc=5",
-  "https://www.infobae.com/tecno/2026/11/23/la-confianza-en-la-ia-no-se-establece-en-la-ejecucion-sino-en-la-construccion-mark-wanish-cio-de-salesforce-sobre-lo-que-deben-hacer-las-empresas/",
-  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMndHbXpiczI2bHdNdm0wdG5lTGhEYlY2MWNXUHBpc0lZSl9OZTBieW12eDJlVkRCRnN5Y05yZUZqSFNkbk9NTDBUV0JlZ3A2UzVqODA3cGdHYTNpazBTb2xHclBxWTFva0hKWTU3djd1UXd1bHZOYW14cjhsOFhRclh0dEdIb3NTczU4YlVRa0ZNOVpfc1hEbWxoZHFnT09vUUo5aGlFaU5wLTdZNm1OY3o0UDBtSnlwSEYwWkFOODB0ODRXWDNDR3dXaUV0VG9rSTVZMw?oc=5",
-  "https://news.google.com/rss/articles/CBMilgJBVV95cUxQN0dTc2ZJMHV0ZGFoV3RkMnRTTWRKX0FpYlFXMWRVdTJBN2FBYkVfQ0s5WTMtQWowMmk4TFdRbndnQUJZZUh4em9pM0lDOXRobFFCRTNsV0htcVlPTXIyOGJJSU1wY1d5V3FyWnNmX01rVXQzSVZmSmRoNmhMX3dJZENndlBEMmpvalQ2ckpDRmNnMFcwNi14RGlZVUdwV2Q4S2VWQ2VFYjFyYVEya2FDeTJvNURQbkhFWm51TU84UHo0WUJYdUpQMDhPVERTbUJHb19SVmlRdy00aDctcDNjQVI2ODlMd1JXRlhHODh5aUVoVHdHdVE5aWxuLVN5MXJpOFJQbU9DSmZSYXFBaTktVml2akpPQdIBsAJBVV95cUxOQU9aWFQtX19GbWxMMDZYeGZOSFphb1BTVHVuWmtvNmJaNDlLUWk1VUFyMl9tdjc3YVpqSEEyNXl5Q2doRVJiejNXUUJqZTlPUUJ6RXNjTkdpVFV4OUhOcy1ITTZ6Nk5tUjV5aHpDalowM0xtWDJtemhsemxyMXR6aEVaUjAwa2dHNHNzVHZwcldnOTd2VkFSOFRrREh4WVJ3MW96VnhzM1lFazcyMFZmOHJCRnh5aFhEUElQYUZvbnQzeEplMmhZdGpLdS1EZjdoSU5zSHRQcEVzVnRQemtBazVOUVVETS1KWDVybmNLaGtJSGFhRlBjUFUxZzN2ckdJbk9yN0hhcTVaWWw3UDBlcHlxb1ZiLVlMRWhhLUZnQWs0djZZRTE4SG1zOGtTRERi?oc=5",
-  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOODdZTW5pS3YtT1J1UHJUcjdacHdWaElpUG5WbGxoaHFNdi1ESkVVc3J2SUNRaVRMV042VmFSOFk0ZjlGUV95MjBWbXJRWWpRRllNQXpTbkhmaHlsRVZBc1J6bnZ5YXN4NnNRX0JxQVpfTy01Zlh5ZlFaY0w3Sy1zbjA4TktTRHBCX1Vsa0xKQldVZzV4VFFlYlVHcUlDeHo2NnFKRDl5OVpKWjZzNGM0Y3phbHZGenFWOHkzYlFwcUtnV25tOWZ4ZUZqV2treVhITzZEREM2a9IB3AFBVV95cUxQQTZ2dlRNQ0dEOGdzWENDZ0xDd1lDNndFaE9OOVlzNFEyZnBXTm03R1ZDWU5NWjJ2Z0wzczdXZEVnZ1p2WDJlbWxEbXFlM09GM3dKWGoxSzI5ckdMRnkzWC1NVE1PS0ZPVXhYUDBhMnludEJ1cjFnR1d0WmR2LUs4VlVtRXNJT2x3N2QtLTVnU2JjbnU3aG0tTldNRzNzbHgyWndGZWdkU1dBbDNsX05VcUdhTWJHSzNZNGRzcEl6ZmQtLWFEdW9pOUEyNThVaG04WDU3Mm9qRmpFdk5N?oc=5",
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUUN6YVVpZmg5aXRYZFZWNGEtQU1lcXNNdXZfTXMxWVJHNTdHbG9sMThaNThwb2lxa1hlU2tHRWthd2VCZDM4Vlc3NkpLSnVFQ3hVaVZremNKRG9UT0hEbW9zTENPZlVqbHBvbFY3MUhtV3hucnpFcGhUdW1MOXk4WmVkdW9wbHpwNWc2Z0J2ZEpHRXBKQW1VWUpyeTE5dTVWeUswN1ZrdjNzS1FhY20yVm5YUnJIVHVaaWpkcEk4d1JJZ29ZWEHSAcsBQVVfeXFMT21QOWsyaFZqcUdTb0VINWFoRjZIdXpYYXlKWGZwc2k5RGhQcFdWX3drdVV5TWoxV2w3ZzUzbkVIMmt3VEYxdlN1MVk2TE0zWDBaLU93UVRfcDVXQlVtVkF0TDEwZ1VuSEctU2JfcG1BaW5SOWFINmN2aFNFbHo0QXg4M25yVW5UOU93UklmTWQ4eWFra1MxR2h4bDhlby1YU3pHWWpBNFVVeDlhQXNkNUFBT0JkRGtvR3VSa2FzbGdYemNqU015Ri1xakE?oc=5",
-  "https://www.cnbc.com/2026/11/23/futures-rally-after-wall-streets-nightmare-week-.html",
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE04U1RHUUNNOVM5ZU9IbnV4WElsdWtZVzhkckFNNWJEM2N5ZlpPcWhiS3BUQnpiem1FYTJjZG5qal9BcGFTNlB1LXlhNy1tQnBxWnQ5OTNxYnp1RzdzdnFmRWY2amNfbUYwTTI2YWlESTJ1dUp0NzRj?oc=5",
-  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZkFxTm5xRXoxcFMzaS02cWhMTzhSME1sN1RMQTVmM0dMc1U1U1JBemYzWVNZVjZ5RUY5SEJLVEU5MUl3elR1Tjh0Yy1lbGg0Z2hDVXliaHZCdnFHNmlGcFh3emJHYnBhcTBwOG5XMG1KZ0h1T3FxRmc0TWN0V3ZzbGo3bV9NQ3ZxMi1HMDZCek1menV3TzdFZmpVNFpNcEJoamt4VjluMzh2UGJ1NGpBNzI1Q3E4SXJQZmVQeWI4VnJDSS1RVC1uRA?oc=5",
-  "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU1BwRG14T2RuUUxfaE5QbmNtbDQ2RE01ZXhrQkVCZVlVT3E0RlFVMWllbmJNNTZtWEpEVTRpbzJCV09ubWhjMEM1RFdhSWQ5WXVpdGtYRV9oOEN5bFpRMVRLSTd4R0trNldWVHVGUmxRMjNBckhhSHQ2TGViazJQQ3AwZU1JWk9VSFZyOG03U1lxS3gtZ1NiWTNZRGxpbHpkUjkzWTA3RWlmUm5ZM0F0RGxqSHR6QklENnVFQWR5cEM4NzN0WHlocWZoQndIUdIBzgFBVV95cUxNU1BwRG14T2RuUUxfaE5QbmNtbDQ2RE01ZXhrQkVCZVlVT3E0RlFVMWllbmJNNTZtWEpEVTRpbzJCV09ubWhjMEM1RFdhSWQ5WXVpdGtYRV9oOEN5bFpRMVRLSTd4R0trNldWVHVGUmxRMjNBckhhSHQ2TGViazJQQ3AwZU1JWk9VSFZyOG03U1lxS3gtZ1NiWTNZRGxpbHpkUjkzWTA3RWlmUm5ZM0F0RGxqSHR6QklENnVFQWR5cEM4NzN0WHlocWZoQndIUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObkFZUG5jYlg1VGhkeXpvWXBrSmZ5QkZtSmtfcmE4VTk5VUV5MGJnLU5PTFQyOS1jWWZPNXJBQU9sUTFadE5IM0RaLXFYNXdqSUNoMXB5bU02cXdaaXdndFotS0NuRGRUQzJFZzZYV2t0YUM2QmZNSXVWRWZBTGt6UEhCQUdtUU1lZHU0bnhSMFIzS21QSTFSUmJXTGpwOGdRQmltbzBDM29PWk9jNEh2TjRnMG85ZmUyMFZ2YkZOZ0FISTFJMWVMV1R1Q1hqNDBPc0o2OVhOSDBNbDBWdHpsb9IB7wFBVV95cUxQaTdLZ1AzUUJLN2I4UmVWTmM1OGJDbDlxT1I4SkQ0UDZPSTJ5SDVnQVlIQzNLZENjZHI1RTBsOXZVeHFFRzlBTjZaNlJ1Zzdqald4enhDcnpMRmpBeFdxTmU5d1ZmYXpYTFkxWThkaUlVZ1JXQTRxd3lhME1HUVF5YWl2N2ZEeDVQYU1DRXNxSVhsMm1QallFUFVaUmdvQnR1MWxIUlVpcXdpX2tVanlrZzVuTGVqaC1naFVMaTR2My02RmhzUjYxWjRqWkRmS0FKN3Q0N0lfSXNXT1lZTW91dERrRUVWTXFfZlJEcXVtcw?oc=5",
-  "https://the-decoder.com/metas-alexandr-wang-warns-the-ai-industry-isnt-ready-for-whats-coming-after-riemann-breakthrough/",
-  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcVg2N1RwM0I1eXctaFNvNE1QRUpnVHlTUVVfSW5DYXlSMzRqcHN5eUhkZXBhN0Z0WDZvMWNRbF9NTkU3UGd2MEd6SnpnbHM2VDcyN3VfZEpEWEZnNy1sdFlXanZKbTFhc3puUUhURS1SdFp1Q2lrMkU2X3ZJUFJLSXk0SW1rV3Z0MGluTko3REM1U2ZqaWpyTDIwRkt4TmphVEEtRDZ3Qk5YeHJOVTFDUkJMbkNQd1VmQ2NNMTZDaXQwX3J1anZaYkdoMDhDVkx1VUZ3blRyUjNRYVVfd3RkV0NsZllwYUNfRDltUXhn?oc=5",
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxObnVxU21QWWFOSHYzcW1sajgxS25DUndFTGd6dTh6UzdyaFR5U0QtMWlROWIxZ01IcU0wNG5FLXRaMWZoS1o0dHhEUUFiaDItWFVIbE01S1pTbDZxYVZGN1hMaHlNYXBZck84N3JPaW1xcW5VMHdNeFBHSWZmRVN6MzlHZjdEcl8wTkVERGhBU3M0dVBXSHBFUHNpM1pCc1Q0MV9HTWlveVJSV1hiSEFaWjJDMEI0b2p2bzBIZEdrampIVFlVWEE?oc=5",
-  "https://www.nytimes.com/2026/11/23/technology/spacex-lawsuit-ai-sexualized-images.html",
-  "https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html",
-  "https://www.nytimes.com/2026/11/23/technology/jensen-huangs-return-brings-a-sense-of-deja-vu.html",
-  "https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay",
-  "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-  "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
   "https://huggingface.co/blog/allenai/robotrack",
   "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxORW5Dd2o3Ty1RU2Rmbl9tMi1pcS1DUTlFY0x0c1d5czk4R2Z0YXZObUJyRkFTYk1yMlhyYk5YUGIwOFg0dUotVGR1cU15VjhOVVNzYmVxQlVQN1hPeDBPOHdGZ1FjS21BRVdWYkF5azRKdzBWLVh2WnV4YWp5dlFtRFpPSHdZNkx4V2syeHpOOXV0RHBSUnFjRkZEc3RHR2gtUFZuNVVPWm9YOW84VmM5dnpXMGt6OHpNalpiTlBpM1ZIcE1JSlE?oc=5",
@@ -999,7 +975,31 @@
   "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXFMREk3NEpiRldnTFlGZU1hNHJ4ekQ5Wk1jaldxdGxESk9ROVFVTzhBVUVlQTBrczhEb1lsX3VxUXFYeGQxZlMxNld4NUZVc0lLYWZPRm5HUEx5SGZkaWxKQWpoZ2NGUUpvdTVQZG9vWFA1SExWb3U4QVlVUDJEWmdiQlc3d0N4dHRsRU9uV3d1WVFDQnUwaklXWXRiZWJJRC03a1kwOFhCYnprdjJ1V0ttSjJodw?oc=5",
   "https://www.infobae.com/tecno/2026/12/07/el-reino-unido-financiara-con-mas-182-millones-de-dolares-a-11-empresas-que-construiran-computadoras-cuanticas/",
-  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTEZwc2EtemN0NU1RZ2FCam1mblE3T1NaU2RzNkxWYk5BZFN4ZXpLZFNrd3FQNGt6ckxFZnBvcTJQNFZjWHdCUlV2RHNRQnFIRV9KVzVONnNwQlhERU95WEZrSGZrc3R1YzEtd045WS0zZUl4b3R2a2RITWhjOTBoeFdYdnRwQUdGT2ZwSDhnTU9sSFN0Nzl3X3Y3WmRmek9pU2c5Vl9DYWFNc052ZENiOFNKVXFSMkNDN3pUa3FvaEdGSUlNeGxYeDdGbzhTa1hZZ2c?oc=5"
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTEZwc2EtemN0NU1RZ2FCam1mblE3T1NaU2RzNkxWYk5BZFN4ZXpLZFNrd3FQNGt6ckxFZnBvcTJQNFZjWHdCUlV2RHNRQnFIRV9KVzVONnNwQlhERU95WEZrSGZrc3R1YzEtd045WS0zZUl4b3R2a2RITWhjOTBoeFdYdnRwQUdGT2ZwSDhnTU9sSFN0Nzl3X3Y3WmRmek9pU2c5Vl9DYWFNc052ZENiOFNKVXFSMkNDN3pUa3FvaEdGSUlNeGxYeDdGbzhTa1hZZ2c?oc=5",
+  "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcUVCclluMTVpeW4yRzVOeFVoaXMwc2tjR01JajJSWmhGRzFxU3R6ZlY1MHowUzFUNEZGYWJ6Um1wam56dXUtOEVsdVAzSlVGYzdOSUJtMmJWeWdWcGozRU9aVUJlaTQxWjFmQzVZTkQyMGVDVjU1NEZtTXl2T3lJXzJ3VTFyVVJOUkEwN1V4MFg1aEhLZmtRR2xub2R3VTlnODBWYWtPRU90dFU1alByS2V0aXF1TWExaHR4ZldhN0ZfTk5MX3dNa1lvckJaWjEyamJ2UjBLTG53LXhERXduYlpzUjN3aFhLZlJVRmM1azI?oc=5",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHZxX0tzanBxNUJMT3ZoVjZ5aXZZYnVXLXppRlhCeTY5aE0xQzE2Y3VFTjhGNmhZdmw1MklEdk5KZ05XWUNscl8zNHNXUG0tUUlhZ290RWROeVBnUnIyaUItWC1HR0hhdEdyX3VpUDJ1eTdnQUgzb1RTaVBLZEY0N0JQTnlFUkpLNFI2Tk9IV0pyc3RqNklLSjV1NjlfMUIyT2trX0hITTlwZTRZdmtTanhNUXhObG8?oc=5",
+  "https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSTVtZU1PeGdmX0FheEVJS2FkWDQydGl6T3dxQndISU9QOTNnZTkzaXIzOEM5eTYwUnR5ak1qVHpiX19jS3hyUWVYNWEzVWRYaHl1TGFHSElqSGJMb0g1WU1Hb0xXcHU3WHhwUU9VMmpfdTBTemtocTZTc1dQMVU1RUgtSENpS2ZkM2w3am1hbmpwR01FelczZmt4U0gwa1pSUDRkS0pKZGNvYVhnZlVMS3dNMlNpYUszaEHSAb8BQVVfeXFMTUM2aFNhN1dCcVFpWEdsRm5BNmY5YjhHdVQzYml2SG5NdjBHNUQ5VUJ4bmdXdF9lZ3JHbUNoc3dVWDlOLU5od1QtX2stU3lxdHJIZjlCSXg2WEJGRUxVMEtwNlZVN0RIa3l6UDladEs2UXZzZkNXMnFmUXlqOHNZeGtwUXN4N05kSWRmZ3VkZWxFaHRRcnBhWTlVVWdIay1LQnFJUzVQSUg3TTdwSGlzVDhwNThsMHhnRDhtQzd6MGc?oc=5",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5",
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LZmdVQVBpRFd2LUM4UkczMC1aRmg4SG1lUnIwemF1YnNvaGkySzVQSTNQcnhhQVh3S1puUVRBUGUwOEVDMXZfc0hROFo2SkI0UGgzSnVLS3MtZ1UtUno0VEFB?oc=5",
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkJJSDNLRUlyTU0zYW1ZUU9PcE15TWVoYmNCZ2lUcDZJN2R0RGI5T3RKM2p0eUR3ZHdxZDVjbEZNd3pSbVNhLUpYbDdSdXpGdG5PeGhvMVZBRmxyYXpkdm9ZSGJiWjFIWHhDcUpfQ0tCRmhFVEJ6V3NxZUFCdGk3cg?oc=5",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5",
+  "https://9to5google.com/2026/12/07/deals-pixel-11-pro-echo-time-anker-charger/",
+  "https://9to5mac.com/2026/12/07/deals-airpods-pro-3-airpods-5-magic-mouse-trackpad/",
+  "https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/",
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFlwMVVvd2FlNmxySGxmVWRuTnM2OE1ORmxEODM2SFhHbUJwd1pwSnhhRUgzTTY1VDl2QUtCV0RfdXdnakxYcjlfakk3UGo4MFpYTDU2YTJvNXdnRDNYa2lDSGRjYTd5dHNpWmpidU9hUVpGWXVjaTA4U1Nvd01BaTl6WUpIQl85RWpOcjZrWEo2SGNWMFVwbQ?oc=5",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMjdvZThuYmlRSndjLWNGMGxhaW56SGVaTmI2QlRJS3ZhaERqWmNNUnl0M05HMkU4OHMxS0c1UEVTb1JGTjItWE9ZbDdtZWZIRkwtbUczQ0JTVW5sT2hWSXlxWDgtbV9iZ3JWUkozQmNFYTZFSDVsVUZILTNlaUJtVUk1WQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVZfVm9ackwzSVpHOExDTDBXNmpNRVl6R0FvbkEydG1WZ2lUQnozelpUeGhqcjhNNldCSndQb0YtSXp6WGZFbWZ5Y0FjaVlUWkF3WUl6VnV5MWZqU09VeGN1NHhDUnZzdmtBaGZzdHZaN29jUE9NM2xXVjN6dmRVOTR0d3NSdEtmNTlV0gGLAUFVX3lxTE02NWxHT1dWMVZoa25ZaWxjYldNcGZJcTZ2VmdiOGVtcDZwSmpLbDRVOWM1b2YtTkJhSzRPaFJPMm43ZmRISkhuNnUzbGRMMUxXaHZ3anRYZGk1SmwxLWlRM1hJWEUyV21qYURhSUh1OTJnMk9IQjlXcG1QckVpMlJuVlhDRkxMMmdzRFU?oc=5",
+  "https://9to5google.com/2026/12/07/fitbit-edge-december-update/",
+  "https://9to5google.com/2026/12/07/google-photos-recap-2026/",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjh4SjdxTHhkT0ZZRGZpWTVfcEdpMzRUOUVtMXVJVmp4bWZJdHZQeGFhclJiZnZ3OE9hQUJ4OXJUTEdJRnJ6d1VYWHFZY0U4Y3ktM2plS29JUUZjaEhMR3RYc3c4ajU4Vl9OLThrWndpZzB0QTc4dkM3MDdNZVhSR0c4bGNpdk5FaElvaU5JTzAzdEJD?oc=5",
+  "https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/",
+  "https://9to5mac.com/2026/12/07/apple-releases-ipados-27-3-rc-plus-watchos-27-3-and-more/",
+  "https://www.engadget.com/2335172/apple-watch-not-pairing-to-iphone-fixes/",
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxS25wZm9wSzNxNC1ZaUZyNDR2WldDTFA3VktfdVBQWW8tQkI3Qm12cHZHRk5WWXVZeVhDdU04YnB4VWJVa3ZtNlBya0F2djRkUkpGcWhlRlF0QzI5MnNVamRpQlU?oc=5",
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGExbUpvLWRJbmFxYzhLd2RLa0trZUNjU1FoRjZkMGhJLXB1MnQyNlRFY3dqdDAzMC1lSXNkRVVoTzJTTUdSbVo3WnlGRDdnMGVyWGhaSl9ta2ZfUGs3c3dRcFV3Wlh4NjJHRVBsT1FaWDZIWGZpdEVwdkZQbDRlZjFpVjNTMFc1eF9MTjBR?oc=5",
+  "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1603,7 +1603,19 @@
   "Apple habría debatido internamente crear una App Store para agentes de IA",
   "Tesla and SpaceX Abandon Merger Talks",
   "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-  "El Reino Unido financiará con más 182 millones de dólares a 11 empresas que construirán computadoras cuánticas"
+  "El Reino Unido financiará con más 182 millones de dólares a 11 empresas que construirán computadoras cuánticas",
+  "Rafaela, entre las 12 ciudades elegidas para impulsar la inteligencia artificial: el Municipio ya ahorró 363 horas de trabajo",
+  "El fundador de Infosys pide seguir contratando perfiles junior: sustituirlos por IA sería \"un error para el negocio\"",
+  "Meta launches Muse AI agent in EU",
+  "Where Does China Stand in the AI Competition?",
+  "Deals: Pixel 11 Pro XL $450 off all-time low, Echo Dot Max 58% off, Echo Time $100 off, Anker charger, more",
+  "Apple has discussed creating an ‘App Store for AI agents,’ per new report",
+  "California senator introduces 'landmark' AI bills",
+  "Google rolling out big Fitbit Edge December 2026 update",
+  "AI @ CLS: Expanding Curricular Opportunities in the Age of AI",
+  "Apple releases iPadOS 27.3 RC, plus watchOS 27.3 and more",
+  "AI can sound like an expert scientist—but does it actually know what it's talking about?",
+  "Nvidia, Microsoft, and OpenAI team up to connect AI agents"
  ],
  "history": [
   {
@@ -5210,6 +5222,78 @@
   {
    "title": "El Reino Unido financiará con más 182 millones de dólares a 11 empresas que construirán computadoras cuánticas",
    "at": 1796650202,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Rafaela, entre las 12 ciudades elegidas para impulsar la inteligencia artificial: el Municipio ya ahorró 363 horas de trabajo",
+   "at": 1796653518,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "El fundador de Infosys pide seguir contratando perfiles junior: sustituirlos por IA sería \"un error para el negocio\"",
+   "at": 1796655924,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Meta launches Muse AI agent in EU",
+   "at": 1796656525,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Where Does China Stand in the AI Competition?",
+   "at": 1796660731,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Deals: Pixel 11 Pro XL $450 off all-time low, Echo Dot Max 58% off, Echo Time $100 off, Anker charger, more",
+   "at": 1796661921,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Apple has discussed creating an ‘App Store for AI agents,’ per new report",
+   "at": 1796664925,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "California senator introduces 'landmark' AI bills",
+   "at": 1796665524,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Google rolling out big Fitbit Edge December 2026 update",
+   "at": 1796667331,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "AI @ CLS: Expanding Curricular Opportunities in the Age of AI",
+   "at": 1796667920,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Apple releases iPadOS 27.3 RC, plus watchOS 27.3 and more",
+   "at": 1796667930,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "AI can sound like an expert scientist—but does it actually know what it's talking about?",
+   "at": 1796668525,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "at": 1796669620,
    "permalink": null,
    "kind": "post"
   }

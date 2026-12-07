@@ -1,0 +1,18 @@
+🤖 OpenAI, Nvidia, Microsoft y Notion se comprometieron a que sus agentes de IA compartan lo que saben.
+
+La iniciativa se llama Interoperable Context y se anunció el lunes, como adelantó Bloomberg. Las empresas prometen adoptar y ampliar los estándares que ya existen, y crear otros nuevos donde falten, para que los agentes compartan habilidades, plugins e instrucciones.
+
+¿Y esto a mí qué? Hoy, si cambias de agente de IA, muchas veces tienes que volver a enseñarle lo que ya sabía. La idea es que puedas pasar de un agente a otro sin perder lo que ya le enseñaste.
+
+Ya existen intentos como MCP o AGENTS.md, pero las empresas dicen que son solo el comienzo.
+
+¿Cambiarías de asistente de IA si pudieras llevarte todo lo que ya le enseñaste?
+
+Fuente: The Verge, Reuters (vía Bloomberg)
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)
+📸 Foto: Jiaqian AirplaneFan / Wikimedia Commons (CC BY 3.0)
+
+#agentesdeia #InteroperableContext #OpenAI

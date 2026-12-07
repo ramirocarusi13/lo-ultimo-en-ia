@@ -1,54 +1,54 @@
 {
- "id": "20261207-1014",
+ "id": "20261207-1544",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "EL *REINO UNIDO* FINANCIARÁ A *11 EMPRESAS* PARA CREAR COMPUTADORAS CUÁNTICAS",
-  "badge": "ProQure",
+  "headline": "NVIDIA, MICROSOFT Y OPENAI SE UNEN PARA *CONECTAR AGENTES* DE IA",
+  "badge": "",
   "photos": [
-   "",
-   "Infleqtion",
-   "Harwell Science and Innovation Campus"
+   "Nvidia headquarters",
+   "Microsoft Redmond campus",
+   "OpenAI office"
   ],
   "slides": [
-   "El gobierno británico anunció que repartirá *más de 140 millones de libras*, unos 182 millones de dólares, entre 11 empresas para crear computadoras cuánticas. Es la primera etapa de *ProQure*, un plan estatal que arrancó en marzo. Los contratos aún no están firmados.",
-   "Una de las elegidas, Infleqtion, recibió *14 millones de libras* para construir un sistema de 1.000 qubits, según la empresa. El gobierno quiere usar esta fase para planificar compras de máquinas a gran escala después de 2030, con *hasta 1.000 millones de libras*."
+   "OpenAI, Nvidia, Microsoft y Notion anunciaron el lunes una iniciativa llamada *Interoperable Context*. Se comprometen a adoptar y ampliar estándares existentes, y crear otros nuevos donde falten, para que los *agentes de IA* de distintas empresas compartan habilidades, plugins e instrucciones.",
+   "Según las empresas, esto da *más opciones para elegir*: personas y negocios podrían cambiar de agente sin tener que volver a enseñarle todo. Reconocen que ya existen esfuerzos como MCP o AGENTS.md, pero dicen que son *solo el comienzo*."
   ],
-  "caption": "🔬 El Reino Unido repartirá más de 140 millones de libras (unos 182 millones de dólares) entre 11 empresas para construir computadoras cuánticas.\n\nEs la primera etapa de ProQure, un plan estatal que arrancó en marzo, y los premios todavía dependen de que se firmen los contratos finales. Una de las elegidas, Infleqtion, dice que recibió 14 millones de libras para armar un sistema de 1.000 qubits físicos.\n\n¿Y esto a mí qué? Las computadoras cuánticas podrían resolver cálculos que a las actuales les llevan demasiado tiempo. El gobierno menciona usos posibles como buscar medicamentos contra el cáncer o la diabetes y hacer más eficiente la red eléctrica, aunque por ahora son promesas.\n\n¿Preferirías que tu país tenga computadoras cuánticas propias o que se las compre a empresas extranjeras?\n\nFuente: Infobae, Gobierno del Reino Unido\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 OpenAI, Nvidia, Microsoft y Notion se comprometieron a que sus agentes de IA compartan lo que saben.\n\nLa iniciativa se llama Interoperable Context y se anunció el lunes, como adelantó Bloomberg. Las empresas prometen adoptar y ampliar los estándares que ya existen, y crear otros nuevos donde falten, para que los agentes compartan habilidades, plugins e instrucciones.\n\n¿Y esto a mí qué? Hoy, si cambias de agente de IA, muchas veces tienes que volver a enseñarle lo que ya sabía. La idea es que puedas pasar de un agente a otro sin perder lo que ya le enseñaste.\n\nYa existen intentos como MCP o AGENTS.md, pero las empresas dicen que son solo el comienzo.\n\n¿Cambiarías de asistente de IA si pudieras llevarte todo lo que ya le enseñaste?\n\nFuente: The Verge, Reuters (vía Bloomberg)\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "computacioncuantica",
-   "ReinoUnido",
-   "ProQure"
+   "agentesdeia",
+   "InteroperableContext",
+   "OpenAI"
   ],
   "image_prompts": [
-   "A glowing quantum computer chandelier made of golden tubes and cooling rings, floating above a stylized map of the British Isles, soft blue light, 3D illustration, clean background, no text, no logos",
-   "Eleven small futuristic laboratory buildings arranged in a circle, each emitting a beam of light toward a central glowing sphere of atoms, isometric 3D illustration, night blue and violet palette, no text",
-   "A giant glowing qubit sphere with orbiting particles above a modern research campus, a long road leading toward the horizon symbolizing the future, cinematic 3D illustration, warm and cool lighting, no text"
+   "3D illustration of four glowing abstract robot assistant icons standing in a circle on a dark blue platform, connected by bright neon light bridges, soft purple and cyan lighting, futuristic cooperative mood, no text",
+   "3D render of colorful puzzle pieces shaped like small server blocks snapping together in midair, light trails flowing between them, clean dark gradient background, cinematic lighting, symbolic of compatibility, no text or logos",
+   "3D illustration of a glowing toolbox opening and passing shining gear and lightbulb icons along a luminous conveyor between two different floating digital platforms, isometric view, neon blue and pink tones, no text"
   ],
   "reel_script": [
-   "El Reino Unido repartirá más de 182 millones de dólares para crear computadoras cuánticas.",
-   "Son *11 empresas* británicas. Una de ellas, Infleqtion, dice que recibió 14 millones de libras para construir una máquina de *1.000 cúbits*.",
-   "Esta fase servirá para planificar compras de computadoras cuánticas a gran escala después de 2030, con *hasta 1.000 millones de libras*. Los contratos todavía no están firmados."
+   "Nvidia, Microsoft y OpenAI se unen para que los agentes de IA trabajen juntos.",
+   "OpenAI, Nvidia, Microsoft y Notion anunciaron el lunes *Interoperable Context*. Se comprometen a adoptar y crear estándares para que sus agentes compartan habilidades, plugins e instrucciones.",
+   "La idea es que puedas *cambiar de agente* sin tener que volver a enseñarle lo que ya sabe. Y si faltan estándares, prometen crearlos juntos."
   ]
  },
- "caption": "🔬 El Reino Unido repartirá más de 140 millones de libras (unos 182 millones de dólares) entre 11 empresas para construir computadoras cuánticas.\n\nEs la primera etapa de ProQure, un plan estatal que arrancó en marzo, y los premios todavía dependen de que se firmen los contratos finales. Una de las elegidas, Infleqtion, dice que recibió 14 millones de libras para armar un sistema de 1.000 qubits físicos.\n\n¿Y esto a mí qué? Las computadoras cuánticas podrían resolver cálculos que a las actuales les llevan demasiado tiempo. El gobierno menciona usos posibles como buscar medicamentos contra el cáncer o la diabetes y hacer más eficiente la red eléctrica, aunque por ahora son promesas.\n\n¿Preferirías que tu país tenga computadoras cuánticas propias o que se las compre a empresas extranjeras?\n\nFuente: Infobae, Gobierno del Reino Unido\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#computacioncuantica #ReinoUnido #ProQure",
+ "caption": "🤖 OpenAI, Nvidia, Microsoft y Notion se comprometieron a que sus agentes de IA compartan lo que saben.\n\nLa iniciativa se llama Interoperable Context y se anunció el lunes, como adelantó Bloomberg. Las empresas prometen adoptar y ampliar los estándares que ya existen, y crear otros nuevos donde falten, para que los agentes compartan habilidades, plugins e instrucciones.\n\n¿Y esto a mí qué? Hoy, si cambias de agente de IA, muchas veces tienes que volver a enseñarle lo que ya sabía. La idea es que puedas pasar de un agente a otro sin perder lo que ya le enseñaste.\n\nYa existen intentos como MCP o AGENTS.md, pero las empresas dicen que son solo el comienzo.\n\n¿Cambiarías de asistente de IA si pudieras llevarte todo lo que ya le enseñaste?\n\nFuente: The Verge, Reuters (vía Bloomberg)\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Jiaqian AirplaneFan / Wikimedia Commons (CC BY 3.0)\n\n#agentesdeia #InteroperableContext #OpenAI",
  "slides": [
-  "posts/20261207-1014/slide_1.jpg",
-  "posts/20261207-1014/slide_2.jpg",
-  "posts/20261207-1014/slide_3.jpg",
-  "posts/20261207-1014/slide_4.jpg"
+  "posts/20261207-1544/slide_1.jpg",
+  "posts/20261207-1544/slide_2.jpg",
+  "posts/20261207-1544/slide_3.jpg",
+  "posts/20261207-1544/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "El Reino Unido financiará con más 182 millones de dólares a 11 empresas que construirán computadoras cuánticas",
-   "link": "https://www.infobae.com/tecno/2026/12/07/el-reino-unido-financiara-con-mas-182-millones-de-dolares-a-11-empresas-que-construiran-computadoras-cuanticas/",
-   "source": "Infobae"
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "source": "The Verge"
   },
   {
-   "title": "Reino Unido compromete £146,8 millones para chips británicos de inteligencia artificial",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTEZwc2EtemN0NU1RZ2FCam1mblE3T1NaU2RzNkxWYk5BZFN4ZXpLZFNrd3FQNGt6ckxFZnBvcTJQNFZjWHdCUlV2RHNRQnFIRV9KVzVONnNwQlhERU95WEZrSGZrc3R1YzEtd045WS0zZUl4b3R2a2RITWhjOTBoeFdYdnRwQUdGT2ZwSDhnTU9sSFN0Nzl3X3Y3WmRmek9pU2c5Vl9DYWFNc052ZENiOFNKVXFSMkNDN3pUa3FvaEdGSUlNeGxYeDdGbzhTa1hZZ2c?oc=5",
-   "source": "DiarioBitcoin"
+   "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+   "source": "Reuters"
   }
  ]
 }
