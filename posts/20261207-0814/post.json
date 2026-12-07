@@ -1,0 +1,54 @@
+{
+ "id": "20261207-0814",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "SENADORA DE EE.UU. PIDE *PAUSAR LA IA* Y FRENAR *CHIPS* A CHINA",
+  "badge": "",
+  "photos": [
+   "Elissa Slotkin",
+   "United States Capitol",
+   ""
+  ],
+  "slides": [
+   "La senadora estadounidense Elissa Slotkin pidió *una pausa en el desarrollo de la IA avanzada* y frenar la venta de chips a China, según publicó en exclusiva la revista Time. Según el Detroit Free Press, también propuso *una nueva agencia reguladora* para la industria.",
+   "Por ahora es un pedido, no una ley. Pero reabre el debate en Estados Unidos sobre *quién regula a la IA* y sobre la venta a China de *los chips que la hacen funcionar*."
+  ],
+  "caption": "⚖️ Una senadora de Estados Unidos pide frenar la IA más avanzada y cortar la venta de chips a China.\n\nLa senadora Elissa Slotkin pidió una pausa en el desarrollo de la inteligencia artificial avanzada y un freno a la venta de chips a China. Según el Detroit Free Press, también propuso crear una nueva agencia que regule a la industria. Time lo publicó en exclusiva.\n\n¿Y esto a mí qué? Por ahora es solo un pedido y no una ley. Si avanzara, podría cambiar las reglas con las que se desarrolla y se vende la IA que usas todos los días.\n\n¿Crees que un gobierno puede pausar el avance de la IA, o las empresas seguirían igual en otros países?\n\nFuente: Time, Detroit Free Press\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "regulacionIA",
+   "ElissaSlotkin",
+   "chipsIA"
+  ],
+  "image_prompts": [
+   "A glowing 3D illustration of a giant pause button made of translucent glass hovering above a futuristic city of server towers, cool blue and violet lighting, dramatic symbolic composition, no text, no people.",
+   "A 3D illustration of a classical government building with columns standing next to a towering stack of glowing data servers, connected by thin light beams, dusk sky, symbolic balance of power, no text, no people.",
+   "A 3D illustration of blank computer chips on a cargo ship conveyor stopped by a glowing red barrier gate at a harbor, soft cinematic lighting, close-up angle, no inscriptions, no text, no people."
+  ],
+  "reel_script": [
+   "Una senadora de Estados Unidos acaba de pedir frenar la inteligencia artificial más avanzada.",
+   "Elissa Slotkin pide *pausar* la IA avanzada. Quiere una agencia nueva que regule la industria. Y frenar la venta de chips a China.",
+   "Todavía no es ley, solo un pedido. Pero si avanza, podría cambiar las *reglas* con las que se desarrolla y se vende la inteligencia artificial."
+  ]
+ },
+ "caption": "⚖️ Una senadora de Estados Unidos pide frenar la IA más avanzada y cortar la venta de chips a China.\n\nLa senadora Elissa Slotkin pidió una pausa en el desarrollo de la inteligencia artificial avanzada y un freno a la venta de chips a China. Según el Detroit Free Press, también propuso crear una nueva agencia que regule a la industria. Time lo publicó en exclusiva.\n\n¿Y esto a mí qué? Por ahora es solo un pedido y no una ley. Si avanzara, podría cambiar las reglas con las que se desarrolla y se vende la IA que usas todos los días.\n\n¿Crees que un gobierno puede pausar el avance de la IA, o las empresas seguirían igual en otros países?\n\nFuente: Time, Detroit Free Press\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: U.S. Senate Photographic Studio / Wikimedia Commons (Public domain)\n📸 Foto: Raydann / Wikimedia Commons (CC BY-SA 4.0)\n🎥 Video: C-SPAN / Wikimedia Commons (Public domain)\n\n#regulacionIA #ElissaSlotkin #chipsIA",
+ "slides": [
+  "posts/20261207-0814/slide_1.jpg",
+  "posts/20261207-0814/slide_2.jpg",
+  "posts/20261207-0814/slide_3.jpg",
+  "posts/20261207-0814/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Slotkin calls for AI pause, new agency to regulate industry",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVRtd0k5NnFrd2JMNVN6NG1qZFRDOVdaMjYyWklCdDV4QnkxU2NrTGRjZnB3RktaOHlHaUE3c0puWVFPaXFpc2RfQ1VReGlBSWxsX0o1R1RKRzU4b01wMFpKMXg4NThHUHJTRzF3RXctZ1R2R3JUTUlFWVAyQW1TMVltX2FKcDBpMHpQWk53M0ZMNXN5bjRDTkJRbTh2SkQxRUd1TlZ1TkhMQmtaWGtIMmtFY1l1aElhUGZDX3VWM0ZWMkJUcUZYRWl6TVY?oc=5",
+   "source": "Detroit Free Press"
+  },
+  {
+   "title": "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNXV0cF9XbldHZ0tCTVk5Zjlnc0J5eVZ6cUIzWWRhUmt2Z0gzRWpkYnB5NXBGYjJZV2JMVlR2cmRDeUNvU0x2YUYzSkJjV19xcjIzYkhraVBaWU5mVzRnaFNyNllKNFNnNGI5ZTlYbWo1X29YbXF0MWViMVRPYTlPdnZkWmNtUGRRMFZPenFFTUQ1V2JvcVZoNEZlOF9ScWd0OXdxVVhXMU1hT1U?oc=5",
+   "source": "Time Magazine"
+  }
+ ]
+}

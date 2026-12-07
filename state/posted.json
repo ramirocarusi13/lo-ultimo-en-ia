@@ -1,35 +1,5 @@
 {
  "links": [
-  "https://www.infobae.com/tecno/2026/11/19/estan-pasando-muchas-cosas-tenemos-que-separarnos-del-ruido-ceo-de-amd-lisa-su-sobre-jensen-huang/",
-  "https://www.xataka.com/empresas-y-economia/nvidia-se-enfrenta-a-nueva-amenaza-destitucion-jensen-huang-perdida-sus-mejores-ingenieros",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFRrWXhLbGJZcHVKYzUycHNKbTdKZUE2clNGYUp5WFFBOTdaWndZbVdDZW0xSTQzUi1EZlRsRElldE00bktXMUFMaG1Sclo4eGdCVnZab1JUbWJwZHQ4cGFSTzgyNkZSZmF0WHAzR0hTa1B3eUQ5cmJRTGRfd1ZBdkFiSzNpU1RDeF8wU0pmbXBqWXYxeFNuaWdmV01QLWk0MWdrclJDV2ZYNVFFN0puWU9B?oc=5",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU21ybUlsOHNXaXhtcDgwZDhSUHZVNVZNaW9ycDJVQThjcHFwc2IwbS1fN3czVHJnMksyZEpadmh6R2gyQU5lWlZOdUVfSzdoUHN5ZVZJMXFNWkZFTE51enRlOU9RVzZjeHpBUHBSSFVhT0R2RHNpRFVZazcxdFM3ctIBhgFBVV95cUxNQmd1aDAzVWFnVmNtRmZfU1k3V1ZvLUNUd2hPWmNoclBMZWh6Q0RDb2d0eTNJRDRNUnZfUm56aGZXVGo4SHc4VlFiT3E4b3lvRUtvMWwzQ2kyZ3pFR1BENjFlLTFvbFJOWi1jdzlxdVFJMFZCTVllNV9CRnQwaDhzcWxVSjExQQ?oc=5",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYUNkUjh5OF9ScndRNHVmbDZoZUEyeXlIR2FSSjNvNUFzZkdvQlpuM1RPVERLQlhJaWJybXI4cUIwZVVjdktwLURUNjlscGkxU1NtWlJGc3JGZ1dOazBIQXZ6bFFmMnktaDRvSTU4N25keHFnTUUyZ054elRFNl9PaDZLa0k0U3k4UThENEdiQWNKXzJEUWc?oc=5",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0gyWjhIVGZYS3A2TDJtbVdaZVJHdlo5Smt3RkhsMHJ2bUh6ZVlOLWE5cDhkV3hXcmFVZFRVTmgxdlJXQ3dLRWREYVljemhSVjkycmlFYzctSW44YlhybXNtOFNyYVVvMEw2bGFNSmFnMEJrd2xWMklDbHJ4RGNRNFVnX1VTNUR0QXA5V1BaRlo3Tmo2eUE3U2lCQko5c21rQVMxOGlB?oc=5",
-  "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
-  "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-  "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-  "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
-  "https://www.wired.com/story/google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents/",
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQUZmWmhITW1GZ1VXdkVVUGQxb2EzRG93ZUV0RFgyREVfWXZUMVhrY2oyWVpvNnhNNkEwOUFnTUlTYW1FOVF6bjFmR3U0WHN2dFh0aEFqMnBUaVgxcEFtdS04WDg?oc=5",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE95ZU9ZRkE3LUNSUWR3V3N3NEt4akgxVmstY3ZDN2I4N3JKQjZfUWotdnB4bjdtbFg0YlpSOEpRVm1PeUtHX2s3bkhHczQ2OGJqdG9VcVdDNDZBMnVuQ0xjQ0JyM19sTXRTTFJJZ1BYN2F4dGdh?oc=5",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjZLandHNDJKcTM5WWhtaGlHQ1lwUGJqVTIwN0JEMlhqcXgybnk0UU1laXJLcURHU0cyTEQ3MGFBMThyM3Qwc202UzVfRkEwRTRNRFpmWnl1cm1VTHJiMndzbEdGR0FRRzQzNmE5WGhRczVpQXg4TXBTRFZqZDQ3LVoyV0toeDd0NVJjWTdKY05UYTZWOGRXM1E3eDNTMDBDUjJRdG9QWQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96Sm1EaVlsMHctNGtBMDBYdVRreWpySVdVS1RhSVZCUzk3enZHQmlIS3lWY2Rmajh2Q3RNZWU2RDEwc3ZEX2tONEpsbEN6RXowZk1ySVdaWXVVR09jX21aelV6UQ?oc=5",
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnI0TW5Ibjd2UTc1Y1V3OU5fbEdCMGZwaF9EWmJHYWVZLUFIakFQNDBtSDZLUVpSOEFOeWp1ZDIxY3lNdzVXakM5ckhsZjdZaE1Sd0dRa0ZBQUxqQ01hQWgydUUzMjRfU3RVaFk4bE1jYUNxX3UtdDVwUW50bnJQa1E3U2RWd3VQcnhrTXhaRHA0UQ?oc=5",
-  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdWlhNlRHaXFxME9adkY0Q2RKOF9TaE5FeHd0c1lXbjZxMFFQaXMybjBnOWhDdm1xRzFmTTlVcmUzXzkyYUlDbWtJQzhsREtOU2xKYmg2M1V5STVxRHhPM0dLVFd2TmxzeVZwa28wRTA3ZGpld2lJd1pCYVYxTWJmYjBvTmJVVmNCNTVHWUpReHJDOEJRMUI4QWFrRGd6X1FxSGN2TTVYMVpIQUI3TWRhT1hMZnViNGo5OV90X2FsRTJTeElHdVZWSkptZkFTMm1HaXpYc3djRGVsX3ltSEZMbWNuams1S0NyZUNJVi15cmRycE9JU01j0gGLAkFVX3lxTFB1NHBlaE5vVVQybDcxdTEzNWZ5V1M4YlVEMDlVTzZBZTFJN1hnSFlHZ0NGSW5YSlpuMXJwMW9UQm9ZMWZrcG91RW43ZzZIY1o5RExJQ3NOT2t2Rkp2MDUtNzBNY01PX20ybFgyS1FjUjhSXzY5N0tNUEFnSTgzaER2cHRXWHJfM1FCTkl1RlhOR01QelR0WVh4b3FMX2UxbFNUR1NWODhZMDdWZnU0S3hnOXVHazJnc1I0TWFuSkl6bVNkbzd5QzY2Xzh6QlgtOFBtdmxCa0NzQ3g5SmlnNlp6a1VnX2NFX2JEcnRJVEFYbDBDTmpqZXA1Y2NuUGZSR05CNlN5OHluTU9GSQ?oc=5",
-  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUkJxOTdFUVk1cVhxcVB4SndWOFpyUnhIZFRfcmY2aFg3QXZJR1RETlpDSTFyWWxDYkpwd3BCOENaaEc0NWVSb01INUFNLThoR1RVck84eGk4ZXFUOWRxMG5sU3ZmYXQxT09RV0xUZUZCV1VmYTZrc00xdnVBOC1jM3c4Q3lzdEFNZjJZVXl6LUIzRHlRa2R3NmE5ak5qMGdvd0xJZ0M4blpONEF0aExlaVhEQV9SbDJiV3RmUURuMGQ5R0VlRnFJaDRGNFBPdWE4bE82SldRMVRjdV8t?oc=5",
-  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHZuYzVGSDJ6R3RqYVVfNlloQzBsMkJkMWZyN3hyamNQUm5EMnFqYkdpRS03OXhWTTZ4ZDVHSVdyOURxZjZIX1Bsa1ZTWktzTUdQeGpBdlRwVmgzeE52RXpiYTg5b19nQVZHTmZpbXMxWmRTT1p2MU42cUNpM2pRX0J1d29zUzVqeHRkNFExd0lEamxESXMtM0FrRFpDYmhlNzFtUk5YSVh2VS01eUg5SnRrYVZnazB1dnNPaFNrb1NYczM3UmgwaGxSSTNLaENkNmF1b3VoU2gyaU9jdDhr?oc=5",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWHAxdG1OaC02TU8xX1NENVo3ZHNBdEhfR2FXT0RaQkd1TC1nUnRkdWhXVlFzMExTMHpvUjZra0RiczR3amZ1ZWJOeWZsRzlaQ0JvN2REaGNhTnRNTkY0WkIxc1Y3UGZKZUl4eWFHbFpCc2RScHZfMHY2bDBXRC1JZmlPMjVjaUtLYTFLMHJxNjFBd3pZcFgtaVYzbHQ1WVNRWks4c0NiTTVvdDR2T1haakNZUFRlVlVSMEx2RTIwYw?oc=5",
-  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTjEyVlZLZE16cmFSX0xzXzA4ZFV1c294OG5SRXlsNUVUazN5MWl4S2g1d1pVaFh4OTlhdE81SEpaXzdDUGVSTmFZWDlkN0RsSGpGelp6bm5IRmg0Z1ZpX3RGWXFvRWRieXRVLW9LXy1yaEhaSHB5Q2hzSmpabC0yTUU5MlBzSGxuUTdqR2gtR2FQaFMxUVl3T1pqejBwSk5wN2hkaEpRTl8xZGVMRXplazVKZFJWcC1HT0ozbTk1eXRDYWxnZGVULTg1WUJzdjZvVHZsTWZLMTJQcTZWeXMzYzRFMmpBcW_SAdcBQVVfeXFMT0htQnRVak5BSVVJWUtnWlNIQjd0dUc2dkttcnJYekJqTG83QW0tdVVjY2ZHRzUwMmpjR1FOdkZWdVJLUWdvRGJJb3BMdERxblYwcVU2bWVXN0FhZGlSQTdYTFJXMXNKcjBfZHhZY0x0cjIyNjRVdzR4UHRMNUgyM1N5M2NidWp0TzJPc25PVFk2VC1VR3pFa3BnS2xlamI1dE0yUkQ5R0RTVFRFQ0hLU3lYT3hna1dlRHhXYzhsTFRveFY3NXY2NTUxUF94OVBZV3dSbEh1NzQ?oc=5",
-  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNWctbzdLbjJxTjRzem9tS2ZOYzZHU2FlSV80OWZEUGdndGR5Z2N6cGl6YmM2ZkQxRVlsLUFXRks3dFd6ZHd1dUpjOG54YURNS3BpU2hGQmd5NlJ3eU1aLUUxOWFzMExhc3ZwREtLcnQ3SlpZNlBpN0hGNHRVc3A3OTRSTUJwM2JRS0t3UTh3aHY3cl9pdUt1eVJuT2E5cEdmbTRaZ0h2VTNsQlVCNlcyOXYwSkF4NUdnbWlvekJuSFBielMxdk5NY1Z4ZERPdTg3M255TmVfQkd6Um1hQXc?oc=5",
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQlVyNkh5d1JTVnVndjdJUGtwV0VZbHlaUGFxRVRBYzdrZzc4eUNjUjgxLU1qRWxVa0l3STAyZjJSNHpCUUZuSHhzWjlCZkJtdjR2amF5U0JKenRpNy1VcDdCeVluLV9mbl9ua1pTdnRJUjJDWGl0TDRldmE1OTVSc2hpZkl5a2Fhc3VHaTBUWW1xQQ?oc=5",
-  "https://www.cnbc.com/2026/11/22/jay-clayton-tech-outages-faa-microsoft-thanksgiving.html",
-  "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbW5FY29SRUlqTFRfNDBDazNBV20tNFZGMUd3U1ktbC16MUlfZFNOVHNUdVR2em9uUWJMRFZmOUNlUGRpbVBYMG9SNXhYVzl0Zlh0SW1DT2ZFQUYzLTdxeWZsMUxXNUlzbW9faVpwTnVnRVctVGNlMWNpUFIxWHQ0ek1EWEdNcjB1X3pScHdIclBJMlAxNjRjZHJaU3BSaHpFVWRVQmVNdTdBTnJUZ1ZOS2hPeG5mVjVNUUhhbmdMOXdRVEcyN2FSMUhqUdIB0AFBVV95cUxNQW9qbTNheFhxM1E1aUVJXzlyZWNmdUhPd1BPYWJzR1I2eGxHYWlnT2I1OEdsbUF3N3FYVk00a3E4bmhDUEdINU84RmdOS1JyeGcxRVI0ZWJJWFNkMlUtZGlLNkliUTNuSU1OVk9TNkQyZEY5V0kwRWQ0WHIycDdkTVJjZXBSNEZEc3M0OFBhcEpLZ0tHb0UzMGV2QjFjSUF2N19YQTFDSUJKaEN2bUFRQi02b01STlVuRHd6Rjg0LWxCYlpWTHp5MHhkcE90Uk5t?oc=5",
-  "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVEc4OUNwX1NDdjFWNEdWajl1N0ZINXhTQTk3NFpSTFUta1JtNDFFZWZJYzJmZG1yQ2ZsOVVDMnJ2c01DYmFjQ2lxTG43Wmx5TWpiNDE5cVJpN0lSTGpJd1d3N3p2TVpUU0RJZUJFNUpwUFF6MEdsR3JsbC1PczNpWHpGVjM0Y0tXa2ZoMjI0Sy03Uk9feExtbGg5V21VWElUamIwLVhDczI2NHd5VTlEVi13bXA2bGhMSk41VGJ0aUg0bDRBVjMtWloyVEJfNlZmcUVUejNjM2JoVk1STzRqZ0JzU3pLaHJWVmxVVElnS1FqOGQtakFOVDhFVVZQSFoyWUtXQ1p30gGUAkFVX3lxTE1mc1BxSmZGVkpNR3Y1MDJUQk52aTBTcjYxR2kxcHYxLTNnb3J6VzNfNzUtaGktcWlDQUExc1ktN25ESHN6UjFWcFZZSW16MzBvcFp5c2RidkNpOFNZTi1vOXZPZTFFTjZsTEpaOXFfbmlmM1RsTUY3Q0xKRi1YRmR0UEtlbUladnM2ZUtDdDR1QkZkUWh2QUR0NTljQ0NEZUJVTjJ6bkE3eHR3S0FvU1c1cy00YXBERVIxQnNOX0pXSy1NSWFndEFXajd4X0I2RDNZZ2tpOWpyQW5WdmdHTHBrTlA0X053SEZraHM0YTUwMTQ3R01qWHRHTUxxVFEyelNVcEw4M0J6TDBJVmFWZzhLNzhxTw?oc=5",
-  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZjJtOHEwUlNPRzRPd2NuQm1qRFlHcXF0ODdHUHBiOW5oOHFHWjZtZk5ySEFIb1QtQmNsdmI1eFZzcUtjS2g1TjVJQ3ZIY2RPREZaVkRPOFV3S1B5NFdDY1VKOU1wTEYyY2dGYnNWRlFjUzBaT05uRlZjNEQ4T2FrYjZwVnU5RHhvd3RncHRBNEkySVZxbENMNjBnYW5aaFNOamxrSnJlZWlvZGF5djZQcENnc1NreUt4NFBWdktHamtmVm1Rel9hRQ?oc=5",
-  "https://news.google.com/rss/articles/CBMitgJBVV95cUxQZWZoUkpNR2lJVGY3R05RbjRscWZNeFBzMHFyVHA0Q3hnVXVCX2xTbGg3cGltSE8wY3lINWhHbEY3T1lRUmprWHJsUE4zTWVpVEI2MGtkTWo0Sm9PQ29Ec1JLSFZUbGxZdURCMXE1UVRZOUM0TjkzV0lsSHNmSWlMWFVveURrVGVnQm1kRHpqYU5JRlhVSDRPYjhCSW9zM3RRMTZNUGQ5cXlxU3J6M1psbHRlRmF6ZTB4R0lLZjg1ZlF5ZmJvSDdLMDhTc0pLVlBxMUE2RmNjWXBJR2N4eDhuT0VsRkZvNUM4TmsycWhyQ1lnUXRXWk1hU2Z2dmFVd1piSml6djhMQ1phek5xcE0tazRYenJsVDBlUVpfT041aUxPaU9LZERfUDM1dTM3dVF6YnhkNTZR0gG7AkFVX3lxTE9MaG9fdm8zYndMRE03bWlIOTFWVy12Ym5jSUlmWlVhNDlfMDlrRXBiUVlfTnZtendMQUY4ZkRpOUZrSF9BdHIwd19yejVLLUVQRzZiNUZkOWV2cEVGSm44OG1UVGltcTlsMnRGRnNiY0Etc2RtdUVYYmEwcVJpcEZFYkdsR0pQRXFpeml2c2NBYTZWMjdhX21STUZlSkd2Y3NIa285OUVaMDFlcC01a2Jzdk1WTWdfNXJNY2lhX2ZBS3gyendlRFJaZERLclotRUJMMVpsOU50OHFkN1cxRWtrekZPTDZtbmJxWXhNTmJYaDQzNVN1YUV1dVE2aHdSZTFZNWVkR1Z1Y0tqTU9hbWE3SzVRV2VhTGJub2lBZzNRQmMxMVpMT2NnbDRleGFEeWxmOXNTczlmRmd2aw?oc=5",
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeXhpd01xVDBQSlFMWUJzZktLSGh3WXZ0b3JfRTdwSEV4Rll0bjlIc3FfM3MwemllQlRidmpiOEpUbHJBQzZ4YU1ZOFNhMmVpMjBWc3RULWppdmxLZVdERHFTLXJHSjU3aTFWcmFrakkzS3VpTDFkSE45Vk1TbmszWUhzcVM?oc=5",
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxORlNPdE9xWncxZ0dJOHNQaWhXVlZ4QWNlRUVEeElvM2p0X3VGZllWN0U5dXRWZDBkc2Y2TkhTTGQyYXNYcU1KR1RINlBaODl5YXhfdG9VVEthN0FWSFZ5Z1VaVTVINGdDWENQMUxBMk5WM0hRNE82aUlwSm82UDR3WWE4dmpybW5RTi1STGJNYUEzaDhqaXBFZQ?oc=5",
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9td2g2MnUxSnlEd2hCb040X2VoRDdHZmxrQWtnd3ZYOVBvUDdodnlOaHN6RTJpekNDZE5DaE9FQ1hNdnV2eUtTSW1xQld5anNTSDV0dlVZQjRERW1HTG9QaTU4bmkwQTFPUGtwSWNlSnUzSUJI?oc=5",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1NFV0Ntczk5N2t4LTB6SXFGb1BrWEZURTh2MDN2QWM5SlRxZGplVU84eHBZdFRMdWJCb183Tkd2WVZSSk0tUFlycjNPR2tiZEFNaWQ5MHlRLTh1bjBBNW54TVZVOF95dHRzZmlVbDJIZVhBaHJuaFRaY3daeWdkQXptT1NZN2xyclZMalJHQldJd2FpdmFNZmZBYkZic3FVRGc?oc=5",
   "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOE1YVDdvTlFBUTJPdzVmSVdLSzFoM25JQXhZVHZmUGdZUzZVa1FUWkRvREVlOXhqSGNpUUFqS2Qwcko1MmxvUDI2clVrWjVmWU1uTVFTZk9jZFhoUmlCbjRuU1NNZ1ZRaFdaNklYMFVUZmFIT2RXeXV1T1FuNkduTTlKYjZaM21lZWZXWllvRmJlREdTdGxMUFNOZ0xQQU9iR1dSaWladXVqMnU4VzhSZmhuaC1IaFc2cVlhdVZVU2RDN3MzaHF0eW0wTDk5eS1nSTFCQVc4Q3BuOE44UTFnYk9NcXFSaWltVzRWZldVbTRNOTFZR3hLS3gtTU05UWlMdHUxdW1BMTVlZ9IBpAJBVV95cUxQWXR6MDVzeDlKRzdZV0dwZFoyRlBjOVpsdlZlNWFfWDdPbkctVHQtX1oxZTBpbFlqdmIydktWNmtGVzRWWlF5OGxJUnEyVE9QRWFoYk1HWE01VWV6OGdRSk1ka3ZBSV9Pb1BXem96SkpyQlpxcDRicmZjVnp5cE1ORktBVUktU2VjblJHSlpyT3FrN0pqRFhnd2wzOEV6akZnVUYxS0w2dERoQnFzZnh4WGJ1Y3EyNWhiSFBJY0JRRHJ3SFVsSE5uQnVyUHd5dVdVNjZlTXVERWNqWWFDLUxVMzY2RzlzWHpoVk5zNlkxX1VMNWktOFVReGo2Z21Qd1ZJTzhwUjZMSnBpYS1rZ1ozZnpSNEpLSFdIX3g4Qlh4b1JuLTRT?oc=5",
@@ -999,7 +969,37 @@
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUVVJWmYxZnN0WXNtaXphOWtUVnZyM1h0UjlSNktBa3VHZTQ5TlR1VjAzMGQ1Tk9hY0tJZzlkVjdiblNXeUx3MGlLczlwTVI4LUpha0ZSc2EzRFBtTnBqbE5lV2lhTXZLSzFZNXJCMUJMSEdEQThHRzZ5eEF0a0l3bDB3YnFGUGQ2dWJKYkxNNVdnU3NkZGVXVkZvZTRUWnhJbmhwbjl1Y2NINmszLWdodkw0WQ?oc=5",
   "https://www.infobae.com/tecno/2026/12/06/que-sigue-para-nvidia-y-jensen-huang-tras-la-audiencia-en-eeuu-y-ser-acusado-de-vender-a-tu-pais/",
   "https://www.infobae.com/america/mundo/2026/12/06/un-inversor-de-anthropic-advirtio-que-la-ia-puede-llevar-a-la-extincion-si-no-se-controla-ningun-gobierno-se-da-cuenta-de-lo-que-viene/",
-  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcmtzOVB5N1hrYmxFcVpSS3V4c0V0Rnp2b1FlNXU1cldrUHdvQUxuc2lCTU41NWgzS25jMXlJa3VCdm1idGs2eU9pVkpaaDcyRnIwdjh1NjdOQWtTdjVFeWdDdVB2aVlCRUJwdFNNcU1LenNrcWdORHAxTUJmNmxybEVlRkVKN1FQaXVLSlF6dUdmd2l0cEZxM09QaXZ3b3JHU2tLSWZtZVdvSWpyMnZuMEFXM1o2SW9kVjNJRllNVTlYbUw5MldvZmI5V1FZNjZNMzY4UndhaEdKZDc3UkHSAeMBQVVfeXFMTWFPU2paam9HNWJjSzlOdnY0cWlwYTFKaVgzVGlqVmI2Ul95T0IxNW1JUlJReGZmVTVvUkQ5dUltN2N3Q1FIb2ROT0RWeWt6MlFQcF9uX2lBeXlmb2kzeGs3UUZmZXJtbk5ZcHRGRGJBQi13VXdJbjNsSkhBdnE1MUVqOVpnblluYmhubmxWZDkydl9HNHdYQVhxMHY1R05BTFB4a3lkUGhQUk5HNG9NajNIVmhMdVVqdE44cGk4YURaZm1YSG83bmhMV0pCb1N6ZlhPbk0yaGlycHd4THhtel94VTA?oc=5"
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcmtzOVB5N1hrYmxFcVpSS3V4c0V0Rnp2b1FlNXU1cldrUHdvQUxuc2lCTU41NWgzS25jMXlJa3VCdm1idGs2eU9pVkpaaDcyRnIwdjh1NjdOQWtTdjVFeWdDdVB2aVlCRUJwdFNNcU1LenNrcWdORHAxTUJmNmxybEVlRkVKN1FQaXVLSlF6dUdmd2l0cEZxM09QaXZ3b3JHU2tLSWZtZVdvSWpyMnZuMEFXM1o2SW9kVjNJRllNVTlYbUw5MldvZmI5V1FZNjZNMzY4UndhaEdKZDc3UkHSAeMBQVVfeXFMTWFPU2paam9HNWJjSzlOdnY0cWlwYTFKaVgzVGlqVmI2Ul95T0IxNW1JUlJReGZmVTVvUkQ5dUltN2N3Q1FIb2ROT0RWeWt6MlFQcF9uX2lBeXlmb2kzeGs3UUZmZXJtbk5ZcHRGRGJBQi13VXdJbjNsSkhBdnE1MUVqOVpnblluYmhubmxWZDkydl9HNHdYQVhxMHY1R05BTFB4a3lkUGhQUk5HNG9NajNIVmhMdVVqdE44cGk4YURaZm1YSG83bmhMV0pCb1N6ZlhPbk0yaGlycHd4THhtel94VTA?oc=5",
+  "https://es.wired.com/articulos/las-mejores-apps-y-juegos-de-la-app-store-del-2026-que-deberias-bajar-ya",
+  "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "https://www.infobae.com/tecno/2026/12/06/oracle-bajo-la-lupa-de-michael-burry-por-que-el-inversor-de-la-gran-apuesta-cree-que-puede-fracasar-con-la-ia/",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRGQ4bEJuNUZDY3JwT1FOSm96aXN1dzd3ejNZLTNEMnBiRFlxSVlLdmNnbGtvWWVFUDdJZlBIMXRENTVwaDNCT0pBRWxuRDREaG9Sb0s0b3dndHBueXV1VXphTHhycUZveWJROGVrQWxwVGtLdTRSOTZlTXhtQUVwNUlXTENLaU5Oa2tVQm5Lb3NlUXFNWWg1c1F5TG5TS1RJZ2J4ZFNGMWVZSmMwMGRzLV9PZw?oc=5",
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM3lTY1pxZzlpVmpLQW1YMWlnVDBkV0YyUHlLMlRzaTNYbmRvVTdkMzNHZVFiM1JhUl8zSU5YSGJFS19RVW5KUkVPbFpheXdJc0t4V0JkSUVSSzlMS3Z3V3Q5bl9lTzE3WWJGcG1aTERpTjE1Q3gwRFpHS2tEeGh5aW4zdXgtSGU0cEJNR0laeUROM3RuRWVPOTJsX0lxVGtuNGFXNmItMEFvNy1NRHRCaV9QVHN2cTdJVkJZMVlqRDhQeVFyUEJIQ01vSVYwRjJxc29uQTBXQ2IxczhnSDJmMw?oc=5",
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeGF4N1hRZmY5QXVZOWdBSGRhT2tFT3RHc0JNN2VzUi12a2wtRE43UWtBcUxwb0Z0WXllVzlfOUVwekdFTkRMTVc0ZmtFMDV4YXhGLXZ1RkpRYzBVTzI5c2k0dm9EeXBQbkJVS2p3R1FzMlpfUTZJRVNnQjBJYW9jSmNtTS12T0hSYUZwb1pWWmE0WExjekpnX1lCd3poNmVRRFZ2d04xSkxpM2JPZzdIYm1BdlNwemV3V2gwMFVIY1hibnVnZkh3ck5nUTR2S2tLMjd5NDNWSUl2c19NUkVDUklsUExEVWVqbnc?oc=5",
+  "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+  "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGdMZnZIVGZoWFVWV1Q3TUhrQzdzUVIyNFFjYzI0ZEMxNHdsR09hblBzZzl0WEZ5dXlQZi04T2hET25zcG1ON1pQUUdhNHBSQWdZbDFLWHlyLUJ4eDAwU1RhdEE4ZmZRSlZFclBYNmFkSTNWN29oMXVYalZsQkphdjNCVVVlLU1GQTZ3aWRWczJSR3dMc0FfOEJYTVhHQjJKRm5reUxuc3RuaFRsaXl1OA?oc=5",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+  "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
+  "https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/",
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ2tvdjRFWHA2LXdUWElSV19WeHFLYU05aVFVdE9KeUxDWGZKWGYyQTN0d0tHZ1dLdzJkeC13eW9tdV9ONk1SMGpaVHRsV3h5N3MybHBjeG1zbEVYdUpVaEN1NjZQa1JRWXRPNWJUYk16bE1zMWdjQ1p0d0I5Rjg4VnRIYmZ1amhLQnNHem84UFBzUVFaZW04U0swY184TnRZZlF1V1pMX1hTN2VTVW96aXlsaE1pZ25nQUtOcFVkQjRTSEdzV29YS25raUx2cWk2N1EwUjJ5ZTNaWUVk0gHcAUFVX3lxTE5na292NEVYcDYtd1RYSVJXX1Z4cUthTTlpUVV0T0p5TENYZkpYZjJBM3R3S0dnV0t3MmR4LXd5b211X042TVIwalpUdGxXeHk3czJscGN4bXNsRVh1SlVoQ3U2NlBrUlFZdE81YlRiTXpsTXMxZ2NDWnR3QjlGODhWdEhiZnVqaEtCc0d6bzhQUHNRUVplbThTSzBjXzhOdFlmUXVXWkxfWFM3ZVNVb3ppeWxoTWlnbmdBS05wVWRCNFNIR3NXb1hLbmtpTHZxaTY3UTBSMnllM1pZRWQ?oc=5",
+  "https://www.infobae.com/tecno/2026/12/06/que-estudiar-en-2027-para-no-ser-reemplazado-por-la-ia-o-un-robot/",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXVmMFF2SHJFMXJtVjMtQVBpX0N5cnJhUTVnZTZwT1cyVmdWLWxjOTdTN05tU0ZwX2JHRTRpVk9pYUI2aXpKTmZzaFlEV2JuRjVNa3J0SUZXejlUaU1zNTNFSFY4dGtiTzFkd0FwODRFOXViNkM3OXc1TnVrNFh1U3pHak5VdnRWUWE0N0tzX1VTeFdyanRMWEdOdmJOeHZnNWozbmRpdzNya3BxQ1E?oc=5",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxORUFjS1N0YkNlcHVPcDFwWnlleFlDVzVRLVF6dkhYTHlsc1N5OTZVWW5Ub1A4OHNnSTVCTm1XZ0RUd0E1UGJCc0xadldFLU1EdkU0NjhHYncteEpLMVdJVVg1VzVGQk9ucE41OVM3R3BoOUk4alNSX3BHQlBwTU4xMDRZMUp1T2FrRDBMVk4zVkl4WUMybHRQWEdKOFA?oc=5",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS1FYSm1weUVNSEFuTDhqVzZ3a1EyYTliT2hLZWx0djJBbjF6dklKV1pPcjFzWXBCOWc2NXNzd2p6WWYyeWROWmdUMXhUWEFuN05oZm9DbUd0cXBpN1hRNWZxYnlaOVBrRmVNSTB0bHlpR1F3aWQxbmxBOFFYZFg4MlNqbzQtQkRVQnpWQVkyVjJiOEhPQVRsWG4xd0VoYVBVd1NyRVBtTTNhUjRxU0M3T004MHFodw?oc=5",
+  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZE5RUUppME5EZG5PRnVTbGtYaHB0elEtOGVpNExpX1otdGVyS1RrQVBLalZYR1pBc3FWbkNvRjk2cDN5eVU0QUJ3Mi0yamdsYWtlckJDcXlSOGxlNlEtS2dDbDBzeWRwQnRnX1F4cVpKcXlxN05icko5Y3ZuUXM4dHVZWGQtMTQ2LTlDbkxfUUY3N01lUmpMQmRhdXI3RktXd3FkMmhJYm1FWFZDbzhVcjNsb285WmZTZFhXbndzZVJWRlQ4aElwc3Utcks4R2NsOVpNc3Q1V0lvNG1sUkdOV2FZWnNKNVRRVjU3OWxlY9IB_gFBVV95cUxQMXEwMlJsNmM3U0VIazNpSm56SF9ZU2paT3JIZExlSmxuMWpDaUpLRFU5UkZSWTNac3dabVZqY0ZNaktLZHBkdzJNUmU1UW96VEZEVHFiWmpoajI1RHhOSEJDSnFGZi02cGh3X01DVU5FU3lkcjZpM05feHJReGc1enBnemRHT0xVazVVV1N6RGl4NV9JSzlwSjlSZzR5V2R6a19wazdUazJZZDV2SU1CTDB4ancyUjJnRUtiZkhIclRieHFHNl9FSEFwZkZSeVNGOEVhNXM2dkFwZ0xOdFBFQmFfdEYyNG1DTFAyekdJeXdMNS1NQVd1SURNWm1lZw?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzlBVUdJLVVna2NkQllPTDlDX0VQd2ZFR3d6MDEyOElPTkRGTzlURE9LTS1KUFVMd1c4QVMzSEpIRzdHTENPeV9oTU5pdDZGZGNTc2ZJM0tmYkstRVRpUm5vQkFISTZzUXZaVGRNaUlPWnBvOEsxOW5UQ3JhbkNkRm5CMmdGWlo2VFdqcXN6TmJPNlBLamxSSjlIWlFlei1UNlo2SDQ2cldLTzV5NldV?oc=5",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcXJmQm5RNXVfTHBtM1F4N0E3VmRXS1NRaFNkVi1yRVBjMDhSRjdESXA0NWhtdV9TS3ppcUNHdkJEVmloTHJDcy1sM3M3dVk1LXpKcjNoMDJ0bDNNcy05NTJBaU1mX1JRU0c3TW5mLVM3a3NUbXl1cUNybjFTUUZ6YVp5dXlfaG5rZWhnMTZmczY1MDFqbDlqMEQ0VEw3d2dHTmdOcGFHRXktcWJKd2xPU0VMa1JEMTVUbWxBU0tCenU0RzY4R3NYcFhKdjNpQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV3pXa2RjbEdDOVFNMEpnYldhTS1rbVQ2WWVDNXFrT3BtTkFtZGdTci1vVWREY3A2STdlbWFPLXE1enNZWjFxRFpRUTNGM1ljR2N2Tk84NGFpQ3hiYU40XzdnNDR2NXA5R3N4RVZrQjZSZEptaUZXS1hYa21Wa2szQjZLRkk1TTIxem1SNUZ0dW1oUU1JNkw3VGc3MXZrRGxfS3BJbGN5SjJHUVNmNHZxZlFrZEdBSjNDaC1MNm5iOGNxTV9RWXZQVUZ4R0dWSnpEVG9XUXVieG5KNUl5S1c4?oc=5",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNEUtTEw4TV9rZERsdjFKN1BhODlsUHZhZjhtWUg3Ykg4eVN3MG1tcWlKY0NKSUFNZXpGTG5zcXhnM0VWMzJVRXl0dmgxYjB3bGlJNlM1T1BBRkdOSUdNdUFvMDFKQmFQTUZiU0NraTZWOTRvSVJoZGlNeEU0TThpelpUNmhSUDdQR2JGZG44OUE4dnVQSDVmaG9KM0R6VWhua2l5RGdacFJPNzBHSlp6a0p1T2NPZkM3dVVTMmtRRzNiQWRwLUNvdUxoRVpWWXBxUHc?oc=5",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWllsM2VYdk5nNWM4S05wUGljbDRnQ2VoTmdvamZuSVhwdExmTVI1dDBUUXR5WHhLbnJSeVhHQ2NoNG9wZ3JETnMyMTItWGV6OEYtaXhjR0RMTmtHRmMzLXV2SlVlOWZ3NlpJM2xhU256YjIxRmRxYzlOR19ia2hhaVJxSXgzQTZYRXRzQ19DRW5UTG5ybVh0Vjg1RVl0ZzBYdlhPMVpMNkRyMXVuUkxnU2NlcjRTdE1O?oc=5",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2tTMjY5N2E0MV9wWlBtRUhoZ2VFUlllV2FRNHotS1FVZnNuNi1nTE1Fd0J3cnczSzlXNnUwNER1TzNjTm9jUTRVcXRmRXZnSzZlc2xXQm81Q0Y0RTVtNTNOOE5SZ1FBa2dRSUEzQ2ZiNTM0ZUtERzZOR2EwRWVhS2picGsxb1hYTHYydkNOc1ZmejRvTUpXV3ExTEpsdzZuN3ZQRXN0TVFWZ05JLXc4?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGRrQXp5TUhEYUpibGhjN0RPNXJ1Q1o0YS1KbWpVQ3oxM0lVamIyUU02RkJYdTRUaEpWSk1VZWgxR29aS0ZYTGFIcHZmd1dlSEtFbEhxb1ktZlRXTHBWak1pSjBwcFJ1RnJxNmdIYzJvVDVKM3pJSkkzUDZmVTBoZW4teWxFcmZSWWlkSkowYnhaY0NoRlJ5clRuOFVtWFNQNWs4bzZQcjEzbU1JUmdDbDdJa3g0VjdNWHA3Z2prQzM2WXNUMHUxNQ?oc=5",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Cbjg1OHc5YThJcFVVNmNHOUtwcXkwdllSemVyeEZtMWFIYy14VUZIdEo4ME5FTWpfNVR0S18yMDBacV95NVJEc0EybUYycFBEZk9OX3FtQ2tyeFBpZGZYOHNxV1FjZERxNk5nZUh6VHhLYVdxaTlR?oc=5",
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVRtd0k5NnFrd2JMNVN6NG1qZFRDOVdaMjYyWklCdDV4QnkxU2NrTGRjZnB3RktaOHlHaUE3c0puWVFPaXFpc2RfQ1VReGlBSWxsX0o1R1RKRzU4b01wMFpKMXg4NThHUHJTRzF3RXctZ1R2R3JUTUlFWVAyQW1TMVltX2FKcDBpMHpQWk53M0ZMNXN5bjRDTkJRbTh2SkQxRUd1TlZ1TkhMQmtaWGtIMmtFY1l1aElhUGZDX3VWM0ZWMkJUcUZYRWl6TVY?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNXV0cF9XbldHZ0tCTVk5Zjlnc0J5eVZ6cUIzWWRhUmt2Z0gzRWpkYnB5NXBGYjJZV2JMVlR2cmRDeUNvU0x2YUYzSkJjV19xcjIzYkhraVBaWU5mVzRnaFNyNllKNFNnNGI5ZTlYbWo1X29YbXF0MWViMVRPYTlPdnZkWmNtUGRRMFZPenFFTUQ1V2JvcVZoNEZlOF9ScWd0OXdxVVhXMU1hT1U?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1583,7 +1583,22 @@
   "La UBA investiga cómo supervisar sistemas de IA más inteligentes que los humanos",
   "“Políticos buscando titulares”: Elon Musk criticó el interrogatorio del Senado a Jensen Huang de Nvidia",
   "Nvidia, bajo presión: Huang y el escándalo que sacude a EE.UU.",
-  "Un inversor de Anthropic advirtió que la IA puede llevar a la extinción si no se controla: “Ningún gobierno se da cuenta de lo que viene”"
+  "Un inversor de Anthropic advirtió que la IA puede llevar a la extinción si no se controla: “Ningún gobierno se da cuenta de lo que viene”",
+  "Las mejores apps y juegos de la App Store del 2026 que deberías bajar ya",
+  "Oracle bajo la lupa de Michael Burry: por qué el inversor de ‘La gran apuesta’ cree que puede fracasar con la IA",
+  "Semifinal del Torneo Clausura 2026: quién ganará entre River e Independiente, según la inteligencia artificial",
+  "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+  "NSA Mulls Curbs on AI-Powered Cryptography Work, Reuters Says",
+  "The downsides of switching from Fitbit to Apple Watch",
+  "Qué estudiar en 2027: las carreras y habilidades con mayor proyección frente al avance de la inteligencia artificial",
+  "Una investigación de la UBA evaluó debates entre inteligencias artificiales",
+  "La Inteligencia Artificial pone en jaque la figura del escritor, advierte Éric Sadin",
+  "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+  "Inteligencia artificial y datos empresariales: claves para decidir mejor en 2027",
+  "Advierten que la base tecnológica del país necesita capacidades propias para desarrollar IA - FM del Sol",
+  "Anthropic CEO says US should only pause AI development if China joins",
+  "El pesimismo sobre la inteligencia artificial empaña las bolsas asiáticas",
+  "Slotkin calls for AI pause, new agency to regulate industry"
  ],
  "history": [
   {
@@ -5070,6 +5085,96 @@
   {
    "title": "Un inversor de Anthropic advirtió que la IA puede llevar a la extinción si no se controla: “Ningún gobierno se da cuenta de lo que viene”",
    "at": 1796583852,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Las mejores apps y juegos de la App Store del 2026 que deberías bajar ya",
+   "at": 1796586908,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Oracle bajo la lupa de Michael Burry: por qué el inversor de ‘La gran apuesta’ cree que puede fracasar con la IA",
+   "at": 1796586914,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Semifinal del Torneo Clausura 2026: quién ganará entre River e Independiente, según la inteligencia artificial",
+   "at": 1796589303,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "at": 1796590503,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "NSA Mulls Curbs on AI-Powered Cryptography Work, Reuters Says",
+   "at": 1796590512,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "The downsides of switching from Fitbit to Apple Watch",
+   "at": 1796592905,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Qué estudiar en 2027: las carreras y habilidades con mayor proyección frente al avance de la inteligencia artificial",
+   "at": 1796600106,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Una investigación de la UBA evaluó debates entre inteligencias artificiales",
+   "at": 1796601315,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "La Inteligencia Artificial pone en jaque la figura del escritor, advierte Éric Sadin",
+   "at": 1796601904,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+   "at": 1796608520,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Inteligencia artificial y datos empresariales: claves para decidir mejor en 2027",
+   "at": 1796632515,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Advierten que la base tecnológica del país necesita capacidades propias para desarrollar IA - FM del Sol",
+   "at": 1796634312,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Anthropic CEO says US should only pause AI development if China joins",
+   "at": 1796637926,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "El pesimismo sobre la inteligencia artificial empaña las bolsas asiáticas",
+   "at": 1796641515,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Slotkin calls for AI pause, new agency to regulate industry",
+   "at": 1796642686,
    "permalink": null,
    "kind": "post"
   }
