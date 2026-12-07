@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9td2g2MnUxSnlEd2hCb040X2VoRDdHZmxrQWtnd3ZYOVBvUDdodnlOaHN6RTJpekNDZE5DaE9FQ1hNdnV2eUtTSW1xQld5anNTSDV0dlVZQjRERW1HTG9QaTU4bmkwQTFPUGtwSWNlSnUzSUJI?oc=5",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1NFV0Ntczk5N2t4LTB6SXFGb1BrWEZURTh2MDN2QWM5SlRxZGplVU84eHBZdFRMdWJCb183Tkd2WVZSSk0tUFlycjNPR2tiZEFNaWQ5MHlRLTh1bjBBNW54TVZVOF95dHRzZmlVbDJIZVhBaHJuaFRaY3daeWdkQXptT1NZN2xyclZMalJHQldJd2FpdmFNZmZBYkZic3FVRGc?oc=5",
-  "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOE1YVDdvTlFBUTJPdzVmSVdLSzFoM25JQXhZVHZmUGdZUzZVa1FUWkRvREVlOXhqSGNpUUFqS2Qwcko1MmxvUDI2clVrWjVmWU1uTVFTZk9jZFhoUmlCbjRuU1NNZ1ZRaFdaNklYMFVUZmFIT2RXeXV1T1FuNkduTTlKYjZaM21lZWZXWllvRmJlREdTdGxMUFNOZ0xQQU9iR1dSaWladXVqMnU4VzhSZmhuaC1IaFc2cVlhdVZVU2RDN3MzaHF0eW0wTDk5eS1nSTFCQVc4Q3BuOE44UTFnYk9NcXFSaWltVzRWZldVbTRNOTFZR3hLS3gtTU05UWlMdHUxdW1BMTVlZ9IBpAJBVV95cUxQWXR6MDVzeDlKRzdZV0dwZFoyRlBjOVpsdlZlNWFfWDdPbkctVHQtX1oxZTBpbFlqdmIydktWNmtGVzRWWlF5OGxJUnEyVE9QRWFoYk1HWE01VWV6OGdRSk1ka3ZBSV9Pb1BXem96SkpyQlpxcDRicmZjVnp5cE1ORktBVUktU2VjblJHSlpyT3FrN0pqRFhnd2wzOEV6akZnVUYxS0w2dERoQnFzZnh4WGJ1Y3EyNWhiSFBJY0JRRHJ3SFVsSE5uQnVyUHd5dVdVNjZlTXVERWNqWWFDLUxVMzY2RzlzWHpoVk5zNlkxX1VMNWktOFVReGo2Z21Qd1ZJTzhwUjZMSnBpYS1rZ1ozZnpSNEpLSFdIX3g4Qlh4b1JuLTRT?oc=5",
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zMTRJOHBzaG5hWUZKN1lTdDZZYi1DM3JBWkd5VG11ZEZVX0prcncwR0prRDJSLXE3NG5oUGRuN2ZSdmZTQ1lWTHE2cVlVdnJ3WHExeTg5TnI0TjVSVWowNXRJYU1JRVZrUE9VZ2JCSW5qaVpnVURJ?oc=5",
-  "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZdEhfTmNpZ1BYSFY4RUJ3ay1faURYM0o2Zi1ZR3ZzRjhFU2w5cktjenVnNEppaEFyaUgwb2pmMGcxLXBtMDl3MjIwQWc4M19YZXFVZUdXa3hXdkZEU1VMNFJtQ3NiNm51ZUNCV25DLXVTUXEyOEE?oc=5",
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1JnMEhXZi1IVjZ1SmxTWE5RWThOVFJSLTAxcV9mQ3NWVUYyNm5UNjVaTkhHZDduNnVDclZJWWd4Vi1KOElBS1lrSExJSFVCZGtyWEdMRnpSLW9kZ3hQa2pfMUoyTUJqaWlYSDRyaEdjdlZ2RTlVQk5FS3JkU0czdw?oc=5",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZklrV0VpTVZhVlN2bWFING1HakdRdHNPaHBMNFA0Z29MSWI3N3lhRnVGeGVlUWZScGQzMm1GeVE5cnZPQ3RvUjI1MUVQbE5kWDctNFVFdWRYamJEdXlQRDBnSi1EblUzc3gxMDZCcklOcFNVby1mWFRweXFNWmh1WEdEcmxFUV9UM3RMSC13bkZ2dG1LbDQ0SFJOV05QV0JKM1VaZzdDTnVQR0NM?oc=5",
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWJXX3o4TE5oMlNwQnZrSWE1QzVEYlcwOG9va3ZUcFM0dERlbDZtSmNzZjRBc0tRWm5LRjJfZWt3R19pOG9LTXhsY3RleklFb0FEX0drZmEyQXBKSEllb2NaUWxFZUlXTnRpeE92MFJTM1BmYkZGbFhfVmV5S1FSVEpfUmJKRnRDT3pMc2liMA?oc=5",
@@ -999,7 +993,13 @@
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGRrQXp5TUhEYUpibGhjN0RPNXJ1Q1o0YS1KbWpVQ3oxM0lVamIyUU02RkJYdTRUaEpWSk1VZWgxR29aS0ZYTGFIcHZmd1dlSEtFbEhxb1ktZlRXTHBWak1pSjBwcFJ1RnJxNmdIYzJvVDVKM3pJSkkzUDZmVTBoZW4teWxFcmZSWWlkSkowYnhaY0NoRlJ5clRuOFVtWFNQNWs4bzZQcjEzbU1JUmdDbDdJa3g0VjdNWHA3Z2prQzM2WXNUMHUxNQ?oc=5",
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Cbjg1OHc5YThJcFVVNmNHOUtwcXkwdllSemVyeEZtMWFIYy14VUZIdEo4ME5FTWpfNVR0S18yMDBacV95NVJEc0EybUYycFBEZk9OX3FtQ2tyeFBpZGZYOHNxV1FjZERxNk5nZUh6VHhLYVdxaTlR?oc=5",
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVRtd0k5NnFrd2JMNVN6NG1qZFRDOVdaMjYyWklCdDV4QnkxU2NrTGRjZnB3RktaOHlHaUE3c0puWVFPaXFpc2RfQ1VReGlBSWxsX0o1R1RKRzU4b01wMFpKMXg4NThHUHJTRzF3RXctZ1R2R3JUTUlFWVAyQW1TMVltX2FKcDBpMHpQWk53M0ZMNXN5bjRDTkJRbTh2SkQxRUd1TlZ1TkhMQmtaWGtIMmtFY1l1aElhUGZDX3VWM0ZWMkJUcUZYRWl6TVY?oc=5",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNXV0cF9XbldHZ0tCTVk5Zjlnc0J5eVZ6cUIzWWRhUmt2Z0gzRWpkYnB5NXBGYjJZV2JMVlR2cmRDeUNvU0x2YUYzSkJjV19xcjIzYkhraVBaWU5mVzRnaFNyNllKNFNnNGI5ZTlYbWo1X29YbXF0MWViMVRPYTlPdnZkWmNtUGRRMFZPenFFTUQ1V2JvcVZoNEZlOF9ScWd0OXdxVVhXMU1hT1U?oc=5"
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNXV0cF9XbldHZ0tCTVk5Zjlnc0J5eVZ6cUIzWWRhUmt2Z0gzRWpkYnB5NXBGYjJZV2JMVlR2cmRDeUNvU0x2YUYzSkJjV19xcjIzYkhraVBaWU5mVzRnaFNyNllKNFNnNGI5ZTlYbWo1X29YbXF0MWViMVRPYTlPdnZkWmNtUGRRMFZPenFFTUQ1V2JvcVZoNEZlOF9ScWd0OXdxVVhXMU1hT1U?oc=5",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbkFNc3luZjZTV2lza3BWaUZPOTVVVVIzOVhnSUtvMnhRbWpEbEVieWJyaGk1d3hKU19ieWc2NkVNUzNYbHVOa1dsRkJzeUtzOUs2RXM0bjRsTGQ5VlhfazQ3TDBHbkl5aDJUUzVBbG1DdTNDTzlXVFZvMXlZcnJZdkJFdmN4ZTcwQjhUcjVsWm5MeVpTUTVrVWsyanVTTXdQb0VNcjhyU3FTQ3p3WVFfeVZOYm8xQ0l4bWc?oc=5",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWdiSmZrZVZEbmRfUC04OEtfbFBJVGtNcEVjcnkza1hTOF9RbzB0eVRHZXhST2NvQjl1dXFWZ0lmZEFZWGN1WGZRaGVzZTVIeVNrYzR1TWJCT21rN0pXNmRRRW1DQVFMWDgxVjBkUmw2aDYta2ZXZGgxVzdncXdfVDE2NzNCMmFX?oc=5",
+  "https://www.infobae.com/tecno/2026/12/07/apple-habria-debatido-internamente-crear-una-app-store-para-agentes-de-ia/",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2RvajRsNXJmRVFuc2lGYUktVjJkUmZ3TDk3V2FpWVQ1amFEUDlsQms3Vnl1Yjhub29JbXc0YUFfaXVfV0g2UFpqUmVaSk1QQUs4LUNXZDY4OGRZRlZiYVZmRnFIM3NCS0VXdlQwZVBDWXAyeXlzM2tYY05fSW1yU1A4dnZYNkJIbkpwOFYxS2tfejVoaFhNdFB5S3Vuc3p5LTBnUG9ESUNfdk9iYVdCeEFfV3YteW8?oc=5",
+  "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+  "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1598,7 +1598,10 @@
   "Advierten que la base tecnológica del país necesita capacidades propias para desarrollar IA - FM del Sol",
   "Anthropic CEO says US should only pause AI development if China joins",
   "El pesimismo sobre la inteligencia artificial empaña las bolsas asiáticas",
-  "Slotkin calls for AI pause, new agency to regulate industry"
+  "Slotkin calls for AI pause, new agency to regulate industry",
+  "AI can design drug candidates, but physics could help select them",
+  "Apple habría debatido internamente crear una App Store para agentes de IA",
+  "Tesla and SpaceX Abandon Merger Talks"
  ],
  "history": [
   {
@@ -5175,6 +5178,24 @@
   {
    "title": "Slotkin calls for AI pause, new agency to regulate industry",
    "at": 1796642686,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "AI can design drug candidates, but physics could help select them",
+   "at": 1796645709,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Apple habría debatido internamente crear una App Store para agentes de IA",
+   "at": 1796645715,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Tesla and SpaceX Abandon Merger Talks",
+   "at": 1796646550,
    "permalink": null,
    "kind": "post"
   }

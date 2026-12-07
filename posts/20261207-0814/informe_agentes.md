@@ -13,3 +13,14 @@ Sacar "el debate crece" y predicciones sobre el celular; reel_script[2] en condi
 Gancho "acaba de pedir frenar…", escena 2 en 3 oraciones cortas. Aplicado (escena 3 con la versión del revisor legal).
 ## cazador-videos (sonnet) — 1 clip
 Elissa Slotkin, C-SPAN vía Wikimedia Commons (dominio público), desde s 5. YouTube CC no se pudo revisar (yt-dlp se colgó). Sin video original con derechos.
+## productor (sonnet) — FORMATO: CARRUSEL
+Noticia de regulación (un pedido, no ley); el único clip (audiencia C-SPAN sobre ciberseguridad) no muestra nada de lo que dice la voz. Pidió noclip.
+## director-arte (sonnet) — OK — 9/10
+Foto oficial de Slotkin nítida y sin terceros; Capitolio en slide 2; ilustración 3D de chips sin texto en slide 3.
+## editor-video (sonnet) — OK — 7/10
+Reel correcto pero un solo plano repetido y la etiqueta tapaba el rótulo de C-SPAN.
+
+## Decisión del jefe de redacción
+- Cambios aplicados: los del verificador y del revisor legal (obligatorios), titular/caption/hashtags del editor de estilo, gancho y escena 2 del guionista.
+- Formato: CARRUSEL. Se sacó el clip (noclip) y se rearmó con build para que el caption no lleve crédito de video.
+- Etiqueta de IA: no (fotos reales de Wikimedia + ilustración 3D no realista).
