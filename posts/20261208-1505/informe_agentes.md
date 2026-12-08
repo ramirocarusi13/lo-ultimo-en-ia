@@ -8,3 +8,7 @@
 - **cazador-videos**: sin clips con licencia libre (Commons/YouTube CC/NASA). Va como carrusel; no se agrega línea de video oficial porque no se verificó.
 
 Cambios aplicados: titular sin 'todo' (4 palabras resaltadas), pausa del *lanzamiento* por costo y calidad, disponibilidad gradual (5 países según The Verge), 'publicaciones' en vez de 'posts', gancho del Reel del guionista, caption recortado.
+- **director-arte** (OK, 8/10): 3 ilustraciones 3D generadas, sin terceros ni logos; detalles menores opcionales (esfera slide 2, pantalla slide 3).
+- **productor**: FORMATO CARRUSEL (sin clips reales, no hay Reel).
+
+**Veredicto del jefe de redacción:** listo para revisar como carrusel. Confianza alta (anuncio oficial + 2 medios). Etiqueta de IA: no (ilustraciones 3D, no fotos realistas). editor-video no se lanzó porque no hay reel.mp4.

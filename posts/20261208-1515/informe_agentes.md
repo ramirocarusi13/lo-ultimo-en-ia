@@ -18,3 +18,8 @@
 
 ## Cazador de videos (sonnet) — sin clips
 - No hay video con licencia libre de Cora (solo tutoriales de terceros). Va como carrusel, sin Reel. No se agrega línea de video oficial (no verificado).
+
+## Productor (sonnet) — FORMATO: CARRUSEL (no hay clips de video real)
+
+## Director de arte (sonnet) — CAMBIOS, 4/10 (1er armado)
+- Slides 1-3 salieron sin imagen: ComfyUI se apagó a mitad de la generación porque otro armado en paralelo (run-1508) terminó y lo cerró. Se repitió el paso 4 una vez.
