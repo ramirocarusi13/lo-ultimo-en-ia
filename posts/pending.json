@@ -1,43 +1,43 @@
 {
- "id": "20261208-1505",
+ "id": "20261208-1515",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "CANVA LANZA *CORA*: UNA IA QUE *DISEÑA POR TI*",
+  "headline": "CANVA LANZA *CORA*, AGENTE DE IA QUE ARMA PRESENTACIONES, *WEBS Y VIDEOS*",
   "badge": "Canva",
   "photos": [
-   "Canva office",
-   "Canva app",
-   "Canva headquarters"
+   "Canva headquarters Sydney",
+   "",
+   ""
   ],
   "slides": [
-   "Canva presentó *Cora*, un agente de inteligencia artificial que crea presentaciones, documentos, hojas de cálculo, sitios web, videos y publicaciones para redes con una sola conversación. Todo queda *editable*: puedes cambiar colores, fuentes y gráficos tú mismo.",
-   "Cora reemplaza al asistente de IA cuyo lanzamiento Canva había pausado por su costo y calidad. Según la empresa, cuesta *más de 90% menos* de operar, sigue instrucciones de varios pasos y *trabaja aunque cierres la laptop*. Llega al plan gratis, de forma gradual."
+   "Canva presentó *Cora*, un agente de inteligencia artificial que crea presentaciones, documentos, hojas de cálculo, sitios web, posts y videos a partir de una conversación. Todo sale editable, acepta instrucciones de varios pasos y *sigue trabajando aunque cierres la computadora*.",
+   "Cora reemplaza al asistente que Canva lanzó en abril y *pausó por costos y calidad*. Según la empresa, operarlo cuesta *más de 90% menos*. Además, Canva paga a los creadores cuando Cora usa sus plantillas, y quien no quiera IA puede desactivarla."
   ],
-  "caption": "🎨 Canva lanzó Cora, un agente de IA que arma diseños completos por ti dentro de toda la plataforma.\n\nCon una sola conversación, Cora crea presentaciones, documentos, hojas de cálculo, sitios web, videos y publicaciones para redes. Puede recibir varias tareas a la vez y seguir trabajando aunque cierres la laptop. Reemplaza al asistente de IA cuyo lanzamiento Canva pausó este año por su costo y calidad: según la empresa, Cora cuesta más de 90% menos de operar.\n\n¿Y esto a ti qué? Puedes pedirle un diseño entero y después retocarlo a mano. Llega también al plan gratis, de forma gradual; según The Verge, primero en EE. UU., Canadá, Reino Unido, Australia y Nueva Zelanda.\n\n¿Le dejarías a Cora tus presentaciones del trabajo o seguirías diseñando a mano?\n\nFuente: The Verge, 9to5Mac\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🎨 Canva lanzó Cora, un agente de IA que arma presentaciones, sitios web, posts y videos a partir de una sola conversación.\n\nCora reemplaza a los más de doce agentes especializados de Canva AI 2.0, el asistente que la empresa lanzó en abril y luego pausó por costos y calidad. Según Canva, el nuevo agente cuesta más de 90% menos de operar. Puede tomar información de Gmail, Slack o Notion, seguir instrucciones de varios pasos y continuar trabajando aunque cierres la computadora.\n\n¿Y esto a mí qué? Aunque no sepas diseñar, puedes pedirle un póster o una presentación y después editar cada color, letra o imagen a mano. Llega también al plan gratis, de forma gradual en las próximas semanas.\n\n¿Le dejarías a una IA armar tu próxima presentación del trabajo o la escuela?\n\nFuente: The Verge, 9to5Mac.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
    "Canva",
-   "Cora",
-   "agentesIA"
+   "AgentesIA",
+   "DiseñoConIA"
   ],
   "image_prompts": [
-   "A glowing 3D robotic hand arranging colorful floating design cards, shapes and color swatches above a sleek laptop on a desk, soft purple and teal studio lighting, clean modern 3D illustration, no text",
-   "Isometric 3D illustration of a single friendly abstract AI orb connected by light beams to floating blank presentation slides, a website wireframe, a spreadsheet grid and a video frame, pastel colors, no letters or text",
-   "A closed laptop on a night desk while a small cloud above it keeps assembling colorful abstract design layouts with tiny gears and sparkles, cozy blue and violet lighting, stylized 3D render, no text or logos"
+   "A glossy 3D illustration of a floating creative workspace where a friendly abstract robotic arm arranges colorful blank cards, shapes and color swatches into a poster layout, soft purple and teal lighting, clean studio background, no text.",
+   "Isometric 3D scene of several blank screens of different sizes, a laptop, a tablet and a phone, connected by glowing lines to a central luminous orb, each screen showing abstract colorful shapes without any letters, pastel gradient background.",
+   "A closed laptop on a desk at night while small glowing paper-like design pieces keep assembling themselves above it into a presentation stack, cozy warm light, 3D render, playful and minimal, no text or symbols."
   ],
   "reel_script": [
-   "Canva acaba de lanzar una IA que sigue diseñando aunque cierres la laptop.",
-   "Se llama *Cora*. Con una sola conversación crea presentaciones, sitios web, videos y publicaciones, todo editable. Y según Canva, cuesta *más de 90 por ciento* menos de operar que su asistente anterior.",
-   "Llega también al plan *gratis*, de a poco y por países. Pronto podrías pedirle un diseño entero y *editarlo* a tu gusto."
+   "Tu computadora está cerrada y esta IA de Canva sigue diseñando por ti.",
+   "Se llama *Cora*. Reemplaza al asistente que Canva lanzó en abril y pausó por costos y calidad. Crea presentaciones, webs y videos. Según Canva, cuesta más de 90 por ciento menos.",
+   "Llega también al *plan gratis*, de a poco. Puedes pedirle un póster y editar cada color o letra. La pregunta ahora es cuánto le dejarás hacer."
   ]
  },
- "caption": "🎨 Canva lanzó Cora, un agente de IA que arma diseños completos por ti dentro de toda la plataforma.\n\nCon una sola conversación, Cora crea presentaciones, documentos, hojas de cálculo, sitios web, videos y publicaciones para redes. Puede recibir varias tareas a la vez y seguir trabajando aunque cierres la laptop. Reemplaza al asistente de IA cuyo lanzamiento Canva pausó este año por su costo y calidad: según la empresa, Cora cuesta más de 90% menos de operar.\n\n¿Y esto a ti qué? Puedes pedirle un diseño entero y después retocarlo a mano. Llega también al plan gratis, de forma gradual; según The Verge, primero en EE. UU., Canadá, Reino Unido, Australia y Nueva Zelanda.\n\n¿Le dejarías a Cora tus presentaciones del trabajo o seguirías diseñando a mano?\n\nFuente: The Verge, 9to5Mac\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#Canva #Cora #agentesIA",
+ "caption": "🎨 Canva lanzó Cora, un agente de IA que arma presentaciones, sitios web, posts y videos a partir de una sola conversación.\n\nCora reemplaza a los más de doce agentes especializados de Canva AI 2.0, el asistente que la empresa lanzó en abril y luego pausó por costos y calidad. Según Canva, el nuevo agente cuesta más de 90% menos de operar. Puede tomar información de Gmail, Slack o Notion, seguir instrucciones de varios pasos y continuar trabajando aunque cierres la computadora.\n\n¿Y esto a mí qué? Aunque no sepas diseñar, puedes pedirle un póster o una presentación y después editar cada color, letra o imagen a mano. Llega también al plan gratis, de forma gradual en las próximas semanas.\n\n¿Le dejarías a una IA armar tu próxima presentación del trabajo o la escuela?\n\nFuente: The Verge, 9to5Mac.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#Canva #AgentesIA #DiseñoConIA",
  "slides": [
-  "posts/20261208-1505/slide_1.jpg",
-  "posts/20261208-1505/slide_2.jpg",
-  "posts/20261208-1505/slide_3.jpg",
-  "posts/20261208-1505/slide_4.jpg"
+  "posts/20261208-1515/slide_1.jpg",
+  "posts/20261208-1515/slide_2.jpg",
+  "posts/20261208-1515/slide_3.jpg",
+  "posts/20261208-1515/slide_4.jpg"
  ],
  "sources": [
   {
