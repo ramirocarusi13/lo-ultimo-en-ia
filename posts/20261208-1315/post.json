@@ -1,0 +1,54 @@
+{
+ "id": "20261208-1315",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "NOTHING LANZA AURICULARES QUE *GRABAN Y RESUMEN* TUS REUNIONES *CON IA*",
+  "badge": "Nothing",
+  "photos": [
+   "Nothing Ear",
+   "",
+   ""
+  ],
+  "slides": [
+   "Nothing presentó los *Ear (note)*, auriculares de 199 dólares cuyo estuche funciona como grabadora. Con un botón rojo graba reuniones en persona o llamadas, y la app Essential guarda el audio, *la transcripción y un resumen* de todo lo grabado.",
+   "Según The Verge, las grabadoras de reuniones son de los pocos aparatos de IA que ya funcionan, y Nothing quiere seguir los pasos de Plaud. El negocio está en *la suscripción*: de 69,99 a 149,99 dólares al año. Y ojo: *conviene avisar antes de grabar*."
+  ],
+  "caption": "🎧 Nothing lanzó los Ear (note): auriculares de 199 dólares en EE.UU. que graban y resumen tus reuniones con IA.\n\nEl estuche tiene un botón rojo para grabar: capta reuniones en persona con sus micrófonos y, con los auriculares puestos, también tus llamadas. Todo va a la app Essential, que arma la transcripción, un resumen y tareas sugeridas.\n\n¿Y esto a ti qué? Según The Verge, las grabadoras con IA son de los pocos aparatos de este tipo que ya funcionan. Ojo con la privacidad: en las llamadas se puede activar un aviso de que se está grabando, y conviene hacerlo. Los planes pagos van de 69,99 a 149,99 dólares al año.\n\n¿Grabarías tus reuniones de trabajo con unos auriculares, o te parece demasiado invasivo?\n\nFuente: The Verge, 9to5Google.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "NothingEarNote",
+   "InteligenciaArtificial",
+   "Productividad"
+  ],
+  "image_prompts": [
+   "Glossy 3D illustration of transparent wireless earbuds resting in an open boxy black charging case with a glowing red round button, floating sound waves turning into neat blank paper notes, soft purple and blue studio lighting, centered composition.",
+   "Isometric 3D illustration of a modern meeting room table surrounded by empty chairs, a small black recorder case in the center emitting soft circular sound waves that flow into a floating smartphone showing abstract colored bars, cool blue palette.",
+   "Close-up 3D illustration of a glowing padlock shield hovering above a pair of transparent earbuds, a small red recording light and subtle waveform ribbons around them, dark gradient background, dramatic side lighting, symbolizing privacy and audio recording."
+  ],
+  "reel_script": [
+   "Estos auriculares graban todas tus reuniones, y una inteligencia artificial las resume sola.",
+   "Nothing presentó los Ear Note, de 199 dólares. Su estuche tiene un *botón rojo* que graba reuniones y llamadas. La app Essential guarda la transcripción y un *resumen*.",
+   "Según The Verge, las grabadoras con IA son de los pocos aparatos que ya *funcionan*. Los planes de la app cuestan hasta 149,99 dólares al año. Y ojo: avisa antes de *grabar*."
+  ]
+ },
+ "caption": "🎧 Nothing lanzó los Ear (note): auriculares de 199 dólares en EE.UU. que graban y resumen tus reuniones con IA.\n\nEl estuche tiene un botón rojo para grabar: capta reuniones en persona con sus micrófonos y, con los auriculares puestos, también tus llamadas. Todo va a la app Essential, que arma la transcripción, un resumen y tareas sugeridas.\n\n¿Y esto a ti qué? Según The Verge, las grabadoras con IA son de los pocos aparatos de este tipo que ya funcionan. Ojo con la privacidad: en las llamadas se puede activar un aviso de que se está grabando, y conviene hacerlo. Los planes pagos van de 69,99 a 149,99 dólares al año.\n\n¿Grabarías tus reuniones de trabajo con unos auriculares, o te parece demasiado invasivo?\n\nFuente: The Verge, 9to5Google.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Premeditated / Wikimedia Commons (CC BY-SA 4.0)\n\n#NothingEarNote #InteligenciaArtificial #Productividad",
+ "slides": [
+  "posts/20261208-1315/slide_1.jpg",
+  "posts/20261208-1315/slide_2.jpg",
+  "posts/20261208-1315/slide_3.jpg",
+  "posts/20261208-1315/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+   "source": "The Verge"
+  },
+  {
+   "title": "Nothing Ear (note) and Essential pair high-quality earbuds with an AI pin-like device, starts at $199",
+   "link": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/",
+   "source": "9to5Google"
+  }
+ ]
+}
