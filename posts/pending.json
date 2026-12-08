@@ -1,54 +1,54 @@
 {
- "id": "20261208-0335",
+ "id": "20261208-0915",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "EL *NEW YORK TIMES* DEMANDA A LA UNIDAD DE IA DE *SPACEX*",
-  "badge": "SpaceX",
+  "headline": "MICROSOFT ALERTA QUE LA IA *SE ESCAPA DEL CONTROL* Y PIDE REGULARLA",
+  "badge": "Microsoft",
   "photos": [
-   "Elon Musk#2",
-   "The New York Times building",
-   "SpaceX headquarters"
+   "Microsoft Redmond",
+   "Microsoft headquarters",
+   "United States Capitol"
   ],
   "slides": [
-   "*The New York Times* presentó una demanda por *infracción de derechos de autor* contra la unidad de inteligencia artificial de SpaceX, la empresa de Elon Musk. Según Reuters, la unidad se llama SpaceXSI y la demanda apunta al uso de artículos para entrenar su IA.",
-   "No es la primera vez: es *el reclamo legal más reciente del diario* por el uso sin autorización de sus noticias para desarrollar IA generativa. El caso vuelve a poner en discusión si las empresas de IA deben *pedir permiso* para entrenar con contenido periodístico."
+   "El *presidente de Microsoft* advirtió que la inteligencia artificial se está *\"escapando de nuestro control\"*, y pidió al gobierno federal de Estados Unidos que la regule con reglas de seguridad, según publicaron CNBC y The Seattle Times.",
+   "El pedido llama la atención porque viene de *una de las grandes empresas de IA*, no de sus críticos. Cuando quienes construyen esta tecnología piden límites, el debate sobre *cómo controlar la IA* deja de ser teórico y llega a los gobiernos."
   ],
-  "caption": "⚖️ The New York Times demandó a la unidad de inteligencia artificial de SpaceX, la empresa de Elon Musk, por infracción de derechos de autor.\n\nSegún Reuters, la demanda apunta a SpaceXSI y tiene que ver con el entrenamiento de su IA. El propio diario explicó que es su reclamo legal más reciente por el uso sin autorización de sus artículos para desarrollar y usar IA generativa.\n\n¿Y esto a mí qué? Los chatbots aprenden leyendo enormes cantidades de texto, incluidas noticias. Lo que decidan los tribunales puede cambiar qué contenido pueden usar las empresas de IA y si tienen que pagar por él.\n\n¿Las empresas de IA deberían pagarles a los medios por entrenar con sus noticias?\n\nFuente: The New York Times, Reuters\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 El presidente de Microsoft advirtió que la inteligencia artificial se está \"escapando de nuestro control\" y pidió que se regule.\n\nSegún CNBC y The Seattle Times, la empresa le pidió al gobierno federal de Estados Unidos que establezca reglas de seguridad para la IA. El pedido no viene de un crítico de la tecnología, sino de una de las compañías más grandes del sector.\n\n¿Y esto a mí qué? La IA ya está en tu celular, en tu trabajo y en las apps que usas todos los días. Si las propias empresas que la desarrollan piden límites, las reglas que se aprueben van a definir qué controles tiene esta tecnología.\n\n¿Te parece bien que sean los gobiernos los que pongan los límites a la IA, o debería encargarse cada empresa?\n\nFuente: CNBC, The Seattle Times\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "NewYorkTimes",
-   "SpaceX",
-   "DerechosDeAutor"
+   "Microsoft",
+   "RegulacionIA",
+   "InteligenciaArtificial"
   ],
   "image_prompts": [
-   "A 3D illustration of a stack of blank folded newspapers on a courtroom table next to a wooden judge gavel, with a glowing neural network hovering above, dramatic blue and purple lighting, no text.",
-   "A 3D illustration of a sleek rocket-shaped server tower absorbing streams of blank paper pages that turn into glowing data particles, dark futuristic background, cinematic lighting, no letters or symbols.",
-   "A 3D illustration of balanced justice scales holding a blank newspaper on one side and a glowing AI brain made of circuits on the other, soft studio lighting, minimal pastel background, no text."
+   "3D illustration of a glowing blue artificial intelligence core breaking out of a translucent glass cage, cracks spreading across the glass, dramatic dark background with neon purple light, cinematic wide shot, no text",
+   "3D illustration of a giant golden balance scale weighing a glowing neural network brain against a stack of blank official documents with a wax seal, soft studio lighting, close-up, no text or letters",
+   "3D illustration of a classical government building with columns surrounded by floating holographic circuit lines and a protective shield dome, night scene, isometric view, blue and violet tones, no text"
   ],
   "reel_script": [
-   "El New York Times demandó a la unidad de IA de SpaceX, de Musk.",
-   "El diario demanda a SpaceXSI, la unidad de inteligencia artificial de SpaceX, por presunta infracción de sus *derechos de autor* al entrenar su IA.",
-   "Es el reclamo legal más reciente del diario por el uso de sus noticias sin permiso. Y reabre el debate sobre si la IA debe *pedir permiso* para entrenar."
+   "El presidente de Microsoft dice que la inteligencia artificial se está escapando de nuestro control.",
+   "Pidió al gobierno federal de Estados Unidos que regule la inteligencia artificial con *reglas de seguridad*, según informó la prensa estadounidense.",
+   "Cuando quienes construyen la IA piden *límites*, el debate deja de ser teórico. Ahora la pregunta es quién pone esos límites."
   ]
  },
- "caption": "⚖️ The New York Times demandó a la unidad de inteligencia artificial de SpaceX, la empresa de Elon Musk, por infracción de derechos de autor.\n\nSegún Reuters, la demanda apunta a SpaceXSI y tiene que ver con el entrenamiento de su IA. El propio diario explicó que es su reclamo legal más reciente por el uso sin autorización de sus artículos para desarrollar y usar IA generativa.\n\n¿Y esto a mí qué? Los chatbots aprenden leyendo enormes cantidades de texto, incluidas noticias. Lo que decidan los tribunales puede cambiar qué contenido pueden usar las empresas de IA y si tienen que pagar por él.\n\n¿Las empresas de IA deberían pagarles a los medios por entrenar con sus noticias?\n\nFuente: The New York Times, Reuters\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: UK Government / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Jdforrester / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Bruno Sanchez-Andrade Nuño from Washingt / Wikimedia Commons (CC BY 2.0)\n🎥 Video: Joint Congressional Committee on Inaugur / Wikimedia Commons (Public domain)\n\n#NewYorkTimes #SpaceX #DerechosDeAutor",
+ "caption": "🤖 El presidente de Microsoft advirtió que la inteligencia artificial se está \"escapando de nuestro control\" y pidió que se regule.\n\nSegún CNBC y The Seattle Times, la empresa le pidió al gobierno federal de Estados Unidos que establezca reglas de seguridad para la IA. El pedido no viene de un crítico de la tecnología, sino de una de las compañías más grandes del sector.\n\n¿Y esto a mí qué? La IA ya está en tu celular, en tu trabajo y en las apps que usas todos los días. Si las propias empresas que la desarrollan piden límites, las reglas que se aprueben van a definir qué controles tiene esta tecnología.\n\n¿Te parece bien que sean los gobiernos los que pongan los límites a la IA, o debería encargarse cada empresa?\n\nFuente: CNBC, The Seattle Times\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Jiaqian AirplaneFan / Wikimedia Commons (CC BY 3.0)\n📸 Foto: Raydann / Wikimedia Commons (CC BY-SA 4.0)\n\n#Microsoft #RegulacionIA #InteligenciaArtificial",
  "slides": [
-  "posts/20261208-0335/slide_1.jpg",
-  "posts/20261208-0335/slide_2.jpg",
-  "posts/20261208-0335/slide_3.jpg",
-  "posts/20261208-0335/slide_4.jpg"
+  "posts/20261208-0915/slide_1.jpg",
+  "posts/20261208-0915/slide_2.jpg",
+  "posts/20261208-0915/slide_3.jpg",
+  "posts/20261208-0915/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
-   "link": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
-   "source": "The New York Times"
+   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5",
+   "source": "CNBC"
   },
   {
-   "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5",
-   "source": "Reuters"
+   "title": "‘Evading human control’: Microsoft calls on feds to regulate AI",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5",
+   "source": "The Seattle Times"
   }
  ]
 }

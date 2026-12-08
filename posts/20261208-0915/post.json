@@ -1,0 +1,54 @@
+{
+ "id": "20261208-0915",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "MICROSOFT ALERTA QUE LA IA *SE ESCAPA DEL CONTROL* Y PIDE REGULARLA",
+  "badge": "Microsoft",
+  "photos": [
+   "Microsoft Redmond",
+   "Microsoft headquarters",
+   "United States Capitol"
+  ],
+  "slides": [
+   "El *presidente de Microsoft* advirtió que la inteligencia artificial se está *\"escapando de nuestro control\"*, y pidió al gobierno federal de Estados Unidos que la regule con reglas de seguridad, según publicaron CNBC y The Seattle Times.",
+   "El pedido llama la atención porque viene de *una de las grandes empresas de IA*, no de sus críticos. Cuando quienes construyen esta tecnología piden límites, el debate sobre *cómo controlar la IA* deja de ser teórico y llega a los gobiernos."
+  ],
+  "caption": "🤖 El presidente de Microsoft advirtió que la inteligencia artificial se está \"escapando de nuestro control\" y pidió que se regule.\n\nSegún CNBC y The Seattle Times, la empresa le pidió al gobierno federal de Estados Unidos que establezca reglas de seguridad para la IA. El pedido no viene de un crítico de la tecnología, sino de una de las compañías más grandes del sector.\n\n¿Y esto a mí qué? La IA ya está en tu celular, en tu trabajo y en las apps que usas todos los días. Si las propias empresas que la desarrollan piden límites, las reglas que se aprueben van a definir qué controles tiene esta tecnología.\n\n¿Te parece bien que sean los gobiernos los que pongan los límites a la IA, o debería encargarse cada empresa?\n\nFuente: CNBC, The Seattle Times\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Microsoft",
+   "RegulacionIA",
+   "InteligenciaArtificial"
+  ],
+  "image_prompts": [
+   "3D illustration of a glowing blue artificial intelligence core breaking out of a translucent glass cage, cracks spreading across the glass, dramatic dark background with neon purple light, cinematic wide shot, no text",
+   "3D illustration of a giant golden balance scale weighing a glowing neural network brain against a stack of blank official documents with a wax seal, soft studio lighting, close-up, no text or letters",
+   "3D illustration of a classical government building with columns surrounded by floating holographic circuit lines and a protective shield dome, night scene, isometric view, blue and violet tones, no text"
+  ],
+  "reel_script": [
+   "El presidente de Microsoft dice que la inteligencia artificial se está escapando de nuestro control.",
+   "Pidió al gobierno federal de Estados Unidos que regule la inteligencia artificial con *reglas de seguridad*, según informó la prensa estadounidense.",
+   "Cuando quienes construyen la IA piden *límites*, el debate deja de ser teórico. Ahora la pregunta es quién pone esos límites."
+  ]
+ },
+ "caption": "🤖 El presidente de Microsoft advirtió que la inteligencia artificial se está \"escapando de nuestro control\" y pidió que se regule.\n\nSegún CNBC y The Seattle Times, la empresa le pidió al gobierno federal de Estados Unidos que establezca reglas de seguridad para la IA. El pedido no viene de un crítico de la tecnología, sino de una de las compañías más grandes del sector.\n\n¿Y esto a mí qué? La IA ya está en tu celular, en tu trabajo y en las apps que usas todos los días. Si las propias empresas que la desarrollan piden límites, las reglas que se aprueben van a definir qué controles tiene esta tecnología.\n\n¿Te parece bien que sean los gobiernos los que pongan los límites a la IA, o debería encargarse cada empresa?\n\nFuente: CNBC, The Seattle Times\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Jiaqian AirplaneFan / Wikimedia Commons (CC BY 3.0)\n📸 Foto: Raydann / Wikimedia Commons (CC BY-SA 4.0)\n\n#Microsoft #RegulacionIA #InteligenciaArtificial",
+ "slides": [
+  "posts/20261208-0915/slide_1.jpg",
+  "posts/20261208-0915/slide_2.jpg",
+  "posts/20261208-0915/slide_3.jpg",
+  "posts/20261208-0915/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5",
+   "source": "CNBC"
+  },
+  {
+   "title": "‘Evading human control’: Microsoft calls on feds to regulate AI",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5",
+   "source": "The Seattle Times"
+  }
+ ]
+}

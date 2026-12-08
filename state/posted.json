@@ -1,22 +1,5 @@
 {
  "links": [
-  "https://www.engadget.com/2325713/grand-theft-auto/",
-  "https://www.genbeta.com/actualidad/diez-anos-miles-empleados-mil-millones-dolares-estimados-historia-grand-theft-auto-vi-dentro",
-  "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-  "https://9to5mac.com/2026/11/23/anthropic-launches-new-claude-ship-feature-for-builders/",
-  "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-  "https://www.zdnet.com/innovation/claude-ship-code-how-to-try/",
-  "https://9to5mac.com/2026/11/23/kodak-slidetag-e-ink-iphone-tracker-airtag/",
-  "https://www.engadget.com/2325598/kodak-slidetag-combines-a-digital-photo-frame-and-an-airtag/",
-  "https://9to5google.com/2026/11/23/kodak-slidetag-android-iphone-e-ink-tracker/",
-  "https://9to5google.com/2026/11/23/nothing-ear-note-ai-recorder-teaser/",
-  "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-  "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-governance.html",
-  "https://www.nytimes.com/2026/11/23/podcasts/why-trump-put-jensen-huang-back-in-charge-at-nvidia.html",
-  "https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-huang.html",
-  "https://www.nytimes.com/2026/11/23/technology/republicans-trump-jensen-huang-nvidia.html",
-  "https://www.cnbc.com/2026/11/23/jim-cramer-nvidia-jensen-huang-ceo-return.html",
-  "https://www.infobae.com/tecno/2026/11/23/jensen-huang-suma-us-33000-millones-a-su-fortuna-en-un-dia-al-regresar-a-nvidia/",
   "https://www.infobae.com/tecno/2026/11/23/nvidia-suma-usd-1-billon-en-bolsa-tras-el-regreso-de-jensen-huang-como-director-ejecutivo/",
   "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
   "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
@@ -999,7 +982,24 @@
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV0hobWJIeUl5QWs3NjRpU0ZpY0hvdzNhV1V5QjBhMUdmSDRqQ2xlSHVjdmNnWkFFdVFJMXJKOUhkMXpRMHRzbVRyQnJ5cTdvc1dyRkozR2hUbjF2RlpFZHRkUVFUSThIM0NDTDdrRmYxS3RFR1dhd0ZrR3AycVNlaXpid0FTOVFidkdRLXFXY0hIdWJzODd6YVJhdlNfZmpMN1h5QnFxRG5rM0xCVFprN290T3p0ejVGOXJSNExNMNIB2gFBVV95cUxQMWpZODJBUHRuRXEyRWsweEtyRWxRVEVSbVNZVW1SY0hnQjNfeDVRNEEyeE1DWXRuSHI0UkVXcldfTG5HUDNoS0VIbFl6RkVldmkwR2phZFRpb1dQZ01melhsRS1tWGhJQ3ppMkIwY25mS0ZmZmxmbGU0NE5YQ0lDWFp5QVNMSVIwa0dTdW1LUFRJQi1KSHh4V0drY2dPaUtzeDY4Q1h4R2ZtVVlVSE5SbzNiSFN1dExPN01QRF82U3RsYWNVc3pWT1JpTGJWRG8yQ0dEanpxY1FHdw?oc=5",
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkFPR2xsdXdHMkV2aEtSM25LOGk2dFAyMVgxQnBRUGVfX2I3VC1ZZlg1eXlSWGdYLTdVWTNnS0ZMN05neFVZcDBCUVNWY3pNcC1mQ2lwS2R4My1LYl9XR0Z2Vm54Z2VudVo4X29rS040ODZSWm1fQ21tRTlyby0tdUJBc2FKTl9WWFRyWW8xZl9zTjdpSU5NNjNKT1VCam9ma1EyRG5weEJ2Vk9aM0NF?oc=5",
   "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5"
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5",
+  "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+  "https://www.infobae.com/tecno/2026/12/07/demandan-a-la-junta-de-nvidia-por-restituir-a-jensen-huang-como-ceo/",
+  "https://huggingface.co/blog/ssh-post-quantum",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUGxZa2toZDRPNDM4VmFidHd3bEg1OThvN2o3SGVkUUZtVEs2R0Zmd0NqMjJYSVd2QThtSl91SzFmVE95N1JWNzh1S3RaSDlkT3VJUGZzWWNPQlVLN3Y4M2lMcWVGSjVGVHBBT2J3TmpFTUc2bDRZSUN5SjUzaEsxcmM2SGxPRWVhWHc?oc=5",
+  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQmJnamhwVHpISTdhdnZBdnJlclBxYXpadE14UjdpbjBqblJGWS1Xcy1uczNIUnhyM2dqa1ZvY19paWJTZmZsamtsalMwVXlsRUFvd1BlVF9keEFXOEtlNEc3VXpucnFuN1FPaElvSDhOYmpDdVlPZkJPc01Gdnd2aFVnYzhuUHdRVFVSdHZCbmpYa0MyX0lVbkJoaWNxdmo5NVFuRnN4Tk1yWmZyNGl4OFowQnJlUDZ4MUhrTjltQ2xuWWppejlndHZNbWVIOEJCQTBHUVM0dDVsSERTU0p3LUN4RkdVdw?oc=5",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnVPaS1BcE1BSmd3WWJWT3FMMGlUTXJJZktQaUxTeDUzbWZGdUN5aXRlbHpDZXJ0RkxEbzJsZDIyQmo4aU82ejg0bEd5VEEtZEZBN0pRbkgxNHlsd3hJbjZfQWV0bzVEWVlEMnBDT2x1eEtweXAxUmNsTlk2Z3hVb2UyMXVacjBFdmNYaDkxU0R6RWRQLVk0a2Fha1JUdW1KWlJBdEt0UFhkQ1lEcDlN?oc=5",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTW5GYnlmc2lrckFMU2tlY1BKMmZQTHl3YW9XNF94ZExQM2xsbk41Zktpb0s1cWVlenhhN2hhdGh2TUl6Nk9kNXN6c0FXWmpmRWFpdU5sWlRMeGllek9wY3hTRDE4cjR1OFNDdEMzTzdheDdLQ2l3ZVYtQ2NhYm95M0x4RnlVdzNtam5yZW1MLWZ5bW8xMVFhRDQ3UVZpYUdvUGRzUzFVdDJIY25IYU9SdEVWWXkzWE9u?oc=5",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmxfSER5aDdQbmJQZHhJT1BHVFRIYkVHazBpQ3ZRS3UyYTZDUUhUQ0I3YjBCVkJtaE41c1N0WlNuYXdaUGJYVGhpXzkxWGZsRld0YXl3UVR1QW1xSndWMjNEUFlEc1djNExJVl8wejE5SVZreDFSaE9wczVtMy1TLWtSSjJXNWg3VGo2bHNqOV9qYlJqOHVVRDhQT3B2TXpfVnBuYk4yemh2TFozY21rUGlrbnBiaUxNc0ppaWV3?oc=5",
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlk0a1doMmRzelZZeTVDS2pxSEc2NjVRbU1tLUQ2Ujk1bHRpQ3FWc2JhODBMbDd3ODlRZFp5RTBFU2VienBvbjZCV3kxelM4dzdzTUstcERQcUw2SFpwU1JWMFoyNkVxb2JfYUNreEIydjVZRnZfUUswZGFpV3NrZVF4dmJGQklfbnRjMmx4SDFucnp4Z2RCT0xXek9valF5WlFvQXp3Nk5aRnFQb1BaQ0I5Nk5KcDJZRXFGbUpGcjZqNVU4RF95Z3l4MC03MmhpZm5zWG9R?oc=5",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS0NETjJvRGpWYzYxMExqNlBPMjg0TlhUTFJrU25laHowMC00YjNjcWRnaUkwSVJyTFpNRkFYaTVfMW92UnJPUllNMWVpRlB3SlJCSmFUV0ZlRkhFd1BmRXZ2UWxwZi1odFBMcFBOWkh5ZW1La2preEJhcXNxT2hlNVUtVmR5elQ3YmlHTHdWeGZvaWxORURPM3NNLXFOSnoxbmhxY183dW9LSmJ3U2xHUWdfX0JXQ0JDbzhFa1RrdzZKa0VBUG51OWRad2dtdkNEclE?oc=5",
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcFYxQmtjNlAzZVM1U1RnM2Z6OXRLR1NMcWY0WDJEcTBXakU1MzNpQlA2Uks1S29MakNhcHJfdDBjUTVaQk9MTUJkcXpMbkxjSzNqbnZTckg1Z2ZoVlpzMGVOcGdmZDJSbFlIZFp6TlJFcEk3Qmd4UGV1MTlWNlFkQlRGOVNSWU90ZGx2V2h3TVA1MW4xeV9JZnAweFNGUEVBTENWNWwyVjk3RW5rbDNSbXF4RG9yNlBjQ3FlbVJBUGNIdXotb3JHcmZXanNFN0VJMFdv?oc=5",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQnlScFl2bTh4bjNSclgwdGJRbVJYcmhQcXZHNnBwZmRHbWJiZXRhazVzZFJhSTRKb09nVlRiZGROYXRrLTRGd2NQMjA3X3kxNDcwYURKLTh6ckJJNDFJel9FbElDZXVBRElNUU1DYk1XX0l6VlIwSkkwN0xncnhJVm1kR0tFbHlCYWktTVFkSmZ6QWEySE1F?oc=5",
+  "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbnBlSEY5dU5EaDBCMkQ1MVU2RmN4NXVMUlRBZ0cwSU9VelhaT0RHR0M4V0RldURuT1lVa2VwNnRWdTJqQUgyRlE1YVZrNzkyMm5WX3Z4cGRyM0wxUkxWZlFPQlVFTzQxaDUtMmdmQUZLS2lpVFJXZm9lNU5jeXVUTjl6N0w1allPU2dCbzBCUEhxU2pRbGFoSmw3Ri1fakM3UEVlbklnT1d6SDlrbDBXdTdBTWJnaFhfVDBmY2hLSHJucnJ1Q3BQME81ODExd010U2kxOVB1Ukh5Qkl4UDNNNU93M2x0NG9lTzJDUmd5RnJOSjdfSXlWby1JWXJBc2hyaHM00gGXAkFVX3lxTFBka0Q0a1pMcVNXdjByRWpYcF93UmlzV2U3bFlWNjlmSDRaMTVMeTBBYjNsLUg4MEpKQUlySm9RYkh3cmpNTjVOZXRCYTI1YjZoRFFTOXF0Y3dRdzB4Q0M1LXVOUjIta2xzVDNKUEtrYkxvVlpEVm03bUNUY2xhcGh1RHVSbU9wc1pHMHYtQkRTZGhTQnc2U1E4SzhILUhHczdVdjMwOGpjRVlNUlVuWlJlNmNLVXZCTXdGSHZzLWw0V2pMOFEybWhlMmFyUXZnTWRoeUdXREFwZzFxQnZYV0lzYmZTZmUyOFFjV191WEVnM2tJM1RDQVBqZ1R4M0V2ZlhaRW1UTWNyazVZQ1o1TUQ1clYtMm02UQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNW1FeW5CdTRWRGVZZHJHMV9sT0wwTEtReHJ6Skpob1NqQndqRGpTV0d6dkpjNURsSFAwSXkwQ3hEYW81MF9tMjdQWTEwUEdkcjViSVd6NW9UZWFtZ1hxcTNBa1FCcUg0MGFPbURhejZzdDRONWcxNkJJZVdKVmZVUEdmbW93aFJnNGYwdk9XSVk4cXdwNlc1NWdoQnpXWVFKZHo5YU95MEFMSlJFNE1mLWhxX250X05vWEE?oc=5",
+  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRWp0cjZWaDNhcVZVUWhfaFNkQUE0YkhlelltYll6Nk16emtLZmhKMm0zcDJZSmhLTDhyR3RUOVE4NFBBeVd3dXE1VVkxOEZWazFzblBNOGpNVlQ1YnZ2M1B4TWRhTWFfYjBBTWZWcXBIbjVudzN5MnZ3ZzEzcGptclVTUjRQd2hzN19hQllja2hyWE5leW5vYWh3NW1vMjdmeHM5WnY0dzJNdjRDMUpIUUh0NThpX1N1WGZYcjRPdURYRnNmVExDcDlaMTVRaEJKVllSRjEzV283ZDhqMTlPS2NFQlB4QQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1630,7 +1630,16 @@
   "Investigan la difusión de cientos de imágenes íntimas falsas de mujeres por Telegram",
   "La amenaza de la computación cuántica: por qué Google, Apple, Microsoft y OpenAI quieren blindar Internet",
   "Por qué instalar un centro de datos de inteligencia artificial en la Argentina",
-  "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement"
+  "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+  "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+  "Post-quantum SSH on the Hub",
+  "Muse, el agente de IA de Meta, llega a la UE",
+  "China aboga por gobernanza multilateral de la inteligencia artificial",
+  "Generación Z lidera el uso de inteligencia artificial y los Millennials las compras digitales",
+  "Inteligencia artificial para comprar mejor: cómo comparar precios, calcular el costo final y evitar estafas",
+  "ELA y IA: cómo la tecnología te devuelve la voz",
+  "Robots Are the Latest Casualty in the US-China AI Fight",
+  "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation"
  ],
  "history": [
   {
@@ -5399,6 +5408,60 @@
   {
    "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
    "at": 1796711957,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+   "at": 1796714807,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Post-quantum SSH on the Hub",
+   "at": 1796715333,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Muse, el agente de IA de Meta, llega a la UE",
+   "at": 1796721943,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "China aboga por gobernanza multilateral de la inteligencia artificial",
+   "at": 1796723726,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Generación Z lidera el uso de inteligencia artificial y los Millennials las compras digitales",
+   "at": 1796726135,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Inteligencia artificial para comprar mejor: cómo comparar precios, calcular el costo final y evitar estafas",
+   "at": 1796727328,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "ELA y IA: cómo la tecnología te devuelve la voz",
+   "at": 1796727942,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Robots Are the Latest Casualty in the US-China AI Fight",
+   "at": 1796730931,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "at": 1796732644,
    "permalink": null,
    "kind": "post"
   }
