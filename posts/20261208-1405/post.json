@@ -7,8 +7,8 @@
   "headline": "GOOGLE LANZA *NANO BANANA 3*: EDITA IMÁGENES OBJETO POR OBJETO CON IA",
   "badge": "Google",
   "photos": [
-   "Googleplex",
-   "Google Search smartphone",
+   "",
+   "",
    ""
   ],
   "slides": [
@@ -24,7 +24,7 @@
   "image_prompts": [
    "Glossy 3D illustration of a floating digital canvas split into separate stacked translucent layers, one colorful object lifting out of the scene with a glowing selection outline, soft yellow and purple studio lighting, centered composition, clean gradient background.",
    "Isometric 3D illustration of a smartphone on a desk showing an abstract colorful picture, a small paint palette and color swatches floating above it, one swatch glowing brighter as a single object changes color, cool blue palette.",
-   "Close-up 3D illustration of shiny sticker-like shapes and simple icons floating over a checkered transparent background, a magic wand emitting sparkles that cut one shape cleanly out, dark gradient background, dramatic side lighting."
+   "Close-up 3D illustration of plain smooth colored discs and rounded shapes without any symbols or markings, floating over a checkered transparent background, a glowing magic wand cutting one shape cleanly out with sparkles, dark gradient background, dramatic side lighting."
   ],
   "reel_script": [
    "Google lanzó una IA que edita un solo objeto de tu imagen.",
@@ -32,7 +32,7 @@
    "Ya llega a todo el mundo en la app Gemini y en el *buscador de Google*. Según The Verge, permite retoques simples que a veces se hacían en *Photoshop* o Canva."
   ]
  },
- "caption": "🍌 Google lanzó Nano Banana 3, su nuevo modelo de imágenes con IA: ahora puedes editar un solo objeto de la imagen sin tocar el resto.\n\nEl modelo reconoce cada elemento de la imagen, permite cambiar su color con un código exacto, elegir la fuente de un texto, trabajar por capas y crear fondos transparentes. En la app Gemini también puedes guardar tu propio estilo y aplicarlo a otras imágenes.\n\n¿Y esto a ti qué? Según The Verge, permite retoques simples que a veces se hacían en Photoshop o Canva. Ya está en la app Gemini, el buscador de Google y Gemini Notebook; con los planes Pro y Ultra, también en Docs, Slides y Drive.\n\n¿Dejarías de usar Canva o Photoshop si Gemini te hace estos retoques con solo pedírselo?\n\nFuente: 9to5Google, The Verge, Engadget.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: The Pancake of Heaven! / Wikimedia Commons (CC BY-SA 4.0)\n\n#NanoBanana #GoogleGemini #EdicionDeImagenes",
+ "caption": "🍌 Google lanzó Nano Banana 3, su nuevo modelo de imágenes con IA: ahora puedes editar un solo objeto de la imagen sin tocar el resto.\n\nEl modelo reconoce cada elemento de la imagen, permite cambiar su color con un código exacto, elegir la fuente de un texto, trabajar por capas y crear fondos transparentes. En la app Gemini también puedes guardar tu propio estilo y aplicarlo a otras imágenes.\n\n¿Y esto a ti qué? Según The Verge, permite retoques simples que a veces se hacían en Photoshop o Canva. Ya está en la app Gemini, el buscador de Google y Gemini Notebook; con los planes Pro y Ultra, también en Docs, Slides y Drive.\n\n¿Dejarías de usar Canva o Photoshop si Gemini te hace estos retoques con solo pedírselo?\n\nFuente: 9to5Google, The Verge, Engadget.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#NanoBanana #GoogleGemini #EdicionDeImagenes",
  "slides": [
   "posts/20261208-1405/slide_1.jpg",
   "posts/20261208-1405/slide_2.jpg",
