@@ -1,34 +1,5 @@
 {
  "links": [
-  "https://huggingface.co/blog/allenai/robotrack",
-  "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxORW5Dd2o3Ty1RU2Rmbl9tMi1pcS1DUTlFY0x0c1d5czk4R2Z0YXZObUJyRkFTYk1yMlhyYk5YUGIwOFg0dUotVGR1cU15VjhOVVNzYmVxQlVQN1hPeDBPOHdGZ1FjS21BRVdWYkF5azRKdzBWLVh2WnV4YWp5dlFtRFpPSHdZNkx4V2syeHpOOXV0RHBSUnFjRkZEc3RHR2gtUFZuNVVPWm9YOW84VmM5dnpXMGt6OHpNalpiTlBpM1ZIcE1JSlE?oc=5",
-  "https://www.engadget.com/2320286/underrated-smart-rings-more-affordable-oura-ring-5/",
-  "https://9to5google.com/2026/11/23/ringconn-the-one-ring-promises-to-make-you-the-lord-of-the-smart-rings/",
-  "https://www.zdnet.com/tech/samsung-galaxy-watch-10-biannual-release-2028/",
-  "https://9to5google.com/2026/11/23/samsung-galaxy-watch-10-new-schedule-report/",
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUHQ1YjhaOEpXMFZubUU3NGwzZFViN1EtZ3lEaFlpZm0tOXZ0SVVOMDkzSEFrM0NEX1RxbHNPWjNYeEtaTFd5SnU0Y01xclBicFJoMmk2b2xseWZjcng4V24tb3hfWTRWOUhDVG83QTJ4RzBNYWMzRElya25qVmh6a25DTHZMekVxV2ZDYzJZck9Wc2tiUlRaSHZzVWpMckFYQzlrTHR2aUdCZk1UbUlJ0gG0AUFVX3lxTE5aV1pWVnVOM2QtbUI0ZmExUzZRVEdwd3JZMTA4b0xzZFFtUHA4WEJTcnRxTnNXQ1cyb1VmMC1lcEIzbHlvcEotS1ZIR1N4UmdWMmVRTjlXZFNIT2F4YU5MMkFRcHQtRk5BOGM4YjN2RklVNWpmdC0xLVotUVRiMFJuRlFQaGlFX01GRDJ5c20zZHo4c1pFTjdEZlZOWUVpTndnVE1ob3ZrQXRjVHNKeFhXU1B5NA?oc=5",
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSGNsclN1blA4Q1o2ZllxWEFqeXE1VUlmMF9TTU1PTmRsRFAxSEpJaG1Kalp1MFlHQW11clJ6WkotZVZINGF4ZjBMeHNmQXd4RDNNZndaZ1NibDg1WlhfbGdkdXAyS3pENUFiM2NSLVNHNDJ1Wl9MZ2cwbVBhYTdnZF9YRm1tbl9sQmdQaUJlRXRsOU55RDBqX2VjWVpPNmxOc0VpU1RBaEdUT29DV0NrODFwUk44YURubkZ1bC1lVXlsWDZGLURiV0N3?oc=5",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQWVHLWI2RnpUOEpLdGVnTkRidUdXUmVZMHJmaTk5QmM0c2E1U0FWNjZzTnRfVWtxcDA1V1EyTjNjUi1oTjV0YUpBVWFBaVNiY0YzR2szN2hubkgyUzJwQk9hTVdoSm5zRTZtZzY2S2ZRLWc5dWNJSUxiQkpIWXpuRXlNZnZQNS1LbF8xalVWUEJidlFsYTFMYnNLMXVLSUU?oc=5",
-  "https://www.xataka.com/seleccion/samsung-galaxy-watch8-a-preciazo-black-friday-back-market-cae-a-218-euros-reacondicionado-dos-anos-garantia",
-  "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-  "https://es.wired.com/articulos/estas-son-las-mejores-ofertas-anticipadas-para-black-friday",
-  "https://www.xataka.com/seleccion/ipad-air-se-apunta-a-ofertas-black-friday-uno-sus-mejores-descuentos-fecha",
-  "https://www.xataka.com/seleccion/mejores-ofertas-moviles-durante-black-friday-2026-descuentos-samsung-xiaomi-google",
-  "https://www.xataka.com/seleccion/black-friday-2026-mejores-chollos-portatiles-pc-ano-que-precios-hardware-no-han-dejado-subir",
-  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWQ3c3ZZdkIwWkUwSTJBa0tEOTZxOWJwb3JFVjhvcnZYWlQ4ZExLUFNOaU9RbXdoQkJpZjQxUkNOSG9hZjhZZUk1RVFZOS1CLXI0cDBkRUllTDV4QVJnV3FhMFY0SVpIODNQX3lURmVnSzdIRVlmbUZXeVZXWU1ORFNYZUlubm9yemxQZ1BDbEpycC05TmloRHF5MkhHVW1H0gGmAUFVX3lxTE4wMmgtbzVuNUdicERTbzlTRUVaOXFtX1dMSGFtWVJzNnY1T284d1hyMDRkVkZqNHlmSTZzRFhZSFZWRXl5TmZJS3RxXzFMZDJ4dTdlUjNPWi1DWGhlVGxZN0JGQkpUT1BOM0ZLVldCNk1UcV9jRFdyeGRWSzdUVTMtUHQyMXVjSXdSMFo0NHRDX0tlUGM4ZHpDT2FPT3REbnZpN0xsTWc?oc=5",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVktVcUhsMWstVUFHTjliWkVMMTY3Wl9lX2ljVHFySzMzN3NkazNIek5mRmFESk1QVXh2N3VqSlNXeUtrVDAzOUd5U3Jjel8zZ3RzRllnSVptRk5wV2M4NTNyYzhtaFBzamhFOFQwV0FndngyUFdNeDgyd2dlbFhoVmd5dnJlRmctNEZHMjFuYjM2UTR4eDRDVFVETTNVOG1GbFNUNnBNY3dWRUU?oc=5",
-  "https://www.engadget.com/2325643/the-infamous-gta-6-hacker-has-been-released-after-pleading-guilty/",
-  "https://www.bbc.co.uk/news/articles/cqpv9kr7pxmro?at_medium=RSS&at_campaign=rss",
-  "https://www.nytimes.com/2026/11/23/business/trump-administration-megaspeed-trade-blacklist-nvidia.html",
-  "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UWmFFQUd3NWtmLW9aWW1MZWI4M0VFa3lBWk5remd1ODRiUjk3VVBodk9nbDhjbU96cEdqVHhYYnk3YjZ4Zkc2dlB0ZlhKWW9ORndOcGRsTGl4Sjg?oc=5",
-  "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWRzSVl5NXdtMlRvTWxOYmItRm53SkNyVGdNOVhPSkZGMV82cHJhdWNYeDRrLVlUaUxPTC1QX0IyX2d4UkNKTkF1NVd3d21tcUc5QWk4Wm1qUWl3QlVxOFBJV3lpaWxreUxWaEdpRXZpR29YcUpsa1dJYkVGMDh4a0llVUZJaDBYa3ZsbWNR?oc=5",
-  "https://openai.com/index/introducing-shirudo",
-  "https://9to5google.com/2026/11/23/which-2026-samsung-galaxy-tab-should-you-buy/",
-  "https://9to5mac.com/2026/11/23/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/",
-  "https://9to5google.com/2026/11/23/samsung-folding-phone-guide/",
   "https://www.engadget.com/2325713/grand-theft-auto/",
   "https://www.genbeta.com/actualidad/diez-anos-miles-empleados-mil-millones-dolares-estimados-historia-grand-theft-auto-vi-dentro",
   "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
@@ -999,7 +970,36 @@
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxS25wZm9wSzNxNC1ZaUZyNDR2WldDTFA3VktfdVBQWW8tQkI3Qm12cHZHRk5WWXVZeVhDdU04YnB4VWJVa3ZtNlBya0F2djRkUkpGcWhlRlF0QzI5MnNVamRpQlU?oc=5",
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGExbUpvLWRJbmFxYzhLd2RLa0trZUNjU1FoRjZkMGhJLXB1MnQyNlRFY3dqdDAzMC1lSXNkRVVoTzJTTUdSbVo3WnlGRDdnMGVyWGhaSl9ta2ZfUGs3c3dRcFV3Wlh4NjJHRVBsT1FaWDZIWGZpdEVwdkZQbDRlZjFpVjNTMFc1eF9MTjBR?oc=5",
   "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcWdORXdrcUdzNWxyczk3Z2otYVNBWllicWI5X1MtVlFaSEtiNzVGa2Q5Sk1CVHpybDU0MnNVNzVtLU1qNWozYWR4UEpvRFBlRDF2NVlsaW93N21sUzQ5ZG0wTWczWjh0Vk1fTmFKWGNvcEhKeS1OY3c5cUtxVU9vQjNLX0ZFcXhzZVE?oc=5",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVXY1OVgxdVFsQXdFaTQ2VnozM1lqSXVXeHhqNzVtWTdyRVlXZ1JnNlRIV3E2THhxNWJBbHpsWUxISnhSNTR3MHdEZ0FQSFp0bmFzUDh0QV9pYTJicnFucnJyNEdCQzA4S21yRHRlOU4wX182YVpNUFRxejRzRnRlQkNyU0ROWkV5RzJWb3BsUlJlQ1dWTW93cWZ3V2hvbmdmeEREc0ZrbkpmaS1Sa3RDTm1sTnZnNS1YcXBOQlFrTTRra3M?oc=5",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU05URmpyMzAtb2RvM0w1ZGVNNHh6eWs2MlY5clZaSW04VkM2dnhPRmZIZ016UG9jcjRJbjJNOFNyWmpNajVkVHJrMGFKTGVfTTBkNmM4VFE2clBQbVpDMXkzRGdEVXVrNzNqMTJwUExHbzA0N2pGeWE3LTlFa1dBNkJ1b3ZteTZKZGdtOXBoTkM4blFFVkpTVXBtQ0RrWmFpSzBrRkVONGJDckZ5dU0yZXBRRTFFU0hMc0RiQ0FNNlUwejDSAbQBQVVfeXFMTjNhbkNqbFBuUzJ1TGd0eUxTQVRkdWFMLTJxMGxXUzR4bzZqVnktQnZqSURPUXBNZTQyaXVnbTFOZm5LdUdfSmVBN2NtaENfOE9mdFI2YS0wazEyVTlVTlhXMmllaVZ5MVZ5Y0FEdEViMkIwcFJXV254UHU1QVB5bDh2TFFEeWE5TzVTVkV4ZTg0bGtGZE1neENRM0JUTk9WMGZMcnhOZHVUS3pxVXFTZWdZd1hX?oc=5",
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qODc4SF84V0VBLVpBQWptVHNzVUZGdWZzdm1ZRDdkbzdVSFdrTVZsSHNEYmM0V3VKaHZXM0ktRGlpNURPQ0VoeWdqVFkwY3JfMVFoWFVmWjFHYk5zR3c?oc=5",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1pnNzFtdmplSndxTFBBcElsMUpBbWVNMWtUQUZCZXF6MEJKdWpUSm9BalNxbWJUeWgyd1plSTF5M0w5ZWN5OHFRdWowSEVuMkpWRmJXWnYxZU1jRk9qamNESnpDQmdXTXlXRmsxLWxzaTR1c1pNOURXaVpmSUQ0ZzFtNEZBUG5ielNnWGZWMDk2WUVLNGljMy11a1FtS0hoS1pB?oc=5",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSlEwVUtVcHloOEIzSG1ZOEhsX2FMV3JRd1d5d1VTLWliMm12dVdUWm9peHRQUkJ1WlFfRmhYTFlOc3VkRkJZb29CQUNwTVZBTnFIRmFlRG54MXh2Y3UyYndMZHFpS2NySk4tOGNGdHROLXNVM0V2Z2RzRXg1WFBlcldfbGFvUEI2QVppQkpCV3gtMkFwcWRNcWtkb2lCd1c3d0NtV3JNWmhFdVczckluWlNWZm55Y19HZHFnd1ZUZmF4ZUFqamY2ZFR5NmtsOHVKeGc?oc=5",
+  "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9POS1seE9xWGN6V1JuUURuMzFnSC1Pb3JIU2hOcnR6LWNmYWtudVl3M3ZJSUk1MmF1WENqbDVGc0MwOEZ2V1N1R05VVjFZZ2JPb0ZLOGw4MmlEaEpkci1US3lDUHNHRm1OeFVwU253?oc=5",
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pZHY1UzFUbEdWN3c3c2x6UTd6UTFwRGNXQWxFMXRmSFVjRFFPMTRRdE9RTXNjMU0zVGxvaWowSHRQc0FUczZjYjFlUXFCN3hORlpkMzF4MVdabHhxWFFFaEhYdllXQlc5ZFFEZw?oc=5",
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lalhvdGNxTkhSMTJzUlVDX3BMc0ZFRG44UkFIVTdHSG9hc3ZGWGRIaGtlYVJ1X09GNTRiT1dZUGl0OXF3SFUwY0lld211WExLTHQzTDNEYlcxTDJrOHlJbmZhQ2ZQQUxyTE9OWGg1by1XVUp2ZHQ1RWY3OA?oc=5",
+  "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+  "https://9to5mac.com/2026/12/07/the-new-york-times-is-buying-letterboxd-for-330-million/",
+  "https://www.engadget.com/2337865/the-new-york-times-company-is-buying-letterboxd-for-dollar330-million/",
+  "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTmo4OHJwWU9udzZwYVJWOG5QWHowMzdIU3pXQWc2SUV4LTdNYmNlX1Nib0VFaWY1U243a2VacDdOZ2pmSzBHRWRGRlIyVXUtV0l1aDJYbVpRY1VhQzVyczBhdi1ITldBbjR4RUE5ZS1VVzI4c09NSGFxYkVaVXo3cVpGeU9zU1V1TGFJdlp5eXFxLWxHdnpfbG8yQUFFcFBVTGVaajEwOTdWTHptY1BDRWIwVmZVbEY5QmZ2ek9sRU5UOUJCZDZrX24xaEFHd1BPZkx1MQ?oc=5",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qX2UxdDR3SXRiUWRmUUJ3eGpIbkJ6RnhvRzA2UzV2ODBiN1hkb0JLSTRoQ0o1NmNOWFk3ZUtvSUp1RmZNam9YYzBkVUMwOVFZUTBuVkR6aUJYUGc4bGVBQWRLNnJERTdhMmRqYm12WkJ6dWMxUGF1M0VzSHc?oc=5",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY25oYzJEd2JFTXZXeHlUQ2hHdGttQkpSNU9yNk1BdVdZX25HSlVfMEFYNURWQW11WkFiU3lvWEtsRUxJZmFraURjLUcwN05xeGhqRUhFREd5cF92VXBaenFzbzFGX2F5WXNTMHRVZGZSdERRR0w2R0FTU3VRYUNGQ2EzaVJHbHBmaUxQa3dGdDNsLVpYdmNkZlpUZDZqUWFMZERaWG5WQ2R5Y3NoQ0NzaTNZeVU4emM?oc=5",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmQxMEpZc0FPZFZmZC1WRWgtRnQ2OU9BTnpiYmVwWk5HTjJaTDloYnVGb0ZqSWZZZWZtdnFiakdZTlZ0b1VfS3dQb1N5d3kydE53R3BxelFsSXlRSnBLaGh2VTFhYldObGp3bml0TkZnS3dva3l4aGx6aGphdWlIRFJKWjZuSjR3ektidzBjTWNMa0NPUHJZWVZJeXRXQk5nZ3lCa3N4UFQ2dGlqYzg4SQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnlISExZSXNweUJKMVVyR0dibHRUeDNkR3VxUFhQLVlXNzdRVXpzT2dPYnZiWFBubmE4RFp2U3hzVWVMM0N0d0dEV0Jjc3Z2MVpBYURQeW1BelNGaTRUMlJvWnp2aGJvNXhET0RuLWFSZnVUOGhCNXVTRWtWM0ZUbGVGd1ZIa3NpTWhISDd1Q0pfM3g5cUNwNVhWaWpwR1FwNl9UbVlJQVRWUDQ?oc=5",
+  "https://www.engadget.com/2335205/what-brown-box-icons-means-on-windows/",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVBYM0RtcGRvczVjUERVZmhSdjBISGZLNWJSSnZyUzBuYVdvSUhUZmtMdk5weVQ3VGNLS0RlWjc3SDY1ZUR5My1BeURuNXJEZWgxOEFuTWJ5RzZEZ0pOS3p5VWVuTU96djE4WmgzUlkzTjZwQmZ2YldyYVJpazZEcURGS0Z2QTB4M3d3a3ZiazZhVjdCQmdDQ3VCSzNQNzA5RW1Za1JfOFpnNHM?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVGl0SWZzUHNnYTZNVmJLZGdOZ0c2RzZiTHRaZ0FuSmFxMHhZS3BHSDdHcGt6c2UwdFlJOFpGS3lXZlZCTXN6OXMwLTVFRFI2N2d3WmlQWW5MOUJaMWFyUjlxb1pvWGhLT2VYNmRqaUhUZERtUXZNcnpUeWVlVDZtdkdRdXI5YVc3eVh0YWVTaG1mNy1aQ1RoLXpuZ0ZuZU5QWTNsdkk1SE9yRXhPOG1JRS1RWHl1cHJSZnpXV1pRUG9DWkpObGhiajNzbWlpblE0TjhYN25KMA?oc=5",
+  "https://www.infobae.com/tecno/2026/12/07/la-amenaza-de-la-computacion-cuantica-por-que-google-apple-microsoft-y-openai-quieren-blindar-internet/",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNejdiUkM1OGRHS09fTXJUZ0hWdmx4TWZBcG1SdDh2ZTMyZ1ZMc0s2MG5Hc21kRk5oQlBVVWxkVmVabkJGQkVsSnFVMVh6ZFdmSTY4WE9ZM2F1RkR3T05qY1BPYXJTT3dpTU5xMXluSDlSNkhQMWFFclF1c3VFWDhxdVV2RQ?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV0hobWJIeUl5QWs3NjRpU0ZpY0hvdzNhV1V5QjBhMUdmSDRqQ2xlSHVjdmNnWkFFdVFJMXJKOUhkMXpRMHRzbVRyQnJ5cTdvc1dyRkozR2hUbjF2RlpFZHRkUVFUSThIM0NDTDdrRmYxS3RFR1dhd0ZrR3AycVNlaXpid0FTOVFidkdRLXFXY0hIdWJzODd6YVJhdlNfZmpMN1h5QnFxRG5rM0xCVFprN290T3p0ejVGOXJSNExNMNIB2gFBVV95cUxQMWpZODJBUHRuRXEyRWsweEtyRWxRVEVSbVNZVW1SY0hnQjNfeDVRNEEyeE1DWXRuSHI0UkVXcldfTG5HUDNoS0VIbFl6RkVldmkwR2phZFRpb1dQZ01melhsRS1tWGhJQ3ppMkIwY25mS0ZmZmxmbGU0NE5YQ0lDWFp5QVNMSVIwa0dTdW1LUFRJQi1KSHh4V0drY2dPaUtzeDY4Q1h4R2ZtVVlVSE5SbzNiSFN1dExPN01QRF82U3RsYWNVc3pWT1JpTGJWRG8yQ0dEanpxY1FHdw?oc=5",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkFPR2xsdXdHMkV2aEtSM25LOGk2dFAyMVgxQnBRUGVfX2I3VC1ZZlg1eXlSWGdYLTdVWTNnS0ZMN05neFVZcDBCUVNWY3pNcC1mQ2lwS2R4My1LYl9XR0Z2Vm54Z2VudVo4X29rS040ODZSWm1fQ21tRTlyby0tdUJBc2FKTl9WWFRyWW8xZl9zTjdpSU5NNjNKT1VCam9ma1EyRG5weEJ2Vk9aM0NF?oc=5",
+  "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1615,7 +1615,22 @@
   "AI @ CLS: Expanding Curricular Opportunities in the Age of AI",
   "Apple releases iPadOS 27.3 RC, plus watchOS 27.3 and more",
   "AI can sound like an expert scientist—but does it actually know what it's talking about?",
-  "Nvidia, Microsoft, and OpenAI team up to connect AI agents"
+  "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+  "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "Do you know how AI is being used inside your business?",
+  "Solo uno de cada tres trabajadores sabe aprovechar la inteligencia artificial",
+  "Gobernanza de Inteligencia Artificial, heterogénea y asimétrica en América Latina",
+  "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+  "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+  "The New York Times is buying Letterboxd for $330 million",
+  "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+  "Flurry of new AI safety legislation put forward by California lawmakers at state level",
+  "Dos empresas de inteligencia artificial entran por primera vez al ranking mundial de los 100 mayores fabricantes de armas",
+  "A big fight over a little box of text",
+  "Investigan la difusión de cientos de imágenes íntimas falsas de mujeres por Telegram",
+  "La amenaza de la computación cuántica: por qué Google, Apple, Microsoft y OpenAI quieren blindar Internet",
+  "Por qué instalar un centro de datos de inteligencia artificial en la Argentina",
+  "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement"
  ],
  "history": [
   {
@@ -5294,6 +5309,96 @@
   {
    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
    "at": 1796669620,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "at": 1796672726,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Do you know how AI is being used inside your business?",
+   "at": 1796672727,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Solo uno de cada tres trabajadores sabe aprovechar la inteligencia artificial",
+   "at": 1796676327,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Gobernanza de Inteligencia Artificial, heterogénea y asimétrica en América Latina",
+   "at": 1796678129,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+   "at": 1796681737,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "at": 1796682332,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "The New York Times is buying Letterboxd for $330 million",
+   "at": 1796682921,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "at": 1796685325,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
+   "at": 1796686532,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Dos empresas de inteligencia artificial entran por primera vez al ranking mundial de los 100 mayores fabricantes de armas",
+   "at": 1796688349,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "A big fight over a little box of text",
+   "at": 1796689518,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Investigan la difusión de cientos de imágenes íntimas falsas de mujeres por Telegram",
+   "at": 1796697330,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "La amenaza de la computación cuántica: por qué Google, Apple, Microsoft y OpenAI quieren blindar Internet",
+   "at": 1796706335,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Por qué instalar un centro de datos de inteligencia artificial en la Argentina",
+   "at": 1796709334,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+   "at": 1796711957,
    "permalink": null,
    "kind": "post"
   }

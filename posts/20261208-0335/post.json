@@ -1,0 +1,54 @@
+{
+ "id": "20261208-0335",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "EL *NEW YORK TIMES* DEMANDA A LA UNIDAD DE IA DE *SPACEX*",
+  "badge": "SpaceX",
+  "photos": [
+   "Elon Musk#2",
+   "The New York Times building",
+   "SpaceX headquarters"
+  ],
+  "slides": [
+   "*The New York Times* presentó una demanda por *infracción de derechos de autor* contra la unidad de inteligencia artificial de SpaceX, la empresa de Elon Musk. Según Reuters, la unidad se llama SpaceXSI y la demanda apunta al uso de artículos para entrenar su IA.",
+   "No es la primera vez: es *el reclamo legal más reciente del diario* por el uso sin autorización de sus noticias para desarrollar IA generativa. El caso vuelve a poner en discusión si las empresas de IA deben *pedir permiso* para entrenar con contenido periodístico."
+  ],
+  "caption": "⚖️ The New York Times demandó a la unidad de inteligencia artificial de SpaceX, la empresa de Elon Musk, por infracción de derechos de autor.\n\nSegún Reuters, la demanda apunta a SpaceXSI y tiene que ver con el entrenamiento de su IA. El propio diario explicó que es su reclamo legal más reciente por el uso sin autorización de sus artículos para desarrollar y usar IA generativa.\n\n¿Y esto a mí qué? Los chatbots aprenden leyendo enormes cantidades de texto, incluidas noticias. Lo que decidan los tribunales puede cambiar qué contenido pueden usar las empresas de IA y si tienen que pagar por él.\n\n¿Las empresas de IA deberían pagarles a los medios por entrenar con sus noticias?\n\nFuente: The New York Times, Reuters\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "NewYorkTimes",
+   "SpaceX",
+   "DerechosDeAutor"
+  ],
+  "image_prompts": [
+   "A 3D illustration of a stack of blank folded newspapers on a courtroom table next to a wooden judge gavel, with a glowing neural network hovering above, dramatic blue and purple lighting, no text.",
+   "A 3D illustration of a sleek rocket-shaped server tower absorbing streams of blank paper pages that turn into glowing data particles, dark futuristic background, cinematic lighting, no letters or symbols.",
+   "A 3D illustration of balanced justice scales holding a blank newspaper on one side and a glowing AI brain made of circuits on the other, soft studio lighting, minimal pastel background, no text."
+  ],
+  "reel_script": [
+   "El New York Times demandó a la unidad de IA de SpaceX, de Musk.",
+   "El diario demanda a SpaceXSI, la unidad de inteligencia artificial de SpaceX, por presunta infracción de sus *derechos de autor* al entrenar su IA.",
+   "Es el reclamo legal más reciente del diario por el uso de sus noticias sin permiso. Y reabre el debate sobre si la IA debe *pedir permiso* para entrenar."
+  ]
+ },
+ "caption": "⚖️ The New York Times demandó a la unidad de inteligencia artificial de SpaceX, la empresa de Elon Musk, por infracción de derechos de autor.\n\nSegún Reuters, la demanda apunta a SpaceXSI y tiene que ver con el entrenamiento de su IA. El propio diario explicó que es su reclamo legal más reciente por el uso sin autorización de sus artículos para desarrollar y usar IA generativa.\n\n¿Y esto a mí qué? Los chatbots aprenden leyendo enormes cantidades de texto, incluidas noticias. Lo que decidan los tribunales puede cambiar qué contenido pueden usar las empresas de IA y si tienen que pagar por él.\n\n¿Las empresas de IA deberían pagarles a los medios por entrenar con sus noticias?\n\nFuente: The New York Times, Reuters\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: UK Government / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Jdforrester / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Bruno Sanchez-Andrade Nuño from Washingt / Wikimedia Commons (CC BY 2.0)\n🎥 Video: Joint Congressional Committee on Inaugur / Wikimedia Commons (Public domain)\n\n#NewYorkTimes #SpaceX #DerechosDeAutor",
+ "slides": [
+  "posts/20261208-0335/slide_1.jpg",
+  "posts/20261208-0335/slide_2.jpg",
+  "posts/20261208-0335/slide_3.jpg",
+  "posts/20261208-0335/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+   "link": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+   "source": "The New York Times"
+  },
+  {
+   "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5",
+   "source": "Reuters"
+  }
+ ]
+}

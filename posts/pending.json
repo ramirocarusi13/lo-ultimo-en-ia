@@ -1,53 +1,53 @@
 {
- "id": "20261207-1544",
+ "id": "20261208-0335",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "NVIDIA, MICROSOFT Y OPENAI SE UNEN PARA *CONECTAR AGENTES* DE IA",
-  "badge": "",
+  "headline": "EL *NEW YORK TIMES* DEMANDA A LA UNIDAD DE IA DE *SPACEX*",
+  "badge": "SpaceX",
   "photos": [
-   "Nvidia headquarters",
-   "Microsoft Redmond campus",
-   "OpenAI office"
+   "Elon Musk#2",
+   "The New York Times building",
+   "SpaceX headquarters"
   ],
   "slides": [
-   "OpenAI, Nvidia, Microsoft y Notion anunciaron el lunes una iniciativa llamada *Interoperable Context*. Se comprometen a adoptar y ampliar estándares existentes, y crear otros nuevos donde falten, para que los *agentes de IA* de distintas empresas compartan habilidades, plugins e instrucciones.",
-   "Según las empresas, esto da *más opciones para elegir*: personas y negocios podrían cambiar de agente sin tener que volver a enseñarle todo. Reconocen que ya existen esfuerzos como MCP o AGENTS.md, pero dicen que son *solo el comienzo*."
+   "*The New York Times* presentó una demanda por *infracción de derechos de autor* contra la unidad de inteligencia artificial de SpaceX, la empresa de Elon Musk. Según Reuters, la unidad se llama SpaceXSI y la demanda apunta al uso de artículos para entrenar su IA.",
+   "No es la primera vez: es *el reclamo legal más reciente del diario* por el uso sin autorización de sus noticias para desarrollar IA generativa. El caso vuelve a poner en discusión si las empresas de IA deben *pedir permiso* para entrenar con contenido periodístico."
   ],
-  "caption": "🤖 OpenAI, Nvidia, Microsoft y Notion se comprometieron a que sus agentes de IA compartan lo que saben.\n\nLa iniciativa se llama Interoperable Context y se anunció el lunes, como adelantó Bloomberg. Las empresas prometen adoptar y ampliar los estándares que ya existen, y crear otros nuevos donde falten, para que los agentes compartan habilidades, plugins e instrucciones.\n\n¿Y esto a mí qué? Hoy, si cambias de agente de IA, muchas veces tienes que volver a enseñarle lo que ya sabía. La idea es que puedas pasar de un agente a otro sin perder lo que ya le enseñaste.\n\nYa existen intentos como MCP o AGENTS.md, pero las empresas dicen que son solo el comienzo.\n\n¿Cambiarías de asistente de IA si pudieras llevarte todo lo que ya le enseñaste?\n\nFuente: The Verge, Reuters (vía Bloomberg)\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "⚖️ The New York Times demandó a la unidad de inteligencia artificial de SpaceX, la empresa de Elon Musk, por infracción de derechos de autor.\n\nSegún Reuters, la demanda apunta a SpaceXSI y tiene que ver con el entrenamiento de su IA. El propio diario explicó que es su reclamo legal más reciente por el uso sin autorización de sus artículos para desarrollar y usar IA generativa.\n\n¿Y esto a mí qué? Los chatbots aprenden leyendo enormes cantidades de texto, incluidas noticias. Lo que decidan los tribunales puede cambiar qué contenido pueden usar las empresas de IA y si tienen que pagar por él.\n\n¿Las empresas de IA deberían pagarles a los medios por entrenar con sus noticias?\n\nFuente: The New York Times, Reuters\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "agentesdeia",
-   "InteroperableContext",
-   "OpenAI"
+   "NewYorkTimes",
+   "SpaceX",
+   "DerechosDeAutor"
   ],
   "image_prompts": [
-   "3D illustration of four glowing abstract robot assistant icons standing in a circle on a dark blue platform, connected by bright neon light bridges, soft purple and cyan lighting, futuristic cooperative mood, no text",
-   "3D render of colorful puzzle pieces shaped like small server blocks snapping together in midair, light trails flowing between them, clean dark gradient background, cinematic lighting, symbolic of compatibility, no text or logos",
-   "3D illustration of a glowing toolbox opening and passing shining gear and lightbulb icons along a luminous conveyor between two different floating digital platforms, isometric view, neon blue and pink tones, no text"
+   "A 3D illustration of a stack of blank folded newspapers on a courtroom table next to a wooden judge gavel, with a glowing neural network hovering above, dramatic blue and purple lighting, no text.",
+   "A 3D illustration of a sleek rocket-shaped server tower absorbing streams of blank paper pages that turn into glowing data particles, dark futuristic background, cinematic lighting, no letters or symbols.",
+   "A 3D illustration of balanced justice scales holding a blank newspaper on one side and a glowing AI brain made of circuits on the other, soft studio lighting, minimal pastel background, no text."
   ],
   "reel_script": [
-   "Nvidia, Microsoft y OpenAI se unen para que los agentes de IA trabajen juntos.",
-   "OpenAI, Nvidia, Microsoft y Notion anunciaron el lunes *Interoperable Context*. Se comprometen a adoptar y crear estándares para que sus agentes compartan habilidades, plugins e instrucciones.",
-   "La idea es que puedas *cambiar de agente* sin tener que volver a enseñarle lo que ya sabe. Y si faltan estándares, prometen crearlos juntos."
+   "El New York Times demandó a la unidad de IA de SpaceX, de Musk.",
+   "El diario demanda a SpaceXSI, la unidad de inteligencia artificial de SpaceX, por presunta infracción de sus *derechos de autor* al entrenar su IA.",
+   "Es el reclamo legal más reciente del diario por el uso de sus noticias sin permiso. Y reabre el debate sobre si la IA debe *pedir permiso* para entrenar."
   ]
  },
- "caption": "🤖 OpenAI, Nvidia, Microsoft y Notion se comprometieron a que sus agentes de IA compartan lo que saben.\n\nLa iniciativa se llama Interoperable Context y se anunció el lunes, como adelantó Bloomberg. Las empresas prometen adoptar y ampliar los estándares que ya existen, y crear otros nuevos donde falten, para que los agentes compartan habilidades, plugins e instrucciones.\n\n¿Y esto a mí qué? Hoy, si cambias de agente de IA, muchas veces tienes que volver a enseñarle lo que ya sabía. La idea es que puedas pasar de un agente a otro sin perder lo que ya le enseñaste.\n\nYa existen intentos como MCP o AGENTS.md, pero las empresas dicen que son solo el comienzo.\n\n¿Cambiarías de asistente de IA si pudieras llevarte todo lo que ya le enseñaste?\n\nFuente: The Verge, Reuters (vía Bloomberg)\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Jiaqian AirplaneFan / Wikimedia Commons (CC BY 3.0)\n\n#agentesdeia #InteroperableContext #OpenAI",
+ "caption": "⚖️ The New York Times demandó a la unidad de inteligencia artificial de SpaceX, la empresa de Elon Musk, por infracción de derechos de autor.\n\nSegún Reuters, la demanda apunta a SpaceXSI y tiene que ver con el entrenamiento de su IA. El propio diario explicó que es su reclamo legal más reciente por el uso sin autorización de sus artículos para desarrollar y usar IA generativa.\n\n¿Y esto a mí qué? Los chatbots aprenden leyendo enormes cantidades de texto, incluidas noticias. Lo que decidan los tribunales puede cambiar qué contenido pueden usar las empresas de IA y si tienen que pagar por él.\n\n¿Las empresas de IA deberían pagarles a los medios por entrenar con sus noticias?\n\nFuente: The New York Times, Reuters\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: UK Government / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Jdforrester / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Bruno Sanchez-Andrade Nuño from Washingt / Wikimedia Commons (CC BY 2.0)\n🎥 Video: Joint Congressional Committee on Inaugur / Wikimedia Commons (Public domain)\n\n#NewYorkTimes #SpaceX #DerechosDeAutor",
  "slides": [
-  "posts/20261207-1544/slide_1.jpg",
-  "posts/20261207-1544/slide_2.jpg",
-  "posts/20261207-1544/slide_3.jpg",
-  "posts/20261207-1544/slide_4.jpg"
+  "posts/20261208-0335/slide_1.jpg",
+  "posts/20261208-0335/slide_2.jpg",
+  "posts/20261208-0335/slide_3.jpg",
+  "posts/20261208-0335/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-   "source": "The Verge"
+   "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+   "link": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+   "source": "The New York Times"
   },
   {
-   "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+   "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5",
    "source": "Reuters"
   }
  ]
