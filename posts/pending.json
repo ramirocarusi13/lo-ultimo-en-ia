@@ -1,64 +1,54 @@
 {
- "id": "20261208-1705",
+ "id": "20261208-1805",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "EL *NEW YORK TIMES* DEMANDA A SPACEX: GROK *USÓ SUS NOTICIAS*",
-  "badge": "Grok",
+  "headline": "AMAZON PRUEBA EN TEXAS *ROBOTS DE CUATRO PATAS* QUE LLEVAN PAQUETES",
+  "badge": "Amazon",
   "photos": [
-   "New York Times Building",
-   "Elon Musk",
-   ""
+   "Amazon delivery van",
+   "Austin Texas",
+   "Amazon warehouse robot"
   ],
   "slides": [
-   "El *New York Times* demandó a SpaceX, la empresa de Elon Musk que hace Grok, ante un tribunal federal de San Francisco. Lo acusa de usar *millones de sus artículos* sin permiso para entrenar y hacer funcionar el chatbot.",
-   "Según la demanda, Grok *repite textos del diario palabra por palabra* y le quita visitas y suscriptores. El Times pide destruir los modelos entrenados con sus notas. Ya demandó por lo mismo a *OpenAI, Microsoft y Perplexity*."
+   "Amazon confirmó que hace una *prueba a pequeña escala* con robots de cuatro patas en Austin, Texas. Los robots bajan de la camioneta, recorren la acera y llevan el paquete hasta la puerta. Son de *Rivr*, la empresa suiza que Amazon compró en marzo.",
+   "Según Amazon, los robots *no buscan reemplazar a los repartidores*: trabajan a su lado, por ejemplo entregando un paquete mientras el repartidor lleva otro. Pueden subir escaleras, van supervisados y los clientes pueden *pedir no participar* en la prueba."
   ],
-  "caption": "⚖️ El New York Times demandó a SpaceX, la empresa de Elon Musk, por usar sus noticias para entrenar a Grok sin permiso.\n\nLa demanda, presentada el lunes en un tribunal federal de San Francisco, dice que Grok usó millones de artículos del diario y que repite sus textos palabra por palabra. Según Ars Technica, el Times pide destruir los modelos de Grok entrenados con su contenido. La empresa de Musk todavía no respondió.\n\n¿Y esto a mí qué? Si un chatbot te da la noticia completa, no entras al diario que la investigó. El Times dice que así pierde visitas y suscriptores. Ya demandó por lo mismo a OpenAI, Microsoft y Perplexity.\n\n¿Usarías un chatbot en vez de un diario para enterarte de las noticias?\n\nFuente: The Verge, TechCrunch, Engadget, Ars Technica\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 Amazon ya prueba robots de cuatro patas que llevan el paquete hasta la puerta de tu casa.\n\nLa empresa confirmó una \"prueba a pequeña escala\" en Austin, Texas, después de que vecinos vieran a los robots bajando de camionetas de reparto y caminando por la acera. Son de Rivr, la empresa suiza de robótica que Amazon compró en marzo, y pueden subir escaleras.\n\nSegún Amazon, no vienen a reemplazar a los repartidores: el robot puede entregar un paquete mientras el repartidor lleva otro, siempre bajo supervisión. Los clientes pueden pedir no participar. No es su primer intento: en 2022 Amazon abandonó Scout, un robot de reparto de seis ruedas.\n\n¿Te gustaría que un robot de cuatro patas te deje el paquete en la puerta, o prefieres que lo traiga una persona?\n\nFuente: CNBC, Ars Technica.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Grok",
-   "NewYorkTimes",
-   "DerechosDeAutor"
+   "Amazon",
+   "Robotica",
+   "Rivr"
   ],
   "image_prompts": [
-   "3D illustration of a folded newspaper made of glowing paper being pulled by thin light threads into a futuristic chatbot speech bubble, dark blue background, dramatic rim lighting, centered composition, no text, no logos",
-   "3D illustration of a wooden judge gavel resting on a stack of blank newspapers next to a glowing robotic hand, courtroom shadows behind, warm cinematic lighting, close-up shot, no text, no logos",
-   "3D illustration of a giant funnel pouring thousands of blank paper pages into a glowing server rack in a dark data center, particles of light floating, wide angle view, moody purple lighting, no text, no logos"
+   "A sleek four-legged delivery robot carrying a plain cardboard package walks up the front steps of a suburban house toward the door at golden hour, stylized 3D illustration, soft lighting, vibrant colors, no text, no logos, no people",
+   "A plain white delivery van with open rear doors parked on a quiet residential street while a small four-legged robot steps down onto the sidewalk holding a plain box, isometric 3D illustration, warm tones, no text, no logos, no people",
+   "Close-up of a quadruped robot's metal legs stepping over a sidewalk curb beside stacked plain cardboard parcels, glowing blue sensors, playful 3D render style, shallow depth of field, clean background, no text, no logos, no people"
   ],
   "reel_script": [
-   "Según una demanda, Grok copió millones de noticias del New York Times.",
-   "El diario demandó a *SpaceX*, la empresa de Musk que hace Grok. Dice que usó *millones de artículos* sin permiso y que Grok repite sus textos palabra por palabra.",
-   "El Times pide *destruir los modelos* entrenados con sus notas. Dice que si la IA copia gratis, los diarios no podrán invertir en *periodismo* nuevo. Y que al final todos perdemos."
+   "En Austin, Amazon ya prueba robots de cuatro patas que llevan paquetes a la puerta.",
+   "*Amazon* confirmó una prueba en Austin, Texas, con robots de *Rivr*, la empresa suiza que compró en marzo. Caminan por la acera y suben escaleras hasta la puerta.",
+   "Amazon dice que no busca *reemplazar a los repartidores*. El robot haría una entrega mientras la persona hace otra. Es una prueba pequeña, pero el *trabajo del repartidor* podría cambiar."
   ]
  },
- "caption": "⚖️ El New York Times demandó a SpaceX, la empresa de Elon Musk, por usar sus noticias para entrenar a Grok sin permiso.\n\nLa demanda, presentada el lunes en un tribunal federal de San Francisco, dice que Grok usó millones de artículos del diario y que repite sus textos palabra por palabra. Según Ars Technica, el Times pide destruir los modelos de Grok entrenados con su contenido. La empresa de Musk todavía no respondió.\n\n¿Y esto a mí qué? Si un chatbot te da la noticia completa, no entras al diario que la investigó. El Times dice que así pierde visitas y suscriptores. Ya demandó por lo mismo a OpenAI, Microsoft y Perplexity.\n\n¿Usarías un chatbot en vez de un diario para enterarte de las noticias?\n\nFuente: The Verge, TechCrunch, Engadget, Ars Technica\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Jdforrester / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Wcamp9 / Wikimedia Commons (CC BY 4.0)\n\n#Grok #NewYorkTimes #DerechosDeAutor",
+ "caption": "🤖 Amazon ya prueba robots de cuatro patas que llevan el paquete hasta la puerta de tu casa.\n\nLa empresa confirmó una \"prueba a pequeña escala\" en Austin, Texas, después de que vecinos vieran a los robots bajando de camionetas de reparto y caminando por la acera. Son de Rivr, la empresa suiza de robótica que Amazon compró en marzo, y pueden subir escaleras.\n\nSegún Amazon, no vienen a reemplazar a los repartidores: el robot puede entregar un paquete mientras el repartidor lleva otro, siempre bajo supervisión. Los clientes pueden pedir no participar. No es su primer intento: en 2022 Amazon abandonó Scout, un robot de reparto de seis ruedas.\n\n¿Te gustaría que un robot de cuatro patas te deje el paquete en la puerta, o prefieres que lo traiga una persona?\n\nFuente: CNBC, Ars Technica.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Eric Polk / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Quintin Soloviev / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Geni / Wikimedia Commons (CC BY-SA 4.0)\n\n#Amazon #Robotica #Rivr",
  "slides": [
-  "posts/20261208-1705/slide_1.jpg",
-  "posts/20261208-1705/slide_2.jpg",
-  "posts/20261208-1705/slide_3.jpg",
-  "posts/20261208-1705/slide_4.jpg"
+  "posts/20261208-1805/slide_1.jpg",
+  "posts/20261208-1805/slide_2.jpg",
+  "posts/20261208-1805/slide_3.jpg",
+  "posts/20261208-1805/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-   "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
    "source": "Ars Technica"
   },
   {
-   "title": "NYT sues SpaceX over copyright infringement",
-   "link": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
-   "source": "Engadget"
-  },
-  {
-   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-   "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-   "source": "TechCrunch"
-  },
-  {
-   "title": "New York Times sues SpaceX over Grok copyright infringement",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-   "source": "The Verge"
+   "title": "Amazon testing four-legged delivery robots in Austin",
+   "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+   "source": "CNBC"
   }
  ]
 }

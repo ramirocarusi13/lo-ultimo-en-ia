@@ -1,0 +1,54 @@
+{
+ "id": "20261208-1805",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "AMAZON PRUEBA EN TEXAS *ROBOTS DE CUATRO PATAS* QUE LLEVAN PAQUETES",
+  "badge": "Amazon",
+  "photos": [
+   "Amazon delivery van",
+   "Austin Texas",
+   "Amazon warehouse robot"
+  ],
+  "slides": [
+   "Amazon confirmó que hace una *prueba a pequeña escala* con robots de cuatro patas en Austin, Texas. Los robots bajan de la camioneta, recorren la acera y llevan el paquete hasta la puerta. Son de *Rivr*, la empresa suiza que Amazon compró en marzo.",
+   "Según Amazon, los robots *no buscan reemplazar a los repartidores*: trabajan a su lado, por ejemplo entregando un paquete mientras el repartidor lleva otro. Pueden subir escaleras, van supervisados y los clientes pueden *pedir no participar* en la prueba."
+  ],
+  "caption": "🤖 Amazon ya prueba robots de cuatro patas que llevan el paquete hasta la puerta de tu casa.\n\nLa empresa confirmó una \"prueba a pequeña escala\" en Austin, Texas, después de que vecinos vieran a los robots bajando de camionetas de reparto y caminando por la acera. Son de Rivr, la empresa suiza de robótica que Amazon compró en marzo, y pueden subir escaleras.\n\nSegún Amazon, no vienen a reemplazar a los repartidores: el robot puede entregar un paquete mientras el repartidor lleva otro, siempre bajo supervisión. Los clientes pueden pedir no participar. No es su primer intento: en 2022 Amazon abandonó Scout, un robot de reparto de seis ruedas.\n\n¿Te gustaría que un robot de cuatro patas te deje el paquete en la puerta, o prefieres que lo traiga una persona?\n\nFuente: CNBC, Ars Technica.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Amazon",
+   "Robotica",
+   "Rivr"
+  ],
+  "image_prompts": [
+   "A sleek four-legged delivery robot carrying a plain cardboard package walks up the front steps of a suburban house toward the door at golden hour, stylized 3D illustration, soft lighting, vibrant colors, no text, no logos, no people",
+   "A plain white delivery van with open rear doors parked on a quiet residential street while a small four-legged robot steps down onto the sidewalk holding a plain box, isometric 3D illustration, warm tones, no text, no logos, no people",
+   "Close-up of a quadruped robot's metal legs stepping over a sidewalk curb beside stacked plain cardboard parcels, glowing blue sensors, playful 3D render style, shallow depth of field, clean background, no text, no logos, no people"
+  ],
+  "reel_script": [
+   "En Austin, Amazon ya prueba robots de cuatro patas que llevan paquetes a la puerta.",
+   "*Amazon* confirmó una prueba en Austin, Texas, con robots de *Rivr*, la empresa suiza que compró en marzo. Caminan por la acera y suben escaleras hasta la puerta.",
+   "Amazon dice que no busca *reemplazar a los repartidores*. El robot haría una entrega mientras la persona hace otra. Es una prueba pequeña, pero el *trabajo del repartidor* podría cambiar."
+  ]
+ },
+ "caption": "🤖 Amazon ya prueba robots de cuatro patas que llevan el paquete hasta la puerta de tu casa.\n\nLa empresa confirmó una \"prueba a pequeña escala\" en Austin, Texas, después de que vecinos vieran a los robots bajando de camionetas de reparto y caminando por la acera. Son de Rivr, la empresa suiza de robótica que Amazon compró en marzo, y pueden subir escaleras.\n\nSegún Amazon, no vienen a reemplazar a los repartidores: el robot puede entregar un paquete mientras el repartidor lleva otro, siempre bajo supervisión. Los clientes pueden pedir no participar. No es su primer intento: en 2022 Amazon abandonó Scout, un robot de reparto de seis ruedas.\n\n¿Te gustaría que un robot de cuatro patas te deje el paquete en la puerta, o prefieres que lo traiga una persona?\n\nFuente: CNBC, Ars Technica.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Eric Polk / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Quintin Soloviev / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Geni / Wikimedia Commons (CC BY-SA 4.0)\n\n#Amazon #Robotica #Rivr",
+ "slides": [
+  "posts/20261208-1805/slide_1.jpg",
+  "posts/20261208-1805/slide_2.jpg",
+  "posts/20261208-1805/slide_3.jpg",
+  "posts/20261208-1805/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+   "source": "Ars Technica"
+  },
+  {
+   "title": "Amazon testing four-legged delivery robots in Austin",
+   "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+   "source": "CNBC"
+  }
+ ]
+}

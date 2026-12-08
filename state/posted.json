@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://9to5google.com/2026/11/24/disney-hulu-bundle-black-friday-deal/",
-  "https://www.zdnet.com/home-and-office/disney-plus-hulu-black-friday-deal-2026/",
-  "https://www.genbeta.com/actualidad/oficial-gobierno-amplia-20-semanas-permisos-nacimiento-a-10-dias-permisos-duelo",
-  "https://www.xataka.com/magnet/permisos-nacimiento-20-semanas-duelo-10-dias-plena-campana-electoral-gobierno-ha-metido-sexta-politica-social",
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxONnFOeFBBcm1fbjFhck0teDN1S09SNkpPbEUwYlY4b3QxY2g0amNBcjZ5N0ppekVTRDlob0dHR1lLSEZJYlR6UU1PMmNRdllWZG9lNU84ODA4WW9UU1h6V1BlaXdxV290THhOeDdpMnFvektnT3EtOHNEdjlfSHdXbjQ4RUFiTEs5bGhYcGFNdWlOQmJjY1JhcU1ndklPRXlpVTNtTzhlZVFwd3NSczJ5cWs4LUxweGZqYVpPYXVhb2ZISmMz0gHYAUFVX3lxTE9nYklVSzVZcjlUaEZpZDZHUUtpMG9RVlBpX21YalVtbXhRSVJSU2JnX3JnNlBRTDZENUFNYVhxRjN6aG5TRVBJUEZFTm1zU2lvSDdQUXZrSUUwRzc3eDBoTmgxUjl5NHdzcXplemp4SWxBMUJoaUpIdTAwV19GcXd5RFFpTjN3eGFWRkN5dFVKWkZyNm1iei14cFFxUlRETWFpYkg2NXpfN28tdGNzcC1IOWlodFJuOW5HZjdmM3JUcTYxTDkzVk9zSkJHVGRMLVVJNk9OREdKZQ?oc=5",
   "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html",
   "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
   "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
@@ -999,7 +994,12 @@
   "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
   "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
   "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-  "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+  "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+  "https://huggingface.co/blog/allenai/specter3",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGI0U1VzNzVDQVVocndqNmhNRi1MdmRYc1JYN3E5Vk1HbEtaaUd4VFZGOVUyY0dJMHo4SVpvcUdkUjNyUlJDMVpVUEdYX2dSSWpwTjRSMTdoUWl1OU4tc3FIYlhrZ0tYblNkUkNldzZ3RkxnQkhYamM4clhMWWVJZTRn?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSkRzRnJKeXNoLV83QUp4T0wyaExQaGY3TTFuMWVKTXBkandtNUprbkJmZWZnM3RHOXdBMmdUM1l6SjhmN19XVU1SWFA1YjJyQl9hLTU0YVpxcU1POUVKOHhCTy1QczdoZmtRb2trZlVYYUljUkNtZnNrQmNPdDVjVXFWRFFOem5CSFBMRmcxLXhuNTNNN1RZai1RRm5BSGFPaHJINHpOOWpUdmlVVjdIU2tDb0FXU29XUERMNG11U2YyNlh4SkZlVNIB3AFBVV95cUxQNlk3T3VObkY2STBYV0xqOHJCbFo1S0hmLXROZkFQcWk5OU42R3ZxWGRCUWp1RWtBT0plTjlsRHJCT3JVdGhEcDNFbi1xamxZV2RNWHpXcHJQVmNxT1dXX1IxRWZ1V0FpcFhLRzNSZ0NpZDRNaW9UbzVhdjJUTEtGZEpmZGpwdUpmeFQ0ei1SQ3RFcnduUkxoQTlCVzEzV2FIXzZlQTNnNU5XbE1OTkdlQ3VndVZicFFlbEZDVVhRWDlrUGoxaXlTYmlXOFFRVFFycGJ3c0otSkdWSkpC?oc=5",
+  "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+  "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1659,7 +1659,10 @@
   "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
   "DOJ links Megaspeed to alleged Nvidia chip smuggling",
   "UK to implement under-16 social media ban in May 2027",
-  "New York Times sues SpaceX to stop Grok from stealing news in real time"
+  "New York Times sues SpaceX to stop Grok from stealing news in real time",
+  "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "Microsoft advirtió que la inteligencia artificial podría volverse incontrolable en 2027 - Diario El Norte",
+  "Amazon rolls out delivery robots again for deliveries to Texas customers"
  ],
  "history": [
   {
@@ -5602,6 +5605,24 @@
   {
    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
    "at": 1796760827,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "at": 1796763933,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Microsoft advirtió que la inteligencia artificial podría volverse incontrolable en 2027 - Diario El Norte",
+   "at": 1796763933,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "at": 1796764084,
    "permalink": null,
    "kind": "post"
   }
