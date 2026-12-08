@@ -1,53 +1,63 @@
 {
- "id": "20261208-1315",
+ "id": "20261208-1405",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "NOTHING LANZA AURICULARES QUE *GRABAN Y RESUMEN* TUS REUNIONES *CON IA*",
-  "badge": "Nothing",
+  "headline": "GOOGLE LANZA *NANO BANANA 3*: EDITA IMÁGENES OBJETO POR OBJETO CON IA",
+  "badge": "Google",
   "photos": [
-   "Nothing Ear",
-   "",
+   "Googleplex",
+   "Google Search smartphone",
    ""
   ],
   "slides": [
-   "Nothing presentó los *Ear (note)*, auriculares de 199 dólares cuyo estuche funciona como grabadora. Con un botón rojo graba reuniones en persona o llamadas, y la app Essential guarda el audio, *la transcripción y un resumen* de todo lo grabado.",
-   "Según The Verge, las grabadoras de reuniones son de los pocos aparatos de IA que ya funcionan, y Nothing quiere seguir los pasos de Plaud. El negocio está en *la suscripción*: de 69,99 a 149,99 dólares al año. Y ojo: *conviene avisar antes de grabar*."
+   "Google lanzó *Nano Banana 3*, su nuevo modelo para crear y editar imágenes. Ahora reconoce cada objeto de la imagen para cambiar solo esa parte, recolorearlo con un código de color exacto, elegir fuentes y crear *fondos transparentes*.",
+   "Ya llega a todo el mundo en la app Gemini, el *buscador de Google* y Gemini Notebook. Con los planes Pro y Ultra también estará en Docs, Slides y Drive. Según The Verge, permite retoques simples que a veces se hacían en *Photoshop o Canva*."
   ],
-  "caption": "🎧 Nothing lanzó los Ear (note): auriculares de 199 dólares en EE.UU. que graban y resumen tus reuniones con IA.\n\nEl estuche tiene un botón rojo para grabar: capta reuniones en persona con sus micrófonos y, con los auriculares puestos, también tus llamadas. Todo va a la app Essential, que arma la transcripción, un resumen y tareas sugeridas.\n\n¿Y esto a ti qué? Según The Verge, las grabadoras con IA son de los pocos aparatos de este tipo que ya funcionan. Ojo con la privacidad: en las llamadas se puede activar un aviso de que se está grabando, y conviene hacerlo. Los planes pagos van de 69,99 a 149,99 dólares al año.\n\n¿Grabarías tus reuniones de trabajo con unos auriculares, o te parece demasiado invasivo?\n\nFuente: The Verge, 9to5Google.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🍌 Google lanzó Nano Banana 3, su nuevo modelo de imágenes con IA: ahora puedes editar un solo objeto de la imagen sin tocar el resto.\n\nEl modelo reconoce cada elemento de la imagen, permite cambiar su color con un código exacto, elegir la fuente de un texto, trabajar por capas y crear fondos transparentes. En la app Gemini también puedes guardar tu propio estilo y aplicarlo a otras imágenes.\n\n¿Y esto a ti qué? Según The Verge, permite retoques simples que a veces se hacían en Photoshop o Canva. Ya está en la app Gemini, el buscador de Google y Gemini Notebook; con los planes Pro y Ultra, también en Docs, Slides y Drive.\n\n¿Dejarías de usar Canva o Photoshop si Gemini te hace estos retoques con solo pedírselo?\n\nFuente: 9to5Google, The Verge, Engadget.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "NothingEarNote",
-   "InteligenciaArtificial",
-   "Productividad"
+   "NanoBanana",
+   "GoogleGemini",
+   "EdicionDeImagenes"
   ],
   "image_prompts": [
-   "Glossy 3D illustration of transparent wireless earbuds resting in an open boxy black charging case with a glowing red round button, floating sound waves turning into neat blank paper notes, soft purple and blue studio lighting, centered composition.",
-   "Isometric 3D illustration of a modern meeting room table surrounded by empty chairs, a small black recorder case in the center emitting soft circular sound waves that flow into a floating smartphone showing abstract colored bars, cool blue palette.",
-   "Close-up 3D illustration of a glowing padlock shield hovering above a pair of transparent earbuds, a small red recording light and subtle waveform ribbons around them, dark gradient background, dramatic side lighting, symbolizing privacy and audio recording."
+   "Glossy 3D illustration of a floating digital canvas split into separate stacked translucent layers, one colorful object lifting out of the scene with a glowing selection outline, soft yellow and purple studio lighting, centered composition, clean gradient background.",
+   "Isometric 3D illustration of a smartphone on a desk showing an abstract colorful picture, a small paint palette and color swatches floating above it, one swatch glowing brighter as a single object changes color, cool blue palette.",
+   "Close-up 3D illustration of shiny sticker-like shapes and simple icons floating over a checkered transparent background, a magic wand emitting sparkles that cut one shape cleanly out, dark gradient background, dramatic side lighting."
   ],
   "reel_script": [
-   "Estos auriculares graban todas tus reuniones, y una inteligencia artificial las resume sola.",
-   "Nothing presentó los Ear Note, de 199 dólares. Su estuche tiene un *botón rojo* que graba reuniones y llamadas. La app Essential guarda la transcripción y un *resumen*.",
-   "Según The Verge, las grabadoras con IA son de los pocos aparatos que ya *funcionan*. Los planes de la app cuestan hasta 149,99 dólares al año. Y ojo: avisa antes de *grabar*."
+   "Google lanzó una IA que edita un solo objeto de tu imagen.",
+   "Se llama *Nano Banana 3*. Cambia el color con un código exacto, elige la fuente de un texto y crea *fondos transparentes*.",
+   "Ya llega a todo el mundo en la app Gemini y en el *buscador de Google*. Según The Verge, permite retoques simples que a veces se hacían en *Photoshop* o Canva."
   ]
  },
- "caption": "🎧 Nothing lanzó los Ear (note): auriculares de 199 dólares en EE.UU. que graban y resumen tus reuniones con IA.\n\nEl estuche tiene un botón rojo para grabar: capta reuniones en persona con sus micrófonos y, con los auriculares puestos, también tus llamadas. Todo va a la app Essential, que arma la transcripción, un resumen y tareas sugeridas.\n\n¿Y esto a ti qué? Según The Verge, las grabadoras con IA son de los pocos aparatos de este tipo que ya funcionan. Ojo con la privacidad: en las llamadas se puede activar un aviso de que se está grabando, y conviene hacerlo. Los planes pagos van de 69,99 a 149,99 dólares al año.\n\n¿Grabarías tus reuniones de trabajo con unos auriculares, o te parece demasiado invasivo?\n\nFuente: The Verge, 9to5Google.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Premeditated / Wikimedia Commons (CC BY-SA 4.0)\n\n#NothingEarNote #InteligenciaArtificial #Productividad",
+ "caption": "🍌 Google lanzó Nano Banana 3, su nuevo modelo de imágenes con IA: ahora puedes editar un solo objeto de la imagen sin tocar el resto.\n\nEl modelo reconoce cada elemento de la imagen, permite cambiar su color con un código exacto, elegir la fuente de un texto, trabajar por capas y crear fondos transparentes. En la app Gemini también puedes guardar tu propio estilo y aplicarlo a otras imágenes.\n\n¿Y esto a ti qué? Según The Verge, permite retoques simples que a veces se hacían en Photoshop o Canva. Ya está en la app Gemini, el buscador de Google y Gemini Notebook; con los planes Pro y Ultra, también en Docs, Slides y Drive.\n\n¿Dejarías de usar Canva o Photoshop si Gemini te hace estos retoques con solo pedírselo?\n\nFuente: 9to5Google, The Verge, Engadget.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: The Pancake of Heaven! / Wikimedia Commons (CC BY-SA 4.0)\n\n#NanoBanana #GoogleGemini #EdicionDeImagenes",
  "slides": [
-  "posts/20261208-1315/slide_1.jpg",
-  "posts/20261208-1315/slide_2.jpg",
-  "posts/20261208-1315/slide_3.jpg",
-  "posts/20261208-1315/slide_4.jpg"
+  "posts/20261208-1405/slide_1.jpg",
+  "posts/20261208-1405/slide_2.jpg",
+  "posts/20261208-1405/slide_3.jpg",
+  "posts/20261208-1405/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-   "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+   "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor",
+   "link": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+   "source": "9to5Mac"
+  },
+  {
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
    "source": "The Verge"
   },
   {
-   "title": "Nothing Ear (note) and Essential pair high-quality earbuds with an AI pin-like device, starts at $199",
-   "link": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/",
+   "title": "Google's Nano Banana 3 can generate transparent images",
+   "link": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/",
+   "source": "Engadget"
+  },
+  {
+   "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor",
+   "link": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
    "source": "9to5Google"
   }
  ]
