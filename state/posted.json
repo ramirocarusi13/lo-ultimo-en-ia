@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://www.bbc.co.uk/news/articles/c9gkld2l38y6o?at_medium=RSS&at_campaign=rss",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYURUekJ6Ym94MHJ2TlVhUlpyeVh2NW5yeFdCU0VMU3hBUEZ3MjluaFlPeEFCaXBCQWYwS0tGVGlEQTBndVRJYUptYXFDV0h6R3VkR3FSZHk3bGRpZ1UydGJYU3JpUzZXZWE1NHpNTjI3eUtDSFdfZkpxR2hEMHFKZ3BoMnEzaUFNVWg4WXBpeXVhUGFfM3JkOU9LQmNxdVU1TUlwNUhCQUw1aU1uS1VqSmF3?oc=5",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxNTndDU0tSSmlvSUh0SFRVSE1ZQ0U2cU5CMHNFOWowMURfVTljMERsT2xiUk5ROXgwQVpaTUpDRHN0bGU3SS0xZTRDcXZyWW5ueVN3RXFZODBQUS1iTHBmVGVjdEJTVTE1MHZmOGg3X3g4Tmp2RG82Ty1kNGo5T1pPd3VMcTJUUm9nMlFwLXhic2pZRkdHY2g4M2hTVDV0dw?oc=5",
   "https://www.infobae.com/tecno/2026/11/24/jensen-huang-revelo-a-la-junta-directiva-de-nvidia-mas-relaciones-extramatrimoniales-antes-de-su-regreso/",
   "https://the-decoder.com/dozens-of-insiders-say-openai-and-anthropics-unreleased-models-have-outgrown-their-safety-measures/",
@@ -999,7 +997,9 @@
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUxUY2FqWVprTlMydE9sYnhyTlA4TjkwUjRWTERzaHp0WjhKc016OXBWYUFCSXpvMU5tbFEtaUxJeXJYRi00dWR2VE84amRTcWFPRl82Y3U2UjZwQW1hc19ZaXktMi16UGs1Rmh0c2g0Umw4a2s5WTljcVZVOERFa0RmcmNfTHhvVGRUalp4cw?oc=5",
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVm85by1OV0IwWjRtNWlCdXJRc0Y3NTV3ZHFrYkxldENPUVBlTjZtaU02VG1rWVFFR3MwUXlEa0pwaTE5bE5sbk1HQjlDVll1V0RkYk9VNEJEV2hwekNsRHNLRTlETlZiUW9oakxJcEFrSlZJY0U0Q18zQnFFQTFQbmlXQ3owTjVsX0t0UnpSRld6SjF3OEkyWXh5YUgxUlcwVTVNVlNnRUN3NUNRTTBua2RfbWhaVnduNlJ6cE56eGVMNi1rZWNQWdIB4wFBVV95cUxOTmViMjFqSFY0dlMwcndqSXdlY3l0aHNYUzNBZlJoMzI1VmpmYzl4STFNamV4WDBTVmw4ZktVd1BobVdOb3VxRlNUX0I1czY4dTR6SmxvQk9fQ0tZaG1rSXVaOXZZSHZqbGF0VDlQQm85X2w2YkljUXdUUmowV3AwUGpNWlpmUnQtaXhVLVVJRHFZX2VMZDh6ck1MbWd5SmFjTFNqcDhLbUVucjNOdDJ4OVpfVFMxREtMR3VFbzZhclRVamc0RkhFZkxJOFdiRTVCaEtBSzdIbVRaZWxQczVpV3FWUQ?oc=5",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UV3VicnItTDIwdmZ3TmFzbEVudW5HRkh4bE5QTVpDUkZlaE1zMVY4alI0WHZWR0RqS2xmc0VGUHZvTkR6TlJnSkpCWENQTjY4MDUwMlo3YWp1MHVleU5aRVRWVzR1SVJRenlOMjlB?oc=5",
-  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zZC1TZWFqZU03eWVCaUwyVWFRQnRPYjVSZm44Zng4YTcxVFJ6cnRySG1mUGRjc2ExejVraVRxRkZkQVhCLTdSSVoyTzl2N3VGc1MxTHh0MGgwY0p2VG5lT0JqdE1QN3lFQUpyNjlWNTc4Snc?oc=5",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1651,7 +1651,8 @@
   "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
   "Three Ways to Work With AI, and How to Choose",
   "El creador de PlayStation advirtió que las consolas podrían desaparecer por el avance de la inteligencia artificial",
-  "Monitoring Medical AI in the Real World"
+  "Monitoring Medical AI in the Real World",
+  "NSA says it's collaborating with AI labs against foreign threats"
  ],
  "history": [
   {
@@ -5546,6 +5547,12 @@
   {
    "title": "Monitoring Medical AI in the Real World",
    "at": 1796750738,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "NSA says it's collaborating with AI labs against foreign threats",
+   "at": 1796751360,
    "permalink": null,
    "kind": "skip"
   }

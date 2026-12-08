@@ -1,0 +1,54 @@
+{
+ "id": "20261208-1425",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "LA *NSA* COLABORA CON EMPRESAS DE IA CONTRA *ESPÍAS EXTRANJEROS*",
+  "badge": "NSA",
+  "photos": [
+   "National Security Agency headquarters",
+   "",
+   ""
+  ],
+  "slides": [
+   "La *Agencia de Seguridad Nacional de Estados Unidos*, la NSA, dijo que está colaborando con laboratorios y empresas de inteligencia artificial. El objetivo, según Reuters y Axios, es *defenderse de espías y amenazas extranjeras*.",
+   "La inteligencia artificial ya no es solo un tema de apps y chatbots: *también es un asunto de seguridad nacional*. Que una agencia de espionaje trabaje con las empresas que crean la IA muestra *lo estratégica que se volvió esta tecnología*."
+  ],
+  "caption": "🔐 La NSA, la agencia de inteligencia de Estados Unidos, dijo que está colaborando con empresas de inteligencia artificial para defenderse de espías extranjeros.\n\nSegún Reuters y Axios, la Agencia de Seguridad Nacional dijo que está colaborando con laboratorios de IA para defenderse de amenazas que vienen de otros países.\n\n¿Y esto a mí qué? La IA que usas para escribir, buscar o trabajar ya se ve como una tecnología clave para la seguridad de los países. Eso podría significar más atención de los gobiernos sobre cómo se crea, cómo se protege y quién puede usarla.\n\n¿Te parece bien que las empresas que crean la IA trabajen con agencias de inteligencia, o prefieres que se mantengan separadas?\n\nFuente: Reuters, Axios\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "NSA",
+   "ciberseguridad",
+   "inteligenciaartificial"
+  ],
+  "image_prompts": [
+   "A glowing digital shield made of circuit lines protecting a stylized globe from red abstract shards, dark navy background, cinematic lighting, 3D illustration, no text, no logos, no people",
+   "Rows of futuristic server racks in a secure dark data center with blue light trails and a large padlock hologram floating above them, 3D render style, no text, no logos, no people",
+   "Abstract neural network sphere connected by bright lines to a fortress-like government building made of glass, night scene, purple and blue tones, isometric 3D illustration, no text, no people"
+  ],
+  "reel_script": [
+   "La agencia de espionaje de Estados Unidos ahora trabaja con los creadores de IA.",
+   "La *Agencia de Seguridad Nacional* dijo que colabora con laboratorios y empresas de inteligencia artificial. Su objetivo es defenderse de espías y amenazas de otros países, según Reuters y Axios.",
+   "Esto muestra que la IA ya es un asunto de *seguridad nacional*. La gran pregunta ahora es cuánto control tendrán los gobiernos sobre quienes la crean."
+  ]
+ },
+ "caption": "🔐 La NSA, la agencia de inteligencia de Estados Unidos, dijo que está colaborando con empresas de inteligencia artificial para defenderse de espías extranjeros.\n\nSegún Reuters y Axios, la Agencia de Seguridad Nacional dijo que está colaborando con laboratorios de IA para defenderse de amenazas que vienen de otros países.\n\n¿Y esto a mí qué? La IA que usas para escribir, buscar o trabajar ya se ve como una tecnología clave para la seguridad de los países. Eso podría significar más atención de los gobiernos sobre cómo se crea, cómo se protege y quién puede usarla.\n\n¿Te parece bien que las empresas que crean la IA trabajen con agencias de inteligencia, o prefieres que se mantengan separadas?\n\nFuente: Reuters, Axios\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: National Security Agency / Wikimedia Commons (Public domain)\n\n#NSA #ciberseguridad #inteligenciaartificial",
+ "slides": [
+  "posts/20261208-1425/slide_1.jpg",
+  "posts/20261208-1425/slide_2.jpg",
+  "posts/20261208-1425/slide_3.jpg",
+  "posts/20261208-1425/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "NSA says it's collaborating with AI labs against foreign threats",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zZC1TZWFqZU03eWVCaUwyVWFRQnRPYjVSZm44Zng4YTcxVFJ6cnRySG1mUGRjc2ExejVraVRxRkZkQVhCLTdSSVoyTzl2N3VGc1MxTHh0MGgwY0p2VG5lT0JqdE1QN3lFQUpyNjlWNTc4Snc?oc=5",
+   "source": "Axios"
+  },
+  {
+   "title": "US NSA says it is collaborating with AI firms to defend against foreign spies",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5",
+   "source": "Reuters"
+  }
+ ]
+}
