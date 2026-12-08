@@ -1,16 +1,5 @@
 {
  "links": [
-  "https://www.infobae.com/tecno/2026/11/23/nvidia-suma-usd-1-billon-en-bolsa-tras-el-regreso-de-jensen-huang-como-director-ejecutivo/",
-  "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-  "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-  "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-  "https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang-reinstatement-cnbc-interview-transcript.html",
-  "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-  "https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html",
-  "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
-  "https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html",
-  "https://www.infobae.com/tecno/2026/11/23/la-vuelta-de-jensen-a-nvidia-y-el-respaldo-de-grandes-como-elon-musk-jeff-bezos-y-sam-altman/",
-  "https://www.infobae.com/tecno/2026/11/23/sere-un-mejor-director-ejecutivo-en-esta-segunda-etapa-jensen-huang-regreso-a-nvidia-entre-ovaciones/",
   "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
   "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
   "https://www.infobae.com/tecno/2026/11/23/el-regreso-de-jensen-huang-como-ceo-de-nvidia-dejo-tambien-historia-con-memes/",
@@ -999,7 +988,18 @@
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNW1FeW5CdTRWRGVZZHJHMV9sT0wwTEtReHJ6Skpob1NqQndqRGpTV0d6dkpjNURsSFAwSXkwQ3hEYW81MF9tMjdQWTEwUEdkcjViSVd6NW9UZWFtZ1hxcTNBa1FCcUg0MGFPbURhejZzdDRONWcxNkJJZVdKVmZVUEdmbW93aFJnNGYwdk9XSVk4cXdwNlc1NWdoQnpXWVFKZHo5YU95MEFMSlJFNE1mLWhxX250X05vWEE?oc=5",
   "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRWp0cjZWaDNhcVZVUWhfaFNkQUE0YkhlelltYll6Nk16emtLZmhKMm0zcDJZSmhLTDhyR3RUOVE4NFBBeVd3dXE1VVkxOEZWazFzblBNOGpNVlQ1YnZ2M1B4TWRhTWFfYjBBTWZWcXBIbjVudzN5MnZ3ZzEzcGptclVTUjRQd2hzN19hQllja2hyWE5leW5vYWh3NW1vMjdmeHM5WnY0dzJNdjRDMUpIUUh0NThpX1N1WGZYcjRPdURYRnNmVExDcDlaMTVRaEJKVllSRjEzV283ZDhqMTlPS2NFQlB4QQ?oc=5",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5",
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5"
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5",
+  "https://es.wired.com/articulos/ludopatia-en-la-era-digital-por-que-apostar-en-linea-es-tan-adictivo-y-como-afecta-nuestra-salud",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGhEWVR3Y2h1dVk2M3dLdUFCaEkzMVcxVjJXX2hhX2pIRWZHVTFxeGVPcGVXTS1RWDJZZGwyV0hRMlB2VGRPQldUZFdpSlg2NUx4cVY5dDNMSkxoNHl6OVEyd1ZKM3VxWkFuSnFWWU00VTlxRjRxZjJ4VkM2NTNMOUxHbUtqMGxUMDZxRFRJbWhfWnc?oc=5",
+  "https://openai.com/index/millennium-expands-openai-access",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjNZWEhreGkwazNaeFpacGc4TmVmZnV6dlhxd0NPVUM2NE5RY2I5MUdjRmUza0lDZ0JCdmk0YURNWGdWUUlpWmhsc2cwdUUxRDNiMi1hLVY1dl9ycnVmVVNSQlcwZGxkM1BfYktLbWtvZ28yakxnbEo1NHQtOHhSdk9fSWV5aUpFVnduaU5ieDRyQ2M?oc=5",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObVlqNEoxVE1rTWVleUNYeTJXYzRDYzZGaEpCY1dmQVBITklKNTJGejA2bmtRc3dINGRHQUkzblprQjkwWW5NR18tdXNFNzR3UWJKX0pEcmhia29WdkNCdFpyYjVYcXRtUlRIUTl2S2paYkltZTJmYnVRNVZJYWo0QmJNYXh1b0pPQ3RaZGtabnF5ZXhBTDhnMHpkTXlzSHhZYW9KeGNqaWY?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFlxY1RVOVdRS18xd1dIT1RxNmxjaFRDZ055ZFB2VE5VMjhTczlqdjlkNlAtcnl6VmdBWWpQbnNHMWRfUGY1VDl0bFoxVG9takZKQ0thNlB0R3dwSkNIR2NaYXB3LVZiTmlmOThRUTMwTnFSOTYzVTR2R1JjUF9fR2l6SU1oU21GTTJxRWFkdzBua0NqTkNWei1lRnRsVXRPRkJvSzVrSUdqQkowSmdSUGU4UQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUW4xTl9WRzZ0dGRtTGpZLUNyS2xQTjdkbGo2VjhVZ3p3TWQxR1NBb1dRSTEzZXh0VkZuNlRMdk9zQzM3LS1KNVdYbXBCdGVBOC15NFQ3Q1VGMHpYalpwYjMzWjkwalo2ZnlXeklUc0p2LWJMTy1VeVgyamhFQkJNTi1QMmlmaFZLSXRNSnpmZlBGcjdXVGI5a2RIMDNnM01BUWJMblJ6WGU3eVRzUjdKTFlIaDZhLWhMVEd5S2J1MUJGM3FsNWFHeFdUdHBfRXBOeFZqd1FGVkJMYTFQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMXd5ZUtJRUpQY2M0SXhKRnFNOVRGS3JwdkdxS3hTSlB3ei1lWHFoQ1ZzbTdZZDM2d0EydmVMRE9JWU5JOUFYT0NGQmdqcVIzeDd4UElrTXN4dEc2TjJhVllMbUVMYXRlLUM2TEhvSjgxVVlpdXZxYlVqazRCMXFKU0gwZXl3Z1dTOVJNbk9sZ2VHenpDOG1tWFlZRk44WWczbzVXdWJ0c1doa3M?oc=5",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWNncW1XMlBmZUZIQjFST3JVNHI0eDU1Wkl5YS0tSk5OTzA1MWFXUHAxMWhYRGpZUVJnTkJtYlluM1RHcURMN3NHbUEzcFVVY1RmUXVVR1BoZ3RjcDRuUXJkYWg0VVpMRGF4SGVJSlllT0VzWHBZUFNhSzlBQmFGWkZaMElOUzZCOG5JaVEyQWFNbWp6VV96ZF9sNjdhX2xTQkI4RmREOVdYTm5JQld3VEtIQnAwbVhrTnBiUm93?oc=5",
+  "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+  "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1639,7 +1639,13 @@
   "Inteligencia artificial para comprar mejor: cómo comparar precios, calcular el costo final y evitar estafas",
   "ELA y IA: cómo la tecnología te devuelve la voz",
   "Robots Are the Latest Casualty in the US-China AI Fight",
-  "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation"
+  "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+  "Ludopatía en la era digital: por qué apostar en línea es tan adictivo y cómo afecta nuestra salud",
+  "Millennium expands access to OpenAI models and expertise",
+  "IA en ganadería de precisión: claves de la jornada pampeana",
+  "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
+  "Microsoft president calls for regulating advanced AI like nuclear technology",
+  "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones"
  ],
  "history": [
   {
@@ -5462,6 +5468,42 @@
   {
    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
    "at": 1796732644,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Ludopatía en la era digital: por qué apostar en línea es tan adictivo y cómo afecta nuestra salud",
+   "at": 1796735736,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "at": 1796736938,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "IA en ganadería de precisión: claves de la jornada pampeana",
+   "at": 1796737528,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
+   "at": 1796743538,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Microsoft president calls for regulating advanced AI like nuclear technology",
+   "at": 1796744739,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "at": 1796746540,
    "permalink": null,
    "kind": "post"
   }
