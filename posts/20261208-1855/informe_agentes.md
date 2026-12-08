@@ -20,3 +20,13 @@
 
 ## Cazador de videos: sin clips
 - No hay video libre de Anthropic, Claude ni OpenAI, y el anuncio no tiene video oficial: va como carrusel, sin Reel.
+
+## Productor: CARRUSEL
+- Es una decisión de política y no hay video que mostrar. Sin clips, no hay Reel.
+
+## Director de arte: OK (8/10)
+- Los 4 slides se leen bien y las ilustraciones 3D no tienen personas, logos ni texto. Sugerencia opcional (no aplicada): más contraste del titular sobre el candado.
+
+## Cambios aplicados y cierre
+- Apliqué todo lo del verificador y lo del revisor legal (fotos reales sacadas, "Por eso" corregido, TechCrunch atribuido, falla hallada por Anthropic y reproducida por OpenAI), más el guion y el largo del caption que pidieron el editor y el guionista.
+- Etiqueta de IA: no (solo ilustraciones 3D, sin fotos realistas generadas).

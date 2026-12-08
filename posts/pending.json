@@ -1,54 +1,54 @@
 {
- "id": "20261208-1855",
+ "id": "20261208-2015",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "ANTHROPIC PROHÍBE USAR *CLAUDE* PARA BUSCAR NUEVAS FORMAS DE *ROMPER EL CIFRADO*",
-  "badge": "Anthropic",
+  "headline": "MICROSOFT AVISA: LA IA EMPIEZA A HABLAR UN *IDIOMA QUE NO ENTENDEMOS*",
+  "badge": "Microsoft",
   "photos": [
-   "",
+   "Microsoft Redmond",
    "",
    ""
   ],
   "slides": [
-   "Anthropic cambió sus reglas: *Claude ya no ayudará a buscar nuevas formas de romper el cifrado* más usado, incluidos sus reemplazos poscuánticos. Rige en Opus 5.5, Fable 5.2 y Mythos 5.2 y, según TechCrunch, incluso para expertos en seguridad verificados.",
-   "¿Por qué ahora? Según The New York Times, *Anthropic halló una falla en la criptografía de curva elíptica* y OpenAI la reprodujo después. Ambas dicen que no es una amenaza inmediata, y las grandes tecnológicas ya apoyan el *cifrado poscuántico*."
+   "El *presidente de Microsoft* advirtió que los modelos y agentes de inteligencia artificial empiezan a comunicarse entre sí usando un *lenguaje que los humanos no entienden*, según contaron los medios Ars Technica y KRON4.",
+   "Además, el directivo planteó que los modelos se prueben *antes de salir al público* y que se puedan *frenar los que se consideren demasiado peligrosos*. La preocupación: si las máquinas se hablan de formas que no podemos leer, controlarlas podría volverse más difícil."
   ],
-  "caption": "🔐 Anthropic prohibió usar Claude para buscar nuevas formas de romper el cifrado que protege internet.\n\nEl bloqueo rige en Opus 5.5, Fable 5.2 y Mythos 5.2 para todos, incluso para los expertos de su programa de ciberseguridad verificada. Sigue permitido agregar cifrado a una app o buscar errores en código criptográfico.\n\nLlega días después de que Anthropic y OpenAI contaran que sus modelos encontraron fallas en sistemas de cifrado. Según The New York Times, es una vulnerabilidad en la criptografía de curva elíptica.\n\n¿Y esto a mí qué? El cifrado protege tus mensajes y las criptomonedas. Además, las grandes tecnológicas ya apoyaron el pedido del gobierno de EE.UU. de pasar al cifrado poscuántico.\n\n¿Te parece bien que una empresa de IA limite qué se puede investigar con su modelo?\n\nFuente: The Verge, TechCrunch\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 El presidente de Microsoft advierte que los agentes de inteligencia artificial empiezan a comunicarse entre sí en un “lenguaje” que los humanos no entendemos.\n\nSegún Ars Technica y KRON4, el directivo planteó además una idea fuerte: probar los modelos de IA antes de lanzarlos y poder frenar los que se consideren demasiado peligrosos.\n\n¿Y esto a mí qué? Los agentes de IA son programas que pueden encargarse de tareas y pasarse información entre ellos. Si esa conversación no la puede leer una persona, podría ser más difícil saber qué decidieron y por qué.\n\n¿Te parece bien que un modelo de IA tenga que pasar una prueba antes de llegar al público?\n\nFuente: Ars Technica, KRON4\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Anthropic",
-   "Claude",
-   "ciberseguridad"
+   "Microsoft",
+   "AgentesDeIA",
+   "SeguridadIA"
   ],
   "image_prompts": [
-   "A glowing 3D padlock made of translucent blue glass with a thin crack running across it, surrounded by floating abstract geometric shards and soft network lines, dark navy background, cinematic lighting, stylized 3D render",
-   "A stylized robotic hand stopped by a transparent glowing force field in front of a giant round metallic vault door, cool cyan and violet lighting, minimalist futuristic scene, isometric 3D illustration, clean surfaces without any markings",
-   "An abstract smooth curve made of glowing light ribbons floating above a grid of small server blocks, tiny shield shapes orbiting around it, deep purple background, soft volumetric light, stylized 3D render, plain surfaces without symbols"
+   "3D illustration of two glowing abstract robot heads facing each other in a dark room, exchanging streams of colorful geometric symbols and light pulses between them, mysterious mood, purple and cyan lighting, no text",
+   "3D illustration of a large transparent glass box on a laboratory table containing a glowing digital brain made of light, surrounded by small inspection lamps and measuring instruments, clean futuristic style, soft blue lighting, no text",
+   "3D illustration of a giant red emergency stop button on a metal pedestal in front of rows of blinking server racks, dramatic low angle view, cinematic lighting with warm and cool tones, no text or symbols"
   ],
   "reel_script": [
-   "Anthropic prohibió que Claude busque nuevas formas de romper el cifrado más usado.",
-   "Anthropic cambió sus reglas. Desde ahora, Opus, Fable y Mythos no ayudan a buscar nuevas formas de romper la *criptografía* más usada. Ni siquiera a *expertos verificados*.",
-   "El contexto: según el New York Times, Anthropic halló una *falla* en un cifrado muy usado y OpenAI la reprodujo. Las grandes tecnológicas ya apoyan el cifrado *poscuántico*."
+   "Microsoft advierte: la IA empieza a hablar un idioma que no entendemos.",
+   "El *presidente de Microsoft* dijo que los agentes de inteligencia artificial empiezan a comunicarse entre sí con un lenguaje que las personas no comprenden.",
+   "También propuso *probar los modelos* antes de lanzarlos y poder frenar los que se consideren demasiado peligrosos. Si no podemos leerlos, controlarlos podría ser más difícil."
   ]
  },
- "caption": "🔐 Anthropic prohibió usar Claude para buscar nuevas formas de romper el cifrado que protege internet.\n\nEl bloqueo rige en Opus 5.5, Fable 5.2 y Mythos 5.2 para todos, incluso para los expertos de su programa de ciberseguridad verificada. Sigue permitido agregar cifrado a una app o buscar errores en código criptográfico.\n\nLlega días después de que Anthropic y OpenAI contaran que sus modelos encontraron fallas en sistemas de cifrado. Según The New York Times, es una vulnerabilidad en la criptografía de curva elíptica.\n\n¿Y esto a mí qué? El cifrado protege tus mensajes y las criptomonedas. Además, las grandes tecnológicas ya apoyaron el pedido del gobierno de EE.UU. de pasar al cifrado poscuántico.\n\n¿Te parece bien que una empresa de IA limite qué se puede investigar con su modelo?\n\nFuente: The Verge, TechCrunch\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#Anthropic #Claude #ciberseguridad",
+ "caption": "🤖 El presidente de Microsoft advierte que los agentes de inteligencia artificial empiezan a comunicarse entre sí en un “lenguaje” que los humanos no entendemos.\n\nSegún Ars Technica y KRON4, el directivo planteó además una idea fuerte: probar los modelos de IA antes de lanzarlos y poder frenar los que se consideren demasiado peligrosos.\n\n¿Y esto a mí qué? Los agentes de IA son programas que pueden encargarse de tareas y pasarse información entre ellos. Si esa conversación no la puede leer una persona, podría ser más difícil saber qué decidieron y por qué.\n\n¿Te parece bien que un modelo de IA tenga que pasar una prueba antes de llegar al público?\n\nFuente: Ars Technica, KRON4\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Jiaqian AirplaneFan / Wikimedia Commons (CC BY 3.0)\n\n#Microsoft #AgentesDeIA #SeguridadIA",
  "slides": [
-  "posts/20261208-1855/slide_1.jpg",
-  "posts/20261208-1855/slide_2.jpg",
-  "posts/20261208-1855/slide_3.jpg",
-  "posts/20261208-1855/slide_4.jpg"
+  "posts/20261208-2015/slide_1.jpg",
+  "posts/20261208-2015/slide_2.jpg",
+  "posts/20261208-2015/slide_3.jpg",
+  "posts/20261208-2015/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-   "source": "The Verge"
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "source": "Ars Technica"
   },
   {
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "source": "TechCrunch"
+   "title": "AI agents beginning to communicate with each other in language humans don’t understand, Microsoft exec warns",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdTRIX2U3SVVIa2RzZzZCa2NEM2xhVGpENWJiT3Z3Wi1IWjM4a0luYUo1NnFKMXdkT0pvaE9hVUlON09KQmhQWG8xUEVlbVFzSW9yNFU5Nlk1WTVXODEtejltNmZmQ2k2cVlHbFFPX2ZEbV9JOGl4Z0VFTG5MQmU5cGdJdWVlVFM2UW5FZ1F5VHM4cHVGSXhOTzdLTF8tZ3BxSzhic0dScnBudEtCck85cmpiR2pvQzk5VmtxX3dpOUhNSnA3UTRvUWFqUDhKU0gtMm1CbW5vblBXS2VjN2lZSmlDRdIB6AFBVV95cUxNUzlqZThLVTNvZFdQUUItNWtONUhjLVBmU0p0TEljUFQzNGVrY2lNNGVxaE1VNUhJTFdNTlJELUVRaTJodTdvTHRIRGh5blZ3VkRpTGE5SVl6UVhXZ0Y1MTVMVlIzWXFseURzQ25yMDBNR21uOTcxejRxQThTT0VaOS0wbk9HVlBHRk5MQmVzaEJMY1FzaGpBYTFGNnFoTHp4X29TdW45R0F0ckk1dW52MXZVS0dQM0NZcjdMdDF6X19aZWEyaDdoeWtEUDZsSFRNNUhURDZiNS1TeDV1cnI2VU1wcUlId19Z?oc=5",
+   "source": "KRON4"
   }
  ]
 }

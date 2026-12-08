@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-  "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1FIUlNGQ2pVRE5Wc29SNnJSYUYxUUdiNG9UQjBucWNEWnVqUkhlLVctRGFKcmVsSWFEdW9kSFFUdmRKZV8yaVo1Qy1TNHZZXzhLYjZzdHJIcGlFc1ZqeElCNzg3Y3ozWkhSYVowSGlEWkhXNmMya0I4ODFfeC1QTW81bkR4VGV4WmF5NkNLQ2lPNVVCVUJ6bzZZVUJSR19hTVF5bDZCMmhJOHhI?oc=5",
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRVBQbW1odFFRMnlGclYtMmE0VU9lMzdYUGxaeXNJNm94aDBoWHNuT0RsWDBXMWFXOHNhNkRiWnVWUzNmWGZkVHBTQ2xuMkJVM3d3SzhTazVHaUNVVlNRa1lwSHRMVzNWX1RzMUFwdUR1NlY0UWppbFJFQjI3QXlaeXJwYw?oc=5",
-  "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-  "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
   "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1FIUlNGQ2pVRE5Wc29SNnJSYUYxUUdiNG9UQjBucWNEWnVqUkhlLVctRGFKcmVsSWFEdW9kSFFUdmRKZV8yaVo1Qy1TNHZZXzhLYjZzdHJIcGlFc1ZqeElCNzg3Y3ozWkhSYVowSGlEWkhXNmMya0I4ODFfeC1QTW81bkR4VGV4WmF5NkNLQ2lPNVVCVUJ6bzZZVUJSR19hTVF5bDZCMmhJOHhI?oc=5",
   "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
@@ -999,7 +993,13 @@
   "https://www.engadget.com/2335587/what-do-fitbit-wont-sync/",
   "https://openai.com/index/vulnerability-response-with-ai",
   "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT0o3cGRTYTVQQ2ZSNFRpcXB0TV84ZTE2S3VOUXRFVUVack9XazZaa1VOYWdJLXdtQ203ak50RFFvNXgyQ0hZSGNBR180SzE3RUZKUUFpMzVQNnRuYzI0X2Y3bEJaMGNxQzBKQVFnOUVxTVljQmliSV9RaVRpNHZwV0VDZl83U3hxQXlpdW8wSUtjTmZwUGV3ZjBjTEJRQUVlY2ZMZTIzSVVoZjdBOFQ4bVBQN2pQeHlrZUNlOU9BYVpQZUVJdE9j?oc=5",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGJMZ3VUU0NheS1pSFd5bS1ZdjFGYUpfdlJxbkRHb0Z2RS1RSnI1WUItaVNyZFRwNld5Z2ItMGZlVWlMclp5U000VFlUdWh3b2RYbEV0c1NwS1lrVC1vU2p2ZXhBYW1TM0hfTEwzMDhobjRmRGlSemlza1RUM1E2cFJNdjFxWlBJa0hncVZlVlc5VFZmbFF4WHRlR3Y0U0FsdGVqYnk2QVRuVFh2Z21Sd2phbEFpcm9mdlpF?oc=5",
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc25faDRvb2w4ekJ3UXhNSGNOZkN4Sk9Ud1BhR3JUbllMWXl4N3d2T2NBSnhuSDlKOHZmLVdrOEZBeXdxNy1sMWU2ZlU2bzN6QzZFcXVjd1lGZEpsbktQUVBMWE1rMUw0dDVfVlVjWmFnUjFSejJrVjJoMUhxcl9zbmhKZVIycnlaM2NoUFEwOGtMclFYMHlfZjQ1UmNQMjNQa052WU5RbV9MTzV3b2FoX3JWUWhYQkphQUluLWhMTDlPTUpWcGFONlc4NW9sMTF6WGJj0gHYAUFVX3lxTE53bHROMGtMd3FrbjhrZ1kzd1h3NE4zWVU1RzZ4MXFnVGdiWGZnSDRoNEpVMHZDZld5TFlFTTVrQ3d4ZnBDR3I1RzYxZ2hORWYtTndrZ3ZDa19XSGVyZ1V0LXdISE9aR1RTX0hfSUlibGRuZWlSenNDMGJuSVhSR3lhNnhtZDJCYWR3VW5QQ3FTMk9nT05sbjhTdC1UYjA0RHZLNFdzNE8ySnFtb2lmZUd6S0Zfa0RRS0dhSy1VYlc4X1ZtaHdGdnFvWUg5LVVwbUc0WUhidUN3MQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeXhQTzZFNEc4TW1ueFlrcUM0WmtsTXlzVVZhYlZWTHd4cWZiZzNGakhqYXNmemdMblcxaW5JTWF1TElTZ2ttdUZjbEVYUk9UTHpud25RYmF4N3lGaUFyUTcweTB4dV9yRk5zb19pd3c2WUwtVm95RndwQ01mUE1HVElYR3BoUmtOanFhRHIwejkzWjhTRlViU0s1SGxPRHBtWjhVclVxRldqZUtncXRLbm80ZDZNelAtRE9iSDdYMW5pdjNUSGFRUlJmWGNGbWNwazlsMklUQ00?oc=5",
+  "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdTRIX2U3SVVIa2RzZzZCa2NEM2xhVGpENWJiT3Z3Wi1IWjM4a0luYUo1NnFKMXdkT0pvaE9hVUlON09KQmhQWG8xUEVlbVFzSW9yNFU5Nlk1WTVXODEtejltNmZmQ2k2cVlHbFFPX2ZEbV9JOGl4Z0VFTG5MQmU5cGdJdWVlVFM2UW5FZ1F5VHM4cHVGSXhOTzdLTF8tZ3BxSzhic0dScnBudEtCck85cmpiR2pvQzk5VmtxX3dpOUhNSnA3UTRvUWFqUDhKU0gtMm1CbW5vblBXS2VjN2lZSmlDRdIB6AFBVV95cUxNUzlqZThLVTNvZFdQUUItNWtONUhjLVBmU0p0TEljUFQzNGVrY2lNNGVxaE1VNUhJTFdNTlJELUVRaTJodTdvTHRIRGh5blZ3VkRpTGE5SVl6UVhXZ0Y1MTVMVlIzWXFseURzQ25yMDBNR21uOTcxejRxQThTT0VaOS0wbk9HVlBHRk5MQmVzaEJMY1FzaGpBYTFGNnFoTHp4X29TdW45R0F0ckk1dW52MXZVS0dQM0NZcjdMdDF6X19aZWEyaDdoeWtEUDZsSFRNNUhURDZiNS1TeDV1cnI2VU1wcUlId19Z?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1665,7 +1665,10 @@
   "Amazon rolls out delivery robots again for deliveries to Texas customers",
   "What Happens When AI Can’t Get The Power It Needs?",
   "Scaling a coordinated response to critical vulnerabilities",
-  "Anthropic blocks Claude from cybersecurity research that could crack encryption"
+  "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "Video de IA reinicia la polémica y complica la moderación de Javier Milei frente al periodismo",
+  "Polémica por el último libro de Milei: Lilia Lemoine dijo que se usó IA y la editorial salió a responder",
+  "Microsoft president says AI models converse using \"language\" humans don't understand"
  ],
  "history": [
   {
@@ -5644,6 +5647,24 @@
   {
    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
    "at": 1796767979,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Video de IA reinicia la polémica y complica la moderación de Javier Milei frente al periodismo",
+   "at": 1796771141,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Polémica por el último libro de Milei: Lilia Lemoine dijo que se usó IA y la editorial salió a responder",
+   "at": 1796772347,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "at": 1796772517,
    "permalink": null,
    "kind": "post"
   }
