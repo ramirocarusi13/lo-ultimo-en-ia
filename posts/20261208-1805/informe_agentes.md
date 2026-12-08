@@ -8,4 +8,7 @@
 - **revisor-legal** — OK, riesgo bajo; sin etiqueta de IA. Sugirió el mismo ajuste del gancho. Aplicado.
 - **guionista-reels** — CAMBIOS, gancho 6→8: textos 2 y 3 nuevos (cierra con que el trabajo del repartidor podría cambiar). Aplicado; el gancho quedó en la versión del verificador (más fiel).
 - **cazador-videos** — sin clips libres (YouTube pidió verificación anti-bot; Commons/NASA vacíos). Existe un video de un particular (probablemente en X): no se usa ni se menciona. → Va como CARRUSEL.
+- **productor** — FORMATO: CARRUSEL (no hay video real con licencia, sin Reel).
+- **director-arte** — CAMBIOS, 6/10: slide 3 mostraba un robot de depósito en forma de disco, que contradecía el texto. Se cambió por una ilustración 3D de robot de cuatro patas (photos[2] = "") y se rearmó. La portada (camioneta de Amazon de atrás) se mantuvo: no hay foto libre del robot Rivr, y "Spot" sería de otra empresa.
+- **Etiqueta de IA:** no hace falta (2 fotos reales de Wikimedia + 1 ilustración 3D estilizada, no realista).
 - Titular final: AMAZON PRUEBA EN TEXAS *ROBOTS DE CUATRO PATAS* QUE LLEVAN PAQUETES

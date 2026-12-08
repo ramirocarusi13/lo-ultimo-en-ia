@@ -1,54 +1,54 @@
 {
- "id": "20261208-1805",
+ "id": "20261208-1855",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "AMAZON PRUEBA EN TEXAS *ROBOTS DE CUATRO PATAS* QUE LLEVAN PAQUETES",
-  "badge": "Amazon",
+  "headline": "ANTHROPIC PROHÍBE USAR *CLAUDE* PARA BUSCAR NUEVAS FORMAS DE *ROMPER EL CIFRADO*",
+  "badge": "Anthropic",
   "photos": [
-   "Amazon delivery van",
-   "Austin Texas",
+   "",
+   "",
    ""
   ],
   "slides": [
-   "Amazon confirmó que hace una *prueba a pequeña escala* con robots de cuatro patas en Austin, Texas. Los robots bajan de la camioneta, recorren la acera y llevan el paquete hasta la puerta. Son de *Rivr*, la empresa suiza que Amazon compró en marzo.",
-   "Según Amazon, los robots *no buscan reemplazar a los repartidores*: trabajan a su lado, por ejemplo entregando un paquete mientras el repartidor lleva otro. Pueden subir escaleras, van supervisados y los clientes pueden *pedir no participar* en la prueba."
+   "Anthropic cambió sus reglas: *Claude ya no ayudará a buscar nuevas formas de romper el cifrado* más usado, incluidos sus reemplazos poscuánticos. Rige en Opus 5.5, Fable 5.2 y Mythos 5.2 y, según TechCrunch, incluso para expertos en seguridad verificados.",
+   "¿Por qué ahora? Según The New York Times, *Anthropic halló una falla en la criptografía de curva elíptica* y OpenAI la reprodujo después. Ambas dicen que no es una amenaza inmediata, y las grandes tecnológicas ya apoyan el *cifrado poscuántico*."
   ],
-  "caption": "🤖 Amazon ya prueba robots de cuatro patas que llevan el paquete hasta la puerta de tu casa.\n\nLa empresa confirmó una \"prueba a pequeña escala\" en Austin, Texas, después de que vecinos vieran a los robots bajando de camionetas de reparto y caminando por la acera. Son de Rivr, la empresa suiza de robótica que Amazon compró en marzo, y pueden subir escaleras.\n\nSegún Amazon, no vienen a reemplazar a los repartidores: el robot puede entregar un paquete mientras el repartidor lleva otro, siempre bajo supervisión. Los clientes pueden pedir no participar. No es su primer intento: en 2022 Amazon abandonó Scout, un robot de reparto de seis ruedas.\n\n¿Te gustaría que un robot de cuatro patas te deje el paquete en la puerta, o prefieres que lo traiga una persona?\n\nFuente: CNBC, Ars Technica.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🔐 Anthropic prohibió usar Claude para buscar nuevas formas de romper el cifrado que protege internet.\n\nEl bloqueo rige en Opus 5.5, Fable 5.2 y Mythos 5.2 para todos, incluso para los expertos de su programa de ciberseguridad verificada. Sigue permitido agregar cifrado a una app o buscar errores en código criptográfico.\n\nLlega días después de que Anthropic y OpenAI contaran que sus modelos encontraron fallas en sistemas de cifrado. Según The New York Times, es una vulnerabilidad en la criptografía de curva elíptica.\n\n¿Y esto a mí qué? El cifrado protege tus mensajes y las criptomonedas. Además, las grandes tecnológicas ya apoyaron el pedido del gobierno de EE.UU. de pasar al cifrado poscuántico.\n\n¿Te parece bien que una empresa de IA limite qué se puede investigar con su modelo?\n\nFuente: The Verge, TechCrunch\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Amazon",
-   "Robotica",
-   "Rivr"
+   "Anthropic",
+   "Claude",
+   "ciberseguridad"
   ],
   "image_prompts": [
-   "A sleek four-legged delivery robot carrying a plain cardboard package walks up the front steps of a suburban house toward the door at golden hour, stylized 3D illustration, soft lighting, vibrant colors, no text, no logos, no people",
-   "A plain white delivery van with open rear doors parked on a quiet residential street while a small four-legged robot steps down onto the sidewalk holding a plain box, isometric 3D illustration, warm tones, no text, no logos, no people",
-   "Close-up of a quadruped robot's metal legs stepping over a sidewalk curb beside stacked plain cardboard parcels, glowing blue sensors, playful 3D render style, shallow depth of field, clean background, no text, no logos, no people"
+   "A glowing 3D padlock made of translucent blue glass with a thin crack running across it, surrounded by floating abstract geometric shards and soft network lines, dark navy background, cinematic lighting, stylized 3D render",
+   "A stylized robotic hand stopped by a transparent glowing force field in front of a giant round metallic vault door, cool cyan and violet lighting, minimalist futuristic scene, isometric 3D illustration, clean surfaces without any markings",
+   "An abstract smooth curve made of glowing light ribbons floating above a grid of small server blocks, tiny shield shapes orbiting around it, deep purple background, soft volumetric light, stylized 3D render, plain surfaces without symbols"
   ],
   "reel_script": [
-   "En Austin, Amazon ya prueba robots de cuatro patas que llevan paquetes a la puerta.",
-   "*Amazon* confirmó una prueba en Austin, Texas, con robots de *Rivr*, la empresa suiza que compró en marzo. Caminan por la acera y suben escaleras hasta la puerta.",
-   "Amazon dice que no busca *reemplazar a los repartidores*. El robot haría una entrega mientras la persona hace otra. Es una prueba pequeña, pero el *trabajo del repartidor* podría cambiar."
+   "Anthropic prohibió que Claude busque nuevas formas de romper el cifrado más usado.",
+   "Anthropic cambió sus reglas. Desde ahora, Opus, Fable y Mythos no ayudan a buscar nuevas formas de romper la *criptografía* más usada. Ni siquiera a *expertos verificados*.",
+   "El contexto: según el New York Times, Anthropic halló una *falla* en un cifrado muy usado y OpenAI la reprodujo. Las grandes tecnológicas ya apoyan el cifrado *poscuántico*."
   ]
  },
- "caption": "🤖 Amazon ya prueba robots de cuatro patas que llevan el paquete hasta la puerta de tu casa.\n\nLa empresa confirmó una \"prueba a pequeña escala\" en Austin, Texas, después de que vecinos vieran a los robots bajando de camionetas de reparto y caminando por la acera. Son de Rivr, la empresa suiza de robótica que Amazon compró en marzo, y pueden subir escaleras.\n\nSegún Amazon, no vienen a reemplazar a los repartidores: el robot puede entregar un paquete mientras el repartidor lleva otro, siempre bajo supervisión. Los clientes pueden pedir no participar. No es su primer intento: en 2022 Amazon abandonó Scout, un robot de reparto de seis ruedas.\n\n¿Te gustaría que un robot de cuatro patas te deje el paquete en la puerta, o prefieres que lo traiga una persona?\n\nFuente: CNBC, Ars Technica.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Eric Polk / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Quintin Soloviev / Wikimedia Commons (CC BY 4.0)\n\n#Amazon #Robotica #Rivr",
+ "caption": "🔐 Anthropic prohibió usar Claude para buscar nuevas formas de romper el cifrado que protege internet.\n\nEl bloqueo rige en Opus 5.5, Fable 5.2 y Mythos 5.2 para todos, incluso para los expertos de su programa de ciberseguridad verificada. Sigue permitido agregar cifrado a una app o buscar errores en código criptográfico.\n\nLlega días después de que Anthropic y OpenAI contaran que sus modelos encontraron fallas en sistemas de cifrado. Según The New York Times, es una vulnerabilidad en la criptografía de curva elíptica.\n\n¿Y esto a mí qué? El cifrado protege tus mensajes y las criptomonedas. Además, las grandes tecnológicas ya apoyaron el pedido del gobierno de EE.UU. de pasar al cifrado poscuántico.\n\n¿Te parece bien que una empresa de IA limite qué se puede investigar con su modelo?\n\nFuente: The Verge, TechCrunch\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#Anthropic #Claude #ciberseguridad",
  "slides": [
-  "posts/20261208-1805/slide_1.jpg",
-  "posts/20261208-1805/slide_2.jpg",
-  "posts/20261208-1805/slide_3.jpg",
-  "posts/20261208-1805/slide_4.jpg"
+  "posts/20261208-1855/slide_1.jpg",
+  "posts/20261208-1855/slide_2.jpg",
+  "posts/20261208-1855/slide_3.jpg",
+  "posts/20261208-1855/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-   "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-   "source": "Ars Technica"
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "source": "The Verge"
   },
   {
-   "title": "Amazon testing four-legged delivery robots in Austin",
-   "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-   "source": "CNBC"
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "source": "TechCrunch"
   }
  ]
 }

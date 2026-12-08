@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html",
-  "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-  "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
-  "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-  "https://es.wired.com/articulos/wall-street-y-trump-acaban-de-ponerle-precio-a-jensen-huang-mas-de-1-billon-de-dolares",
   "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
   "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1FIUlNGQ2pVRE5Wc29SNnJSYUYxUUdiNG9UQjBucWNEWnVqUkhlLVctRGFKcmVsSWFEdW9kSFFUdmRKZV8yaVo1Qy1TNHZZXzhLYjZzdHJIcGlFc1ZqeElCNzg3Y3ozWkhSYVowSGlEWkhXNmMya0I4ODFfeC1QTW81bkR4VGV4WmF5NkNLQ2lPNVVCVUJ6bzZZVUJSR19hTVF5bDZCMmhJOHhI?oc=5",
@@ -999,7 +994,12 @@
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGI0U1VzNzVDQVVocndqNmhNRi1MdmRYc1JYN3E5Vk1HbEtaaUd4VFZGOVUyY0dJMHo4SVpvcUdkUjNyUlJDMVpVUEdYX2dSSWpwTjRSMTdoUWl1OU4tc3FIYlhrZ0tYblNkUkNldzZ3RkxnQkhYamM4clhMWWVJZTRn?oc=5",
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSkRzRnJKeXNoLV83QUp4T0wyaExQaGY3TTFuMWVKTXBkandtNUprbkJmZWZnM3RHOXdBMmdUM1l6SjhmN19XVU1SWFA1YjJyQl9hLTU0YVpxcU1POUVKOHhCTy1QczdoZmtRb2trZlVYYUljUkNtZnNrQmNPdDVjVXFWRFFOem5CSFBMRmcxLXhuNTNNN1RZai1RRm5BSGFPaHJINHpOOWpUdmlVVjdIU2tDb0FXU29XUERMNG11U2YyNlh4SkZlVNIB3AFBVV95cUxQNlk3T3VObkY2STBYV0xqOHJCbFo1S0hmLXROZkFQcWk5OU42R3ZxWGRCUWp1RWtBT0plTjlsRHJCT3JVdGhEcDNFbi1xamxZV2RNWHpXcHJQVmNxT1dXX1IxRWZ1V0FpcFhLRzNSZ0NpZDRNaW9UbzVhdjJUTEtGZEpmZGpwdUpmeFQ0ei1SQ3RFcnduUkxoQTlCVzEzV2FIXzZlQTNnNU5XbE1OTkdlQ3VndVZicFFlbEZDVVhRWDlrUGoxaXlTYmlXOFFRVFFycGJ3c0otSkdWSkpC?oc=5",
   "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-  "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+  "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaUJmZC05YjZnV3AyalY4dWJhNHVpY09oalB5Z1AtVFFDNnZUdlg2ZWZYaFhpeTlqcTV2VDhPN2ROSjJCM1h0R3BQbjJEQnlVZy1CVm9BaVR2Z1RpMWRkdk9qMzlZUDlhRlZhYVZWekZhbzY3M0pxSUhxMHBWMUtWbFJYRHMydw?oc=5",
+  "https://www.engadget.com/2335587/what-do-fitbit-wont-sync/",
+  "https://openai.com/index/vulnerability-response-with-ai",
+  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1662,7 +1662,10 @@
   "New York Times sues SpaceX to stop Grok from stealing news in real time",
   "SPECTER3: Embeddings for scientific search and patent retrieval",
   "Microsoft advirtió que la inteligencia artificial podría volverse incontrolable en 2027 - Diario El Norte",
-  "Amazon rolls out delivery robots again for deliveries to Texas customers"
+  "Amazon rolls out delivery robots again for deliveries to Texas customers",
+  "What Happens When AI Can’t Get The Power It Needs?",
+  "Scaling a coordinated response to critical vulnerabilities",
+  "Anthropic blocks Claude from cybersecurity research that could crack encryption"
  ],
  "history": [
   {
@@ -5623,6 +5626,24 @@
   {
    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
    "at": 1796764084,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "What Happens When AI Can’t Get The Power It Needs?",
+   "at": 1796766935,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "at": 1796766935,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "at": 1796767979,
    "permalink": null,
    "kind": "post"
   }

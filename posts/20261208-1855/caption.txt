@@ -1,0 +1,14 @@
+🔐 Anthropic prohibió usar Claude para buscar nuevas formas de romper el cifrado que protege internet.
+
+El bloqueo rige en Opus 5.5, Fable 5.2 y Mythos 5.2 para todos, incluso para los expertos de su programa de ciberseguridad verificada. Sigue permitido agregar cifrado a una app o buscar errores en código criptográfico.
+
+Llega días después de que Anthropic y OpenAI contaran que sus modelos encontraron fallas en sistemas de cifrado. Según The New York Times, es una vulnerabilidad en la criptografía de curva elíptica.
+
+¿Y esto a mí qué? El cifrado protege tus mensajes y las criptomonedas. Además, las grandes tecnológicas ya apoyaron el pedido del gobierno de EE.UU. de pasar al cifrado poscuántico.
+
+¿Te parece bien que una empresa de IA limite qué se puede investigar con su modelo?
+
+Fuente: The Verge, TechCrunch
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+#Anthropic #Claude #ciberseguridad
