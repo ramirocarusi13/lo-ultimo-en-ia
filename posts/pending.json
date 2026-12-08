@@ -1,54 +1,64 @@
 {
- "id": "20261208-1615",
+ "id": "20261208-1705",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "ACUSAN A UN DIRECTOR CHINO DE DESVIAR *CHIPS DE NVIDIA* A *CHINA*",
-  "badge": "NVIDIA",
+  "headline": "EL *NEW YORK TIMES* DEMANDA A SPACEX: GROK *USÓ SUS NOTICIAS*",
+  "badge": "Grok",
   "photos": [
-   "Nvidia headquarters",
-   "Nvidia GPU",
-   "Robert F. Kennedy Department of Justice Building"
+   "New York Times Building",
+   "Elon Musk",
+   ""
   ],
   "slides": [
-   "El Departamento de Justicia de EE.UU. acusó a *Shuwei Shao*, director ejecutivo chino que según la acusación trabajaba para Megaspeed, de coordinar el envío a China de servidores con chips de Nvidia, lo que según la fiscalía *viola los controles de exportación*.",
-   "Según CNBC, es la *primera causa penal conocida* por desvío de chips de Nvidia a China. El caso involucra servidores por unos *2.500 millones de dólares* y, según la fiscalía, entre los destinos había un conglomerado ligado al ejército chino."
+   "El *New York Times* demandó a SpaceX, la empresa de Elon Musk que hace Grok, ante un tribunal federal de San Francisco. Lo acusa de usar *millones de sus artículos* sin permiso para entrenar y hacer funcionar el chatbot.",
+   "Según la demanda, Grok *repite textos del diario palabra por palabra* y le quita visitas y suscriptores. El Times pide destruir los modelos entrenados con sus notas. Ya demandó por lo mismo a *OpenAI, Microsoft y Perplexity*."
   ],
-  "caption": "⚖️ EE.UU. acusó a un director ejecutivo chino de desviar a China servidores con chips de IA de Nvidia.\n\nSegún el Departamento de Justicia, Shuwei \"Sam\" Shao financió la compra de servidores con GPU de Nvidia para Megaspeed, una empresa de Singapur, y coordinó su envío a China. La causa, en Nueva York, también acusa a dos empleados de un fabricante estadounidense de servidores e involucra equipos por unos 2.500 millones de dólares.\n\nSegún CNBC, es la primera causa penal conocida de este tipo. La acusación menciona más de 1.000 servidores con chips B200 y H200, entonces restringidos, y un conglomerado ligado al ejército chino entre los destinos. Shao sigue prófugo y nadie fue juzgado aún: rige la presunción de inocencia.\n\n¿Crees que EE.UU. puede frenar el contrabando de chips de IA?\n\nFuente: CNBC, PBS\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "⚖️ El New York Times demandó a SpaceX, la empresa de Elon Musk, por usar sus noticias para entrenar a Grok sin permiso.\n\nLa demanda, presentada el lunes en un tribunal federal de San Francisco, dice que Grok usó millones de artículos del diario y que repite sus textos palabra por palabra. Según Ars Technica, el Times pide destruir los modelos de Grok entrenados con su contenido. La empresa de Musk todavía no respondió.\n\n¿Y esto a mí qué? Si un chatbot te da la noticia completa, no entras al diario que la investigó. El Times dice que así pierde visitas y suscriptores. Ya demandó por lo mismo a OpenAI, Microsoft y Perplexity.\n\n¿Usarías un chatbot en vez de un diario para enterarte de las noticias?\n\nFuente: The Verge, TechCrunch, Engadget, Ars Technica\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Nvidia",
-   "ChipsDeIA",
-   "ControlesDeExportacion"
+   "Grok",
+   "NewYorkTimes",
+   "DerechosDeAutor"
   ],
   "image_prompts": [
-   "3D illustration of a glowing AI server rack being loaded into a shipping container at a night harbor, cargo cranes in the background, dramatic blue and orange lighting, cinematic wide angle, no text, no logos",
-   "3D illustration of a stack of sleek unmarked graphics processor boards hidden inside cardboard boxes on a warehouse pallet, a magnifying glass hovering above, moody spotlight, shallow depth of field, no text, no logos",
-   "3D illustration of a wooden judge gavel resting next to a glowing blank microchip on a dark marble desk, scales of justice softly blurred behind, warm dramatic lighting, close-up composition, no text, no logos"
+   "3D illustration of a folded newspaper made of glowing paper being pulled by thin light threads into a futuristic chatbot speech bubble, dark blue background, dramatic rim lighting, centered composition, no text, no logos",
+   "3D illustration of a wooden judge gavel resting on a stack of blank newspapers next to a glowing robotic hand, courtroom shadows behind, warm cinematic lighting, close-up shot, no text, no logos",
+   "3D illustration of a giant funnel pouring thousands of blank paper pages into a glowing server rack in a dark data center, particles of light floating, wide angle view, moody purple lighting, no text, no logos"
   ],
   "reel_script": [
-   "Acusan a un ejecutivo chino de contrabandear chips de Nvidia hacia China.",
-   "El Departamento de Justicia acusó a *Shuwei Shao* de coordinar el envío a China de servidores con chips de Nvidia. El caso suma unos *2.500 millones* de dólares.",
-   "Es la *primera causa penal* conocida por este desvío. Según la fiscalía, uno de los destinos era una empresa ligada al *ejército chino*. Shao sigue prófugo."
+   "Según una demanda, Grok copió millones de noticias del New York Times.",
+   "El diario demandó a *SpaceX*, la empresa de Musk que hace Grok. Dice que usó *millones de artículos* sin permiso y que Grok repite sus textos palabra por palabra.",
+   "El Times pide *destruir los modelos* entrenados con sus notas. Dice que si la IA copia gratis, los diarios no podrán invertir en *periodismo* nuevo. Y que al final todos perdemos."
   ]
  },
- "caption": "⚖️ EE.UU. acusó a un director ejecutivo chino de desviar a China servidores con chips de IA de Nvidia.\n\nSegún el Departamento de Justicia, Shuwei \"Sam\" Shao financió la compra de servidores con GPU de Nvidia para Megaspeed, una empresa de Singapur, y coordinó su envío a China. La causa, en Nueva York, también acusa a dos empleados de un fabricante estadounidense de servidores e involucra equipos por unos 2.500 millones de dólares.\n\nSegún CNBC, es la primera causa penal conocida de este tipo. La acusación menciona más de 1.000 servidores con chips B200 y H200, entonces restringidos, y un conglomerado ligado al ejército chino entre los destinos. Shao sigue prófugo y nadie fue juzgado aún: rige la presunción de inocencia.\n\n¿Crees que EE.UU. puede frenar el contrabando de chips de IA?\n\nFuente: CNBC, PBS\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Sdkb / Wikimedia Commons (CC BY-SA 4.0)\n\n#Nvidia #ChipsDeIA #ControlesDeExportacion",
+ "caption": "⚖️ El New York Times demandó a SpaceX, la empresa de Elon Musk, por usar sus noticias para entrenar a Grok sin permiso.\n\nLa demanda, presentada el lunes en un tribunal federal de San Francisco, dice que Grok usó millones de artículos del diario y que repite sus textos palabra por palabra. Según Ars Technica, el Times pide destruir los modelos de Grok entrenados con su contenido. La empresa de Musk todavía no respondió.\n\n¿Y esto a mí qué? Si un chatbot te da la noticia completa, no entras al diario que la investigó. El Times dice que así pierde visitas y suscriptores. Ya demandó por lo mismo a OpenAI, Microsoft y Perplexity.\n\n¿Usarías un chatbot en vez de un diario para enterarte de las noticias?\n\nFuente: The Verge, TechCrunch, Engadget, Ars Technica\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Jdforrester / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Wcamp9 / Wikimedia Commons (CC BY 4.0)\n\n#Grok #NewYorkTimes #DerechosDeAutor",
  "slides": [
-  "posts/20261208-1615/slide_1.jpg",
-  "posts/20261208-1615/slide_2.jpg",
-  "posts/20261208-1615/slide_3.jpg",
-  "posts/20261208-1615/slide_4.jpg"
+  "posts/20261208-1705/slide_1.jpg",
+  "posts/20261208-1705/slide_2.jpg",
+  "posts/20261208-1705/slide_3.jpg",
+  "posts/20261208-1705/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "source": "CNBC"
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "source": "Ars Technica"
   },
   {
-   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTExeFhHV0VMSnNtazhyd3ZPa0hpNDdfcFNDdWJkbFRuRm1Qc21Rd0l0eEhXWWdQODRoLUpCMERZM0VDdE55OVBTWWxxb0tPZUNHRjNpN3l0bU5wb1ppUFhhRWtPU1B3SDNEYmMzMnBGLWRCN3FwTnliWEZVUEMwcEE3ZDRuN25uanZtTlE5SGREMEh5ZVNqdDFFTVdyMlNxdG00ak1lekFoUjNBWWNTellRdHRhVTY5VHBzbDdNOUJGdWZLQ3N3UENxbEZaT2xn?oc=5",
-   "source": "PBS"
+   "title": "NYT sues SpaceX over copyright infringement",
+   "link": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
+   "source": "Engadget"
+  },
+  {
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "source": "TechCrunch"
+  },
+  {
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "source": "The Verge"
   }
  ]
 }

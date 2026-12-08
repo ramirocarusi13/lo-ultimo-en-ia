@@ -1,0 +1,16 @@
+⚖️ El New York Times demandó a SpaceX, la empresa de Elon Musk, por usar sus noticias para entrenar a Grok sin permiso.
+
+La demanda, presentada el lunes en un tribunal federal de San Francisco, dice que Grok usó millones de artículos del diario y que repite sus textos palabra por palabra. Según Ars Technica, el Times pide destruir los modelos de Grok entrenados con su contenido. La empresa de Musk todavía no respondió.
+
+¿Y esto a mí qué? Si un chatbot te da la noticia completa, no entras al diario que la investigó. El Times dice que así pierde visitas y suscriptores. Ya demandó por lo mismo a OpenAI, Microsoft y Perplexity.
+
+¿Usarías un chatbot en vez de un diario para enterarte de las noticias?
+
+Fuente: The Verge, TechCrunch, Engadget, Ars Technica
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Jdforrester / Wikimedia Commons (CC BY 4.0)
+📸 Foto: Wcamp9 / Wikimedia Commons (CC BY 4.0)
+
+#Grok #NewYorkTimes #DerechosDeAutor
