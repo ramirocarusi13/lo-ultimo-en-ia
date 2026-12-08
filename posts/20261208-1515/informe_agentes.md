@@ -23,3 +23,12 @@
 
 ## Director de arte (sonnet) — CAMBIOS, 4/10 (1er armado)
 - Slides 1-3 salieron sin imagen: ComfyUI se apagó a mitad de la generación porque otro armado en paralelo (run-1508) terminó y lo cerró. Se repitió el paso 4 una vez.
+
+## Revisión visual del jefe (2º armado)
+- Slides 1-3 con ilustraciones 3D de ComfyUI (robot armando un diseño, pantallas conectadas, documentos sobre una laptop cerrada). Sin personas, logos ni texto legible. Texto sin cortes.
+- No hubo foto real libre de la sede de Canva: las 3 imágenes son ilustraciones IA.
+
+## Resumen
+- Puntajes: analista 33/50 · verificador 8 · estilo 8 · legal riesgo bajo · guionista gancho 8 · director de arte 4 (1er armado sin imágenes; corregido en el 2º).
+- Formato: CARRUSEL (sin Reel: no hay video real con licencia).
+- Etiqueta de IA: no hace falta por fotos realistas (son ilustraciones 3D), aunque las 3 imágenes son generadas con IA.

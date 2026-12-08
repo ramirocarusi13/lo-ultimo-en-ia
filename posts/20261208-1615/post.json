@@ -1,0 +1,54 @@
+{
+ "id": "20261208-1615",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "ACUSAN A UN DIRECTOR CHINO DE DESVIAR *CHIPS DE NVIDIA* A *CHINA*",
+  "badge": "NVIDIA",
+  "photos": [
+   "Nvidia headquarters",
+   "Nvidia GPU",
+   "Robert F. Kennedy Department of Justice Building"
+  ],
+  "slides": [
+   "El Departamento de Justicia de EE.UU. acusó a *Shuwei Shao*, director ejecutivo chino que según la acusación trabajaba para Megaspeed, de coordinar el envío a China de servidores con chips de Nvidia, lo que según la fiscalía *viola los controles de exportación*.",
+   "Según CNBC, es la *primera causa penal conocida* por desvío de chips de Nvidia a China. El caso involucra servidores por unos *2.500 millones de dólares* y, según la fiscalía, entre los destinos había un conglomerado ligado al ejército chino."
+  ],
+  "caption": "⚖️ EE.UU. acusó a un director ejecutivo chino de desviar a China servidores con chips de IA de Nvidia.\n\nSegún el Departamento de Justicia, Shuwei \"Sam\" Shao financió la compra de servidores con GPU de Nvidia para Megaspeed, una empresa de Singapur, y coordinó su envío a China. La causa, en Nueva York, también acusa a dos empleados de un fabricante estadounidense de servidores e involucra equipos por unos 2.500 millones de dólares.\n\nSegún CNBC, es la primera causa penal conocida de este tipo. La acusación menciona más de 1.000 servidores con chips B200 y H200, entonces restringidos, y un conglomerado ligado al ejército chino entre los destinos. Shao sigue prófugo y nadie fue juzgado aún: rige la presunción de inocencia.\n\n¿Crees que EE.UU. puede frenar el contrabando de chips de IA?\n\nFuente: CNBC, PBS\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "Nvidia",
+   "ChipsDeIA",
+   "ControlesDeExportacion"
+  ],
+  "image_prompts": [
+   "3D illustration of a glowing AI server rack being loaded into a shipping container at a night harbor, cargo cranes in the background, dramatic blue and orange lighting, cinematic wide angle, no text, no logos",
+   "3D illustration of a stack of sleek unmarked graphics processor boards hidden inside cardboard boxes on a warehouse pallet, a magnifying glass hovering above, moody spotlight, shallow depth of field, no text, no logos",
+   "3D illustration of a wooden judge gavel resting next to a glowing blank microchip on a dark marble desk, scales of justice softly blurred behind, warm dramatic lighting, close-up composition, no text, no logos"
+  ],
+  "reel_script": [
+   "Acusan a un ejecutivo chino de contrabandear chips de Nvidia hacia China.",
+   "El Departamento de Justicia acusó a *Shuwei Shao* de coordinar el envío a China de servidores con chips de Nvidia. El caso suma unos *2.500 millones* de dólares.",
+   "Es la *primera causa penal* conocida por este desvío. Según la fiscalía, uno de los destinos era una empresa ligada al *ejército chino*. Shao sigue prófugo."
+  ]
+ },
+ "caption": "⚖️ EE.UU. acusó a un director ejecutivo chino de desviar a China servidores con chips de IA de Nvidia.\n\nSegún el Departamento de Justicia, Shuwei \"Sam\" Shao financió la compra de servidores con GPU de Nvidia para Megaspeed, una empresa de Singapur, y coordinó su envío a China. La causa, en Nueva York, también acusa a dos empleados de un fabricante estadounidense de servidores e involucra equipos por unos 2.500 millones de dólares.\n\nSegún CNBC, es la primera causa penal conocida de este tipo. La acusación menciona más de 1.000 servidores con chips B200 y H200, entonces restringidos, y un conglomerado ligado al ejército chino entre los destinos. Shao sigue prófugo y nadie fue juzgado aún: rige la presunción de inocencia.\n\n¿Crees que EE.UU. puede frenar el contrabando de chips de IA?\n\nFuente: CNBC, PBS\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Sdkb / Wikimedia Commons (CC BY-SA 4.0)\n\n#Nvidia #ChipsDeIA #ControlesDeExportacion",
+ "slides": [
+  "posts/20261208-1615/slide_1.jpg",
+  "posts/20261208-1615/slide_2.jpg",
+  "posts/20261208-1615/slide_3.jpg",
+  "posts/20261208-1615/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "source": "CNBC"
+  },
+  {
+   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTExeFhHV0VMSnNtazhyd3ZPa0hpNDdfcFNDdWJkbFRuRm1Qc21Rd0l0eEhXWWdQODRoLUpCMERZM0VDdE55OVBTWWxxb0tPZUNHRjNpN3l0bU5wb1ppUFhhRWtPU1B3SDNEYmMzMnBGLWRCN3FwTnliWEZVUEMwcEE3ZDRuN25uanZtTlE5SGREMEh5ZVNqdDFFTVdyMlNxdG00ak1lekFoUjNBWWNTellRdHRhVTY5VHBzbDdNOUJGdWZLQ3N3UENxbEZaT2xn?oc=5",
+   "source": "PBS"
+  }
+ ]
+}
