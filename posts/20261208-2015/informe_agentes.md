@@ -9,3 +9,8 @@
 - **revisor-legal** — CAMBIOS, riesgo bajo, sin etiqueta de IA. Atribuir el gancho; definir a los agentes de forma neutral en el caption; presentar la inferencia como preocupación. Aplicado.
 - **editor-estilo** — CAMBIOS, 8/10. Resaltado de 4 palabras como máximo en el titular; quitar 'obligatoria' de la pregunta. Aplicado.
 - **cazador-videos** — sin clips: ningún video libre relacionado (YouTube pidió verificación en varias búsquedas). Sin Reel, va carrusel.
+- **productor** — CARRUSEL (no hay video real).
+- **director-arte** — OK, 7/10. Detalles menores: el cartel de Microsoft queda medio tapado por los badges y la cabecera tiene poco contraste sobre el cielo. No bloquean; no se rearmó.
+
+**Cambios aplicados:** 'empiezan a' en titular, slide, caption y Reel; gancho atribuido a Microsoft; inferencia marcada como 'preocupación'; caption con definición neutral de agente; pregunta sin 'obligatoria'; titular con 4 palabras resaltadas.
+**Formato:** carrusel. **Etiqueta de IA:** no (portada con foto real de Wikimedia; slides 2-3 son ilustraciones 3D simbólicas).
