@@ -1,59 +1,54 @@
 {
- "id": "20261208-2225",
+ "id": "20261209-0415",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "alta",
-  "headline": "PARTE DEL LIBRO DE MILEI SE ARMÓ CON *IA* EN *UNA SEMANA*",
-  "badge": "Claude",
+  "confidence": "media",
+  "headline": "MICROSOFT ALERTA: LA IA PODRÍA AFECTAR *AGUA, ALIMENTOS Y FINANZAS* EN 2027",
+  "badge": "Microsoft",
   "photos": [
-   "Javier Milei",
-   "Lilia Lemoine",
-   ""
+   "Brad Smith",
+   "",
+   "United States Capitol"
   ],
   "slides": [
-   "La diputada *Lilia Lemoine* contó que el tercer tomo de La moral como política de Estado, la obra de Javier Milei, se armó en una semana con agentes de IA de *Claude*, junto a un colaborador de Bahía Blanca. Después sumó que también usaron Grok.",
-   "La editorial Hojas del Sur aclaró que la IA solo se usó para *recopilar y ordenar* medidas del Boletín Oficial, y que los dos primeros tomos son de autoría exclusiva de Milei. Lemoine lo comparó con *usar Excel para hacer una tabla*."
+   "Brad Smith, presidente de Microsoft, advirtió que una *catástrofe vinculada con la IA* podría alterar el abastecimiento de agua y comida o las finanzas del mundo en 2027. Aclaró que es un escenario posible, no algo inminente.",
+   "Smith pidió al Congreso de Estados Unidos una ley que *frene las capacidades peligrosas* de la IA y exija probar la seguridad de los modelos avanzados antes de lanzarlos. También alertó que la IA podría ayudar a *vulnerar el cifrado* que protege datos y transacciones."
   ],
-  "caption": "🤖 Parte del último libro de Javier Milei se armó en una semana con inteligencia artificial.\n\nLa diputada Lilia Lemoine contó a Infobae que el tercer tomo de \"La moral como política de Estado\" se hizo con agentes de IA de Claude, de Anthropic, con un colaborador. Después agregó que también usaron Grok, la IA de xAI.\n\nLa editorial Hojas del Sur confirmó el uso de IA, pero aclaró que solo sirvió para recopilar, clasificar y ordenar medidas del Boletín Oficial. Según su director, Andrés Mego, los dos primeros tomos son de autoría exclusiva de Milei.\n\nEn la práctica, la IA ya se usa para tareas pesadas como ordenar normas y decretos, y casos como este abren la pregunta de cuándo hay que avisarlo.\n\n¿Un libro que se armó en parte con IA debería decirlo en la tapa?\n\nFuente: WIRED en Español (con datos de Infobae y La Nación), MinutoUno, qpasó\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🧠 El presidente de Microsoft advierte que una catástrofe ligada a la IA podría alterar el agua, la comida o las finanzas del mundo en 2027.\n\nBrad Smith le dijo al Financial Times que una falla seria en el abastecimiento de agua y comida o en el sistema financiero el próximo año sería \"un riesgo grave\". No es algo inminente, pero hay que prepararse.\n\nPor eso pide al Congreso de Estados Unidos una ley que frene las capacidades peligrosas de la IA y que los modelos más avanzados pasen pruebas de seguridad antes de llegar al público.\n\n¿Y esto a mí qué? Smith también alertó que la IA podría ayudar a romper el cifrado que protege tus pagos, tus mensajes y tus datos personales.\n\n¿Deberían los gobiernos obligar a probar la IA antes de lanzarla, como se hace con los medicamentos?\n\nFuente: Infobae, Pinamar 24 (declaraciones al Financial Times)\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "InteligenciaArtificial",
-   "Claude",
-   "Milei"
+   "Microsoft",
+   "BradSmith",
+   "RegulacionIA"
   ],
   "image_prompts": [
-   "A stylized 3D illustration of a tall stack of thick blank hardcover books on a desk, glowing blue digital threads flowing from a floating abstract AI orb into the pages, soft studio lighting, clean background, no text",
-   "Close-up 3D render of a robotic arm gently sorting blank paper sheets into neat organized piles, holographic blue grid lines floating above, warm desk lamp light, minimalist composition, no letters or symbols",
-   "Wide 3D illustration of an endless unrolled paper scroll stretching across a dark room, small glowing cube-shaped AI assistant hovering beside it and organizing the paper into folders, cinematic lighting, no text"
+   "3D illustration of a glowing digital network wrapped around a city water tower, wheat fields and a bank building at dusk, warning amber light, cinematic wide shot, dramatic atmosphere, no people, no text",
+   "3D illustration of a cracked glass faucet with digital circuit lines flowing inside the water drops, next to a basket of vegetables on a dark table, soft blue light, close-up, no people, no text",
+   "3D illustration of a classical government dome building with a large glowing shield and a padlock floating above it, surrounded by data streams, night sky, low angle view, no people, no text, no symbols"
   ],
   "reel_script": [
-   "Un tomo del libro de Milei se armó en una semana con Claude.",
-   "La diputada Lilia Lemoine contó que el tercer tomo se hizo con agentes de *Claude* y un colaborador de Bahía Blanca. Después agregó que también usaron Grok, la IA de Elon Musk.",
-   "La editorial aclaró que la IA solo *ordenó medidas* del Boletín Oficial. Los dos primeros tomos son de Milei. Lemoine lo comparó con usar Excel para hacer una tabla."
+   "El presidente de Microsoft alerta: la IA podría cortar el agua de ciudades.",
+   "Brad Smith dijo al Financial Times que en 2027 una crisis por la inteligencia artificial podría alterar el *agua*, los *alimentos* o el sistema financiero. Aclaró que no es inminente.",
+   "Por eso pide al Congreso de Estados Unidos una ley que obligue a *probar la seguridad* de la inteligencia artificial avanzada antes de lanzarla. Esperar a la catástrofe, dice, sería tarde."
   ]
  },
- "caption": "🤖 Parte del último libro de Javier Milei se armó en una semana con inteligencia artificial.\n\nLa diputada Lilia Lemoine contó a Infobae que el tercer tomo de \"La moral como política de Estado\" se hizo con agentes de IA de Claude, de Anthropic, con un colaborador. Después agregó que también usaron Grok, la IA de xAI.\n\nLa editorial Hojas del Sur confirmó el uso de IA, pero aclaró que solo sirvió para recopilar, clasificar y ordenar medidas del Boletín Oficial. Según su director, Andrés Mego, los dos primeros tomos son de autoría exclusiva de Milei.\n\nEn la práctica, la IA ya se usa para tareas pesadas como ordenar normas y decretos, y casos como este abren la pregunta de cuándo hay que avisarlo.\n\n¿Un libro que se armó en parte con IA debería decirlo en la tapa?\n\nFuente: WIRED en Español (con datos de Infobae y La Nación), MinutoUno, qpasó\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Cancillería Argentina / Wikimedia Commons (CC BY 2.0)\n\n#InteligenciaArtificial #Claude #Milei",
+ "caption": "🧠 El presidente de Microsoft advierte que una catástrofe ligada a la IA podría alterar el agua, la comida o las finanzas del mundo en 2027.\n\nBrad Smith le dijo al Financial Times que una falla seria en el abastecimiento de agua y comida o en el sistema financiero el próximo año sería \"un riesgo grave\". No es algo inminente, pero hay que prepararse.\n\nPor eso pide al Congreso de Estados Unidos una ley que frene las capacidades peligrosas de la IA y que los modelos más avanzados pasen pruebas de seguridad antes de llegar al público.\n\n¿Y esto a mí qué? Smith también alertó que la IA podría ayudar a romper el cifrado que protege tus pagos, tus mensajes y tus datos personales.\n\n¿Deberían los gobiernos obligar a probar la IA antes de lanzarla, como se hace con los medicamentos?\n\nFuente: Infobae, Pinamar 24 (declaraciones al Financial Times)\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Web Summit / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Fvanhoof / Wikimedia Commons (CC BY 4.0)\n\n#Microsoft #BradSmith #RegulacionIA",
  "slides": [
-  "posts/20261208-2225/slide_1.jpg",
-  "posts/20261208-2225/slide_2.jpg",
-  "posts/20261208-2225/slide_3.jpg",
-  "posts/20261208-2225/slide_4.jpg"
+  "posts/20261209-0415/slide_1.jpg",
+  "posts/20261209-0415/slide_2.jpg",
+  "posts/20261209-0415/slide_3.jpg",
+  "posts/20261209-0415/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "El último libro de Milei se armó en una semana con IA de Claude y Grok, confirma Lemoine",
-   "link": "https://es.wired.com/articulos/ultimo-libro-de-milei-se-armo-en-una-semana-con-claude-y-grok-confirma-lemoine",
-   "source": "WIRED en Español"
+   "title": "El presidente de Microsoft advierte que la IA podría afectar alimentos, agua y finanzas en 2027",
+   "link": "https://www.infobae.com/tecno/2026/12/08/el-presidente-de-microsoft-advierte-que-la-ia-podria-afectar-alimentos-agua-y-finanzas-en-2027/",
+   "source": "Infobae"
   },
   {
-   "title": "Lilia Lemoine confesó que el último libro de Javier Milei fue escrito con inteligencia artificial: \"Es automatización\"",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMC1SVHZoeTZYMjZ4eVdHbWQxeGJYakdtcEtoSzBRN09YYkdMczRPandOZENrY3lMYzE2X2xGdENhdjl4N1dZZkIxMFdIOG5qLXBGcGhXbWJuYUs4aTVCYlFQNndCbDJ4V3lpT1FSelFRZVJtZUJ0M2VsOHRXcW0wLXE0MjhrWWZtY0x3YkR4c01jZVMwd3I4b1MzMnA5WFoyZXBaaWxNRDJZWGRYZWNEX0NlRkJHT0hZMUVCdkpyQnZGME1fbFNZRzRPbXN1UmZNRDFuQ2xBTDRRcjBxYUtEVDhBNjNpWDjSAecBQVVfeXFMUDAtUlR2aHk2WDI2eHlXR21kMXhiWGpHbXBLaEswUTdPWGJHTHM0T2p3TmRDa2N5TGMxNl9sRnRDYXY5eDdXWWZCMTBXSDhuai1wRnBoV21ibmFLOGk1QmJRUDZ3QmwyeFd5aU9RUnpRUWVSbWVCdDNlbDh0V3FtMC1xNDI4a1lmbWNMd2JEeHNNY2VTMHdyOG9TMzJwOVhaMmVwWmlsTUQyWVhkWGVjRF9DZUZCR09IWTFFQnZKckJ2RjBNX2xTWUc0T21zdVJmTUQxbkNsQUw0UXIwcWFLRFQ4QTYzaVg4?oc=5",
-   "source": "MinutoUno"
-  },
-  {
-   "title": "Lilia Lemoine dijo que se usó la inteligencia artificial para el último libro de Milei y la editorial salió a hacer una aclaración",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTldoRko3VnpQUmxpQlY0UVpDeTVadDQ3ejUwUldrOENWeGstZ1hZOXVDZVFVVTdwZHBoSHVYVFA1Z2t2QlM0V2dfcHdhSGFna01wV1NuczF4b3lGSmwwNlJHZml1bW9aZ2laeW1jLUlZZHlONkhVQ1p0TFBXUS1wRTBicEIyMmg4S05rUjZTVzVxU0xlYk03dUNQOFMyZzlmNnVyTnk2d3Y2Q0dvTFBhNHlfQzBZRk1tMjVNcnNralhLek9IRlpzckx0NWhlNGhyWUlaZ1JaZy1uWHEyclVBRmR3?oc=5",
-   "source": "qpasó"
+   "title": "El presidente de Microsoft alertó que la inteligencia artificial podría poner en riesgo el agua, los alimentos y las finanzas en 2027",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOLWRTTHF2UWtOWnFiRnNRbW9jR25JZ0tzcUN0ZUx6WmJHRTdOMUZWc1ZMd0dCZFA4cVp3SnVKZUVzUkx1TmJJdzBkVFRQR0RUNF82Y1d1dDRscFFTcjdiSXk0Nk5MYWhjS2l6TmtBWjlndHV2WUZtVVhsTHVadHNzOFVVejg4N0RFekJOSDQxNWIyTVJPYjZiV2VybVUzd1JqSkZZc2J1ckJFRFBtMU5Ud1ZENHZuZlNzbExKRTVqcHliRzYxaVJLZDBiMWg1QmlTVXppcmFWRkNTMS1rLXhRcDZ6QUdlZFlZNXVTZkhCWEo4V1BveEtzN0VHNFhVTG5oT3REcVNwN3ZwWUUxZ2dv?oc=5",
+   "source": "PINAMAR 24"
   }
  ]
 }

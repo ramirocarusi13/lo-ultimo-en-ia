@@ -20,3 +20,12 @@
 
 ## cazador-videos (sonnet) — sin clips
 - 12 resultados descartados (no son del autor, otros temas o asocian a terceros). Además, YouTube pide cookies. Va como carrusel, sin Reel.
+
+## productor (sonnet) — FORMATO: CARRUSEL (no hay video real, sin Reel)
+## director-arte (sonnet) — OK, 8/10
+- Portada bien: Milei solo, la cara se ve entera y hay buen contraste. Slide 3: el rollo tiene microtexto borroso pero no se lee. No se regeneró.
+
+## Veredicto del jefe de redacción
+- Puntajes: tendencias 33/50 · verificador 8 · estilo 8 · guion 8 · legal riesgo bajo · arte 8.
+- Cambios aplicados: titular con 3 palabras resaltadas; Grok separado de la cita a Infobae; se quitaron "miles de documentos" y "el debate crece/empieza"; fuente con Infobae y La Nación; guion del Reel reescrito (no se usa porque no hay Reel).
+- Etiqueta de IA: NO (ilustraciones 3D de relleno y foto real de Wikimedia).
