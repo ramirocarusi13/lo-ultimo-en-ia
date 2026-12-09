@@ -1,54 +1,59 @@
 {
- "id": "20261209-0415",
+ "id": "20261209-1135",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "media",
-  "headline": "MICROSOFT ALERTA: LA IA PODRÍA AFECTAR *AGUA, ALIMENTOS Y FINANZAS* EN 2027",
-  "badge": "Microsoft",
+  "confidence": "alta",
+  "headline": "GOOGLE LANZA LOS *MINIS*: AGENTES DE IA QUE TRABAJAN *COMO COMPAÑEROS*",
+  "badge": "Google",
   "photos": [
-   "Brad Smith",
-   "",
-   "United States Capitol"
+   "Googleplex",
+   "Google Workspace",
+   "Google Cloud"
   ],
   "slides": [
-   "Brad Smith, presidente de Microsoft, advirtió que una *catástrofe vinculada con la IA* podría alterar el abastecimiento de agua y comida o las finanzas del mundo en 2027. Aclaró que es un escenario posible, no algo inminente.",
-   "Smith pidió al Congreso de Estados Unidos una ley que *frene las capacidades peligrosas* de la IA y exija probar la seguridad de los modelos avanzados antes de lanzarlos. También alertó que la IA podría ayudar a *vulnerar el cifrado* que protege datos y transacciones."
+   "Google empezó a lanzar en todo el mundo su *agente Gemini* para el trabajo, que hace tareas dentro de Gmail, Docs, Drive y Chat, y también en apps externas como Slack. Además presentó los *minis*: pequeños agentes de IA con avatar propio.",
+   "Los minis se crean con una simple instrucción y pueden tener *su propio correo y cuenta de Drive*, como un compañero más. El agente también deja elegir qué modelo usar: además de Gemini, *acepta Claude* y pronto sumará modelos de OpenAI."
   ],
-  "caption": "🧠 El presidente de Microsoft advierte que una catástrofe ligada a la IA podría alterar el agua, la comida o las finanzas del mundo en 2027.\n\nBrad Smith le dijo al Financial Times que una falla seria en el abastecimiento de agua y comida o en el sistema financiero el próximo año sería \"un riesgo grave\". No es algo inminente, pero hay que prepararse.\n\nPor eso pide al Congreso de Estados Unidos una ley que frene las capacidades peligrosas de la IA y que los modelos más avanzados pasen pruebas de seguridad antes de llegar al público.\n\n¿Y esto a mí qué? Smith también alertó que la IA podría ayudar a romper el cifrado que protege tus pagos, tus mensajes y tus datos personales.\n\n¿Deberían los gobiernos obligar a probar la IA antes de lanzarla, como se hace con los medicamentos?\n\nFuente: Infobae, Pinamar 24 (declaraciones al Financial Times)\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 Google quiere que tengas compañeros de trabajo hechos de IA: se llaman minis.\n\nGoogle empezó a lanzar en todo el mundo su agente Gemini para el trabajo. Le das un objetivo y se encarga desde la nube, usando tu correo, documentos y calendario, y apps como Slack.\n\nLa novedad son los minis: agentes con avatar que se crean con una instrucción para tareas recurrentes, como reportes semanales. Los puedes mencionar en Chat, en un correo o en un comentario de Docs, y pueden tener su propio correo y Drive.\n\n¿Y esto a mí qué? Si usas Google Workspace en tu trabajo, pronto podrás pasarle tareas repetitivas a un agente. Llega primero a planes Business.\n\n¿Le darías a un mini de IA su propio correo en tu equipo?\n\nFuente: TechCrunch, The Verge, 9to5Google\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Microsoft",
-   "BradSmith",
-   "RegulacionIA"
+   "GoogleGemini",
+   "GoogleWorkspace",
+   "AgentesIA"
   ],
   "image_prompts": [
-   "3D illustration of a glowing digital network wrapped around a city water tower, wheat fields and a bank building at dusk, warning amber light, cinematic wide shot, dramatic atmosphere, no people, no text",
-   "3D illustration of a cracked glass faucet with digital circuit lines flowing inside the water drops, next to a basket of vegetables on a dark table, soft blue light, close-up, no people, no text",
-   "3D illustration of a classical government dome building with a large glowing shield and a padlock floating above it, surrounded by data streams, night sky, low angle view, no people, no text, no symbols"
+   "3D illustration of a modern office desk with a glowing cloud above it, from which several small colorful friendly blob-shaped robot helpers float down carrying documents and envelopes, soft pastel lighting, clean minimal style",
+   "3D illustration of a cluster of small cute colorful blob characters sitting on top of floating blank document pages, folders and calendar cards connected by glowing lines in a bright workspace, isometric view, no text",
+   "3D illustration of a central glowing sphere connected by luminous threads to several different crystal cores of various colors, symbolizing choosing between AI models, dark blue background, wide angle, futuristic and clean"
   ],
   "reel_script": [
-   "El presidente de Microsoft alerta: la IA podría cortar el agua de ciudades.",
-   "Brad Smith dijo al Financial Times que en 2027 una crisis por la inteligencia artificial podría alterar el *agua*, los *alimentos* o el sistema financiero. Aclaró que no es inminente.",
-   "Por eso pide al Congreso de Estados Unidos una ley que obligue a *probar la seguridad* de la inteligencia artificial avanzada antes de lanzarla. Esperar a la catástrofe, dice, sería tarde."
+   "Google presentó compañeros de trabajo hechos de IA que pueden tener correo propio.",
+   "Google empezó a lanzar en todo el mundo su *agente Gemini*, que trabaja en Gmail, Docs y Chat. Ahora suma los *minis*, agentes con avatar que puedes mencionar en un correo.",
+   "Le das un objetivo y el agente se encarga desde la nube. Además puede usar *Claude*, y pronto modelos de OpenAI. Llega primero a las *empresas* que usan Workspace."
   ]
  },
- "caption": "🧠 El presidente de Microsoft advierte que una catástrofe ligada a la IA podría alterar el agua, la comida o las finanzas del mundo en 2027.\n\nBrad Smith le dijo al Financial Times que una falla seria en el abastecimiento de agua y comida o en el sistema financiero el próximo año sería \"un riesgo grave\". No es algo inminente, pero hay que prepararse.\n\nPor eso pide al Congreso de Estados Unidos una ley que frene las capacidades peligrosas de la IA y que los modelos más avanzados pasen pruebas de seguridad antes de llegar al público.\n\n¿Y esto a mí qué? Smith también alertó que la IA podría ayudar a romper el cifrado que protege tus pagos, tus mensajes y tus datos personales.\n\n¿Deberían los gobiernos obligar a probar la IA antes de lanzarla, como se hace con los medicamentos?\n\nFuente: Infobae, Pinamar 24 (declaraciones al Financial Times)\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Web Summit / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Fvanhoof / Wikimedia Commons (CC BY 4.0)\n\n#Microsoft #BradSmith #RegulacionIA",
+ "caption": "🤖 Google quiere que tengas compañeros de trabajo hechos de IA: se llaman minis.\n\nGoogle empezó a lanzar en todo el mundo su agente Gemini para el trabajo. Le das un objetivo y se encarga desde la nube, usando tu correo, documentos y calendario, y apps como Slack.\n\nLa novedad son los minis: agentes con avatar que se crean con una instrucción para tareas recurrentes, como reportes semanales. Los puedes mencionar en Chat, en un correo o en un comentario de Docs, y pueden tener su propio correo y Drive.\n\n¿Y esto a mí qué? Si usas Google Workspace en tu trabajo, pronto podrás pasarle tareas repetitivas a un agente. Llega primero a planes Business.\n\n¿Le darías a un mini de IA su propio correo en tu equipo?\n\nFuente: TechCrunch, The Verge, 9to5Google\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: The Pancake of Heaven! / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Google / Wikimedia Commons (Public domain)\n📸 Foto: Raysonho @ Open Grid Scheduler / Grid En / Wikimedia Commons (CC0)\n\n#GoogleGemini #GoogleWorkspace #AgentesIA",
  "slides": [
-  "posts/20261209-0415/slide_1.jpg",
-  "posts/20261209-0415/slide_2.jpg",
-  "posts/20261209-0415/slide_3.jpg",
-  "posts/20261209-0415/slide_4.jpg"
+  "posts/20261209-1135/slide_1.jpg",
+  "posts/20261209-1135/slide_2.jpg",
+  "posts/20261209-1135/slide_3.jpg",
+  "posts/20261209-1135/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "El presidente de Microsoft advierte que la IA podría afectar alimentos, agua y finanzas en 2027",
-   "link": "https://www.infobae.com/tecno/2026/12/08/el-presidente-de-microsoft-advierte-que-la-ia-podria-afectar-alimentos-agua-y-finanzas-en-2027/",
-   "source": "Infobae"
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source": "TechCrunch"
   },
   {
-   "title": "El presidente de Microsoft alertó que la inteligencia artificial podría poner en riesgo el agua, los alimentos y las finanzas en 2027",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOLWRTTHF2UWtOWnFiRnNRbW9jR25JZ0tzcUN0ZUx6WmJHRTdOMUZWc1ZMd0dCZFA4cVp3SnVKZUVzUkx1TmJJdzBkVFRQR0RUNF82Y1d1dDRscFFTcjdiSXk0Nk5MYWhjS2l6TmtBWjlndHV2WUZtVVhsTHVadHNzOFVVejg4N0RFekJOSDQxNWIyTVJPYjZiV2VybVUzd1JqSkZZc2J1ckJFRFBtMU5Ud1ZENHZuZlNzbExKRTVqcHliRzYxaVJLZDBiMWg1QmlTVXppcmFWRkNTMS1rLXhRcDZ6QUdlZFlZNXVTZkhCWEo4V1BveEtzN0VHNFhVTG5oT3REcVNwN3ZwWUUxZ2dv?oc=5",
-   "source": "PINAMAR 24"
+   "title": "Google is rolling out its Gemini AI agent for work",
+   "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "source": "The Verge"
+  },
+  {
+   "title": "‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace",
+   "link": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+   "source": "9to5Google"
   }
  ]
 }

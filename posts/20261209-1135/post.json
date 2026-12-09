@@ -1,0 +1,59 @@
+{
+ "id": "20261209-1135",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "GOOGLE LANZA LOS *MINIS*: AGENTES DE IA QUE TRABAJAN *COMO COMPAÑEROS*",
+  "badge": "Google",
+  "photos": [
+   "Googleplex",
+   "Google Workspace",
+   "Google Cloud"
+  ],
+  "slides": [
+   "Google empezó a lanzar en todo el mundo su *agente Gemini* para el trabajo, que hace tareas dentro de Gmail, Docs, Drive y Chat, y también en apps externas como Slack. Además presentó los *minis*: pequeños agentes de IA con avatar propio.",
+   "Los minis se crean con una simple instrucción y pueden tener *su propio correo y cuenta de Drive*, como un compañero más. El agente también deja elegir qué modelo usar: además de Gemini, *acepta Claude* y pronto sumará modelos de OpenAI."
+  ],
+  "caption": "🤖 Google quiere que tengas compañeros de trabajo hechos de IA: se llaman minis.\n\nGoogle empezó a lanzar en todo el mundo su agente Gemini para el trabajo. Le das un objetivo y se encarga desde la nube, usando tu correo, documentos y calendario, y apps como Slack.\n\nLa novedad son los minis: agentes con avatar que se crean con una instrucción para tareas recurrentes, como reportes semanales. Los puedes mencionar en Chat, en un correo o en un comentario de Docs, y pueden tener su propio correo y Drive.\n\n¿Y esto a mí qué? Si usas Google Workspace en tu trabajo, pronto podrás pasarle tareas repetitivas a un agente. Llega primero a planes Business.\n\n¿Le darías a un mini de IA su propio correo en tu equipo?\n\nFuente: TechCrunch, The Verge, 9to5Google\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "GoogleGemini",
+   "GoogleWorkspace",
+   "AgentesIA"
+  ],
+  "image_prompts": [
+   "3D illustration of a modern office desk with a glowing cloud above it, from which several small colorful friendly blob-shaped robot helpers float down carrying documents and envelopes, soft pastel lighting, clean minimal style",
+   "3D illustration of a cluster of small cute colorful blob characters sitting on top of floating blank document pages, folders and calendar cards connected by glowing lines in a bright workspace, isometric view, no text",
+   "3D illustration of a central glowing sphere connected by luminous threads to several different crystal cores of various colors, symbolizing choosing between AI models, dark blue background, wide angle, futuristic and clean"
+  ],
+  "reel_script": [
+   "Google presentó compañeros de trabajo hechos de IA que pueden tener correo propio.",
+   "Google empezó a lanzar en todo el mundo su *agente Gemini*, que trabaja en Gmail, Docs y Chat. Ahora suma los *minis*, agentes con avatar que puedes mencionar en un correo.",
+   "Le das un objetivo y el agente se encarga desde la nube. Además puede usar *Claude*, y pronto modelos de OpenAI. Llega primero a las *empresas* que usan Workspace."
+  ]
+ },
+ "caption": "🤖 Google quiere que tengas compañeros de trabajo hechos de IA: se llaman minis.\n\nGoogle empezó a lanzar en todo el mundo su agente Gemini para el trabajo. Le das un objetivo y se encarga desde la nube, usando tu correo, documentos y calendario, y apps como Slack.\n\nLa novedad son los minis: agentes con avatar que se crean con una instrucción para tareas recurrentes, como reportes semanales. Los puedes mencionar en Chat, en un correo o en un comentario de Docs, y pueden tener su propio correo y Drive.\n\n¿Y esto a mí qué? Si usas Google Workspace en tu trabajo, pronto podrás pasarle tareas repetitivas a un agente. Llega primero a planes Business.\n\n¿Le darías a un mini de IA su propio correo en tu equipo?\n\nFuente: TechCrunch, The Verge, 9to5Google\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: The Pancake of Heaven! / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Google / Wikimedia Commons (Public domain)\n📸 Foto: Raysonho @ Open Grid Scheduler / Grid En / Wikimedia Commons (CC0)\n\n#GoogleGemini #GoogleWorkspace #AgentesIA",
+ "slides": [
+  "posts/20261209-1135/slide_1.jpg",
+  "posts/20261209-1135/slide_2.jpg",
+  "posts/20261209-1135/slide_3.jpg",
+  "posts/20261209-1135/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source": "TechCrunch"
+  },
+  {
+   "title": "Google is rolling out its Gemini AI agent for work",
+   "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "source": "The Verge"
+  },
+  {
+   "title": "‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace",
+   "link": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+   "source": "9to5Google"
+  }
+ ]
+}
