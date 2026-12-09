@@ -1,54 +1,54 @@
 {
- "id": "20261209-1325",
+ "id": "20261209-1525",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "GOOGLE LANZA *NANO BANANA 3*: EDITA *SOLO UNA PARTE* DE TU IMAGEN",
-  "badge": "Google",
+  "headline": "*CHATGPT*, OTRA VEZ LA APP GRATIS MÁS DESCARGADA DEL *IPHONE* EN EE.UU.",
+  "badge": "ChatGPT",
   "photos": [
-   "",
-   "",
-   ""
+   "ChatGPT",
+   "Google Gemini",
+   "iPhone App Store"
   ],
   "slides": [
-   "Google lanzó *Nano Banana 3*, su nuevo modelo de imágenes en la app de Gemini. Con un toque, un trazo o una orden escrita, *modifica un objeto puntual* y deja intacto el resto de la escena, incluso la iluminación y el fondo.",
-   "También *separa una imagen en capas*: de tres a seis archivos PNG, con el fondo abajo y cada objeto arriba. Exporta fondos transparentes para stickers e íconos. Ya está disponible para usuarios de Gemini *mayores de 18 años*, con límites según el plan."
+   "Apple publicó su ranking anual de 2026 en Estados Unidos y *ChatGPT, de OpenAI, fue la app gratis más descargada del iPhone* por segundo año seguido. Detrás quedaron Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail y CapCut.",
+   "*Gemini fue la que más subió*: pasó del décimo al segundo puesto. Con dos asistentes de IA arriba, los chatbots ya superan en descargas a redes como TikTok, Instagram o Threads. Según TechCrunch, *la IA ya es parte de la rutina* de muchos usuarios."
   ],
-  "caption": "🎨 Google lanzó Nano Banana 3: ahora puedes tocar un objeto de una imagen y cambiarlo sin alterar el resto.\n\nEl nuevo modelo de imágenes llegó a la app de Gemini, al buscador de Google y a la API. Reconoce el contorno de cada elemento, separa una imagen en 3 a 6 capas PNG y exporta fondos transparentes.\n\n¿Y esto a mí qué? Cambiar el color de un producto o hacer un sticker ahora se hace tocando la pantalla o escribiendo, sin recortar a mano. Las imágenes llevan la marca de agua SynthID para identificarlas como hechas con IA.\n\n¿Qué editarías primero: el fondo de una foto tuya o el color de algo que quieres vender?\n\nFuente: WIRED en Español, Infobae.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "📱 ChatGPT es, otra vez, la app gratis más descargada del iPhone en Estados Unidos.\n\nApple publicó su ranking anual de 2026 y el chatbot de OpenAI quedó primero por segundo año seguido. El podio lo completan Google Gemini, que saltó del décimo al segundo lugar, y TikTok, en el tercero. Más abajo aparecen WhatsApp, Google, Threads, YouTube, Instagram, Gmail y CapCut.\n\n¿Y esto a mí qué? Que los asistentes de IA ya se descargan más que apps como TikTok, WhatsApp o Instagram. Según TechCrunch, ya forman parte de la rutina diaria de muchos usuarios de iPhone.\n\n¿Cuál usas más en tu celular: ChatGPT, Gemini u otro asistente?\n\nFuente: TechCrunch, 9to5Mac\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "NanoBanana3",
-   "GoogleGemini",
-   "EdicionDeImagenes"
+   "ChatGPT",
+   "AppStore",
+   "InteligenciaArtificial"
   ],
   "image_prompts": [
-   "A glossy 3D illustration of a floating picture frame with one colorful object lifting out of the scene while the background stays untouched, soft purple and blue lighting, clean minimal studio backdrop, no text",
-   "Isometric 3D illustration of a flat image splitting into six translucent stacked layers hovering in the air, background layer at the bottom and small objects on upper layers, gentle glow, pastel gradient background, no letters",
-   "3D illustration of a smartphone on a desk with a fingertip-shaped glowing cursor selecting a single cup in a photo, a transparent checkerboard pattern appearing behind it, warm cinematic light, no text or logos"
+   "3D illustration of a glossy smartphone standing on a podium, a glowing golden trophy floating above its blank screen, soft purple and blue neon lighting, confetti particles, clean minimal studio background, no text",
+   "3D illustration of a staircase of colorful blank app icons rising upward, one glowing sphere jumping from a low step to near the top, dynamic diagonal composition, soft gradients, playful lighting, no letters or logos",
+   "3D illustration of a cozy morning desk with a blank smartphone, a coffee cup and a small friendly abstract chat bubble hologram hovering above the phone, warm sunrise light, isometric view, no text or logos"
   ],
   "reel_script": [
-   "Google ahora cambia un solo objeto de tu foto sin alterar el resto.",
-   "Se llama *Nano Banana 3* y ya está en la app de Gemini. Tocas un objeto, lo describes, y cambia solo eso. El fondo y la luz quedan intactos.",
-   "Además separa una imagen en *hasta seis capas* y exporta fondos transparentes. Así, hacer stickers o íconos ya no exige recortar a mano."
+   "En el iPhone, dos asistentes de IA ya superan en descargas a TikTok e Instagram.",
+   "Apple publicó su ranking de 2026 en Estados Unidos. *ChatGPT* quedó primera por segundo año seguido, y Google Gemini saltó del décimo al segundo puesto.",
+   "Con ChatGPT y Gemini arriba, los chatbots superan en descargas a TikTok, WhatsApp e Instagram. Según TechCrunch, la *inteligencia artificial* ya es parte de la rutina de muchos usuarios."
   ]
  },
- "caption": "🎨 Google lanzó Nano Banana 3: ahora puedes tocar un objeto de una imagen y cambiarlo sin alterar el resto.\n\nEl nuevo modelo de imágenes llegó a la app de Gemini, al buscador de Google y a la API. Reconoce el contorno de cada elemento, separa una imagen en 3 a 6 capas PNG y exporta fondos transparentes.\n\n¿Y esto a mí qué? Cambiar el color de un producto o hacer un sticker ahora se hace tocando la pantalla o escribiendo, sin recortar a mano. Las imágenes llevan la marca de agua SynthID para identificarlas como hechas con IA.\n\n¿Qué editarías primero: el fondo de una foto tuya o el color de algo que quieres vender?\n\nFuente: WIRED en Español, Infobae.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#NanoBanana3 #GoogleGemini #EdicionDeImagenes",
+ "caption": "📱 ChatGPT es, otra vez, la app gratis más descargada del iPhone en Estados Unidos.\n\nApple publicó su ranking anual de 2026 y el chatbot de OpenAI quedó primero por segundo año seguido. El podio lo completan Google Gemini, que saltó del décimo al segundo lugar, y TikTok, en el tercero. Más abajo aparecen WhatsApp, Google, Threads, YouTube, Instagram, Gmail y CapCut.\n\n¿Y esto a mí qué? Que los asistentes de IA ya se descargan más que apps como TikTok, WhatsApp o Instagram. Según TechCrunch, ya forman parte de la rutina diaria de muchos usuarios de iPhone.\n\n¿Cuál usas más en tu celular: ChatGPT, Gemini u otro asistente?\n\nFuente: TechCrunch, 9to5Mac\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Recoverreputation / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Google / Wikimedia Commons (Public domain)\n🎥 Video: How to Everything / YouTube (CC BY)\n\n#ChatGPT #AppStore #InteligenciaArtificial",
  "slides": [
-  "posts/20261209-1325/slide_1.jpg",
-  "posts/20261209-1325/slide_2.jpg",
-  "posts/20261209-1325/slide_3.jpg",
-  "posts/20261209-1325/slide_4.jpg"
+  "posts/20261209-1525/slide_1.jpg",
+  "posts/20261209-1525/slide_2.jpg",
+  "posts/20261209-1525/slide_3.jpg",
+  "posts/20261209-1525/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Google presenta Nano Banana 3: ahora puedes editar partes de una imagen con IA sin modificar el resto",
-   "link": "https://es.wired.com/articulos/google-presenta-nano-banana-3-ahora-puedes-editar-partes-de-una-imagen-con-ia-sin-modificar-el-resto",
-   "source": "WIRED en Español"
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "source": "TechCrunch"
   },
   {
-   "title": "Google lanzó Nano Banana 3, una IA que separa una imagen en capas y exporta fondos transparentes",
-   "link": "https://www.infobae.com/tecno/2026/12/09/google-lanzo-nano-banana-3-una-ia-que-separa-una-imagen-en-capas-y-exporta-fondos-transparentes/",
-   "source": "Infobae"
+   "title": "Apple reveals this year’s most downloaded apps for iPhone and iPad",
+   "link": "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/",
+   "source": "9to5Mac"
   }
  ]
 }
