@@ -1,43 +1,43 @@
 {
- "id": "20261209-1825",
+ "id": "20261209-1835",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "OPENAI REVELA CUÁNTA *AGUA Y LUZ* GASTA CADA PREGUNTA A *CHATGPT*",
+  "headline": "LAS CONSULTAS DE *USUARIOS INTENSIVOS* DE CHATGPT GASTAN *500 VECES MÁS AGUA*",
   "badge": "OpenAI",
   "photos": [
-   "OpenAI headquarters",
-   "data center servers",
-   "data center cooling"
+   "ChatGPT",
+   "data center server room",
+   "data center cooling tower"
   ],
   "slides": [
-   "OpenAI publicó su informe más detallado sobre el *agua y la electricidad* que usa cada consulta. Una pregunta típica a ChatGPT gasta *0,002 mililitros de agua* en el centro de datos, una gota del tamaño de una semilla de sésamo, y 0,33 vatios-hora de luz.",
-   "Pero los *usuarios intensivos*, que programan o analizan muchos datos, usan 1 mililitro por consulta: *500 veces más*. Eso sube el promedio a 2,9 vatios-hora. OpenAI dice que el consumo eléctrico por consulta bajó más de 25% entre marzo y julio."
+   "OpenAI publicó su informe más detallado sobre el agua y la energía de ChatGPT. Una *consulta típica usa 0,002 mililitros* de agua en el centro de datos, como una semilla de sésamo. Las de usuarios intensivos usan *1 mililitro: 500 veces más*.",
+   "En electricidad pasa lo mismo: la consulta típica usa 0,33 vatios-hora, como un televisor durante 15 segundos, y *la de usuarios intensivos, 2,7 vatios-hora*. Son quienes programan o analizan muchos datos. *Con miles de millones de mensajes, todo suma*."
   ],
-  "caption": "💧 OpenAI reveló cuánta agua y luz gasta cada pregunta a ChatGPT, y la diferencia entre usuarios es enorme.\n\nSu nuevo informe, basado en el 0,1% de las consultas de ChatGPT y Codex de julio, dice que una consulta típica usa 0,002 mililitros de agua en el centro de datos, como una semilla de sésamo, y 0,33 vatios-hora, lo que consume un televisor en 15 segundos.\n\nPero los usuarios intensivos, que programan o procesan muchos datos, llegan a 1 mililitro y 2,7 vatios-hora: 500 veces más agua. El estudio no incluye el entrenamiento de los modelos.\n\n¿Y esto a mí qué? Si usas ChatGPT como un buscador, gastas mucho menos que quien lo usa para programar. El impacto grande viene de los usos más complejos.\n\n¿Cambiarías cómo usas ChatGPT si supieras cuánta agua gasta cada consulta?\n\nFuente: OpenAI, WIRED\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "💧 Una pregunta a ChatGPT gasta una gota de agua del tamaño de una semilla de sésamo. Pero las consultas de los usuarios más intensivos usan 500 veces más.\n\nOpenAI publicó su informe sobre agua, energía y emisiones. Analizó el 0,1 % de las consultas de ChatGPT y Codex de julio: la consulta típica usa 0,002 mililitros de agua en el centro de datos y 0,33 vatios-hora, y las de quienes programan o analizan muchos datos, 1 mililitro y 2,7 vatios-hora.\n\n¿Y esto a mí qué? Usar ChatGPT como un buscador gasta muy poco, pero las tareas pesadas multiplican el consumo. OpenAI dice que la electricidad por consulta bajó más de 25 % entre marzo y julio. Aun así, el informe no muestra el impacto en el agua de cada zona.\n\n¿Usas ChatGPT para preguntas rápidas o para tareas pesadas como programar?\n\nFuente: WIRED y OpenAI.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
    "ChatGPT",
    "OpenAI",
-   "IAySostenibilidad"
+   "CentrosDeDatos"
   ],
   "image_prompts": [
-   "A single glowing water droplet falling onto a sleek abstract server rack, soft blue lighting, 3D illustration, clean minimal composition, dark background with subtle cyan reflections, no text, no logos",
-   "Two transparent glass cups side by side, one with a tiny drop of water and one much fuller, connected by glowing data lines, 3D render, soft studio light, pastel blue tones, no text",
-   "Aerial view of a futuristic data center campus with cooling towers releasing gentle steam beside a river, 3D illustration, golden hour light, isometric style, no people, no logos, no text"
+   "3D illustration of a single glowing water droplet balanced on top of a sleek laptop keyboard, soft blue light, dark background, minimalist composition, symbolic of the water used by each AI query",
+   "3D illustration of rows of glowing server racks inside a futuristic data center, cool blue pipes carrying water between them, mist rising from cooling vents, wide angle view, no text or labels",
+   "3D illustration of a balance scale weighing a tiny water drop against a large overflowing glass of water, electric sparks around it, clean pastel background, metaphor of light versus heavy AI usage"
   ],
   "reel_script": [
-   "Una pregunta a ChatGPT gasta una gota de agua, otras gastan quinientas veces más.",
-   "Según OpenAI, una consulta típica usa *dos milésimas de mililitro* de agua en el centro de datos, como una semilla de sésamo, y la electricidad de un televisor en 15 segundos.",
-   "Los usuarios intensivos, que programan o analizan muchos datos, usan *un mililitro*. Cada consulta gasta menos que antes, pero según un experto, usar más la IA podría *anular ese ahorro*."
+   "Una pregunta a ChatGPT gasta una gota de agua. Otras gastan 500 veces más.",
+   "*OpenAI* publicó su informe más detallado sobre agua y energía. La consulta típica gasta 0,002 mililitros, como una semilla de sésamo. Las de usuarios intensivos gastan *un mililitro*.",
+   "Usarlo como buscador gasta poco, pero programar *multiplica el consumo*. Con miles de millones de mensajes, *todo suma*, y el impacto total sigue sin conocerse."
   ]
  },
- "caption": "💧 OpenAI reveló cuánta agua y luz gasta cada pregunta a ChatGPT, y la diferencia entre usuarios es enorme.\n\nSu nuevo informe, basado en el 0,1% de las consultas de ChatGPT y Codex de julio, dice que una consulta típica usa 0,002 mililitros de agua en el centro de datos, como una semilla de sésamo, y 0,33 vatios-hora, lo que consume un televisor en 15 segundos.\n\nPero los usuarios intensivos, que programan o procesan muchos datos, llegan a 1 mililitro y 2,7 vatios-hora: 500 veces más agua. El estudio no incluye el entrenamiento de los modelos.\n\n¿Y esto a mí qué? Si usas ChatGPT como un buscador, gastas mucho menos que quien lo usa para programar. El impacto grande viene de los usos más complejos.\n\n¿Cambiarías cómo usas ChatGPT si supieras cuánta agua gasta cada consulta?\n\nFuente: OpenAI, WIRED\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#ChatGPT #OpenAI #IAySostenibilidad",
+ "caption": "💧 Una pregunta a ChatGPT gasta una gota de agua del tamaño de una semilla de sésamo. Pero las consultas de los usuarios más intensivos usan 500 veces más.\n\nOpenAI publicó su informe sobre agua, energía y emisiones. Analizó el 0,1 % de las consultas de ChatGPT y Codex de julio: la consulta típica usa 0,002 mililitros de agua en el centro de datos y 0,33 vatios-hora, y las de quienes programan o analizan muchos datos, 1 mililitro y 2,7 vatios-hora.\n\n¿Y esto a mí qué? Usar ChatGPT como un buscador gasta muy poco, pero las tareas pesadas multiplican el consumo. OpenAI dice que la electricidad por consulta bajó más de 25 % entre marzo y julio. Aun así, el informe no muestra el impacto en el agua de cada zona.\n\n¿Usas ChatGPT para preguntas rápidas o para tareas pesadas como programar?\n\nFuente: WIRED y OpenAI.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Recoverreputation / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Rsparks3 / Wikimedia Commons (CC0)\n\n#ChatGPT #OpenAI #CentrosDeDatos",
  "slides": [
-  "posts/20261209-1825/slide_1.jpg",
-  "posts/20261209-1825/slide_2.jpg",
-  "posts/20261209-1825/slide_3.jpg",
-  "posts/20261209-1825/slide_4.jpg"
+  "posts/20261209-1835/slide_1.jpg",
+  "posts/20261209-1835/slide_2.jpg",
+  "posts/20261209-1835/slide_3.jpg",
+  "posts/20261209-1835/slide_4.jpg"
  ],
  "sources": [
   {
