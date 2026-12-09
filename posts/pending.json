@@ -1,43 +1,43 @@
 {
- "id": "20261209-1935",
+ "id": "20261209-1945",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "SENADOR *REPUBLICANO* PROPONE *FRENAR UN AÑO* NUEVOS CENTROS DE DATOS DE IA",
+  "headline": "UN SENADOR REPUBLICANO QUIERE *FRENAR* UN AÑO LOS *CENTROS DE DATOS*",
   "badge": "Senado",
   "photos": [
    "Josh Hawley",
-   "United States Capitol",
-   "data center servers"
+   "server room racks",
+   "United States Capitol"
   ],
   "slides": [
-   "El senador Josh Hawley presentó la *Ley de Moratoria a los Centros de Datos de IA*. Propone frenar por un año la construcción y ampliación de centros de datos en Estados Unidos, salvo que cumplan *cinco requisitos*, como pagar todos sus costos de servicios.",
-   "Según su oficina, Hawley es el *primer senador republicano* que pide una moratoria así. Los centros de datos son impopulares: según una encuesta de la Universidad de Massachusetts Amherst, *solo 1 de cada 9* estadounidenses apoya construir uno en su comunidad."
+   "El senador *Josh Hawley* presentó un proyecto de ley que frenaría por *un año* la construcción de centros de datos de IA en Estados Unidos, incluso las ampliaciones, salvo que cumplan cinco requisitos, como pagar todos sus costos de servicios.",
+   "Según su oficina, es el *primer senador republicano* que pide una moratoria así. Hawley dice que las familias pagan facturas más altas y que la pausa debe seguir hasta que el Congreso garantice que *no subirán las tarifas*."
   ],
-  "caption": "⚖️ Un senador republicano quiere frenar por un año la construcción de centros de datos de IA en Estados Unidos.\n\nJosh Hawley presentó la Ley de Moratoria a los Centros de Datos de IA. Solo podrían construirse o ampliarse los que cumplan cinco requisitos, como pagar todos sus costos de servicios públicos, revelar sus incentivos y no exigir acuerdos de confidencialidad.\n\nSu argumento: las familias cargan con facturas de servicios más altas mientras se multiplican estos edificios. Según su oficina, es el primer senador republicano en pedirlo, y solo 1 de cada 9 estadounidenses apoya uno en su comunidad, según la Universidad de Massachusetts Amherst.\n\n¿Aceptarías un centro de datos de IA en tu ciudad si te garantizan que tu factura de luz no sube?\n\nFuente: TechCrunch, The Hill, Senado de EE. UU.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "⚖️ Un senador republicano propone frenar por un año los centros de datos de IA en Estados Unidos.\n\nJosh Hawley presentó el proyecto de ley de Moratoria de Centros de Datos de IA. La pausa incluiría ampliaciones, salvo que el centro cumpla cinco condiciones, como pagar todos sus costos de servicios, transparentar sus incentivos y escuchar a la comunidad.\n\nSegún su oficina, es el primer senador republicano en pedirlo. Y según TechCrunch, solo 1 de cada 9 estadounidenses apoya un centro de datos cerca de su casa.\n\n¿Y esto a mí qué? La IA que usas a diario corre en estos centros, y Hawley dice que su expansión hace que las familias paguen facturas de luz más altas.\n\n¿Pagarías más por usar IA si eso evitara que te suba la factura de luz?\n\nFuente: TechCrunch, The Hill\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "JoshHawley",
-   "CentrosDeDatos",
-   "RegulacionIA"
+   "centrosdedatos",
+   "regulacionIA",
+   "JoshHawley"
   ],
   "image_prompts": [
-   "A giant glowing data center building in the countryside surrounded by a large red stop barrier and orange construction cones, cranes frozen in place, dramatic dusk sky, stylized 3D illustration, cinematic lighting, no people, no text.",
-   "A classical government dome building on a hill with a wooden gavel resting in the foreground and glowing server racks in the distance, symbolic stylized 3D illustration, soft blue and purple light, no people, no text, no logos.",
-   "A cozy suburban house next to an enormous humming server warehouse, glowing power lines stretching between them and a bright lightning-bolt icon over the house, stylized 3D illustration, warm evening light, no people, no text, no readable signs."
+   "3D illustration of a huge futuristic data center building under construction with a giant red pause symbol floating above it, cranes frozen in place, dusk sky, soft cinematic lighting, no text",
+   "3D illustration of a small suburban house next to a massive glowing server farm, power lines stretching between them, an electricity meter spinning fast, warm evening light, isometric view, no text",
+   "3D illustration of a classical government building with columns, a large balance scale in front weighing a stack of servers against a small house, blue and gold tones, clean minimal style, no text or letters"
   ],
   "reel_script": [
-   "Un senador republicano quiere frenar un año los nuevos centros de datos de IA.",
-   "Josh Hawley presentó una ley de *moratoria*. Frenaría por un año construir o ampliar centros de datos, salvo que cumplan cinco requisitos, como pagar todos sus costos de servicios.",
-   "Según su oficina, es el *primer republicano* del Senado en pedirlo. Y el tema es impopular. Solo *1 de cada 9* estadounidenses apoya un centro de datos en su comunidad."
+   "Un senador republicano quiere frenar los centros de datos de IA por un año.",
+   "Josh Hawley presentó un proyecto de ley que pausaría *un año* su construcción, salvo que paguen todos sus costos de servicios y escuchen a los vecinos.",
+   "Según su oficina, es el *primer republicano* en pedirlo. Y según una encuesta, solo 1 de cada 9 estadounidenses apoya tener uno cerca de su casa."
   ]
  },
- "caption": "⚖️ Un senador republicano quiere frenar por un año la construcción de centros de datos de IA en Estados Unidos.\n\nJosh Hawley presentó la Ley de Moratoria a los Centros de Datos de IA. Solo podrían construirse o ampliarse los que cumplan cinco requisitos, como pagar todos sus costos de servicios públicos, revelar sus incentivos y no exigir acuerdos de confidencialidad.\n\nSu argumento: las familias cargan con facturas de servicios más altas mientras se multiplican estos edificios. Según su oficina, es el primer senador republicano en pedirlo, y solo 1 de cada 9 estadounidenses apoya uno en su comunidad, según la Universidad de Massachusetts Amherst.\n\n¿Aceptarías un centro de datos de IA en tu ciudad si te garantizan que tu factura de luz no sube?\n\nFuente: TechCrunch, The Hill, Senado de EE. UU.\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Natureofthought / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Fvanhoof / Wikimedia Commons (CC BY 4.0)\n\n#JoshHawley #CentrosDeDatos #RegulacionIA",
+ "caption": "⚖️ Un senador republicano propone frenar por un año los centros de datos de IA en Estados Unidos.\n\nJosh Hawley presentó el proyecto de ley de Moratoria de Centros de Datos de IA. La pausa incluiría ampliaciones, salvo que el centro cumpla cinco condiciones, como pagar todos sus costos de servicios, transparentar sus incentivos y escuchar a la comunidad.\n\nSegún su oficina, es el primer senador republicano en pedirlo. Y según TechCrunch, solo 1 de cada 9 estadounidenses apoya un centro de datos cerca de su casa.\n\n¿Y esto a mí qué? La IA que usas a diario corre en estos centros, y Hawley dice que su expansión hace que las familias paguen facturas de luz más altas.\n\n¿Pagarías más por usar IA si eso evitara que te suba la factura de luz?\n\nFuente: TechCrunch, The Hill\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Natureofthought / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Fvanhoof / Wikimedia Commons (CC BY 4.0)\n\n#centrosdedatos #regulacionIA #JoshHawley",
  "slides": [
-  "posts/20261209-1935/slide_1.jpg",
-  "posts/20261209-1935/slide_2.jpg",
-  "posts/20261209-1935/slide_3.jpg",
-  "posts/20261209-1935/slide_4.jpg"
+  "posts/20261209-1945/slide_1.jpg",
+  "posts/20261209-1945/slide_2.jpg",
+  "posts/20261209-1945/slide_3.jpg",
+  "posts/20261209-1945/slide_4.jpg"
  ],
  "sources": [
   {
@@ -49,11 +49,6 @@
    "title": "Hawley introduces bill proposing nationwide AI data center moratorium",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlhcnFqV0FWbXFVb3U0bkxNMUpnUXU2MjltS0lKakRJNkRPalpyREU5Y1FTTTBIYzRDNDd0ZnpXOTB1dU43MC1acmNkRGRvQnl4OGhyZml4N3B0WG1IcEtNTVFaWHdNY1pGNDdUb1RLYnliajJqX0J4N0hYYWxmc2pGSG12VGVHYjVFMG5ZTdIBlAFBVV95cUxOVWlnRERXUU5md2JOSWV3WHVnZFhsRl9wUEd5YzIwZ2lsRzRmdUI2MFdzMGdreFpYUnhMU1lZVXdsMC1VeXpwQlFHOU42UjNHdWtoVTBnME82U0ZJMnpsakhmenZQalR6UlBTbmFJT1FOeHNHV283Si05X3pjTVFGZEdkbjM1elJfcEYxbmhDQVVkdXpQ?oc=5",
    "source": "The Hill"
-  },
-  {
-   "title": "Hawley Introduces AI Data Center Moratorium Bill to Protect American Families",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN1dROFV2bzJkdEIzbWNKRnBrUjZTYkVvdzBxSGJpeXl1VVgxVWhZaE44Vk44VWl1Y2VJckM4SWNDMF9pYTYwS2RwbW43T0QtSElWX2JSb0ppbmt1Tmt5amw5RFJYV24yY0FldXoyRDdRN3V2cFg0TEI2WGtFV2E4dFI1SjZMTmJXckE2c2dGa2RfQTN4QjZlcENVR29ISkFIWjl4TFhueVlXQ3dx?oc=5",
-   "source": "U.S. Senate (.gov)"
   }
  ]
 }
