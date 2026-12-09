@@ -1,0 +1,54 @@
+{
+ "id": "20261209-1825",
+ "post": {
+  "skip": false,
+  "skip_reason": "",
+  "confidence": "alta",
+  "headline": "OPENAI REVELA CUÁNTA *AGUA Y LUZ* GASTA CADA PREGUNTA A *CHATGPT*",
+  "badge": "OpenAI",
+  "photos": [
+   "OpenAI headquarters",
+   "data center servers",
+   "data center cooling"
+  ],
+  "slides": [
+   "OpenAI publicó su informe más detallado sobre el *agua y la electricidad* que usa cada consulta. Una pregunta típica a ChatGPT gasta *0,002 mililitros de agua* en el centro de datos, una gota del tamaño de una semilla de sésamo, y 0,33 vatios-hora de luz.",
+   "Pero los *usuarios intensivos*, que programan o analizan muchos datos, usan 1 mililitro por consulta: *500 veces más*. Eso sube el promedio a 2,9 vatios-hora. OpenAI dice que el consumo eléctrico por consulta bajó más de 25% entre marzo y julio."
+  ],
+  "caption": "💧 OpenAI reveló cuánta agua y luz gasta cada pregunta a ChatGPT, y la diferencia entre usuarios es enorme.\n\nSu nuevo informe, basado en el 0,1% de las consultas de ChatGPT y Codex de julio, dice que una consulta típica usa 0,002 mililitros de agua en el centro de datos, como una semilla de sésamo, y 0,33 vatios-hora, lo que consume un televisor en 15 segundos.\n\nPero los usuarios intensivos, que programan o procesan muchos datos, llegan a 1 mililitro y 2,7 vatios-hora: 500 veces más agua. El estudio no incluye el entrenamiento de los modelos.\n\n¿Y esto a mí qué? Si usas ChatGPT como un buscador, gastas mucho menos que quien lo usa para programar. El impacto grande viene de los usos más complejos.\n\n¿Cambiarías cómo usas ChatGPT si supieras cuánta agua gasta cada consulta?\n\nFuente: OpenAI, WIRED\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "hashtags": [
+   "ChatGPT",
+   "OpenAI",
+   "IAySostenibilidad"
+  ],
+  "image_prompts": [
+   "A single glowing water droplet falling onto a sleek abstract server rack, soft blue lighting, 3D illustration, clean minimal composition, dark background with subtle cyan reflections, no text, no logos",
+   "Two transparent glass cups side by side, one with a tiny drop of water and one much fuller, connected by glowing data lines, 3D render, soft studio light, pastel blue tones, no text",
+   "Aerial view of a futuristic data center campus with cooling towers releasing gentle steam beside a river, 3D illustration, golden hour light, isometric style, no people, no logos, no text"
+  ],
+  "reel_script": [
+   "Una pregunta a ChatGPT gasta una gota de agua, otras gastan quinientas veces más.",
+   "Según OpenAI, una consulta típica usa *dos milésimas de mililitro* de agua en el centro de datos, como una semilla de sésamo, y la electricidad de un televisor en 15 segundos.",
+   "Los usuarios intensivos, que programan o analizan muchos datos, usan *un mililitro*. Cada consulta gasta menos que antes, pero según un experto, usar más la IA podría *anular ese ahorro*."
+  ]
+ },
+ "caption": "💧 OpenAI reveló cuánta agua y luz gasta cada pregunta a ChatGPT, y la diferencia entre usuarios es enorme.\n\nSu nuevo informe, basado en el 0,1% de las consultas de ChatGPT y Codex de julio, dice que una consulta típica usa 0,002 mililitros de agua en el centro de datos, como una semilla de sésamo, y 0,33 vatios-hora, lo que consume un televisor en 15 segundos.\n\nPero los usuarios intensivos, que programan o procesan muchos datos, llegan a 1 mililitro y 2,7 vatios-hora: 500 veces más agua. El estudio no incluye el entrenamiento de los modelos.\n\n¿Y esto a mí qué? Si usas ChatGPT como un buscador, gastas mucho menos que quien lo usa para programar. El impacto grande viene de los usos más complejos.\n\n¿Cambiarías cómo usas ChatGPT si supieras cuánta agua gasta cada consulta?\n\nFuente: OpenAI, WIRED\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#ChatGPT #OpenAI #IAySostenibilidad",
+ "slides": [
+  "posts/20261209-1825/slide_1.jpg",
+  "posts/20261209-1825/slide_2.jpg",
+  "posts/20261209-1825/slide_3.jpg",
+  "posts/20261209-1825/slide_4.jpg"
+ ],
+ "sources": [
+  {
+   "title": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
+   "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+   "source": "WIRED"
+  },
+  {
+   "title": "How much water and electricity does AI use?",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5",
+   "source": "OpenAI"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+💧 OpenAI reveló cuánta agua y luz gasta cada pregunta a ChatGPT, y la diferencia entre usuarios es enorme.
+
+Su nuevo informe, basado en el 0,1% de las consultas de ChatGPT y Codex de julio, dice que una consulta típica usa 0,002 mililitros de agua en el centro de datos, como una semilla de sésamo, y 0,33 vatios-hora, lo que consume un televisor en 15 segundos.
+
+Pero los usuarios intensivos, que programan o procesan muchos datos, llegan a 1 mililitro y 2,7 vatios-hora: 500 veces más agua. El estudio no incluye el entrenamiento de los modelos.
+
+¿Y esto a mí qué? Si usas ChatGPT como un buscador, gastas mucho menos que quien lo usa para programar. El impacto grande viene de los usos más complejos.
+
+¿Cambiarías cómo usas ChatGPT si supieras cuánta agua gasta cada consulta?
+
+Fuente: OpenAI, WIRED
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+#ChatGPT #OpenAI #IAySostenibilidad

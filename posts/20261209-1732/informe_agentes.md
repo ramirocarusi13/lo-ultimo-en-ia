@@ -10,3 +10,13 @@
 - Revisor legal: OK, riesgo bajo, sin etiqueta de IA. Opcional: poner entre comillas la cita de la slide 1. **Aplicado.**
 - Guionista de reels: CAMBIOS, gancho 6→7. Propuso un guion más corto y un cierre con el temor de Smith. **Aplicado** (combinado con la atribución del verificador).
 - Cazador de videos: sin clips libres de Brad Smith ni del neuralese, así que va sin Reel. No hay video original con derechos.
+
+## Después del armado
+- Productor: FORMATO **CARRUSEL**. No hay video real, así que no hay Reel.
+- Director de arte: OK, 8/10. El retrato de Brad Smith es correcto y no hay terceros. Opcional: el handle de la slide 2 tiene poco contraste contra el techo claro. No bloquea, así que no se aplicó.
+- Editor de video: no corrió (no hay reel.mp4).
+- Revisión propia de los 4 slides: correctos.
+
+## Veredicto
+- Confianza alta (WIRED en Español + Mashable). Los puntajes del equipo están entre 7 y 8 (verificador 8, estilo 8, arte 8, gancho 7; legal OK).
+- Etiqueta de IA: **no**. Las fotos son reales de Wikimedia (Web Summit CC BY 2.0, Jiaqian AirplaneFan CC BY 3.0) y la slide 3 es una ilustración 3D simbólica.
