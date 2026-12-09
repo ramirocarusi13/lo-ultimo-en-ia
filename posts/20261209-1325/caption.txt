@@ -1,0 +1,16 @@
+🎨 Google lanzó Nano Banana 3: ahora puedes tocar un objeto de una imagen y cambiarlo sin alterar el resto.
+
+El nuevo modelo de imágenes llegó a la app de Gemini, al buscador de Google y a la API. Reconoce el contorno de cada elemento, separa una imagen en 3 a 6 capas PNG y exporta fondos transparentes.
+
+¿Y esto a mí qué? Cambiar el color de un producto o hacer un sticker ahora se hace tocando la pantalla o escribiendo, sin recortar a mano. Las imágenes llevan la marca de agua SynthID para identificarlas como hechas con IA.
+
+¿Qué editarías primero: el fondo de una foto tuya o el color de algo que quieres vender?
+
+Fuente: WIRED en Español, Infobae.
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Google / Wikimedia Commons (Public domain)
+📸 Foto: DeepMind Technologies Limited (Alphabet, / Wikimedia Commons (Public domain)
+📸 Foto: The Pancake of Heaven! / Wikimedia Commons (CC BY-SA 4.0)
+
+#NanoBanana3 #GoogleGemini #EdicionDeImagenes

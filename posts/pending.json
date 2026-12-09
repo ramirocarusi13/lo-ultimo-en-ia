@@ -1,59 +1,54 @@
 {
- "id": "20261209-1135",
+ "id": "20261209-1325",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "GOOGLE LANZA LOS *MINIS*: AGENTES DE IA QUE TRABAJAN *COMO COMPAÑEROS*",
+  "headline": "GOOGLE LANZA *NANO BANANA 3*: EDITA *SOLO UNA PARTE* DE TU IMAGEN",
   "badge": "Google",
   "photos": [
-   "",
-   "",
-   ""
+   "Google Gemini",
+   "Google DeepMind",
+   "Googleplex"
   ],
   "slides": [
-   "Google empezó a lanzar en todo el mundo su *agente Gemini* para el trabajo, que hace tareas dentro de Gmail, Docs, Drive y Chat, y también en apps externas como Slack. Además presentó los *minis*: pequeños agentes de IA con avatar propio.",
-   "Los minis se crean con una simple instrucción y pueden tener *su propio correo y cuenta de Drive*, como un compañero más. El agente también deja elegir qué modelo usar: además de Gemini, *acepta Claude* y pronto sumará modelos de OpenAI."
+   "Google lanzó *Nano Banana 3*, su nuevo modelo de imágenes en la app de Gemini. Con un toque, un trazo o una orden escrita, *modifica un objeto puntual* y deja intacto el resto de la escena, incluso la iluminación y el fondo.",
+   "También *separa una imagen en capas*: de tres a seis archivos PNG, con el fondo abajo y cada objeto arriba. Exporta fondos transparentes para stickers e íconos. Ya está disponible para usuarios de Gemini *mayores de 18 años*, con límites según el plan."
   ],
-  "caption": "🤖 Google quiere que tengas compañeros de trabajo hechos de IA: se llaman minis.\n\nGoogle empezó a lanzar en todo el mundo su agente Gemini para el trabajo. Le das un objetivo y se encarga desde la nube, usando tu correo, documentos y calendario, y apps como Slack.\n\nLa novedad son los minis: agentes con avatar que se crean con una instrucción para tareas recurrentes, como reportes semanales. Los puedes mencionar en Chat, en un correo o en un comentario de Docs, y pueden tener su propio correo y Drive.\n\n¿Y esto a mí qué? Si usas Google Workspace en tu trabajo, pronto podrás pasarle tareas repetitivas a un agente. Llega primero a planes Business.\n\n¿Le darías a un mini de IA su propio correo en tu equipo?\n\nFuente: TechCrunch, The Verge, 9to5Google\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🎨 Google lanzó Nano Banana 3: ahora puedes tocar un objeto de una imagen y cambiarlo sin alterar el resto.\n\nEl nuevo modelo de imágenes llegó a la app de Gemini, al buscador de Google y a la API. Reconoce el contorno de cada elemento, separa una imagen en 3 a 6 capas PNG y exporta fondos transparentes.\n\n¿Y esto a mí qué? Cambiar el color de un producto o hacer un sticker ahora se hace tocando la pantalla o escribiendo, sin recortar a mano. Las imágenes llevan la marca de agua SynthID para identificarlas como hechas con IA.\n\n¿Qué editarías primero: el fondo de una foto tuya o el color de algo que quieres vender?\n\nFuente: WIRED en Español, Infobae.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
+   "NanoBanana3",
    "GoogleGemini",
-   "GoogleWorkspace",
-   "AgentesIA"
+   "EdicionDeImagenes"
   ],
   "image_prompts": [
-   "3D illustration of a modern office desk with a glowing cloud above it, from which several small colorful friendly blob-shaped robot helpers float down carrying documents and envelopes, soft pastel lighting, clean minimal style",
-   "3D illustration of a cluster of small cute colorful blob characters sitting on top of floating blank document pages, folders and calendar cards connected by glowing lines in a bright workspace, isometric view, no text",
-   "3D illustration of a central glowing sphere connected by luminous threads to several different crystal cores of various colors, symbolizing choosing between AI models, dark blue background, wide angle, futuristic and clean"
+   "A glossy 3D illustration of a floating picture frame with one colorful object lifting out of the scene while the background stays untouched, soft purple and blue lighting, clean minimal studio backdrop, no text",
+   "Isometric 3D illustration of a flat image splitting into six translucent stacked layers hovering in the air, background layer at the bottom and small objects on upper layers, gentle glow, pastel gradient background, no letters",
+   "3D illustration of a smartphone on a desk with a fingertip-shaped glowing cursor selecting a single cup in a photo, a transparent checkerboard pattern appearing behind it, warm cinematic light, no text or logos"
   ],
   "reel_script": [
-   "Google presentó compañeros de trabajo hechos de IA que pueden tener correo propio.",
-   "Google empezó a lanzar en todo el mundo su *agente Gemini*, que trabaja en Gmail, Docs y Chat. Ahora suma los *minis*, agentes con avatar que puedes mencionar en un correo.",
-   "Le das un objetivo y el agente se encarga desde la nube. Además puede usar *Claude*, y pronto modelos de OpenAI. Llega primero a las *empresas* que usan Workspace."
+   "Google ahora cambia un solo objeto de tu foto sin alterar el resto.",
+   "Se llama *Nano Banana 3* y ya está en la app de Gemini. Tocas un objeto, lo describes, y cambia solo eso. El fondo y la luz quedan intactos.",
+   "Además separa una imagen en *hasta seis capas* y exporta fondos transparentes. Así, hacer stickers o íconos ya no exige recortar a mano."
   ]
  },
- "caption": "🤖 Google quiere que tengas compañeros de trabajo hechos de IA: se llaman minis.\n\nGoogle empezó a lanzar en todo el mundo su agente Gemini para el trabajo. Le das un objetivo y se encarga desde la nube, usando tu correo, documentos y calendario, y apps como Slack.\n\nLa novedad son los minis: agentes con avatar que se crean con una instrucción para tareas recurrentes, como reportes semanales. Los puedes mencionar en Chat, en un correo o en un comentario de Docs, y pueden tener su propio correo y Drive.\n\n¿Y esto a mí qué? Si usas Google Workspace en tu trabajo, pronto podrás pasarle tareas repetitivas a un agente. Llega primero a planes Business.\n\n¿Le darías a un mini de IA su propio correo en tu equipo?\n\nFuente: TechCrunch, The Verge, 9to5Google\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#GoogleGemini #GoogleWorkspace #AgentesIA",
+ "caption": "🎨 Google lanzó Nano Banana 3: ahora puedes tocar un objeto de una imagen y cambiarlo sin alterar el resto.\n\nEl nuevo modelo de imágenes llegó a la app de Gemini, al buscador de Google y a la API. Reconoce el contorno de cada elemento, separa una imagen en 3 a 6 capas PNG y exporta fondos transparentes.\n\n¿Y esto a mí qué? Cambiar el color de un producto o hacer un sticker ahora se hace tocando la pantalla o escribiendo, sin recortar a mano. Las imágenes llevan la marca de agua SynthID para identificarlas como hechas con IA.\n\n¿Qué editarías primero: el fondo de una foto tuya o el color de algo que quieres vender?\n\nFuente: WIRED en Español, Infobae.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Google / Wikimedia Commons (Public domain)\n📸 Foto: DeepMind Technologies Limited (Alphabet, / Wikimedia Commons (Public domain)\n📸 Foto: The Pancake of Heaven! / Wikimedia Commons (CC BY-SA 4.0)\n\n#NanoBanana3 #GoogleGemini #EdicionDeImagenes",
  "slides": [
-  "posts/20261209-1135/slide_1.jpg",
-  "posts/20261209-1135/slide_2.jpg",
-  "posts/20261209-1135/slide_3.jpg",
-  "posts/20261209-1135/slide_4.jpg"
+  "posts/20261209-1325/slide_1.jpg",
+  "posts/20261209-1325/slide_2.jpg",
+  "posts/20261209-1325/slide_3.jpg",
+  "posts/20261209-1325/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "source": "TechCrunch"
+   "title": "Google presenta Nano Banana 3: ahora puedes editar partes de una imagen con IA sin modificar el resto",
+   "link": "https://es.wired.com/articulos/google-presenta-nano-banana-3-ahora-puedes-editar-partes-de-una-imagen-con-ia-sin-modificar-el-resto",
+   "source": "WIRED en Español"
   },
   {
-   "title": "Google is rolling out its Gemini AI agent for work",
-   "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-   "source": "The Verge"
-  },
-  {
-   "title": "‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace",
-   "link": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
-   "source": "9to5Google"
+   "title": "Google lanzó Nano Banana 3, una IA que separa una imagen en capas y exporta fondos transparentes",
+   "link": "https://www.infobae.com/tecno/2026/12/09/google-lanzo-nano-banana-3-una-ia-que-separa-una-imagen-en-capas-y-exporta-fondos-transparentes/",
+   "source": "Infobae"
   }
  ]
 }

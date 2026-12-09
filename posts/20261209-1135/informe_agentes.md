@@ -16,3 +16,13 @@ Sin objeciones; etiqueta IA: no (ilustraciones 3D, sin personas).
 Gancho con el dato del correo propio; escena 2 reescrita. No se tomó "minis personales en semanas" (fuentes contradictorias).
 ## Cazador de videos — sin clips
 Ningún video con licencia libre y oficial; va como carrusel. No se agregó línea de video original (no verificado).
+## Productor — CARRUSEL
+Sin clips con licencia libre: no hay Reel.
+## Director de arte — CAMBIOS — 5/10 (1.ª versión)
+Fotos reales sin relación (auto de Street View, imagen vacía, diapositiva de Kubernetes con una persona de fondo).
+
+## Decisión del jefe de redacción
+- Cambios aplicados: OpenAI "pronto sumará" (verificador); "tareas recurrentes"; caption con "Los puedes mencionar" / "podrás"; gancho y escena 2 del guion reescritos (sin Reel por falta de video).
+- Fotos: las 3 en "" → ilustraciones 3D generadas; rearmado 1 vez. Revisión visual final: OK.
+- Etiqueta IA: no obligatoria según el revisor legal (ilustraciones no realistas, sin personas); opcional marcarla porque las 3 imágenes son generadas.
+- Puntaje del equipo: tendencias 36/50, verificador 8, estilo 8, legal OK, guion 8, arte 5 → corregido.
