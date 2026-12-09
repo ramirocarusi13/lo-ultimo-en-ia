@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUmFfTzBmQVhMZVZtZXpHTDJBUjdBaDZJRmIyQmRfdnRxN1VMcjc2d0hoNzlQN3ZSZ2lnZUhVZ3ZxT2IwNE9ucV9Oa0xTMV9ybGNxUHFoNFRFLWp4SkFFc0pKaXhPRWk0VDl0ZVhSdDNQaDdGRzlleDF1ZmY0THd3NW5BRFBjU2NydGtTYk5FTDBSY1VrNXdoYkRKMnVJdEtBaWtMa2VtNmtXY1VwbkxPQ3pJQWY4RlBlTjNMYUU3RG5EZHVwVzdnbmMwMHBOZ0hoaDM3T3ZuUTF1Wm55cjFpV05Bb2F0QQ?oc=5",
-  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdVNnUWF4bTNUVEZYRDRQcWdMVU9DX0U5N0tTejRaRnVsSlhKS1BrM1YzVHA2M0VrMkw2M3NzMnNuVi12cjhBNWVfdkNJakFhVDVtODdyNXR5WHByWHpPZWZkQl9VTE1GUEZHQXlubWZQTWU4NnpLamc2eldyTjUyWlFHb2lheEVLQUEtMmhNS0Jkc1FkSnFybHdhc0NiUk9nZ0VwMHkzV3lKeXFYTVVic2h1LUdvYmdtR2N6TW1hbm1hLWNVd0libFVjMnlOTUlDcVMxNFJqcDBaXzBXd05B0gHkAUFVX3lxTE9ockZvU3NrNjlDSnFWMXQ0OW9pMkdhNFFpbm8tLVgzaTZDcExaa1dRdF8weERDd1Y1Y0pValgyZzJ6ZkhGSXFDZXJ0LXJpS3lLQVloSnkzSThRcGItVzFndW9aQ196NUtrUEdWdHctSld2c0U3bGI0LTBQeFpNbnlvZDBLQWgyZTU1Y1Q3bDVpNklXdlVDV1Y4bHduY21TRXBVV2JsRjlZOGc1T1JFUXZuSVlWVENyU1BWTlBtcVlSVmlDNE1IelE4WWJVQVJwYlJVTUs0Z1B0NFZhNGxfVlFZZEJoTg?oc=5",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlZaMk1nd042X3JsMEZNUmNYdTBibGszaGU2M0RoT2c0U3QwcE80ZnBhTDVXa1ozclV1ZUJpX3FFMWNPaVhqUUJaU0R5QVFPUmdUNlo0WG5vXy1RbURjcHN5aUdYTmZsLTlIYWJRSmRXZFh1SUU1Q1NZbjZnTFJuN0lvOXliU195UUJ2aFB6dW5XNEpJTUpUSEItVUVIQUk0N2tTRm83cHhNLTFUTkN3bmw2TThJNzBudHhHWXRTb09lMU9iY0RV?oc=5",
   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa3o4OTdPXy1nWTNRLTZ6c1o1SFc3aVJRT0Fua2ZHMDhBMVVoMHEyeVlfbER5NElzQkR0cWpVZ29vOVJpQXhZY3Aza0RqMGlwUVdkdVhsUk5rMkg1bE9rZkRadXg2VnFwVnlDRUNpc2VJUmdFekttazRtdnJlZjBzVXEtZVNRU2lfV2FOSEFIOEZZY0ZncGxmRFBMZjdMRjdxLTNyUWQwQXY1MW9hVzZjOEtHUlFZcmowQ3NkNURrRzdSSEtSMkw5S0d0ZUptUnNtOHJwR25FWmdDZE1IVm9DNndmWQ?oc=5",
   "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
@@ -999,7 +996,10 @@
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5",
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
   "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlhcnFqV0FWbXFVb3U0bkxNMUpnUXU2MjltS0lKakRJNkRPalpyREU5Y1FTTTBIYzRDNDd0ZnpXOTB1dU43MC1acmNkRGRvQnl4OGhyZml4N3B0WG1IcEtNTVFaWHdNY1pGNDdUb1RLYnliajJqX0J4N0hYYWxmc2pGSG12VGVHYjVFMG5ZTdIBlAFBVV95cUxOVWlnRERXUU5md2JOSWV3WHVnZFhsRl9wUEd5YzIwZ2lsRzRmdUI2MFdzMGdreFpYUnhMU1lZVXdsMC1VeXpwQlFHOU42UjNHdWtoVTBnME82U0ZJMnpsakhmenZQalR6UlBTbmFJT1FOeHNHV283Si05X3pjTVFGZEdkbjM1elJfcEYxbmhDQVVkdXpQ?oc=5"
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlhcnFqV0FWbXFVb3U0bkxNMUpnUXU2MjltS0lKakRJNkRPalpyREU5Y1FTTTBIYzRDNDd0ZnpXOTB1dU43MC1acmNkRGRvQnl4OGhyZml4N3B0WG1IcEtNTVFaWHdNY1pGNDdUb1RLYnliajJqX0J4N0hYYWxmc2pGSG12VGVHYjVFMG5ZTdIBlAFBVV95cUxOVWlnRERXUU5md2JOSWV3WHVnZFhsRl9wUEd5YzIwZ2lsRzRmdUI2MFdzMGdreFpYUnhMU1lZVXdsMC1VeXpwQlFHOU42UjNHdWtoVTBnME82U0ZJMnpsakhmenZQalR6UlBTbmFJT1FOeHNHV283Si05X3pjTVFGZEdkbjM1elJfcEYxbmhDQVVkdXpQ?oc=5",
+  "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlhcnFqV0FWbXFVb3U0bkxNMUpnUXU2MjltS0lKakRJNkRPalpyREU5Y1FTTTBIYzRDNDd0ZnpXOTB1dU43MC1acmNkRGRvQnl4OGhyZml4N3B0WG1IcEtNTVFaWHdNY1pGNDdUb1RLYnliajJqX0J4N0hYYWxmc2pGSG12VGVHYjVFMG5ZTdIBlAFBVV95cUxOVWlnRERXUU5md2JOSWV3WHVnZFhsRl9wUEd5YzIwZ2lsRzRmdUI2MFdzMGdreFpYUnhMU1lZVXdsMC1VeXpwQlFHOU42UjNHdWtoVTBnME82U0ZJMnpsakhmenZQalR6UlBTbmFJT1FOeHNHV283Si05X3pjTVFGZEdkbjM1elJfcEYxbmhDQVVkdXpQ?oc=5",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN1dROFV2bzJkdEIzbWNKRnBrUjZTYkVvdzBxSGJpeXl1VVgxVWhZaE44Vk44VWl1Y2VJckM4SWNDMF9pYTYwS2RwbW43T0QtSElWX2JSb0ppbmt1Tmt5amw5RFJYV24yY0FldXoyRDdRN3V2cFg0TEI2WGtFV2E4dFI1SjZMTmJXckE2c2dGa2RfQTN4QjZlcENVR29ISkFIWjl4TFhueVlXQ3dx?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1704,6 +1704,7 @@
   "OpenAI and Anthropic Find AI Encryption Vulnerabilities",
   "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
   "Try your Google AI Ultra plan in eligible coding agents",
+  "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
   "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
  ],
  "history": [
@@ -5917,6 +5918,12 @@
   {
    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
    "at": 1796856651,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "at": 1796856838,
    "permalink": null,
    "kind": "post"
   }
