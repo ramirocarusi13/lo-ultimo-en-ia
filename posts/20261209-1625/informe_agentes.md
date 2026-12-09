@@ -15,3 +15,11 @@
 - Apliqué su guion: gancho con Argentina y Messi, y cierre con "le pedimos decisiones".
 ## Cazador de videos (sonnet) — sin clips
 - No hay videos con licencia libre de la noticia, así que va sin Reel. No agregué la línea del video original porque no está verificado.
+## Productor (sonnet) — FORMATO: CARRUSEL (sin video real no hay Reel)
+## Director de arte (sonnet) — CAMBIOS, 6/10
+- La portada mostraba un auto de Street View y no tenía que ver con la noticia. La pasé a una ilustración (lupa, pelota, cine y robot) y rearmé una vez.
+- Slide 2: el armado reusó la ilustración, así que siguen los garabatos en la pantalla del celular. Es un defecto menor a tamaño de feed.
+
+## Decisión del jefe de redacción
+- Formato: carrusel de 4 slides. Confianza: media (los datos de Argentina salen solo de los titulares de 2 medios y van atribuidos con "según").
+- Etiqueta de IA: sí, porque las 3 imágenes son ilustraciones generadas con IA (no hay fotos reales).
