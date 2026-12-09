@@ -12,3 +12,13 @@
 - guionista-reels (sonnet): CAMBIOS, gancho 6 -> 8. Nuevo gancho con el contraste gota / 500 veces más.
 - Aplicado: titular "LAS CONSULTAS DE USUARIOS INTENSIVOS…", sin la cifra de 2.500 millones (slide, guion), caption recortado y con "en el centro de datos", guion del guionista.
 - cazador-videos (sonnet): sin clips con licencia libre relacionados (18 revisados y descartados). Va como CARRUSEL, sin Reel.
+
+## Armado y revisión visual
+- productor (sonnet): CARRUSEL (cifras para leer y guardar; sin video real, sin Reel).
+- director-arte (sonnet): CAMBIOS, 4/10 en el primer armado. La portada tomó una infografía de marketing con texto en inglés y el slide 2 quedó sin imagen (ComfyUI se cortó porque otro armado lo apagó).
+- Aplicado: portada con ilustración (gota sobre teclado) y slide 2 con ilustración de servidores; slide 3 con foto real CC0 (Rsparks3, Wikimedia Commons). Rearmado una vez y revisado: OK.
+- editor-video: no aplica (sin Reel).
+
+## Veredicto del jefe de redacción
+- Promedio del equipo: ~7,5/10 tras cambios. Confianza: alta (informe oficial de OpenAI + WIRED).
+- Etiqueta de IA: no obligatoria (2 ilustraciones 3D, no fotorrealistas, según revisor legal); se puede agregar si querés ser explícito.

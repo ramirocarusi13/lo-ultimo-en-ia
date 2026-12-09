@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://www.engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages/",
-  "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/",
-  "https://9to5google.com/2026/11/25/nothing-ear-note-ai-recorder-teaser/",
   "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
   "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUmFfTzBmQVhMZVZtZXpHTDJBUjdBaDZJRmIyQmRfdnRxN1VMcjc2d0hoNzlQN3ZSZ2lnZUhVZ3ZxT2IwNE9ucV9Oa0xTMV9ybGNxUHFoNFRFLWp4SkFFc0pKaXhPRWk0VDl0ZVhSdDNQaDdGRzlleDF1ZmY0THd3NW5BRFBjU2NydGtTYk5FTDBSY1VrNXdoYkRKMnVJdEtBaWtMa2VtNmtXY1VwbkxPQ3pJQWY4RlBlTjNMYUU3RG5EZHVwVzdnbmMwMHBOZ0hoaDM3T3ZuUTF1Wm55cjFpV05Bb2F0QQ?oc=5",
   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdVNnUWF4bTNUVEZYRDRQcWdMVU9DX0U5N0tTejRaRnVsSlhKS1BrM1YzVHA2M0VrMkw2M3NzMnNuVi12cjhBNWVfdkNJakFhVDVtODdyNXR5WHByWHpPZWZkQl9VTE1GUEZHQXlubWZQTWU4NnpLamc2eldyTjUyWlFHb2lheEVLQUEtMmhNS0Jkc1FkSnFybHdhc0NiUk9nZ0VwMHkzV3lKeXFYTVVic2h1LUdvYmdtR2N6TW1hbm1hLWNVd0libFVjMnlOTUlDcVMxNFJqcDBaXzBXd05B0gHkAUFVX3lxTE9ockZvU3NrNjlDSnFWMXQ0OW9pMkdhNFFpbm8tLVgzaTZDcExaa1dRdF8weERDd1Y1Y0pValgyZzJ6ZkhGSXFDZXJ0LXJpS3lLQVloSnkzSThRcGItVzFndW9aQ196NUtrUEdWdHctSld2c0U3bGI0LTBQeFpNbnlvZDBLQWgyZTU1Y1Q3bDVpNklXdlVDV1Y4bHduY21TRXBVV2JsRjlZOGc1T1JFUXZuSVlWVENyU1BWTlBtcVlSVmlDNE1IelE4WWJVQVJwYlJVTUs0Z1B0NFZhNGxfVlFZZEJoTg?oc=5",
@@ -999,7 +996,10 @@
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQXdZU1BxVHVIajVhWDJCN2NoejhOeGFiUGdadzN6NGQ4ck1UV3ZJdzdNLUU3b1NJZm5mX2FlQ25TNGc4a3B5ZFcyVWVsNEFuMmhqek1MNUJOUldzNVFtdDhHX2lnRG9Scm9LY0ZEODZmVE85dDUyNXFRQ3p4TTl4WmtEelhVaURRWTdGZ3A3dWxzN0Y5cE5UVW9ocG1RdTR2ZGRJYU5VcTNrQmROVlBLTEVyaEZfTzBCdEVGS093bW1YeG9pMWVnd1o5RQ?oc=5",
   "https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china",
   "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5"
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlhcnFqV0FWbXFVb3U0bkxNMUpnUXU2MjltS0lKakRJNkRPalpyREU5Y1FTTTBIYzRDNDd0ZnpXOTB1dU43MC1acmNkRGRvQnl4OGhyZml4N3B0WG1IcEtNTVFaWHdNY1pGNDdUb1RLYnliajJqX0J4N0hYYWxmc2pGSG12VGVHYjVFMG5ZTdIBlAFBVV95cUxOVWlnRERXUU5md2JOSWV3WHVnZFhsRl9wUEd5YzIwZ2lsRzRmdUI2MFdzMGdreFpYUnhMU1lZVXdsMC1VeXpwQlFHOU42UjNHdWtoVTBnME82U0ZJMnpsakhmenZQalR6UlBTbmFJT1FOeHNHV283Si05X3pjTVFGZEdkbjM1elJfcEYxbmhDQVVkdXpQ?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1702,7 +1702,9 @@
   "Microsoft alerta sobre el “neuralese”, el lenguaje de la IA que podría ser incomprensible para los humanos",
   "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
   "OpenAI and Anthropic Find AI Encryption Vulnerabilities",
-  "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use"
+  "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
+  "Try your Google AI Ultra plan in eligible coding agents",
+  "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
  ],
  "history": [
   {
@@ -5903,6 +5905,18 @@
   {
    "title": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
    "at": 1796852593,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "at": 1796855740,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "at": 1796856651,
    "permalink": null,
    "kind": "post"
   }

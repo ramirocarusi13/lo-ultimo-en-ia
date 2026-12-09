@@ -1,54 +1,54 @@
 {
- "id": "20261209-1835",
+ "id": "20261209-1945",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "LAS CONSULTAS DE *USUARIOS INTENSIVOS* DE CHATGPT GASTAN *500 VECES MÁS AGUA*",
-  "badge": "OpenAI",
+  "headline": "UN SENADOR REPUBLICANO QUIERE *FRENAR* UN AÑO LOS *CENTROS DE DATOS*",
+  "badge": "Senado",
   "photos": [
-   "",
-   "data center server racks",
-   "data center cooling tower"
+   "Josh Hawley",
+   "data center",
+   "United States Capitol"
   ],
   "slides": [
-   "OpenAI publicó su informe más detallado sobre el agua y la energía de ChatGPT. Una *consulta típica usa 0,002 mililitros* de agua en el centro de datos, como una semilla de sésamo. Las de usuarios intensivos usan *1 mililitro: 500 veces más*.",
-   "En electricidad pasa lo mismo: la consulta típica usa 0,33 vatios-hora, como un televisor durante 15 segundos, y *la de usuarios intensivos, 2,7 vatios-hora*. Son quienes programan o analizan muchos datos. *Con miles de millones de mensajes, todo suma*."
+   "El senador *Josh Hawley* presentó un proyecto de ley que frenaría por *un año* la construcción de centros de datos de IA en Estados Unidos, incluso las ampliaciones, salvo que cumplan cinco requisitos, como pagar todos sus costos de servicios.",
+   "Según su oficina, es el *primer senador republicano* que pide una moratoria así. Hawley dice que las familias pagan facturas más altas y que la pausa debe seguir hasta que el Congreso garantice que *no subirán las tarifas*."
   ],
-  "caption": "💧 Una pregunta a ChatGPT gasta una gota de agua del tamaño de una semilla de sésamo. Pero las consultas de los usuarios más intensivos usan 500 veces más.\n\nOpenAI publicó su informe sobre agua, energía y emisiones. Analizó el 0,1 % de las consultas de ChatGPT y Codex de julio: la consulta típica usa 0,002 mililitros de agua en el centro de datos y 0,33 vatios-hora, y las de quienes programan o analizan muchos datos, 1 mililitro y 2,7 vatios-hora.\n\n¿Y esto a mí qué? Usar ChatGPT como un buscador gasta muy poco, pero las tareas pesadas multiplican el consumo. OpenAI dice que la electricidad por consulta bajó más de 25 % entre marzo y julio. Aun así, el informe no muestra el impacto en el agua de cada zona.\n\n¿Usas ChatGPT para preguntas rápidas o para tareas pesadas como programar?\n\nFuente: WIRED y OpenAI.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "⚖️ Un senador republicano propone frenar por un año los centros de datos de IA en Estados Unidos.\n\nJosh Hawley presentó el proyecto de ley de Moratoria de Centros de Datos de IA. La pausa incluiría ampliaciones, salvo que el centro cumpla cinco condiciones, como pagar todos sus costos de servicios, transparentar sus incentivos y escuchar a la comunidad.\n\nSegún su oficina, es el primer senador republicano en pedirlo. Y según TechCrunch, solo 1 de cada 9 estadounidenses apoya un centro de datos cerca de su casa.\n\n¿Y esto a mí qué? La IA que usas a diario corre en estos centros, y Hawley dice que su expansión hace que las familias paguen facturas de luz más altas.\n\n¿Pagarías más por usar IA si eso evitara que te suba la factura de luz?\n\nFuente: TechCrunch, The Hill\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "ChatGPT",
-   "OpenAI",
-   "CentrosDeDatos"
+   "centrosdedatos",
+   "regulacionIA",
+   "JoshHawley"
   ],
   "image_prompts": [
-   "3D illustration of a single glowing water droplet balanced on top of a sleek laptop keyboard, soft blue light, dark background, minimalist composition, symbolic of the water used by each AI query",
-   "3D illustration of rows of glowing server racks inside a futuristic data center, cool blue pipes carrying water between them, mist rising from cooling vents, wide angle view, no text or labels",
-   "3D illustration of a balance scale weighing a tiny water drop against a large overflowing glass of water, electric sparks around it, clean pastel background, metaphor of light versus heavy AI usage"
+   "3D illustration of a huge futuristic data center building under construction with a giant red pause symbol floating above it, cranes frozen in place, dusk sky, soft cinematic lighting, no text",
+   "3D illustration of a small suburban house next to a massive glowing server farm, power lines stretching between them, an electricity meter spinning fast, warm evening light, isometric view, no text",
+   "3D illustration of a classical government building with columns, a large balance scale in front weighing a stack of servers against a small house, blue and gold tones, clean minimal style, no text or letters"
   ],
   "reel_script": [
-   "Una pregunta a ChatGPT gasta una gota de agua. Otras gastan 500 veces más.",
-   "*OpenAI* publicó su informe más detallado sobre agua y energía. La consulta típica gasta 0,002 mililitros, como una semilla de sésamo. Las de usuarios intensivos gastan *un mililitro*.",
-   "Usarlo como buscador gasta poco, pero programar *multiplica el consumo*. Con miles de millones de mensajes, *todo suma*, y el impacto total sigue sin conocerse."
+   "Un senador republicano quiere frenar los centros de datos de IA por un año.",
+   "Josh Hawley presentó un proyecto de ley que pausaría *un año* su construcción, salvo que paguen todos sus costos de servicios y escuchen a los vecinos.",
+   "Según su oficina, es el *primer republicano* en pedirlo. Y según una encuesta, solo 1 de cada 9 estadounidenses apoya tener uno cerca de su casa."
   ]
  },
- "caption": "💧 Una pregunta a ChatGPT gasta una gota de agua del tamaño de una semilla de sésamo. Pero las consultas de los usuarios más intensivos usan 500 veces más.\n\nOpenAI publicó su informe sobre agua, energía y emisiones. Analizó el 0,1 % de las consultas de ChatGPT y Codex de julio: la consulta típica usa 0,002 mililitros de agua en el centro de datos y 0,33 vatios-hora, y las de quienes programan o analizan muchos datos, 1 mililitro y 2,7 vatios-hora.\n\n¿Y esto a mí qué? Usar ChatGPT como un buscador gasta muy poco, pero las tareas pesadas multiplican el consumo. OpenAI dice que la electricidad por consulta bajó más de 25 % entre marzo y julio. Aun así, el informe no muestra el impacto en el agua de cada zona.\n\n¿Usas ChatGPT para preguntas rápidas o para tareas pesadas como programar?\n\nFuente: WIRED y OpenAI.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Rsparks3 / Wikimedia Commons (CC0)\n\n#ChatGPT #OpenAI #CentrosDeDatos",
+ "caption": "⚖️ Un senador republicano propone frenar por un año los centros de datos de IA en Estados Unidos.\n\nJosh Hawley presentó el proyecto de ley de Moratoria de Centros de Datos de IA. La pausa incluiría ampliaciones, salvo que el centro cumpla cinco condiciones, como pagar todos sus costos de servicios, transparentar sus incentivos y escuchar a la comunidad.\n\nSegún su oficina, es el primer senador republicano en pedirlo. Y según TechCrunch, solo 1 de cada 9 estadounidenses apoya un centro de datos cerca de su casa.\n\n¿Y esto a mí qué? La IA que usas a diario corre en estos centros, y Hawley dice que su expansión hace que las familias paguen facturas de luz más altas.\n\n¿Pagarías más por usar IA si eso evitara que te suba la factura de luz?\n\nFuente: TechCrunch, The Hill\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Natureofthought / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Ana Las Heras / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Fvanhoof / Wikimedia Commons (CC BY 4.0)\n\n#centrosdedatos #regulacionIA #JoshHawley",
  "slides": [
-  "posts/20261209-1835/slide_1.jpg",
-  "posts/20261209-1835/slide_2.jpg",
-  "posts/20261209-1835/slide_3.jpg",
-  "posts/20261209-1835/slide_4.jpg"
+  "posts/20261209-1945/slide_1.jpg",
+  "posts/20261209-1945/slide_2.jpg",
+  "posts/20261209-1945/slide_3.jpg",
+  "posts/20261209-1945/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
-   "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-   "source": "WIRED"
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "source": "TechCrunch"
   },
   {
-   "title": "How much water and electricity does AI use?",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5",
-   "source": "OpenAI"
+   "title": "Hawley introduces bill proposing nationwide AI data center moratorium",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlhcnFqV0FWbXFVb3U0bkxNMUpnUXU2MjltS0lKakRJNkRPalpyREU5Y1FTTTBIYzRDNDd0ZnpXOTB1dU43MC1acmNkRGRvQnl4OGhyZml4N3B0WG1IcEtNTVFaWHdNY1pGNDdUb1RLYnliajJqX0J4N0hYYWxmc2pGSG12VGVHYjVFMG5ZTdIBlAFBVV95cUxOVWlnRERXUU5md2JOSWV3WHVnZFhsRl9wUEd5YzIwZ2lsRzRmdUI2MFdzMGdreFpYUnhMU1lZVXdsMC1VeXpwQlFHOU42UjNHdWtoVTBnME82U0ZJMnpsakhmenZQalR6UlBTbmFJT1FOeHNHV283Si05X3pjTVFGZEdkbjM1elJfcEYxbmhDQVVkdXpQ?oc=5",
+   "source": "The Hill"
   }
  ]
 }
