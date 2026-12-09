@@ -1,13 +1,5 @@
 {
  "links": [
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2hnRUFRVU94eVdBYnBKeW1oandNUEllYVp2MThGUDZPUkM3Ujc5aGtEQ25YUUJTZEVUYnBJUF8xRDJyZjNqTXllZDkzSHBUVWlmT2dsdlVqNVBrdVdPNElZclJ5RWhjUkFtYWYtejE4ZmNhSHluMzVUc1I2bXJGNXVsYldORm9yUFE?oc=5",
-  "https://www.nytimes.com/2026/11/25/technology/thanksgiving-ai-doom-family.html",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1h2OC1xdUE2dURiOEVPdFFLa0Z4UTlndFhJNTNCOG9jMmpHSTNmRm9LSzNPUk1zcTJ3QXpuVUlSbG1aYTF6emRoenVpY3pSYzk5WnVvSlRGZER1WUVlVHBEbjFKRk1wb3NCWHNDb2tJVmUyaEJaM3QtcTQ5T1A0RmYzMXdtR2l4T3hCQkV2NlZCTnNDR19fLVdQMTNmUUtTNHJYRGVR0gGrAUFVX3lxTE1iLXZkaXN2T0lfazlfbFp2bHVJTDhWc0g4cGNNVFo1b012NWdXaHlXZmlzMWpXTU1FOHVYcUw0LW9fZTl0enNjelEtc1NiMF9hRUxLU2k1YlVvLWd2Qzh1UmZ2SmhvdVJvTGtqTVFIRXVYdGxjb1JJdEpacTVBX0w5YWU3dmpCYW9RQ0RJX29Bdk85U0otT0Y3Y3IyR1BMWDg3b3lTUTk0N2VkOA?oc=5",
-  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb09sV1BLZnJ2cnJmSzFGczU0bGQ1Sk1tbm5PRWFzbk0wT3pXVUxCeVlsX3NIc3AwNUJndUZES1VMZEEwQ0NIYjVySzY5X0RPRUNXdmd1amJTdFIyaFJDMTNscTJSWU1sT0VIRmUzTWhLcEp6OHFnLVZYdDByVVJGajhib2NvZXB4a0I3TkRyWEZzeHIzWUdzUTVhbHFFbHpINFE0Z1VHUVlaMS1WNmhDTVRRTEg0YzI1X0QyeVAycmhfWUM0U1J4NkRmV3U5WXd0N1h2Z3gzaHRTbzV5dlRN0gHfAUFVX3lxTE9vT2xXUEtmcnZycmZLMUZzNTRsZDVKTW1ubk9FYXNuTTBPeldVTEJ5WWxfc0hzcDA1Qmd1RkRLVUxkQTBDQ0hiNXJLNjlfRE9FQ1d2Z3VqYlN0UjJoUkMxM2xxMlJZTWxPRUhGZTNNaEtwSno4cWctVlh0MHJVUkZqOGJvY29lcHhrQjdORHJYRnN4cjNZR3NRNWFscUVsekg0UTRnVUdRWVoxLVY2aENNVFFMSDRjMjVfRDJ5UDJyaF9ZQzRTUng2RGZXdTlZd3Q3WHZneDNodFNvNXl2VE0?oc=5",
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2xjUWdYVjM0dEU0YWo2RjRiVzJfWk1Rb2xJMkZNYXIwalduaTA5SUZpQ0tVZVoyRkdRX3YyTTQ1M3VpVlpLTkpfeURON3Y0WU5jRmRWZzVSbkVNendOaGZWdWt4M2N1VnV5NkF1aTB4THk2QXZCZEtiaFdWbE1ZTUIwUXNnakdpMS1YOXUwZVdtZkRVLW9SSzVvdTZIWkozbVo4NWlnMU5HOFFTSEZjWTZCSjhMRGlJLTdZOW54ZVc5WlpFNkE?oc=5",
-  "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTJiNXdYVlhDQ09KSUNhcmxKSTIwdzY5WTFmRlFDZUhuQjVwaXlFSmRrQVBjSVNRdFpfeW0weTNWTkIweTBXNmkyX3c4U2Fnb19MZnNheVFONmQ4RHgzTHFCdkt0NXdpRE84TVpLOFpWT002eC1LWXBXaVVQRDV5dEZSYnJ6bnpZX3BhYWZ0d2NCbHg5eWk1cExuTkY4d2JVR2xJcDhsWi1jQlV6R24xQlNqMUxIa2VxOXBETzZxdms4TmIySTM1MnFVOXY?oc=5",
-  "https://www.xataka.com/empresas-y-economia/europa-prepara-50-000-millones-euros-para-sus-empresas-tecnologia-pregunta-suficiente-para-competir-eeuu-china",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFF6LU1WLWlhajl4a3BPTEN5VFBHNWQta3NNR2F2TGhON3k5N2xvRlhMX0FfenYxR2xtZVp0dHdvaHgxa2tIaVpzZlpoNUIxd2YxejRLNXpiUjE1VVAyRnMxMHp1WmlnNVpST0hJQUdDbTdKa21HT3o1TlJ4akp3QzNwbTF6NE02cWc?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jMVRGNmM2LXVUalRrSEREd3VLUDl4alRBLTZDaEhhWjdCbXZJQlNxZnBhQWdvS2lrLVRESjg3LUZLRkpEQ0wtUFZVLWcwNllRX190Vm5PcHlEcndfODBubE9HZDVHVkMyYWFiMlo0YkpkVWpCdXhLaGhHZG8?oc=5",
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmNMM0doWElDVk9BdjNGZnJHakNCUFg1blQzSlk0eW9zeVduV3ZKcEtJd0hpUkxDMVhnRE9rY1lLUzF1eENZaFh0SUNKbmRjanN3YWtZakZud2RYUnlSRkk5b1RZT2VfbFJPXzhZVEVyYnFnRHBwYVlGdFQzaEt2Z2VjaGVXWUE0Qmd5bjZYandmR2M2QXBSY2tKem80OGNlSzh3?oc=5",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRU5aOU5KVzlUeDlfOUhiWEFCNkxQd21DUGM3NlZROHBZOWNyODdDNXV5SW42dkQwRnNob3p1R1R3UVFYWThFMHRpMGlnQ1hBSGh5ZFM5OF9Db0M3TXFoMi1vd0RSa25EUkI2NG03MFhtQW5oUjVGQUo0YTZUZW80LUxMdjREOXFoaExfby01NkY3S2dVNUZNRHpTbnA?oc=5",
@@ -999,7 +991,15 @@
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXZkc0ktTElDZ1J4clVVMkpVR2djMFRwNGdjN2ZrNllnX3FvRGl0Mkl0TzlHZHZGVHpHb05EUS1HWDNBSFFFVXFWbUdic1BJQ2sxc054WmxYOG9xbG9SUGI3ZlZVTDJSRUhIRk9tTkhXcmxRWTVuLXNRNWluTDduakIxa05pUVU4ci1DYW9MNkVOWnlkeUdUSmx3aUzSAaIBQVVfeXFMTkw3cWpUY1JxSlF5bk9KUnBUblJDcENncjdCUGl3VzhzTW5MdkJQbWFteHRNeXBkd2xaS2xRSzhSMXgzZzdHRDdXLTZUeWhaY09vWU9fM3dRZmlWaUNPcnNxdVotYVc5eUZlbWlTX3h5TGtOTHNLcElkaUtRd1RITk13clVVRzQ3elVITTZXRUkzQnpSZ25Pd0VKSy1lNWhpMG1n?oc=5",
   "https://www.xataka.com/seguridad/microsoft-ha-pedido-que-regulen-ia-que-verdad-propone-que-control-pase-su-nube",
   "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-  "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/"
+  "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/",
+  "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVFpHNVZ0Y0tOeUxudDZ5T25sVm8wOU1tSURqMlY4OVRjUGRiOTVpeUJMSldjSzQwdGJxMXFpRU1iUC14SVVtVy1CR1hrNXJqR1djTk1oYzVKaTFFQnhVdUkyZDJBREdDbk5RRHRkVzBjeDJMT2Rsa0FsanJxZnVTdWl5YlRTb3NXMVpMeU1TSHQ2TU94WlZR?oc=5",
+  "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lMng3czMzTndRMVJmOUFrY1Y3RXpVOW9hSW1kRTBuc2NNSTd2dmxUYU8tSWVJcFJkRXk1MkhWVUZ5Unk5OGhKQ2FXV3VEMWhINDBqekE0VS05YjBRNV9WNkxUekV3LV82dkpVbFR3?oc=5",
+  "https://www.infobae.com/tecno/2026/12/09/lo-mas-buscado-por-los-espanoles-en-google-en-2026-mundial-vivienda-ceuta-y-la-bola-negra/",
+  "https://es.wired.com/articulos/therians-oliver-tree-six-seven-y-el-mundial-las-tendencias-mas-busquedas-en-google-por-los-mexicanos-en-2026",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUjhjc3ljR1RTWEp0VG1ueHpGOFRad3k0Sm5ubUlzZXc2bU9YakhGdmIza1FiWEU5eVZ1TktxRzJ2eHZnclprQW8zSUpKRVJSTmRScE5XMl9sOHEyMmp1V24zV09TbGUxQm1uT2t0aWpiLTdyQzlndkNiN2xTSUpObmpuUEcyNWQ0cVlnYmJLa1NLV2w0b2psamZ2Rm4tVzByN0sxTDE5UmFmM0hQMk9WRUh4b3M4bnZnLUVoby1wSHRnTFQ4NXk2OXF0VHMzZF9rdFFIQ3Mtaw?oc=5",
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcUM2U1NsVkpvMkNqYVVGenpGc3Zzc21zR0R2YkFDVG1rWWZDMHlfc3drNUphZDZLbHlac3k1MzQwZERoMFdOajdqZGxUa1pGZ25TUW1zTEZ1dWZZa3FDeGJVenNSNFBsRnI2NWU5M1JTd0RiLUxidS1HZmUzOXN4eV9uUUNxVHZraWdGNUVjX3pFaHBZS0ZxSThZS053SEMyd2R4SmJpRkpmQVhzczNoUXpjWXY4eXBLblFSOTg1T3ZkTWZETlFnalp5VXZJQzR5cm5OY2x30gHbAUFVX3lxTFAyRlNaX2tVZkthQnhLZjBOUk9CcTBReEIzSmEwWlB0VEFReVJtMWE2ZGdGRDBtUG5yNVBzZHNYdW5uei10R0dhU21zNlhDd2lVSlFIZHZFclI0MmVVMG5RRTdHa3I5ODB6NjVfa1hlLWxOREI1RVZCcXRvQ1pUQkV2S0NIZ25MOURGWmNjWV9IYVlYdEw1OGhzekN2UU02b2kwcVRkblJpazdnbkVqN3VhVUFMcFQ4NFJNUlkwempFTTNmdW5fVnlEVk1WUV9WUnNPTHlqRFBva29uYw?oc=5"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1691,7 +1691,10 @@
   "Lilia Lemoine confirmó que usaron inteligencia artificial para hacer los libros de Milei",
   "The new teaser for Apple's Neuromancer show is cyberpunk in all the right ways",
   "Centros de datos de IA de Elon Musk, Amazon y Microsoft enfrentan demandas en EE.UU. por ruido extremo",
-  "ChatGPT is once again Apple’s most downloaded free iPhone app in the US"
+  "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+  "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "UTA leads global AI effort to help farmers - News Center - The University of Texas at Arlington",
+  "Lo más buscado por los españoles en Google en 2026: Mundial, vivienda, Ceuta y La bola negra"
  ],
  "history": [
   {
@@ -5826,6 +5829,24 @@
   {
    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
    "at": 1796841249,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "at": 1796844349,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "UTA leads global AI effort to help farmers - News Center - The University of Texas at Arlington",
+   "at": 1796844349,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Lo más buscado por los españoles en Google en 2026: Mundial, vivienda, Ceuta y La bola negra",
+   "at": 1796845172,
    "permalink": null,
    "kind": "post"
   }
