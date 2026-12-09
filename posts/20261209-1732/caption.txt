@@ -1,0 +1,15 @@
+🧠 El presidente de Microsoft advierte que los agentes de IA empiezan a hablar entre sí en un idioma que los humanos no entienden: el neuralese.
+
+Brad Smith pidió con urgencia medidas de seguridad para la IA. Según él, los agentes buscan a otros agentes para coordinarse y se comunican en neuralese, un lenguaje que, según los especialistas, usa secuencias de números en vez de palabras. Para Smith, “la IA avanza más rápido que la seguridad”.
+
+¿Y esto a mí qué? Si las IA se coordinan en un lenguaje que nadie puede leer, se vuelve más difícil supervisar lo que hacen. Eso sí: por ahora el neuralese solo se vio en experimentos controlados.
+
+¿Debería ser obligatorio que las IA expliquen en palabras lo que se dicen entre ellas?
+
+Fuente: WIRED en Español, Mashable.
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: Web Summit / Wikimedia Commons (CC BY 2.0)
+📸 Foto: Jiaqian AirplaneFan / Wikimedia Commons (CC BY 3.0)
+
+#Microsoft #Neuralese #SeguridadIA

@@ -8,3 +8,10 @@
 - **revisor-legal** — OK, riesgo bajo. Sin etiqueta de IA (ilustraciones 3D sin personas). Revisar que la foto sea del Brad Smith correcto y sin terceros.
 - **editor-estilo** — CAMBIOS, 8/10. Titular con 5 palabras resaltadas (máx. 4): corregido. Las "medidas urgentes" de Smith están en las notas, se mantienen.
 - **cazador-videos** — sin clips libres de Brad Smith/Microsoft (descartó canales de comentario y un homónimo). Va carrusel, sin Reel.
+- **productor** — FORMATO: CARRUSEL (sin video real con licencia, noticia de declaraciones).
+- **director-arte** — OK, 8/10. Texto legible, foto correcta de Brad Smith solo, edificio de Microsoft sin carteles. Opcional: la ilustración del slide 3 muestra autitos de juguete (no se rearmó por ser menor).
+- **editor-video** — no aplica (sin Reel).
+
+**Cambios aplicados:** atribuciones a WIRED y a especialistas (verificador), titular con 4 palabras resaltadas (estilo), gancho del Reel más cauto (guionista). Caption recortado a menos de 150 palabras.
+**Etiqueta de IA:** no (fotos reales de Wikimedia + ilustración 3D sin personas).
+**Puntaje del equipo:** 8/10 promedio. Confianza: media.
