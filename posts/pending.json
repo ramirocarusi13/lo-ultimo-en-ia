@@ -1,49 +1,54 @@
 {
- "id": "20261210-1534",
+ "id": "20261210-1644",
  "post": {
   "skip": false,
   "skip_reason": "",
-  "confidence": "alta",
-  "headline": "EL *DETECTOR DE GOOGLE* REVISA MARCAS DE IA DE *OPENAI Y APPLE*",
-  "badge": "Google",
+  "confidence": "media",
+  "headline": "WIRED PROBÓ EL *DISPOSITIVO DE IA* DE META Y LO LLAMA *FRACASO*",
+  "badge": "Meta",
   "photos": [
+   "Meta Platforms headquarters",
    "",
-   "",
-   ""
+   "Adobe headquarters San Jose"
   ],
   "slides": [
-   "Google actualizó *SynthID Detector*, su herramienta para detectar señales de que un contenido fue hecho con IA. Ahora revisa imágenes, videos y audios subidos y busca dos cosas a la vez: las *credenciales de contenido C2PA* y las marcas de agua invisibles SynthID.",
-   "Esas marcas no son solo de Google: también las usan socios como *OpenAI, NVIDIA, Apple, Kakao* y ahora también HeyGen. Además, Google Cloud lanzó de forma general la *API Verify AI* para imágenes, que junta credenciales C2PA y detección de IA en un solo lugar."
+   "Meta lanzó el *Muse Charm*, un dispositivo de 300 dólares para hablar con su agente de IA Muse. Tiene pantalla OLED de 2 pulgadas, cámaras y micrófonos. WIRED lo probó y concluyó que *no puede hacer gran cosa y a menudo se equivoca*.",
+   "La app Muse fue un éxito de descargas: según Sensor Tower, superó las *900.000* en su primera semana. Antes, el Rabbit R1 y el Humane Ai Pin fueron duramente criticados. Además, *Adobe sumó herramientas de Photoshop y Acrobat* a Muse en Estados Unidos."
   ],
-  "caption": "🔍 Google ahora revisa en un solo lugar si una foto, un video o un audio tiene señales de haber sido hecho con IA.\n\nSu herramienta SynthID Detector busca dos cosas: las credenciales de contenido C2PA y las marcas de agua invisibles SynthID, que usan Google y socios como OpenAI, NVIDIA, Apple, Kakao y ahora también HeyGen. Además, Google Cloud lanzó de forma general la API Verify AI para imágenes.\n\n¿Y esto a mí qué? Con tantas imágenes y videos falsos circulando, tener un lugar para chequear el origen de un archivo ayuda a no caer en un engaño antes de compartirlo.\n\n¿Usarías un detector así antes de reenviar un video viral al grupo de la familia?\n\nFuente: Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "📱 Meta lanzó el Muse Charm, un dispositivo de 300 dólares para hablar con su agente de IA, y la primera prueba de WIRED no lo deja bien parado.\n\nEl Charm pesa lo mismo que un huevo y tiene una pantalla táctil OLED de 2 pulgadas con el avatar del agente, cámaras y micrófonos. Según WIRED, configurarlo le llevó una hora de problemas con las cuentas y, en general, “no puede hacer gran cosa y a menudo se equivoca”.\n\nMeta responde que no reemplaza al teléfono: es otra forma de usar Muse. Y hoy Adobe sumó a Muse herramientas de Photoshop, Lightroom, Express y Acrobat en Estados Unidos.\n\n¿Pagarías 300 dólares por un aparato solo para hablar con un agente de IA, o te alcanza con el celular?\n\nFuente: WIRED en Español, 9to5Mac.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "SynthID",
-   "Deepfakes",
-   "Google"
+   "MetaMuse",
+   "GadgetsIA",
+   "AgentesDeIA"
   ],
   "image_prompts": [
-   "A glowing 3D magnifying glass hovering over a floating blank photo frame, revealing a hidden shimmering watermark pattern woven into the picture, soft blue and purple lighting, clean futuristic studio background, isometric 3D illustration style",
-   "Three floating translucent cards: an abstract blank frame with a soft geometric pattern, a blank video film strip and an audio waveform, each scanned by a soft laser beam, small glowing shield shapes beside them, 3D render, no faces, no people, no text, no letters",
-   "A futuristic verification station with a glowing shield shape at its center, connected by light cables to several abstract blank media tiles and small server blocks, symbolic 3D illustration, wide angle view, cool teal and violet palette"
+   "A small smooth black pebble-shaped gadget with a tiny glowing screen showing a cute abstract round character, resting on a wet river stone, soft rainy light, close-up 3D illustration with shallow depth of field",
+   "Isometric 3D illustration of a small dark pocket device on a desk surrounded by floating blank chat bubbles, some cracked and fading away, moody blue and pink lighting, playful but slightly melancholic atmosphere",
+   "Wide 3D render of a smartphone and a tiny pebble-like gadget side by side on a pastel podium, with abstract unlabeled photo editing sliders, color wheels and blank document icons orbiting around them, clean studio lighting"
   ],
   "reel_script": [
-   "Google ahora busca marcas invisibles de IA en fotos, videos y audios.",
-   "Google actualizó *SynthID Detector*. Ahora revisa fotos, videos y audios que subas. Busca las marcas invisibles de Google, OpenAI, NVIDIA y Apple, y también credenciales de contenido.",
-   "Google Cloud también lanzó *Verify AI* para imágenes. Con tantos engaños circulando, chequear el origen en *un solo lugar* ayuda. Así evitas compartir algo falso."
+   "Meta vende un aparato de IA por 300 dólares, y Wired ya lo llama fracaso.",
+   "Se llama *Muse Charm*, una piedrita negra que pesa como un huevo. Tras probarlo, Wired dice que *no puede hacer gran cosa* y a menudo se equivoca.",
+   "Meta responde que no reemplaza al *celular*, sino que es otra forma de usar Muse. Además, Adobe ya le sumó herramientas de Photoshop y Acrobat en Estados Unidos."
   ]
  },
- "caption": "🔍 Google ahora revisa en un solo lugar si una foto, un video o un audio tiene señales de haber sido hecho con IA.\n\nSu herramienta SynthID Detector busca dos cosas: las credenciales de contenido C2PA y las marcas de agua invisibles SynthID, que usan Google y socios como OpenAI, NVIDIA, Apple, Kakao y ahora también HeyGen. Además, Google Cloud lanzó de forma general la API Verify AI para imágenes.\n\n¿Y esto a mí qué? Con tantas imágenes y videos falsos circulando, tener un lugar para chequear el origen de un archivo ayuda a no caer en un engaño antes de compartirlo.\n\n¿Usarías un detector así antes de reenviar un video viral al grupo de la familia?\n\nFuente: Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#SynthID #Deepfakes #Google",
+ "caption": "📱 Meta lanzó el Muse Charm, un dispositivo de 300 dólares para hablar con su agente de IA, y la primera prueba de WIRED no lo deja bien parado.\n\nEl Charm pesa lo mismo que un huevo y tiene una pantalla táctil OLED de 2 pulgadas con el avatar del agente, cámaras y micrófonos. Según WIRED, configurarlo le llevó una hora de problemas con las cuentas y, en general, “no puede hacer gran cosa y a menudo se equivoca”.\n\nMeta responde que no reemplaza al teléfono: es otra forma de usar Muse. Y hoy Adobe sumó a Muse herramientas de Photoshop, Lightroom, Express y Acrobat en Estados Unidos.\n\n¿Pagarías 300 dólares por un aparato solo para hablar con un agente de IA, o te alcanza con el celular?\n\nFuente: WIRED en Español, 9to5Mac.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: LPS.1 / Wikimedia Commons (CC0)\n\n#MetaMuse #GadgetsIA #AgentesDeIA",
  "slides": [
-  "posts/20261210-1534/slide_1.jpg",
-  "posts/20261210-1534/slide_2.jpg",
-  "posts/20261210-1534/slide_3.jpg",
-  "posts/20261210-1534/slide_4.jpg"
+  "posts/20261210-1644/slide_1.jpg",
+  "posts/20261210-1644/slide_2.jpg",
+  "posts/20261210-1644/slide_3.jpg",
+  "posts/20261210-1644/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "New updates to SynthID Detector",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "source": "Google"
+   "title": "Probamos el Muse Charm de Meta y es un fracaso",
+   "link": "https://es.wired.com/review/probamos-el-muse-charm-de-meta-y-es-un-fracaso",
+   "source": "WIRED en Español"
+  },
+  {
+   "title": "Adobe just gave Meta’s Muse a useful new set of skills",
+   "link": "https://9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills/",
+   "source": "9to5Mac"
   }
  ]
 }
