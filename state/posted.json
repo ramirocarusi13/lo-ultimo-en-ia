@@ -1,13 +1,5 @@
 {
  "links": [
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlZaMk1nd042X3JsMEZNUmNYdTBibGszaGU2M0RoT2c0U3QwcE80ZnBhTDVXa1ozclV1ZUJpX3FFMWNPaVhqUUJaU0R5QVFPUmdUNlo0WG5vXy1RbURjcHN5aUdYTmZsLTlIYWJRSmRXZFh1SUU1Q1NZbjZnTFJuN0lvOXliU195UUJ2aFB6dW5XNEpJTUpUSEItVUVIQUk0N2tTRm83cHhNLTFUTkN3bmw2TThJNzBudHhHWXRTb09lMU9iY0RV?oc=5",
-  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa3o4OTdPXy1nWTNRLTZ6c1o1SFc3aVJRT0Fua2ZHMDhBMVVoMHEyeVlfbER5NElzQkR0cWpVZ29vOVJpQXhZY3Aza0RqMGlwUVdkdVhsUk5rMkg1bE9rZkRadXg2VnFwVnlDRUNpc2VJUmdFekttazRtdnJlZjBzVXEtZVNRU2lfV2FOSEFIOEZZY0ZncGxmRFBMZjdMRjdxLTNyUWQwQXY1MW9hVzZjOEtHUlFZcmowQ3NkNURrRzdSSEtSMkw5S0d0ZUptUnNtOHJwR25FWmdDZE1IVm9DNndmWQ?oc=5",
-  "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
-  "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-  "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/",
-  "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaDE5QklRQTM0V1pKZVVhcGFWMzZkemVsVVZXMHRhcTQwN0plYTFOWVRmel9lemlYWEIzWnZqSjNRdWxlNDdHVXVCaVJCdzF1ZGR6QlItRGw4NEtJcEhXam9GUjhUcGdENXFNeFJqeDRNWjBmUldTbFZsazIzZm1jQnY4dVQ5Z1dYUFdpb19vZ2QtM3RiV2hFRGRxZGNMN29GN1NLZHRORXFVRjNpbTl5cGdqVF93dmt3bEY0?oc=5",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjc2MDRNYU5uRUo3a1Y5UGhTUkVQWERYMUZWai1WUlVMX3RCdGN1SnhMamtsRnlJbXVJQnNiTXpFZEd5Tl96dkYzTzA5enNvY0pGTEJ2WlZvMGkxbHE5bW9mQ01yMDVJVVcxTDZfdnpQdEJqWXM4ME1QMDFTSnV4ZjEzM25FdHhoZ05OZlh1YlZMNUxTT2p5TFFLR2tZVGlaNFhNN3FPS2RmcGIwT2tYcjktNkN5b00yeG9n?oc=5",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3YlkzU2d2V2hKdldJNENfYks3NFczNUY0RjJ5WVJDdHNQQ0ZtWm5odzVKWjlxSEtiSmpnbFpFZkV1WGozV3JENGkzRHNQdXFzdElYVUNmRHM?oc=5",
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVzh4enZzVDh3MXNzbnkzNUxyYWZTUkItNmtxbS0xQlNqNERIYVNvYlU5U2ViSmgza2JIbXJDclBWamczdDVNNnBuc25NMWVhQUNNMUFYbFhNTTFiVy1DcTl4X2M0dnJvbE8xajQ5bld5VjF2UTRqcDZxQUFyWEcyZW9TQmhsSi1naDBlU3doX2l6dEpuSGV1Q0lFSEVucEY2RFlHdVhKcnZsd0NPaWo0S1pBeW5NQk56bFFxWHVGbFU3ZlQ5QWoyLUZjT2I?oc=5",
   "https://www.cnbc.com/2026/11/25/vance-jensen-huang-nvidia-doj-investigation.html",
@@ -999,7 +991,15 @@
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlhcnFqV0FWbXFVb3U0bkxNMUpnUXU2MjltS0lKakRJNkRPalpyREU5Y1FTTTBIYzRDNDd0ZnpXOTB1dU43MC1acmNkRGRvQnl4OGhyZml4N3B0WG1IcEtNTVFaWHdNY1pGNDdUb1RLYnliajJqX0J4N0hYYWxmc2pGSG12VGVHYjVFMG5ZTdIBlAFBVV95cUxOVWlnRERXUU5md2JOSWV3WHVnZFhsRl9wUEd5YzIwZ2lsRzRmdUI2MFdzMGdreFpYUnhMU1lZVXdsMC1VeXpwQlFHOU42UjNHdWtoVTBnME82U0ZJMnpsakhmenZQalR6UlBTbmFJT1FOeHNHV283Si05X3pjTVFGZEdkbjM1elJfcEYxbmhDQVVkdXpQ?oc=5",
   "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlhcnFqV0FWbXFVb3U0bkxNMUpnUXU2MjltS0lKakRJNkRPalpyREU5Y1FTTTBIYzRDNDd0ZnpXOTB1dU43MC1acmNkRGRvQnl4OGhyZml4N3B0WG1IcEtNTVFaWHdNY1pGNDdUb1RLYnliajJqX0J4N0hYYWxmc2pGSG12VGVHYjVFMG5ZTdIBlAFBVV95cUxOVWlnRERXUU5md2JOSWV3WHVnZFhsRl9wUEd5YzIwZ2lsRzRmdUI2MFdzMGdreFpYUnhMU1lZVXdsMC1VeXpwQlFHOU42UjNHdWtoVTBnME82U0ZJMnpsakhmenZQalR6UlBTbmFJT1FOeHNHV283Si05X3pjTVFGZEdkbjM1elJfcEYxbmhDQVVkdXpQ?oc=5",
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN1dROFV2bzJkdEIzbWNKRnBrUjZTYkVvdzBxSGJpeXl1VVgxVWhZaE44Vk44VWl1Y2VJckM4SWNDMF9pYTYwS2RwbW43T0QtSElWX2JSb0ppbmt1Tmt5amw5RFJYV24yY0FldXoyRDdRN3V2cFg0TEI2WGtFV2E4dFI1SjZMTmJXckE2c2dGa2RfQTN4QjZlcENVR29ISkFIWjl4TFhueVlXQ3dx?oc=5"
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN1dROFV2bzJkdEIzbWNKRnBrUjZTYkVvdzBxSGJpeXl1VVgxVWhZaE44Vk44VWl1Y2VJckM4SWNDMF9pYTYwS2RwbW43T0QtSElWX2JSb0ppbmt1Tmt5amw5RFJYV24yY0FldXoyRDdRN3V2cFg0TEI2WGtFV2E4dFI1SjZMTmJXckE2c2dGa2RfQTN4QjZlcENVR29ISkFIWjl4TFhueVlXQ3dx?oc=5",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTW5lN0RZRnZyVTFDWEdpZUdyNGJuaXhQMFJ1S0NlMmZqS3dwM3YyMktYNEYxQUg2LWdNcnlMc0V1SEpfVk9wOGxFaDNnT19DWG13YndhNmxLZjFpN3I5Tl9rYnJuUVpPSktyMUJ6ZFYyYmpBYU1ZaVFtWkRLNHlzZlZPY0VqSGptMFhiRTk0bWx5WUdqMnpkNFRXTE5wZ05xYkdPMWV4ZlR2eDVRR1FOYU5BNmVXeTZCMjFn?oc=5",
+  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQl9pUHlMakNZd2ZnVEFydmFUcW1TZnp5RzNsalMxMGJKMjVrb05QakltT0s2WFdobW0yQWl2blRucG83cWo4NUZkMHdwWGdsMm5UOW83d3NOM1pzZF8tY0hlOVJSSFJNVW45NUVHZEwwajFKTUlGRWh3cXJ4QVFZNDd5ZW5WMFdkdmRXZUkzaVlRZTBBLXJleFBVX2w2XzFfSUlDNFc5WHptcDQwMlFJeUNUTldhRU1RNXFrMkh5X0dKdGtRMzVuTkJGWUVoTFduN2pKREprSF9sQzhCUTdYSWpjN3FSMHUzbHc4VVRxWQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRks0R1JIMVFXNXdaSlRXQjNvQzU2RkRHVmFHd1RQNmE0TTd5X3pDeHE0SWlyTjN1RVFFRTEtdmpSTTcwVzJNbWFoYUNpYWV3em5hd1FleUNmT2QxUENIbi1aNzVpMm5TNE1DX0duME1sYlRqU2xIM29pR2w5cVhPSVg2Ymc1MzJYYWRSM3A0OFAxZHBkNGQ3cWdHNlE5TmliSTFTOXo2bUFNZzh3bUZnWjBJamxyN1F0WHh6dm5QQkxYX3E2OThxbjVIN0hpZ2VNdlJZdzlxWQ?oc=5",
+  "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+  "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+  "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+  "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+  "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1705,7 +1705,10 @@
   "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
   "Try your Google AI Ultra plan in eligible coding agents",
   "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-  "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
+  "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+  "OpenAI reveló cuánta agua y electricidad consume ChatGPT por cada consulta",
+  "Nvidia just issued a slew of new warnings about problems with its business",
+  "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal"
  ],
  "history": [
   {
@@ -5924,6 +5927,24 @@
   {
    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
    "at": 1796856838,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "OpenAI reveló cuánta agua y electricidad consume ChatGPT por cada consulta",
+   "at": 1796867155,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "at": 1796867155,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+   "at": 1796867403,
    "permalink": null,
    "kind": "post"
   }

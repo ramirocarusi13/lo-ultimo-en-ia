@@ -1,54 +1,59 @@
 {
- "id": "20261209-1945",
+ "id": "20261209-2245",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "UN SENADOR REPUBLICANO QUIERE *FRENAR* UN AÑO LOS *CENTROS DE DATOS*",
-  "badge": "Senado",
+  "headline": "NVIDIA BAJA EL SUELDO DE *JENSEN HUANG* A *1 DÓLAR*",
+  "badge": "NVIDIA",
   "photos": [
-   "Josh Hawley",
-   "server room racks",
-   "United States Capitol"
+   "Jensen Huang",
+   "Nvidia headquarters",
+   "Nvidia GPU"
   ],
   "slides": [
-   "El senador *Josh Hawley* presentó un proyecto de ley que frenaría por *un año* la construcción de centros de datos de IA en Estados Unidos, incluso las ampliaciones, salvo que cumplan cinco requisitos, como pagar todos sus costos de servicios.",
-   "Según su oficina, es el *primer senador republicano* que pide una moratoria así. Hawley dice que las familias pagan facturas más altas y que la pausa debe seguir hasta que el Congreso garantice que *no subirán las tarifas*."
+   "Nvidia redujo el sueldo base anual de su director ejecutivo, Jensen Huang, a *1 dólar*. Además, no cobrará bonos en efectivo hasta el año fiscal 2028 ni recibirá acciones nuevas en el próximo ciclo de compensación, según documentos presentados ante la SEC, el regulador bursátil estadounidense.",
+   "La medida llega tras su regreso al cargo, después del escándalo que lo llevó a renunciar. En otro documento, Nvidia advirtió que podría enfrentar *multas importantes* si se confirma que envíos de chips a un cliente en Taiwán violaron las *reglas de exportación* estadounidenses."
   ],
-  "caption": "⚖️ Un senador republicano propone frenar por un año los centros de datos de IA en Estados Unidos.\n\nJosh Hawley presentó el proyecto de ley de Moratoria de Centros de Datos de IA. La pausa incluiría ampliaciones, salvo que el centro cumpla cinco condiciones, como pagar todos sus costos de servicios, transparentar sus incentivos y escuchar a la comunidad.\n\nSegún su oficina, es el primer senador republicano en pedirlo. Y según TechCrunch, solo 1 de cada 9 estadounidenses apoya un centro de datos cerca de su casa.\n\n¿Y esto a mí qué? La IA que usas a diario corre en estos centros, y Hawley dice que su expansión hace que las familias paguen facturas de luz más altas.\n\n¿Pagarías más por usar IA si eso evitara que te suba la factura de luz?\n\nFuente: TechCrunch, The Hill\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "💰 Nvidia, la empresa que fabrica los chips que mueven la IA, le bajó el sueldo a su director ejecutivo Jensen Huang a 1 dólar por año.\n\nSegún documentos presentados ante el regulador bursátil de Estados Unidos, Huang tampoco cobrará bonos en efectivo hasta el año fiscal 2028 ni recibirá acciones nuevas en el próximo ciclo. La decisión llega tras su regreso al cargo, luego del escándalo que lo llevó a renunciar.\n\nLa empresa también advirtió que podría pagar multas importantes: revisa envíos de chips a un cliente en Taiwán por posibles violaciones a las reglas de exportación de EE. UU. Como gran parte de la IA corre sobre chips de Nvidia, sus problemas pueden sentirse en todo el sector.\n\n¿Un sueldo simbólico de 1 dólar alcanza para recuperar la confianza en un líder?\n\nFuente: BBC, WIRED, TechCrunch\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "centrosdedatos",
-   "regulacionIA",
-   "JoshHawley"
+   "Nvidia",
+   "JensenHuang",
+   "ChipsIA"
   ],
   "image_prompts": [
-   "3D illustration of a huge futuristic data center building under construction with a giant red pause symbol floating above it, cranes frozen in place, dusk sky, soft cinematic lighting, no text",
-   "3D illustration of a small suburban house next to a massive glowing server farm, power lines stretching between them, an electricity meter spinning fast, warm evening light, isometric view, no text",
-   "3D illustration of a classical government building with columns, a large balance scale in front weighing a stack of servers against a small house, blue and gold tones, clean minimal style, no text or letters"
+   "3D illustration of a single shiny one-dollar coin resting on a sleek black executive desk next to a glowing green computer chip, dramatic studio lighting, dark background, minimalist composition, no text, no logos",
+   "3D illustration of a tall corporate glass tower at night with a giant golden balance scale in front of it, one side holding a small coin and the other a stack of glowing processors, soft green and gold tones, no text, no logos",
+   "3D illustration of cargo shipping containers on a dock loaded with blank green circuit boards, a large magnifying glass hovering over them under stormy blue sky, isometric view, no text, no logos, no people"
   ],
   "reel_script": [
-   "Un senador republicano quiere frenar los centros de datos de IA por un año.",
-   "Josh Hawley presentó un proyecto de ley que pausaría *un año* su construcción, salvo que paguen todos sus costos de servicios y escuchen a los vecinos.",
-   "Según su oficina, es el *primer republicano* en pedirlo. Y según una encuesta, solo 1 de cada 9 estadounidenses apoya tener uno cerca de su casa."
+   "Jensen Huang, el jefe de Nvidia, ahora cobra solo un dólar al año.",
+   "Nvidia bajó el sueldo de Huang a *1 dólar* por año. No cobrará bonos hasta 2028 ni recibirá acciones nuevas en el próximo ciclo. Volvió al cargo tras renunciar por un escándalo.",
+   "Pero hay más. Nvidia revisa envíos de chips a un cliente en Taiwán que podrían violar reglas de exportación de Estados Unidos. Las *multas* podrían ser importantes."
   ]
  },
- "caption": "⚖️ Un senador republicano propone frenar por un año los centros de datos de IA en Estados Unidos.\n\nJosh Hawley presentó el proyecto de ley de Moratoria de Centros de Datos de IA. La pausa incluiría ampliaciones, salvo que el centro cumpla cinco condiciones, como pagar todos sus costos de servicios, transparentar sus incentivos y escuchar a la comunidad.\n\nSegún su oficina, es el primer senador republicano en pedirlo. Y según TechCrunch, solo 1 de cada 9 estadounidenses apoya un centro de datos cerca de su casa.\n\n¿Y esto a mí qué? La IA que usas a diario corre en estos centros, y Hawley dice que su expansión hace que las familias paguen facturas de luz más altas.\n\n¿Pagarías más por usar IA si eso evitara que te suba la factura de luz?\n\nFuente: TechCrunch, The Hill\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Natureofthought / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: Fvanhoof / Wikimedia Commons (CC BY 4.0)\n\n#centrosdedatos #regulacionIA #JoshHawley",
+ "caption": "💰 Nvidia, la empresa que fabrica los chips que mueven la IA, le bajó el sueldo a su director ejecutivo Jensen Huang a 1 dólar por año.\n\nSegún documentos presentados ante el regulador bursátil de Estados Unidos, Huang tampoco cobrará bonos en efectivo hasta el año fiscal 2028 ni recibirá acciones nuevas en el próximo ciclo. La decisión llega tras su regreso al cargo, luego del escándalo que lo llevó a renunciar.\n\nLa empresa también advirtió que podría pagar multas importantes: revisa envíos de chips a un cliente en Taiwán por posibles violaciones a las reglas de exportación de EE. UU. Como gran parte de la IA corre sobre chips de Nvidia, sus problemas pueden sentirse en todo el sector.\n\n¿Un sueldo simbólico de 1 dólar alcanza para recuperar la confianza en un líder?\n\nFuente: BBC, WIRED, TechCrunch\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n🎥 Video: C-SPAN / Wikimedia Commons (Public domain)\n\n#Nvidia #JensenHuang #ChipsIA",
  "slides": [
-  "posts/20261209-1945/slide_1.jpg",
-  "posts/20261209-1945/slide_2.jpg",
-  "posts/20261209-1945/slide_3.jpg",
-  "posts/20261209-1945/slide_4.jpg"
+  "posts/20261209-2245/slide_1.jpg",
+  "posts/20261209-2245/slide_2.jpg",
+  "posts/20261209-2245/slide_3.jpg",
+  "posts/20261209-2245/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "source": "TechCrunch"
+   "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
   },
   {
-   "title": "Hawley introduces bill proposing nationwide AI data center moratorium",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlhcnFqV0FWbXFVb3U0bkxNMUpnUXU2MjltS0lKakRJNkRPalpyREU5Y1FTTTBIYzRDNDd0ZnpXOTB1dU43MC1acmNkRGRvQnl4OGhyZml4N3B0WG1IcEtNTVFaWHdNY1pGNDdUb1RLYnliajJqX0J4N0hYYWxmc2pGSG12VGVHYjVFMG5ZTdIBlAFBVV95cUxOVWlnRERXUU5md2JOSWV3WHVnZFhsRl9wUEd5YzIwZ2lsRzRmdUI2MFdzMGdreFpYUnhMU1lZVXdsMC1VeXpwQlFHOU42UjNHdWtoVTBnME82U0ZJMnpsakhmenZQalR6UlBTbmFJT1FOeHNHV283Si05X3pjTVFGZEdkbjM1elJfcEYxbmhDQVVkdXpQ?oc=5",
-   "source": "The Hill"
+   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "source": "WIRED"
+  },
+  {
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "source": "TechCrunch"
   }
  ]
 }

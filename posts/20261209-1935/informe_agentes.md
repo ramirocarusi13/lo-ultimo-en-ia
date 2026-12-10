@@ -8,3 +8,11 @@
 - **revisor-legal** — CAMBIOS, riesgo bajo. Pidió la misma atribución a su oficina que el verificador. Sin etiqueta de IA.
 - **guionista-reels** — CAMBIOS, gancho 7/10. Aclarar que se frena la construcción y presentar los requisitos como excepción.
 - **cazador-videos** — sin clips. No hay video libre de la noticia, así que no hay Reel y va como carrusel.
+- **productor** — formato: CARRUSEL. La noticia es de regulación y cifras, y no hay clips validados.
+- **director-arte** — OK, 8/10. Slides legibles y fotos correctas. Opcional: en el borde izquierdo de la portada asoma una persona cortada y casi irreconocible. No lo cambié porque no bloquea.
+
+## Decisión del jefe de redacción
+- Cambios aplicados: titular más preciso ("NUEVOS centros", con 4 palabras resaltadas); "según su oficina" en el slide 2, el caption y el Reel; caption recortado a 147 palabras; guion con "frenaría… salvo que cumplan"; image_prompt 3 sin medidor con números.
+- Formato final: carrusel de 4 slides (sin Reel: no hay video con licencia libre).
+- Etiqueta de IA: no. El slide 3 es una ilustración 3D estilizada y no una foto realista.
+- Puntajes: tendencias 38/50 · verificador 8 · estilo 8 · legal: riesgo bajo · guion 7 · arte 8.
