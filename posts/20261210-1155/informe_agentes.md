@@ -7,3 +7,6 @@
 **Editor de estilo** — CAMBIOS, 8/10. "prueba" en vez de "prueba y usa", "podría mover" en vez de "puede mover", y aclarar de quién son los robots. Aplicado.
 **Guionista de Reels** — CAMBIOS, gancho 5→7. Nuevo gancho sobre la compra, frases más cortas y nueve dígitos. Aplicado, adaptado a los cambios del verificador.
 **Cazador de videos** — 1 clip: charla de Stefan Weirich, cofundador de Mimic, en Slush 2026 (canal Slush, CC BY). No hay clips libres de BFL, FLUX ni Audi, ni video oficial.
+**Productor** — CARRUSEL. El único clip es un orador en un escenario y no muestra robots ni a Audi. Clip quitado.
+**Editor de video** — CAMBIOS, 6/10. Es un solo plano del orador durante 28 s. Sugirió un clip de La Revue Automobile, que no uso porque es material de terceros. Sin Reel.
+**Director de arte** — CAMBIOS, 3/10 en el primer armado. ComfyUI se cayó y los slides 1 a 3 salieron sin imagen. Rearmé una vez.

@@ -1,43 +1,43 @@
 {
- "id": "20261210-1145",
+ "id": "20261210-1155",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "LA IA QUE CREA *IMÁGENES* SALTA A LOS *ROBOTS DE FÁBRICA*",
+  "headline": "LOS CREADORES DE *FLUX* COMPRAN MIMIC Y SE METEN EN *ROBOTS INDUSTRIALES*",
   "badge": "FLUX",
   "photos": [
    "Robin Rombach",
    "industrial robot arm",
-   "Audi production line"
+   "Audi factory robots"
   ],
   "slides": [
-   "Black Forest Labs, la empresa alemana conocida por crear imágenes y videos con IA, *compró la empresa emergente suiza Mimic*. Nace Black Forest Labs Robotics, con más de 60 personas, entre ellas especialistas de ETH Zurich, Google DeepMind y el programa Optimus de Tesla.",
-   "Mimic hace brazos robóticos para armar piezas, empaquetar productos y conectar cables. *Audi ya prueba robots* con su modelo. La apuesta: que la IA ayude a Europa y Estados Unidos a *competir con China*, que según WIRED concentra el 30% de la manufactura mundial."
+   "*Black Forest Labs*, creadora de los modelos de imágenes FLUX, compró la suiza Mimic Robotics por una cifra de nueve dígitos, según WIRED. Así nace *Black Forest Labs Robotics*, con más de 60 personas, entre ellas especialistas de ETH Zurich, Google DeepMind y Tesla.",
+   "Su objetivo: llevar *robots con IA* a las fábricas, con hardware propio, y ayudar a Europa y Estados Unidos a *competir con China*, que según WIRED concentra el 30% de la manufactura mundial. Audi ya prueba robots con FLUX-mimic, un modelo de ambas empresas."
   ],
-  "caption": "🤖 Black Forest Labs, la empresa alemana que crea imágenes y videos con IA, compró la empresa emergente suiza Mimic para entrar al mundo de los robots de fábrica.\n\nSegún WIRED, la compra fue por una suma de nueve cifras. Así nace Black Forest Labs Robotics, con más de 60 personas, entre ellas especialistas de ETH Zurich, Google DeepMind y el programa Optimus de Tesla. Su modelo ya controla robots que Audi está probando.\n\n¿Y esto a mí qué? La IA sale de la pantalla y entra a las fábricas: la idea es tener robots que se adapten en vez de repetir siempre lo mismo. Su director ejecutivo, Robin Rombach, dice que la meta es reindustrializar Europa y Estados Unidos frente a China.\n\n¿Crees que los robots con IA pueden devolverle fábricas a Europa y América, o China seguirá adelante?\n\nFuente: The Decoder, WIRED\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 Los creadores de FLUX, la IA de imágenes, compraron una empresa de robots industriales.\n\nLa startup alemana Black Forest Labs compró la suiza Mimic Robotics por una suma de nueve dígitos, según WIRED, y lanzó Black Forest Labs Robotics: más de 60 personas, entre ellas especialistas de ETH Zurich, Google DeepMind y Tesla. Audi ya prueba robots con FLUX-mimic, el modelo de ambas empresas.\n\n¿Y esto a mí qué? La empresa cree que la IA que aprendió a crear imágenes también entiende algo de física y podría mover brazos robóticos que arman piezas. Su director, Robin Rombach, quiere reindustrializar Europa y Estados Unidos, y la empresa lo presenta como una forma de depender menos de China.\n\n¿Te parece bien que robots con IA hagan tareas de fábrica que hoy hacen personas?\n\nFuente: WIRED, The Decoder.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
    "BlackForestLabs",
-   "robotica",
-   "IAfisica"
+   "Robotica",
+   "FLUX"
   ],
   "image_prompts": [
-   "A sleek white robotic arm reaching out of a glowing empty picture frame onto a clean factory floor, symbolizing AI moving from images into the physical world, 3D illustration, soft cinematic lighting, blue and orange tones",
-   "A row of modern robotic arms assembling small components and plugging cables on a clean conveyor belt inside a bright futuristic factory, isometric 3D illustration, soft shadows, cool blue palette, no people",
-   "A large balance scale with a small modern factory on one side and a tall stack of plain shipping containers on the other, a robotic gripper gently adjusting the balance, 3D illustration, warm lighting, minimal background"
+   "A sleek industrial robotic arm on a modern factory floor, its gripper emerging from a glowing cloud of colorful digital paint and pixels, symbolizing image AI turning into physical action, 3D illustration, cinematic lighting, blue and violet tones",
+   "Close-up 3D illustration of a robotic hand carefully assembling small mechanical components on a conveyor belt, soft studio lighting, clean futuristic factory, glowing neural network lines flowing into the robot joints, no text",
+   "Wide isometric 3D illustration of a futuristic European factory with rows of robotic arms packaging boxes and connecting cables, a translucent glowing brain hovering above the production line, warm and cool lighting contrast, no logos"
   ],
   "reel_script": [
-   "La empresa que crea imágenes con IA acaba de comprar una empresa de robots.",
-   "Black Forest Labs, creadora de *FLUX*, compró la empresa suiza Mimic por cientos de millones, según WIRED. Suma más de 60 personas. *Audi* ya prueba su modelo en robots.",
-   "Su meta: que robots con IA hagan tareas que hoy solo hacen personas, y que Europa y Estados Unidos *compitan con China*. Un experto avisa que irá más lento de lo esperado."
+   "Los creadores de una IA de imágenes acaban de comprar una empresa de robots.",
+   "Black Forest Labs, creadora de FLUX, compró la suiza Mimic Robotics por una cifra de nueve dígitos. Su nueva división de *robots* suma más de *60 personas*.",
+   "Audi ya prueba robots con su modelo de IA. La empresa apuesta a que Europa y Estados Unidos vuelvan a fabricar y *dependan menos de China*."
   ]
  },
- "caption": "🤖 Black Forest Labs, la empresa alemana que crea imágenes y videos con IA, compró la empresa emergente suiza Mimic para entrar al mundo de los robots de fábrica.\n\nSegún WIRED, la compra fue por una suma de nueve cifras. Así nace Black Forest Labs Robotics, con más de 60 personas, entre ellas especialistas de ETH Zurich, Google DeepMind y el programa Optimus de Tesla. Su modelo ya controla robots que Audi está probando.\n\n¿Y esto a mí qué? La IA sale de la pantalla y entra a las fábricas: la idea es tener robots que se adapten en vez de repetir siempre lo mismo. Su director ejecutivo, Robin Rombach, dice que la meta es reindustrializar Europa y Estados Unidos frente a China.\n\n¿Crees que los robots con IA pueden devolverle fábricas a Europa y América, o China seguirá adelante?\n\nFuente: The Decoder, WIRED\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#BlackForestLabs #robotica #IAfisica",
+ "caption": "🤖 Los creadores de FLUX, la IA de imágenes, compraron una empresa de robots industriales.\n\nLa startup alemana Black Forest Labs compró la suiza Mimic Robotics por una suma de nueve dígitos, según WIRED, y lanzó Black Forest Labs Robotics: más de 60 personas, entre ellas especialistas de ETH Zurich, Google DeepMind y Tesla. Audi ya prueba robots con FLUX-mimic, el modelo de ambas empresas.\n\n¿Y esto a mí qué? La empresa cree que la IA que aprendió a crear imágenes también entiende algo de física y podría mover brazos robóticos que arman piezas. Su director, Robin Rombach, quiere reindustrializar Europa y Estados Unidos, y la empresa lo presenta como una forma de depender menos de China.\n\n¿Te parece bien que robots con IA hagan tareas de fábrica que hoy hacen personas?\n\nFuente: WIRED, The Decoder.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n🎥 Video: Slush / YouTube (CC BY)\n\n#BlackForestLabs #Robotica #FLUX",
  "slides": [
-  "posts/20261210-1145/slide_1.jpg",
-  "posts/20261210-1145/slide_2.jpg",
-  "posts/20261210-1145/slide_3.jpg",
-  "posts/20261210-1145/slide_4.jpg"
+  "posts/20261210-1155/slide_1.jpg",
+  "posts/20261210-1155/slide_2.jpg",
+  "posts/20261210-1155/slide_3.jpg",
+  "posts/20261210-1155/slide_4.jpg"
  ],
  "sources": [
   {
