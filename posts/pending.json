@@ -1,59 +1,64 @@
 {
- "id": "20261209-2245",
+ "id": "20261210-0425",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "NVIDIA BAJA EL SUELDO DE *JENSEN HUANG* A *1 DÓLAR*",
-  "badge": "NVIDIA",
+  "headline": "ATAQUES CON *IA* GOLPEAN SISTEMAS DE DESEMPLEO DE AL MENOS *17 ESTADOS*",
+  "badge": "EE.UU.",
   "photos": [
-   "Jensen Huang",
-   "Nvidia headquarters",
-   "Nvidia GPU"
+   "",
+   "",
+   ""
   ],
   "slides": [
-   "Nvidia redujo el sueldo base anual de su director ejecutivo, Jensen Huang, a *1 dólar*. Además, no cobrará bonos en efectivo hasta el año fiscal 2028 ni recibirá acciones nuevas en el próximo ciclo de compensación, según documentos presentados ante la SEC, el regulador bursátil estadounidense.",
-   "La medida llega tras su regreso al cargo, después del escándalo que lo llevó a renunciar. En otro documento, Nvidia advirtió que podría enfrentar *multas importantes* si se confirma que envíos de chips a un cliente en Taiwán violaron las *reglas de exportación* estadounidenses."
+   "Ataques informáticos hechos con *inteligencia artificial* golpearon los sistemas de seguro de desempleo de al menos 17 estados de Estados Unidos. En *7 de ellos*, los portales tuvieron que salir de línea, según una fuente citada por la agencia AP.",
+   "Esos portales son los que usan las personas que perdieron su trabajo para *pedir su ayuda económica*. Según los reportes, esta vez la IA se usó para atacar *servicios públicos clave* del gobierno."
   ],
-  "caption": "💰 Nvidia, la empresa que fabrica los chips que mueven la IA, le bajó el sueldo a su director ejecutivo Jensen Huang a 1 dólar por año.\n\nSegún documentos presentados ante el regulador bursátil de Estados Unidos, Huang tampoco cobrará bonos en efectivo hasta el año fiscal 2028 ni recibirá acciones nuevas en el próximo ciclo. La decisión llega tras su regreso al cargo, luego del escándalo que lo llevó a renunciar.\n\nLa empresa también advirtió que podría pagar multas importantes: revisa envíos de chips a un cliente en Taiwán por posibles violaciones a las reglas de exportación de EE. UU. Como gran parte de la IA corre sobre chips de Nvidia, sus problemas pueden sentirse en todo el sector.\n\n¿Un sueldo simbólico de 1 dólar alcanza para recuperar la confianza en un líder?\n\nFuente: BBC, WIRED, TechCrunch\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🚨 Ataques con inteligencia artificial golpearon los sistemas de seguro de desempleo de al menos 17 estados de Estados Unidos.\n\nSegún una fuente citada por la agencia AP, en 7 de esos estados los portales tuvieron que salir de línea. The Guardian, el New York Post y ABC7 también informaron sobre los ataques.\n\n¿Y esto a mí qué? Esos sitios son los que usa la gente que se quedó sin trabajo para pedir su ayuda económica. Cuando se caen, las personas sin trabajo pueden tener dificultades para hacer su trámite. Según los reportes, los ataques usaron IA contra servicios públicos.\n\n¿Confiarías tus datos a un trámite del gobierno 100% online después de algo así?\n\nFuente: AP (vía The Seattle Times), The Guardian, New York Post, ABC7 New York\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Nvidia",
-   "JensenHuang",
-   "ChipsIA"
+   "ciberseguridad",
+   "inteligenciaartificial",
+   "ciberataque"
   ],
   "image_prompts": [
-   "3D illustration of a single shiny one-dollar coin resting on a sleek black executive desk next to a glowing green computer chip, dramatic studio lighting, dark background, minimalist composition, no text, no logos",
-   "3D illustration of a tall corporate glass tower at night with a giant golden balance scale in front of it, one side holding a small coin and the other a stack of glowing processors, soft green and gold tones, no text, no logos",
-   "3D illustration of cargo shipping containers on a dock loaded with blank green circuit boards, a large magnifying glass hovering over them under stormy blue sky, isometric view, no text, no logos, no people"
+   "A 3D illustration of a government building made of glowing blue data blocks being swarmed by red digital particles, dark night background, dramatic cinematic lighting, wide shot, no text, no people, no logos",
+   "A 3D illustration of a row of computer servers with red warning lights and unplugged network cables, a cracked glowing shield floating in the foreground, dark moody background, isometric view, no text, no people",
+   "A 3D illustration close-up of a laptop on an empty desk with a blank dim screen and a broken power plug icon, an empty wallet beside it, soft blue and red lighting, shallow depth of field, no text, no people"
   ],
   "reel_script": [
-   "Jensen Huang, el jefe de Nvidia, ahora cobra solo un dólar al año.",
-   "Nvidia bajó el sueldo de Huang a *1 dólar* por año. No cobrará bonos hasta 2028 ni recibirá acciones nuevas en el próximo ciclo. Volvió al cargo tras renunciar por un escándalo.",
-   "Pero hay más. Nvidia revisa envíos de chips a un cliente en Taiwán que podrían violar reglas de exportación de Estados Unidos. Las *multas* podrían ser importantes."
+   "Ataques con inteligencia artificial golpearon los sistemas de desempleo de al menos 17 estados.",
+   "Lo reportan varios medios de Estados Unidos. Y según una fuente citada por Associated Press, *siete estados* tuvieron que sacar sus portales de línea.",
+   "Esos portales sirven para pedir *ayuda económica* cuando uno pierde el trabajo. Según los reportes, esta vez la IA se usó contra *servicios públicos*."
   ]
  },
- "caption": "💰 Nvidia, la empresa que fabrica los chips que mueven la IA, le bajó el sueldo a su director ejecutivo Jensen Huang a 1 dólar por año.\n\nSegún documentos presentados ante el regulador bursátil de Estados Unidos, Huang tampoco cobrará bonos en efectivo hasta el año fiscal 2028 ni recibirá acciones nuevas en el próximo ciclo. La decisión llega tras su regreso al cargo, luego del escándalo que lo llevó a renunciar.\n\nLa empresa también advirtió que podría pagar multas importantes: revisa envíos de chips a un cliente en Taiwán por posibles violaciones a las reglas de exportación de EE. UU. Como gran parte de la IA corre sobre chips de Nvidia, sus problemas pueden sentirse en todo el sector.\n\n¿Un sueldo simbólico de 1 dólar alcanza para recuperar la confianza en un líder?\n\nFuente: BBC, WIRED, TechCrunch\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)\n📸 Foto: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n🎥 Video: C-SPAN / Wikimedia Commons (Public domain)\n\n#Nvidia #JensenHuang #ChipsIA",
+ "caption": "🚨 Ataques con inteligencia artificial golpearon los sistemas de seguro de desempleo de al menos 17 estados de Estados Unidos.\n\nSegún una fuente citada por la agencia AP, en 7 de esos estados los portales tuvieron que salir de línea. The Guardian, el New York Post y ABC7 también informaron sobre los ataques.\n\n¿Y esto a mí qué? Esos sitios son los que usa la gente que se quedó sin trabajo para pedir su ayuda económica. Cuando se caen, las personas sin trabajo pueden tener dificultades para hacer su trámite. Según los reportes, los ataques usaron IA contra servicios públicos.\n\n¿Confiarías tus datos a un trámite del gobierno 100% online después de algo así?\n\nFuente: AP (vía The Seattle Times), The Guardian, New York Post, ABC7 New York\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#ciberseguridad #inteligenciaartificial #ciberataque",
  "slides": [
-  "posts/20261209-2245/slide_1.jpg",
-  "posts/20261209-2245/slide_2.jpg",
-  "posts/20261209-2245/slide_3.jpg",
-  "posts/20261209-2245/slide_4.jpg"
+  "posts/20261210-0425/slide_1.jpg",
+  "posts/20261210-0425/slide_2.jpg",
+  "posts/20261210-0425/slide_3.jpg",
+  "posts/20261210-0425/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC"
+   "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSmN4eWJKQTdIYjZFRXAzRlBPanFheE1aLXdKN3JLMVJmOGlnQ29yblJxUUh4VWU3c0N3MnFxajh3bEZTR2h0ekVxWnV2TTNNNDFXVzJXV29haklXY2tINFotcDRESW9WY2txVXFXLTBoWl96d1FOVWxKckphbTJzcW9YaVp3VW43RlYyTV9wRldTOEZXTWxlX2NpWVBsbTNEZUxIV1JwaEZUNS1oSmZhdmxxN0tfXzJva2JDU2tXTkl2ZTl3QXkzcTgtQTlBUXJZZmhRSGItbTR5NEM5?oc=5",
+   "source": "The Seattle Times"
   },
   {
-   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-   "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-   "source": "WIRED"
+   "title": "AI attacks disrupt unemployment systems in 17 states",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxWTkwTERvMXhRYnhOTFVoTnFQS3E1MlhSWnc5Mm42aDAycHFyWlY1ZV9vYmFkelJSV0xXR2pLcXBtLWFqeThHUkl4Smd0UWM?oc=5",
+   "source": "ABC7 New York"
   },
   {
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "source": "TechCrunch"
+   "title": "At least 17 states’ unemployment systems victim of AI attacks as multiple are taken offline",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQlIzY1R5S0dKcWdXWlpKVWc3TV9TZXdPLXlYYWVob0VpV3VhZkxEMnR3Ymo5QXlXbW1XbTVNYXREejY3YVM3ZkJzekpVdUhzeEZJRVJDa3pxUW14aG9HRnh1RUJfTk1uRnVTdEJfVlpDVGdxSHNsVktJNmswR3VqcXh6aWpUTVF1VW4zeUQwZFlCbW9NSHc5SFBqbkFteDNvWjIyVE5QZVAzdXg5YlFyUDdvam90TlNKM2hGM3lOVmtoeThqVklXenpB?oc=5",
+   "source": "New York Post"
+  },
+  {
+   "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWJSbzFlc1JZRm9Fb1pVYXJtRkxKbndGc2Jqb1h6Mjh1M2lPUi1LLXhfWWE0RUl4TmhUQTlZTzI3WncyRUd2eDBhdUpLRjlXREY1ZmhGMkNad0ZjUFYzRDB2dTBIMUJFV3E2VVJOZmtlNFJ5V2NzQnFRUlpFbXRGa0lLNU90QQ?oc=5",
+   "source": "The Guardian"
   }
  ]
 }

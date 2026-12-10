@@ -12,3 +12,11 @@
 - Revisor legal (sonnet): CAMBIOS, riesgo medio. No poner la cara de Huang junto al texto de multas: fotos pasan a ["Jensen Huang", "Nvidia headquarters", "Nvidia GPU"]; suavizar caption. Etiqueta IA: no. -> Aplicado (la aclaración de relaciones extramatrimoniales, opcional, no se agregó).
 - Guionista de Reels (sonnet): CAMBIOS, gancho 6 -> 8. Gancho directo con nombre y cifra; oraciones más cortas. -> Aplicado, ajustado a las correcciones del verificador.
 - Cazador de videos (sonnet): 1 clip, declaración de Huang ante el Senado (C-SPAN, dominio público, Wikimedia Commons). Ojo: trae el zócalo y logo de C-SPAN. Sin video original con derechos.
+
+## Formato y revisión visual
+- Productor (sonnet): CARRUSEL. Noticia de cifras y regulación; el único clip (audiencia en el Senado) no ilustra lo que dice la voz.
+- Director de arte (sonnet): OK, 8/10. Textos legibles, Huang único en la portada, sin terceros. Opcional: el rótulo del edificio asoma detrás del texto del slide 2; el slide 3 muestra un rack de servidores, no una GPU.
+- Editor de video (sonnet): CAMBIOS, 6/10. Mismo clip en las 3 escenas, con zócalo y logo de C-SPAN en inglés.
+- Decisión del jefe: se sacó el clip (noclip) y se rearmó con build: va solo CARRUSEL, sin Reel ni crédito de video en el caption.
+- Etiqueta de IA: no (3 fotos reales de Wikimedia Commons, con créditos en el caption).
+- Puntaje del equipo: 8/10 en texto (verificador, estilo, arte).
