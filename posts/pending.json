@@ -1,54 +1,49 @@
 {
- "id": "20261210-1335",
+ "id": "20261210-1534",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "NVIDIA CONFIRMA QUE *TRES AGENCIAS* DE EEUU LA INVESTIGAN POR *MEGASPEED*",
-  "badge": "NVIDIA",
+  "headline": "EL *DETECTOR DE GOOGLE* REVISA MARCAS DE IA DE *OPENAI Y APPLE*",
+  "badge": "Google",
   "photos": [
-   "Nvidia headquarters",
-   "Nvidia GPU",
-   "Robert F. Kennedy Department of Justice Building"
+   "Googleplex",
+   "",
+   ""
   ],
   "slides": [
-   "Nvidia presentó con retraso su informe trimestral ante la SEC y confirmó que *la SEC, el Departamento de Justicia y el de Comercio* la investigan. Revisan sus vínculos con *Megaspeed*, una firma de Singapur acusada de desviar chips a China.",
-   "Fue la *primera vez desde 2006* que Nvidia no entregó ese informe a tiempo. La empresa reconoció fallas en sus controles internos y advirtió que podría enfrentar *multas significativas* y tener que suspender o cancelar ventas."
+   "Google actualizó *SynthID Detector*, su herramienta para detectar señales de que un contenido fue hecho con IA. Ahora revisa imágenes, videos y audios subidos y busca dos cosas a la vez: las *credenciales de contenido C2PA* y las marcas de agua invisibles SynthID.",
+   "Esas marcas no son solo de Google: también las usan socios como *OpenAI, NVIDIA, Apple, Kakao* y ahora también HeyGen. Además, Google Cloud lanzó de forma general la *API Verify AI* para imágenes, que junta credenciales C2PA y detección de IA en un solo lugar."
   ],
-  "caption": "⚖️ Nvidia confirmó que la SEC, el Departamento de Justicia y el de Comercio de EEUU la están investigando.\n\nLo informó en su reporte trimestral, que presentó con retraso el 9 de diciembre: es la primera vez desde 2006 que no lo entrega a tiempo. Las investigaciones miran sus vínculos con Megaspeed, una firma de Singapur acusada de desviar chips a China.\n\nLa empresa también reconoció debilidades en sus controles internos. Si confirma infracciones, las reportará y podría enfrentar multas significativas. Revisar a sus clientes podría suspender o cancelar ventas.\n\n¿Y esto a mí qué? Nvidia vende los chips que usan las grandes empresas de IA: si frena ventas, se siente en toda la industria.\n\n¿Crees que EEUU va a poder frenar el desvío de chips de IA hacia China?\n\nFuente: CNBC, Infobae.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🔍 Google ahora revisa en un solo lugar si una foto, un video o un audio tiene señales de haber sido hecho con IA.\n\nSu herramienta SynthID Detector busca dos cosas: las credenciales de contenido C2PA y las marcas de agua invisibles SynthID, que usan Google y socios como OpenAI, NVIDIA, Apple, Kakao y ahora también HeyGen. Además, Google Cloud lanzó de forma general la API Verify AI para imágenes.\n\n¿Y esto a mí qué? Con tantas imágenes y videos falsos circulando, tener un lugar para chequear el origen de un archivo ayuda a no caer en un engaño antes de compartirlo.\n\n¿Usarías un detector así antes de reenviar un video viral al grupo de la familia?\n\nFuente: Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "Nvidia",
-   "Megaspeed",
-   "ChipsIA"
+   "SynthID",
+   "Deepfakes",
+   "Google"
   ],
   "image_prompts": [
-   "A glossy 3D illustration of a giant computer chip on a dark desk under a large magnifying glass, dramatic blue and green rim lighting, shallow depth of field, clean minimal composition, no text, no logos.",
-   "A 3D illustration of a stack of sealed shipping crates filled with glowing circuit boards on a harbor dock at night, a barrier gate half closed in front of them, cinematic teal lighting, no text, no logos.",
-   "A 3D illustration of a classical government building made of translucent glass with glowing data streams flowing between its columns, scales of justice floating above, soft purple and blue tones, wide angle, no people, no text."
+   "A glowing 3D magnifying glass hovering over a floating blank photo frame, revealing a hidden shimmering watermark pattern woven into the picture, soft blue and purple lighting, clean futuristic studio background, isometric 3D illustration style",
+   "Three floating translucent cards representing an image, a video film strip and an audio waveform, each scanned by a soft laser beam, with small glowing shield shapes beside them, 3D render, dark gradient background, neon accents",
+   "A futuristic verification station with a glowing shield shape at its center, connected by light cables to several abstract blank media tiles and small server blocks, symbolic 3D illustration, wide angle view, cool teal and violet palette"
   ],
   "reel_script": [
-   "Tres agencias de Estados Unidos investigan a Nvidia, y la propia empresa acaba de admitirlo.",
-   "En un informe que entregó tarde, por primera vez desde 2006, Nvidia reveló que la investigan por sus vínculos con *Megaspeed*, firma acusada de desviar chips a China.",
-   "Nvidia reconoció fallas en sus controles internos y no puede estimar cuánto perderá. Si hay infracciones, enfrenta *multas* significativas y podría suspender ventas de sus chips de IA."
+   "Google ahora busca marcas invisibles de IA en fotos, videos y audios.",
+   "Google actualizó *SynthID Detector*. Ahora revisa fotos, videos y audios que subas. Busca las marcas invisibles de Google, OpenAI, NVIDIA y Apple, y también credenciales de contenido.",
+   "Google Cloud también lanzó *Verify AI* para imágenes. Con tantos engaños circulando, chequear el origen en *un solo lugar* ayuda. Así evitas compartir algo falso."
   ]
  },
- "caption": "⚖️ Nvidia confirmó que la SEC, el Departamento de Justicia y el de Comercio de EEUU la están investigando.\n\nLo informó en su reporte trimestral, que presentó con retraso el 9 de diciembre: es la primera vez desde 2006 que no lo entrega a tiempo. Las investigaciones miran sus vínculos con Megaspeed, una firma de Singapur acusada de desviar chips a China.\n\nLa empresa también reconoció debilidades en sus controles internos. Si confirma infracciones, las reportará y podría enfrentar multas significativas. Revisar a sus clientes podría suspender o cancelar ventas.\n\n¿Y esto a mí qué? Nvidia vende los chips que usan las grandes empresas de IA: si frena ventas, se siente en toda la industria.\n\n¿Crees que EEUU va a poder frenar el desvío de chips de IA hacia China?\n\nFuente: CNBC, Infobae.\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)\n📸 Foto: ChrisDag / Wikimedia Commons (CC BY 2.0)\n📸 Foto: Sdkb / Wikimedia Commons (CC BY-SA 4.0)\n\n#Nvidia #Megaspeed #ChipsIA",
+ "caption": "🔍 Google ahora revisa en un solo lugar si una foto, un video o un audio tiene señales de haber sido hecho con IA.\n\nSu herramienta SynthID Detector busca dos cosas: las credenciales de contenido C2PA y las marcas de agua invisibles SynthID, que usan Google y socios como OpenAI, NVIDIA, Apple, Kakao y ahora también HeyGen. Además, Google Cloud lanzó de forma general la API Verify AI para imágenes.\n\n¿Y esto a mí qué? Con tantas imágenes y videos falsos circulando, tener un lugar para chequear el origen de un archivo ayuda a no caer en un engaño antes de compartirlo.\n\n¿Usarías un detector así antes de reenviar un video viral al grupo de la familia?\n\nFuente: Google\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n📸 Foto: The Pancake of Heaven! / Wikimedia Commons (CC BY-SA 4.0)\n\n#SynthID #Deepfakes #Google",
  "slides": [
-  "posts/20261210-1335/slide_1.jpg",
-  "posts/20261210-1335/slide_2.jpg",
-  "posts/20261210-1335/slide_3.jpg",
-  "posts/20261210-1335/slide_4.jpg"
+  "posts/20261210-1534/slide_1.jpg",
+  "posts/20261210-1534/slide_2.jpg",
+  "posts/20261210-1534/slide_3.jpg",
+  "posts/20261210-1534/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-   "source": "CNBC"
-  },
-  {
-   "title": "Nvidia presenta con retraso su informe ante la SEC y confirma que el DOJ y el Departamento de Comercio la investigan por su vínculo con Megaspeed",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/10/nvidia-presenta-con-retraso-su-informe-ante-la-sec-y-confirma-que-el-doj-y-el-departamento-de-comercio-la-investigan-por-su-vinculo-con-megaspeed/",
-   "source": "Infobae"
+   "title": "New updates to SynthID Detector",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "source": "Google"
   }
  ]
 }

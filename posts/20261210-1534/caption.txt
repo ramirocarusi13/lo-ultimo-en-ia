@@ -1,0 +1,15 @@
+🔍 Google ahora revisa en un solo lugar si una foto, un video o un audio tiene señales de haber sido hecho con IA.
+
+Su herramienta SynthID Detector busca dos cosas: las credenciales de contenido C2PA y las marcas de agua invisibles SynthID, que usan Google y socios como OpenAI, NVIDIA, Apple, Kakao y ahora también HeyGen. Además, Google Cloud lanzó de forma general la API Verify AI para imágenes.
+
+¿Y esto a mí qué? Con tantas imágenes y videos falsos circulando, tener un lugar para chequear el origen de un archivo ayuda a no caer en un engaño antes de compartirlo.
+
+¿Usarías un detector así antes de reenviar un video viral al grupo de la familia?
+
+Fuente: Google
+
+📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.
+
+📸 Foto: The Pancake of Heaven! / Wikimedia Commons (CC BY-SA 4.0)
+
+#SynthID #Deepfakes #Google
