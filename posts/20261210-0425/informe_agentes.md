@@ -8,3 +8,14 @@
 - **Editor de estilo** — CAMBIOS, 8/10. Largos OK; "seguro de desempleo" en caption, "siete" en letras para la voz, sacar el formulario de papel del image_prompt 3.
 - **Guionista de Reels** — CAMBIOS, gancho 5→8 (propuso abrir con los 7 portales apagados).
 - **Cazador de videos** — sin clips: 7 candidatos descartados (sin relación o de terceros). No hay video oficial → sin Reel.
+- **Productor** — FORMATO: CARRUSEL (noticia de cifras, sin material visual real).
+- **Director de arte** — OK, 8/10. Textos legibles, ilustraciones sin personas/logos/texto. Opcional: el escudo del slide 2 queda detrás del rótulo, se lee igual.
+
+## Cambios aplicados
+- Titular con "AL MENOS 17 ESTADOS" y 3 palabras resaltadas (verificador + estilo).
+- El dato de 7 portales caídos queda atribuido solo a la fuente de AP; los otros medios "informaron sobre los ataques".
+- Slide 2 sin la pregunta opinativa, con "según los reportes" (legal). Caption con la inferencia suavizada y "seguro de desempleo".
+- Guion del Reel con "al menos", "siete" en letras y atribución (no se usa: no hay Reel).
+- Confianza: alta (4 medios). Image_prompt 3 sin formulario de papel.
+
+**Veredicto:** carrusel listo para revisar. Etiqueta de IA: no hace falta (ilustraciones 3D, sin fotos realistas generadas).

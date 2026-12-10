@@ -1,64 +1,54 @@
 {
- "id": "20261210-0425",
+ "id": "20261210-1145",
  "post": {
   "skip": false,
   "skip_reason": "",
   "confidence": "alta",
-  "headline": "ATAQUES CON *IA* GOLPEAN SISTEMAS DE DESEMPLEO DE AL MENOS *17 ESTADOS*",
-  "badge": "EE.UU.",
+  "headline": "LA IA QUE CREA *IMÁGENES* SALTA A LOS *ROBOTS DE FÁBRICA*",
+  "badge": "FLUX",
   "photos": [
-   "",
-   "",
-   ""
+   "Robin Rombach",
+   "industrial robot arm",
+   "Audi production line"
   ],
   "slides": [
-   "Ataques informáticos hechos con *inteligencia artificial* golpearon los sistemas de seguro de desempleo de al menos 17 estados de Estados Unidos. En *7 de ellos*, los portales tuvieron que salir de línea, según una fuente citada por la agencia AP.",
-   "Esos portales son los que usan las personas que perdieron su trabajo para *pedir su ayuda económica*. Según los reportes, esta vez la IA se usó para atacar *servicios públicos clave* del gobierno."
+   "Black Forest Labs, la empresa alemana conocida por crear imágenes y videos con IA, *compró la empresa emergente suiza Mimic*. Nace Black Forest Labs Robotics, con más de 60 personas, entre ellas especialistas de ETH Zurich, Google DeepMind y el programa Optimus de Tesla.",
+   "Mimic hace brazos robóticos para armar piezas, empaquetar productos y conectar cables. *Audi ya prueba robots* con su modelo. La apuesta: que la IA ayude a Europa y Estados Unidos a *competir con China*, que según WIRED concentra el 30% de la manufactura mundial."
   ],
-  "caption": "🚨 Ataques con inteligencia artificial golpearon los sistemas de seguro de desempleo de al menos 17 estados de Estados Unidos.\n\nSegún una fuente citada por la agencia AP, en 7 de esos estados los portales tuvieron que salir de línea. The Guardian, el New York Post y ABC7 también informaron sobre los ataques.\n\n¿Y esto a mí qué? Esos sitios son los que usa la gente que se quedó sin trabajo para pedir su ayuda económica. Cuando se caen, las personas sin trabajo pueden tener dificultades para hacer su trámite. Según los reportes, los ataques usaron IA contra servicios públicos.\n\n¿Confiarías tus datos a un trámite del gobierno 100% online después de algo así?\n\nFuente: AP (vía The Seattle Times), The Guardian, New York Post, ABC7 New York\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
+  "caption": "🤖 Black Forest Labs, la empresa alemana que crea imágenes y videos con IA, compró la empresa emergente suiza Mimic para entrar al mundo de los robots de fábrica.\n\nSegún WIRED, la compra fue por una suma de nueve cifras. Así nace Black Forest Labs Robotics, con más de 60 personas, entre ellas especialistas de ETH Zurich, Google DeepMind y el programa Optimus de Tesla. Su modelo ya controla robots que Audi está probando.\n\n¿Y esto a mí qué? La IA sale de la pantalla y entra a las fábricas: la idea es tener robots que se adapten en vez de repetir siempre lo mismo. Su director ejecutivo, Robin Rombach, dice que la meta es reindustrializar Europa y Estados Unidos frente a China.\n\n¿Crees que los robots con IA pueden devolverle fábricas a Europa y América, o China seguirá adelante?\n\nFuente: The Decoder, WIRED\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.",
   "hashtags": [
-   "ciberseguridad",
-   "inteligenciaartificial",
-   "ciberataque"
+   "BlackForestLabs",
+   "robotica",
+   "IAfisica"
   ],
   "image_prompts": [
-   "A 3D illustration of a government building made of glowing blue data blocks being swarmed by red digital particles, dark night background, dramatic cinematic lighting, wide shot, no text, no people, no logos",
-   "A 3D illustration of a row of computer servers with red warning lights and unplugged network cables, a cracked glowing shield floating in the foreground, dark moody background, isometric view, no text, no people",
-   "A 3D illustration close-up of a laptop on an empty desk with a blank dim screen and a broken power plug icon, an empty wallet beside it, soft blue and red lighting, shallow depth of field, no text, no people"
+   "A sleek white robotic arm reaching out of a glowing empty picture frame onto a clean factory floor, symbolizing AI moving from images into the physical world, 3D illustration, soft cinematic lighting, blue and orange tones",
+   "A row of modern robotic arms assembling small components and plugging cables on a clean conveyor belt inside a bright futuristic factory, isometric 3D illustration, soft shadows, cool blue palette, no people",
+   "A large balance scale with a small modern factory on one side and a tall stack of plain shipping containers on the other, a robotic gripper gently adjusting the balance, 3D illustration, warm lighting, minimal background"
   ],
   "reel_script": [
-   "Ataques con inteligencia artificial golpearon los sistemas de desempleo de al menos 17 estados.",
-   "Lo reportan varios medios de Estados Unidos. Y según una fuente citada por Associated Press, *siete estados* tuvieron que sacar sus portales de línea.",
-   "Esos portales sirven para pedir *ayuda económica* cuando uno pierde el trabajo. Según los reportes, esta vez la IA se usó contra *servicios públicos*."
+   "La empresa que crea imágenes con IA acaba de comprar una empresa de robots.",
+   "Black Forest Labs, creadora de *FLUX*, compró la empresa suiza Mimic por cientos de millones, según WIRED. Suma más de 60 personas. *Audi* ya prueba su modelo en robots.",
+   "Su meta: que robots con IA hagan tareas que hoy solo hacen personas, y que Europa y Estados Unidos *compitan con China*. Un experto avisa que irá más lento de lo esperado."
   ]
  },
- "caption": "🚨 Ataques con inteligencia artificial golpearon los sistemas de seguro de desempleo de al menos 17 estados de Estados Unidos.\n\nSegún una fuente citada por la agencia AP, en 7 de esos estados los portales tuvieron que salir de línea. The Guardian, el New York Post y ABC7 también informaron sobre los ataques.\n\n¿Y esto a mí qué? Esos sitios son los que usa la gente que se quedó sin trabajo para pedir su ayuda económica. Cuando se caen, las personas sin trabajo pueden tener dificultades para hacer su trámite. Según los reportes, los ataques usaron IA contra servicios públicos.\n\n¿Confiarías tus datos a un trámite del gobierno 100% online después de algo así?\n\nFuente: AP (vía The Seattle Times), The Guardian, New York Post, ABC7 New York\n\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n#ciberseguridad #inteligenciaartificial #ciberataque",
+ "caption": "🤖 Black Forest Labs, la empresa alemana que crea imágenes y videos con IA, compró la empresa emergente suiza Mimic para entrar al mundo de los robots de fábrica.\n\nSegún WIRED, la compra fue por una suma de nueve cifras. Así nace Black Forest Labs Robotics, con más de 60 personas, entre ellas especialistas de ETH Zurich, Google DeepMind y el programa Optimus de Tesla. Su modelo ya controla robots que Audi está probando.\n\n¿Y esto a mí qué? La IA sale de la pantalla y entra a las fábricas: la idea es tener robots que se adapten en vez de repetir siempre lo mismo. Su director ejecutivo, Robin Rombach, dice que la meta es reindustrializar Europa y Estados Unidos frente a China.\n\n¿Crees que los robots con IA pueden devolverle fábricas a Europa y América, o China seguirá adelante?\n\nFuente: The Decoder, WIRED\n📲 Sigue a @loultimoenia y entérate primero de lo que pasa con la IA.\n\n🎥 Video: Slush / YouTube (CC BY)\n\n#BlackForestLabs #robotica #IAfisica",
  "slides": [
-  "posts/20261210-0425/slide_1.jpg",
-  "posts/20261210-0425/slide_2.jpg",
-  "posts/20261210-0425/slide_3.jpg",
-  "posts/20261210-0425/slide_4.jpg"
+  "posts/20261210-1145/slide_1.jpg",
+  "posts/20261210-1145/slide_2.jpg",
+  "posts/20261210-1145/slide_3.jpg",
+  "posts/20261210-1145/slide_4.jpg"
  ],
  "sources": [
   {
-   "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSmN4eWJKQTdIYjZFRXAzRlBPanFheE1aLXdKN3JLMVJmOGlnQ29yblJxUUh4VWU3c0N3MnFxajh3bEZTR2h0ekVxWnV2TTNNNDFXVzJXV29haklXY2tINFotcDRESW9WY2txVXFXLTBoWl96d1FOVWxKckphbTJzcW9YaVp3VW43RlYyTV9wRldTOEZXTWxlX2NpWVBsbTNEZUxIV1JwaEZUNS1oSmZhdmxxN0tfXzJva2JDU2tXTkl2ZTl3QXkzcTgtQTlBUXJZZmhRSGItbTR5NEM5?oc=5",
-   "source": "The Seattle Times"
+   "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+   "link": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+   "source": "The Decoder"
   },
   {
-   "title": "AI attacks disrupt unemployment systems in 17 states",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxWTkwTERvMXhRYnhOTFVoTnFQS3E1MlhSWnc5Mm42aDAycHFyWlY1ZV9vYmFkelJSV0xXR2pLcXBtLWFqeThHUkl4Smd0UWM?oc=5",
-   "source": "ABC7 New York"
-  },
-  {
-   "title": "At least 17 states’ unemployment systems victim of AI attacks as multiple are taken offline",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQlIzY1R5S0dKcWdXWlpKVWc3TV9TZXdPLXlYYWVob0VpV3VhZkxEMnR3Ymo5QXlXbW1XbTVNYXREejY3YVM3ZkJzekpVdUhzeEZJRVJDa3pxUW14aG9HRnh1RUJfTk1uRnVTdEJfVlpDVGdxSHNsVktJNmswR3VqcXh6aWpUTVF1VW4zeUQwZFlCbW9NSHc5SFBqbkFteDNvWjIyVE5QZVAzdXg5YlFyUDdvam90TlNKM2hGM3lOVmtoeThqVklXenpB?oc=5",
-   "source": "New York Post"
-  },
-  {
-   "title": "AI attacks targeted at least 17 US states’ unemployment systems",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWJSbzFlc1JZRm9Fb1pVYXJtRkxKbndGc2Jqb1h6Mjh1M2lPUi1LLXhfWWE0RUl4TmhUQTlZTzI3WncyRUd2eDBhdUpLRjlXREY1ZmhGMkNad0ZjUFYzRDB2dTBIMUJFV3E2VVJOZmtlNFJ5V2NzQnFRUlpFbXRGa0lLNU90QQ?oc=5",
-   "source": "The Guardian"
+   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+   "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+   "source": "WIRED"
   }
  ]
 }

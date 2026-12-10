@@ -1,14 +1,5 @@
 {
  "links": [
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUENxQ19rSk95bm1VekhWdVdFS2dGVmhkeFRhRFNsdGRBMjZLZGlQZjFnOU9UaXZXUm90b1YycDZtbjBsSTVtR0VCSm1YcWl4cDJKVncxYmlGRGplb2NVcU1iT3hnVk4tcXdLNlBuYXhTN1ZjZWdMQjRkQklQNzlLQkFiSG9Nb1VibFY3VS1xckRsN3I3UklOeVZn?oc=5",
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0xmTDlFN203SHVSMFNWMVVpSmw0Z0VjWWYwVVVLQlZWVmt3ZUg5R1Y3dFBna3R3OXRGZ2pNOHVaVGZmOUt0dnhBM0NFOG5YLVMwN202dDNFbW5adWVrSkdib3dSREl5b3pDSXpKaVBaQUtGdWpiR3pSbUtFMlhsUFFxSjQ2ZG1heGphZU1PZ29jUlllenVxTGNkb1J3VGFzMF93?oc=5",
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdVJYWUpLZG95MERKNXpEQzhUaWs1ZnVDeUw4SzEzWnZrS2dyazZiQUxmcXRRbTZVY09ZanFoMU5yekgxNjdibWtHYUlwYnllb3hlZ1BjUGZUSHZzRVFtQmRETkNJX2wxRTVFWElfNEhZVmtMTTBWLU03bUxFUjk4WW9yemZtR2VjY0p5YjdXUl80TDFXVVN5aDR1cnZKd2RoTXZ2cUREbnFwVVZjRnd5ejF0TjBYYnBoZDQxcHVoRERGZE14cWc?oc=5",
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTkF0SDM4eHZTYU5CcWVMSWdfdmZoVVp3UXh5NVBVX2M1TTlSc3lrcHRyTFhiLUxub2pYRDRFRWJROTJCZ3p2MXc3OU51UTd2aWRCMWtlR3NWRklyamZkWVNTWHZESDhId0g0VC1QMGhOa2pseGFnYmlCMHB5b0pEeFRWM09nZHUwbUV4dUhjcEZRS1VxMXpCT1FMTnE5NTlHM1BfeVk3YXRlUDNwR1NKTWNTTDA4ZTJHZ2JBZQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFJObDBQOHNVeDluVzZWdDFRVjlQZjNteU5FMjIyamNpT1lwMjlNMXBWSGFzclJkRWNOdFpKZ3NKZFZyM2xqZkFKalpCZXZuMGxsWVROX2FrMEhCS2xVMXB6WG54cWs0WTdnYzN6cTIzVEFsQ3NfRkNMQjNINkl3a2Y2d3RXbC0teF9iQmhSQ2c5c0FPXzZkRGRIekxydGFXWW1nS1NJUGVHVE13ZVVjalNCN0Q2NUJ6?oc=5",
-  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMTlDNDNMM0VnQTE0OEhmT1FRbUZyMm1EeHBSTFJvaWVCVE90QXljaXB3M19HaUdvVHpJWDlsZEtLaGVMZG9mQ0sydGVjRVJId1ptUWVrTUJSNGY4c3FlSlotYWZuSEFnUlpaeUM1cmNTWEpycmRmOWlBajhRSWdrYlVudVVXZGJQQ01yMHI5b0xQX2otbTBQYmQ3MUk2aTdWOFREWncyeWVRR3Z6YjRsSnhNYlpDbnlSMUFNREJ0eEZBdVZXc2FNbDlIVEJIdmlxTFI2OXNzOV9VazQ1WEUzTDQ2WUM5cWM4Xy1OdC1maDcyc0nSAfsBQVVfeXFMTWtfdXlLbUg5UENoSTR3N19xWU14MXZSZlNURjV6X2dueDVnV2N0aG0zWHFoa2xjMWY0WHN5Z2tmRDVtQzVTdy1XVkxIRE1pZFg1SmZXNklRUVh5eUJqZW52cUNWRDRTYXBqYTNDN1FMRkViNzNmR0VncnlWMHlzZHQtN1Y1TEdCblNyZTdhSkppSjRFcXBlcFhqUlh5b0lza0p4R1RRR3gySGZYWTE4ZU9ReG1SM2c4eWFYNUxxUkVQZGhCOWs1TkNIb2djeGxJamRrUUxuMkw5NWw4dmpJOWdmYlJwbmJYbzlEYUh0d1JnS092UkVXVFhjVE0?oc=5",
-  "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS2RQcXhIUnM5OUlzanpGbE1sUE42YzY0ODBnOUdwT1pLeWxvd3BuQTE5c0NyMTNhWmc3YnFTV0t0ems4UFdCME8xSnFEa1luMG44N18waUVyZ0g4RC11MWZ0LWlwM01aT2huWFlWdmo3QXdPaTkzTUhUeTJNc3QxQ20xRnFpU24xSXBOZU1JMC1PTFRTVFc0UGFQSm1qd2hnb1FjczRsWGx3MFJyc2dCenNHVHh6d1dNamV3V3lNRXU1MnhTWDJjNTFGNUF5bG5GV3pUZl9CRE9UTV9wUmdMNkYtNjFyZnRaOVB0dVBuWjR3Z9IBhgJBVV95cUxPTnFGc2E0VlZBaW16N2lINmJpZFRMWlZYckNLUzVRN1dBaUlqQkphQlN5WEdGa1NlYkRpRlI0S0tPZlU3czZKbWp4Yi16OEpRWC03WEVJblhyaXBmX0JJTm9aSkpQbnI4TTBZOE9TNkhPTEtIS3ZQQzFGQVNXTUdpWmhsS2tqd3FEcjFLT1JhZzVZdnM4S295YkRlckRobkZjengyc1VKUm45M2pKcmt4Nmk0S3FLODFyWDAwT0trUEpBUzNRMEJoUmxZY3BvY1hBeHJNd2poYk81TUJrTy0wYzlHT3hyeW5hUzhoeTJBelYxUHJ1S2o1NU1FdDR1MC12c2tNTWR3?oc=5",
-  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcXR0SVB0R3R0RGxnQmw3QzNHSDdzZVhLeGNKbHdJeUhIS09ZSHlWaF80STFmMzh6enR5UU5SdmliODV1eFJxLWtPY2JHSkZSR1g0dFVmVWxDVThjMnVMSUtCX1VJZ2tQdzZzTTJYR1NrLUF4NDNwdWZ0ZWRlSVEwLVNxb0NvSURHWGZtV2c1azZWVWkzb1g4VnljSHMxM1ZNcEhWYmp3Q3kzeWtndFJvY1JrMGtqR2x0eVNNU3ZZS0N0d2tyRE1VU2x0dVg2LTd6VUdUOFNzOWFmOV9ud1U4aTBGU0pmSzdk0gHfAUFVX3lxTE5QOEJCcnd1U3V4RkxXVUdpbC1DTndDNGpsWmNXblgxamw2VkEtYXA1ejZud0JfUDJ0c3JTcGlYaU9VZEZPajFMbjZkaWZ5ay1KdWpxUi1XcnM5aDBSdzhoR3h3V2FOYWdjNUNMTXAwTHFOUW0wUWtCTzVidlFYMWM1VFlzdnJQVEwtOWxSOFNoYjZRbGpmSG5BSmxkOEFQQkRrLXFpSFdwUW1UTEdvemVZSHlPdS1fc2pLS1NxWTREWGhBaXZScGlDVFhSYURzM0hyQmNDSmc2djJPMWlHNm8?oc=5",
-  "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbnB6eElpYXUyZmxxb3lYcjlDajc3WTFmSFV3Y0k0cG4tZ1B4dVVlY2VPWVB4VDZueGg4M0hwUkZuWFBXYUtWei1vM3poOTh4NThoWGp3Q1FyOUtGOHhRU0QzOHNJbHFEMUxzUWw5bFV4WkdjWWlhX3ZrNnFyckRMcWUyU0xCOVNyR2VZS1dwY0FuT0NabVhqNkc2NDBDcDVoYnhoRHdWNWRYU2lUMnE5SGtJTHN1Y2tVckF4aXc4ZFFUY0IxT1c0OHhlMjV4ZlptX2xlM1ZTcFhFMDllQjYzX21HaXRkREtRLURTb0xnRk4tQWJfYkZ3RWM1RHhEUmhISDBEOXlCTGlnUdIBjwJBVV95cUxOVF9ENnRDWUhmYXJsY1hQZEpmcGpXWHJieS1qMnJDaENYb3lCVUczekM5UXNoZXhoOUZWcVVOdURNODNXOHBXVjNQbWNQOVdOUHMyVU55dUNrQ19ibDJMX1FlUS04Y0FBblZDdGp2dE9hUHI3ZGNSWXhpd3BaWk10bGNIeW0tazRtcVpSS0JqbjFJNWdfVU1qclA1V2J2MnNQd0tZWWc2Q0o0ZGx0Q2tSdEp0NFY4QThDVTFRUjNieHEzSzJUQlhKNnNtcXFqNV83a1BTVDltSmoxR1lZZDA1cUMwaDFrWnU1T19JNXlfTnowOGJuWGhyYjd4SWNJUkZRUFVvWnMyUTRDeWtXWk9v?oc=5",
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdWZFX2xCNldiN05mWG9CM3NnZzhrYXhna25vU2t3d2tVaVVYSk9tc1lTaUd1SHgwRGw0eG1NVWxHTHdXUURJRm1LT2g0WGRaTVF5V2pjbFVFYXAwQlBrbzNsb0RSd2VCNTd6bmEtM2hidm8zTTZtM3lESld3RGsxZTZ5MHNJYU1qaXZZ?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNzlSWVhWbXIyOUZxTnVNa0NpUXVpSWJFbnkzZmFpNWQ3RHZoUHp6ejgtRW8ydjdFT0hVSjU4Y2Fqd1RhOXBFMXJMVTVMQkREZzZfaXNpenJpVFYxTXdaN010V3VFZzB3LVp1bWYzZU9SMHRDUER0aTlXMkpLRFE1M0530gGWAUFVX3lxTE9GcDllVWtpRXVOTEt0VXNJZVAtS0pUaDVDX3g3c2JiVmpEZmg5cWFzWmxwUzM2cjU3SkJxM25DZ0I3eGhqN3JzX0RCak1tVWxWaUNmY2NBWHl1TDNHeDVxT1R6enpwSTY0eGFqa0duX18zaFFHVXNXUy1sTHlycUp6T29NdW9NQUFtbklGaHg0M0JUb3F2QQ?oc=5",
   "https://www.engadget.com/2328876/black-friday-2026-deals-on-reviewed-gadgets/",
@@ -999,7 +990,16 @@
   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSmN4eWJKQTdIYjZFRXAzRlBPanFheE1aLXdKN3JLMVJmOGlnQ29yblJxUUh4VWU3c0N3MnFxajh3bEZTR2h0ekVxWnV2TTNNNDFXVzJXV29haklXY2tINFotcDRESW9WY2txVXFXLTBoWl96d1FOVWxKckphbTJzcW9YaVp3VW43RlYyTV9wRldTOEZXTWxlX2NpWVBsbTNEZUxIV1JwaEZUNS1oSmZhdmxxN0tfXzJva2JDU2tXTkl2ZTl3QXkzcTgtQTlBUXJZZmhRSGItbTR5NEM5?oc=5",
   "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxWTkwTERvMXhRYnhOTFVoTnFQS3E1MlhSWnc5Mm42aDAycHFyWlY1ZV9vYmFkelJSV0xXR2pLcXBtLWFqeThHUkl4Smd0UWM?oc=5",
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQlIzY1R5S0dKcWdXWlpKVWc3TV9TZXdPLXlYYWVob0VpV3VhZkxEMnR3Ymo5QXlXbW1XbTVNYXREejY3YVM3ZkJzekpVdUhzeEZJRVJDa3pxUW14aG9HRnh1RUJfTk1uRnVTdEJfVlpDVGdxSHNsVktJNmswR3VqcXh6aWpUTVF1VW4zeUQwZFlCbW9NSHc5SFBqbkFteDNvWjIyVE5QZVAzdXg5YlFyUDdvam90TlNKM2hGM3lOVmtoeThqVklXenpB?oc=5",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWJSbzFlc1JZRm9Fb1pVYXJtRkxKbndGc2Jqb1h6Mjh1M2lPUi1LLXhfWWE0RUl4TmhUQTlZTzI3WncyRUd2eDBhdUpLRjlXREY1ZmhGMkNad0ZjUFYzRDB2dTBIMUJFV3E2VVJOZmtlNFJ5V2NzQnFRUlpFbXRGa0lLNU90QQ?oc=5"
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWJSbzFlc1JZRm9Fb1pVYXJtRkxKbndGc2Jqb1h6Mjh1M2lPUi1LLXhfWWE0RUl4TmhUQTlZTzI3WncyRUd2eDBhdUpLRjlXREY1ZmhGMkNad0ZjUFYzRDB2dTBIMUJFV3E2VVJOZmtlNFJ5V2NzQnFRUlpFbXRGa0lLNU90QQ?oc=5",
+  "https://openai.com/index/honoring-human-rights-defenders",
+  "https://www.xataka.com/empresas-y-economia/jensen-huang-no-sale-indemne-su-escandalo-nvidia-pierde-189-millones-dolares-su-salario-sera-dolar",
+  "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2hhd3BCclhQWDZPNGJ1TmMzWmp4Ry15Q2s4Qm8zYmN0bWtyazNwcFBVRElQQmgtc0xiWVhpNFFEOGhoZ3Z5NDl3NTU5c2lJRkpfS1JUdzZuNXhycVVUYjVzczlWc2IxT3g1YldrWU5RLWpYaC1qbFhVdHJrNlloeTBEUVE1NkdQeTZ5X1VHS09wQjBlZlFZQVZ3?oc=5",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcmk5czRCV3gzRUVIY056Tmp1NGZNQk5VRV9jbEV0ZzVTMjNlRjZLUWkwU0s0RmlhcGJzVEVLb1lUNEVnOENrNUs1RTYzUTN0VVctTUFhZmtkTWl3aTROU1lmQ1oydi1mOHNYeWEzOWlqQmktS3BFN1RYbDVOWDF0ek5lOFZUaEpxRkZFdS1PcUhZUDYz?oc=5",
+  "https://www.infobae.com/tecno/2026/12/10/samsung-comprara-por-usd-14500-millones-a-modexus-fabricante-de-sistemas-que-enfrian-centros-de-datos/",
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTllla195MGdvd2s3dy1TN2ZIcjhwR2FTMUpSRlg1RTI2SUlFTk1CcEZsS1djblpRZGpxU01ibWdGMmlQU3dLSk1JeThXWXplckdKVW5xV2xyY0I3b1NlTnV2em5VT2NFYUpCWEJIdGJYMWJGSEJpUHVKTWpXX01STlo5S1A0X3ZnZ1BJNmNhcGtQTk9NcVF1VkdTaDVuOXZ5N0xWc2hEZVVkUVVJb0xaT0wyeFotbkNaUWQ0ZUl2dmFJMDZ0SEHSAcsBQVVfeXFMTThxQ0RDWnRTallUdDVLaXVzdU5SSHZzWm9PZVhjZVF3ZFpVX1RsR3UwenZTTGthMUVzbkkzeWczUFlSbUZiUjhqVFR4ZVIxUnBEYl93cG0yS0VHQWd5NEI1X2RraGs0SFFqbzlDbS1uTXAxMThjXzd3MURtUUw5MFp3aGF3Y1BMcXRXMUplTmZIWGZDRUVtUGtYcDFST280aDA1QnlSbDk5RnB4TzZNZlJuZlgwdnN5RkVocWJ4NW5sVGxpTVQ0UmRrWkk?oc=5",
+  "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+  "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
  ],
  "titles": [
   "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
@@ -1710,7 +1710,12 @@
   "Nvidia just issued a slew of new warnings about problems with its business",
   "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
   "AI attacks disrupt unemployment systems in 17 states",
-  "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says"
+  "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+  "Honoring human rights defenders",
+  "Jensen Huang no sale indemne de su escándalo con Nvidia: pierde 189 millones de dólares y su salario será de un dólar",
+  "Report: AI attack targets state unemployment systems",
+  "Samsung comprará por USD 14.500 millones a Modexus, fabricante de sistemas que enfrían centros de datos",
+  "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics"
  ],
  "history": [
   {
@@ -5959,6 +5964,36 @@
   {
    "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
    "at": 1796888608,
+   "permalink": null,
+   "kind": "post"
+  },
+  {
+   "title": "Honoring human rights defenders",
+   "at": 1796913957,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Jensen Huang no sale indemne de su escándalo con Nvidia: pierde 189 millones de dólares y su salario será de un dólar",
+   "at": 1796913958,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Report: AI attack targets state unemployment systems",
+   "at": 1796914570,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "Samsung comprará por USD 14.500 millones a Modexus, fabricante de sistemas que enfrían centros de datos",
+   "at": 1796914570,
+   "permalink": null,
+   "kind": "skip"
+  },
+  {
+   "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+   "at": 1796915088,
    "permalink": null,
    "kind": "post"
   }
