@@ -13,3 +13,11 @@
 **Cazador de videos** — 1 clip: charla de Stefan Weirich (cofundador de Mimic) en Slush 2026, canal Slush, CC BY, desde el seg. 120. Es charla, no robots. Sin video oficial con derechos identificado.
 
 **Cambios aplicados al borrador:** todos los del verificador y del revisor legal; de estilo: largos, 'empresa emergente', caption más corto; guion nuevo del guionista (gancho 'acaba de comprar', 'cientos de millones, según WIRED', cierre con la advertencia del experto).
+
+**Productor** — FORMATO: CARRUSEL. El único clip (cofundador hablando en Slush) no muestra robots: es relleno, sin Reel.
+
+**Director de arte** — OK, 8/10. Ilustraciones 3D sin personas, logos ni texto; buena legibilidad. Opcional: slide 3 algo pegado a la etiqueta.
+
+**Editor de video** — CAMBIOS, 6/10. El mismo clip de charla en las 3 escenas no ilustra la voz. Propuso los candidatos 5 y 7, ya descartados por el cazador (medio ajeno con voz y robot de otra empresa; sin relación).
+
+**Decisión:** CARRUSEL (4 slides). Saqué el clip con noclip y rearmé con build para quitar el crédito de video del caption. Etiqueta de IA: no lleva (ilustraciones 3D simbólicas, sin fotos realistas generadas).
