@@ -10,3 +10,6 @@
 **Productor** — CARRUSEL. El único clip es un orador en un escenario y no muestra robots ni a Audi. Clip quitado.
 **Editor de video** — CAMBIOS, 6/10. Es un solo plano del orador durante 28 s. Sugirió un clip de La Revue Automobile, que no uso porque es material de terceros. Sin Reel.
 **Director de arte** — CAMBIOS, 3/10 en el primer armado. ComfyUI se cayó y los slides 1 a 3 salieron sin imagen. Rearmé una vez.
+**Jefe de redacción (revisión visual del 2º armado)** — OK. Las 3 ilustraciones 3D salieron bien (brazo robótico, mano robótica, fábrica con cerebro), sin texto, logos ni personas. No hubo fotos libres en Commons. Saqué el clip y rearmé el caption, que ya no lleva crédito de video.
+
+**Veredicto final:** CARRUSEL (4 slides). Sin etiqueta de IA: las imágenes son ilustraciones 3D, no fotorrealistas. Confianza alta, con WIRED y The Decoder. No se publicó: queda para tu revisión. El reel.mp4 de la carpeta es del primer armado y se descartó.
